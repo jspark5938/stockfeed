@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:00:38.795155+00:00",
+ "updated": "2026-11-28T22:30:31.762743+00:00",
  "trends": [
   {
    "ticker": "META",
@@ -39,9 +39,9 @@
   {
    "ticker": "COIN",
    "name_ko": "코인베이스",
-   "mentions_24h": 8,
-   "mentions_prev_24h": 6,
-   "ratio": 1.33
+   "mentions_24h": 7,
+   "mentions_prev_24h": 7,
+   "ratio": 1.0
   },
   {
    "ticker": "NFLX",
@@ -49,6 +49,13 @@
    "mentions_24h": 3,
    "mentions_prev_24h": 3,
    "ratio": 1.0
+  },
+  {
+   "ticker": "INTC",
+   "name_ko": "인텔",
+   "mentions_24h": 5,
+   "mentions_prev_24h": 6,
+   "ratio": 0.83
   },
   {
    "ticker": "SHOP",
@@ -70,13 +77,6 @@
    "mentions_24h": 3,
    "mentions_prev_24h": 4,
    "ratio": 0.75
-  },
-  {
-   "ticker": "INTC",
-   "name_ko": "인텔",
-   "mentions_24h": 5,
-   "mentions_prev_24h": 7,
-   "ratio": 0.71
   },
   {
    "ticker": "DIS",
@@ -107,13 +107,6 @@
    "ratio": 0.54
   },
   {
-   "ticker": "AMZN",
-   "name_ko": "아마존",
-   "mentions_24h": 18,
-   "mentions_prev_24h": 36,
-   "ratio": 0.5
-  },
-  {
    "ticker": "COST",
    "name_ko": "코스트코",
    "mentions_24h": 3,
@@ -128,11 +121,18 @@
    "ratio": 0.5
   },
   {
+   "ticker": "AMZN",
+   "name_ko": "아마존",
+   "mentions_24h": 18,
+   "mentions_prev_24h": 37,
+   "ratio": 0.49
+  },
+  {
    "ticker": "GOOGL",
    "name_ko": "알파벳(구글)",
    "mentions_24h": 11,
-   "mentions_prev_24h": 24,
-   "ratio": 0.46
+   "mentions_prev_24h": 23,
+   "ratio": 0.48
   },
   {
    "ticker": "SOFI",
@@ -165,9 +165,16 @@
   {
    "ticker": "AAPL",
    "name_ko": "애플",
-   "mentions_24h": 7,
+   "mentions_24h": 8,
    "mentions_prev_24h": 29,
-   "ratio": 0.24
+   "ratio": 0.28
+  },
+  {
+   "ticker": "ADBE",
+   "name_ko": "어도비",
+   "mentions_24h": 3,
+   "mentions_prev_24h": 12,
+   "ratio": 0.25
   },
   {
    "ticker": "AMD",
@@ -205,13 +212,6 @@
    "ratio": 0.18
   },
   {
-   "ticker": "ADBE",
-   "name_ko": "어도비",
-   "mentions_24h": 2,
-   "mentions_prev_24h": 12,
-   "ratio": 0.17
-  },
-  {
    "ticker": "MU",
    "name_ko": "마이크론",
    "mentions_24h": 3,
@@ -229,8 +229,8 @@
    "ticker": "MSFT",
    "name_ko": "마이크로소프트",
    "mentions_24h": 3,
-   "mentions_prev_24h": 32,
-   "ratio": 0.09
+   "mentions_prev_24h": 31,
+   "ratio": 0.1
   }
  ]
 }
