@@ -1,6 +1,13 @@
 {
- "updated": "2026-11-29T19:30:32.487055+00:00",
+ "updated": "2026-11-29T20:00:41.456138+00:00",
  "trends": [
+  {
+   "ticker": "ABNB",
+   "name_ko": "에어비앤비",
+   "mentions_24h": 2,
+   "mentions_prev_24h": 0,
+   "ratio": 2.0
+  },
   {
    "ticker": "CRM",
    "name_ko": "세일즈포스",
@@ -26,7 +33,7 @@
    "ticker": "TSM",
    "name_ko": "TSMC",
    "mentions_24h": 2,
-   "mentions_prev_24h": 1,
+   "mentions_prev_24h": 0,
    "ratio": 2.0
   },
   {
@@ -51,11 +58,11 @@
    "ratio": 1.5
   },
   {
-   "ticker": "AMZN",
-   "name_ko": "아마존",
-   "mentions_24h": 23,
-   "mentions_prev_24h": 18,
-   "ratio": 1.28
+   "ticker": "DIS",
+   "name_ko": "디즈니",
+   "mentions_24h": 3,
+   "mentions_prev_24h": 2,
+   "ratio": 1.5
   },
   {
    "ticker": "AMD",
@@ -65,17 +72,17 @@
    "ratio": 1.25
   },
   {
+   "ticker": "AMZN",
+   "name_ko": "아마존",
+   "mentions_24h": 22,
+   "mentions_prev_24h": 18,
+   "ratio": 1.22
+  },
+  {
    "ticker": "LLY",
    "name_ko": "일라이릴리",
    "mentions_24h": 3,
    "mentions_prev_24h": 3,
-   "ratio": 1.0
-  },
-  {
-   "ticker": "DIS",
-   "name_ko": "디즈니",
-   "mentions_24h": 2,
-   "mentions_prev_24h": 2,
    "ratio": 1.0
   },
   {
@@ -121,17 +128,24 @@
    "ratio": 0.67
   },
   {
+   "ticker": "AVGO",
+   "name_ko": "브로드컴",
+   "mentions_24h": 2,
+   "mentions_prev_24h": 3,
+   "ratio": 0.67
+  },
+  {
+   "ticker": "TSLA",
+   "name_ko": "테슬라",
+   "mentions_24h": 11,
+   "mentions_prev_24h": 19,
+   "ratio": 0.58
+  },
+  {
    "ticker": "AAPL",
    "name_ko": "애플",
    "mentions_24h": 6,
    "mentions_prev_24h": 12,
-   "ratio": 0.5
-  },
-  {
-   "ticker": "AVGO",
-   "name_ko": "브로드컴",
-   "mentions_24h": 2,
-   "mentions_prev_24h": 4,
    "ratio": 0.5
   },
   {
@@ -149,13 +163,6 @@
    "ratio": 0.5
   },
   {
-   "ticker": "TSLA",
-   "name_ko": "테슬라",
-   "mentions_24h": 9,
-   "mentions_prev_24h": 20,
-   "ratio": 0.45
-  },
-  {
    "ticker": "SHOP",
    "name_ko": "쇼피파이",
    "mentions_24h": 3,
@@ -166,8 +173,8 @@
    "ticker": "WMT",
    "name_ko": "월마트",
    "mentions_24h": 3,
-   "mentions_prev_24h": 11,
-   "ratio": 0.27
+   "mentions_prev_24h": 10,
+   "ratio": 0.3
   }
  ]
 }
