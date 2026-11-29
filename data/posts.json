@@ -1,6 +1,44 @@
 {
- "updated": "2026-11-29T11:30:32.545282+00:00",
+ "updated": "2026-11-29T12:00:39.218706+00:00",
  "posts": [
+  {
+   "id": "f4f3e1f1acc2a05c",
+   "kind": "youtube",
+   "source": "New Money",
+   "author": "New Money",
+   "title": "Is Extreme AI Volatility Creating a Generational Buying Opportunity?",
+   "excerpt": "Sign up to Simply Wall St for free through my link, with no credit card required, and get 50% off an annual plan from 23 November to 4 December. The discount is applied automatically, so no code is needed. Analysis of VOO vs IVV ETFs: AI Picks and Shovels Watchlist: The AI trade has been incredibly volatile over the past week, with investors growing increasingly uncertain about Nvidia, the Anthropic IPO and the sustainability of the AI boom. In this episode, we break down what’s happening, what it means for the broader stock market, and how long-term investors should navigate this increasingly unpredictable environment. ★ ★ THE NEW MONEY STRATEGY ★ ★ Order Link: ★ ★ LEARN TO INVEST ★ ★ Get started investing on the right foot with our step-by-step investing courses: ★ ★ CONTENTS ★ ★ 0:00 AI",
+   "url": "https://www.youtube.com/watch?v=ZGJSxVq8bHo",
+   "published": "2026-11-29T11:57:50+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "최근 AI 관련주는 엔비디아와 앤스로픽 IPO 등으로 변동성이 커졌다고 언급했다.",
+    "장기 투자자가 이 예측 불가능한 시장 환경을 어떻게 헤쳐 나가야 할지 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "667bc83a3a4e6e51",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Musk: Super Intelligent AI “Eliminates Any Company’s Software Advantage.” That’s a Warning for Nvidia’s CUDA Moat",
+   "excerpt": "Key TakeawaysElon Musk said super intelligent AI “eliminates any company’s software advantage,” after benchmarks showed Amazon’s chips beating NVIDIA’s GPUs on performance per dollar. If AI can move the code that ties buyers to NVIDIA’s CUDA software, AMD’s chips and custom accelerators can compete on price and performance alone.",
+   "url": "https://www.tikr.com/blog/musk-super-intelligent-ai-eliminates-any-companys-software-advantage-thats-a-warning-for-nvidias-cuda-moat?ref=yahoofinance&tlnk=yf-261129-6xr5w6w9&.tsrc=rss",
+   "published": "2026-11-29T11:36:08+00:00",
+   "tickers": [
+    "NVDA",
+    "AMZN",
+    "AMD"
+   ],
+   "summary_ko": [
+    "일론 머스크는 초지능 AI가 기업의 소프트웨어 우위를 없앤다고 주장했다.",
+    "이는 엔비디아의 CUDA 해자에 경고가 될 수 있으며 AMD와 맞춤형 가속기에 경쟁 기회가 된다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "44996a89adb54efe",
    "kind": "news",
@@ -13,9 +51,28 @@
    "tickers": [
     "AMZN"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "아마존 운전기사인 제이크의 부채 청산 계획과 관련한 내용을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "5d18c093200d00b7",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Deutsche Bank Sees a 2030 “Launch Deficit” if SpaceX Keeps Starship for Itself. That’s Rocket Lab’s Opening",
+   "excerpt": "Key TakeawaysNotes from a Deutsche Bank space summit see a “launch deficit” of up to 100 Falcon 9-equivalent launches by 2030 if SpaceX keeps Starship for itself. SpaceX’s launch customers, like AST SpaceMobile and Planet Labs, would need other rides.",
+   "url": "https://www.tikr.com/blog/deutsche-bank-sees-a-2030-launch-deficit-if-spacex-keeps-starship-for-itself-thats-rocket-labs-opening?ref=yahoofinance&tlnk=yf-261129-vqwxhw93&.tsrc=rss",
+   "published": "2026-11-29T11:09:47+00:00",
+   "tickers": [
+    "RKLB"
+   ],
+   "summary_ko": [
+    "도이체방크는 스페이스X가 스타십을 독점할 경우 2030년에 발사 부족 현상이 생길 수 있다고 전망했다.",
+    "이는 로켓랩 등에 새로운 사업 기회가 될 수 있다고 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "9f32d5cad1811b68",
@@ -29,9 +86,30 @@
    "tickers": [
     "NVDA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "수출 통제와 규제 강화가 반도체 관련 종목에 미치는 영향을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "cbb5dd346d0701d5",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Big Short’s Steve Eisman: 70% of Microsoft, Amazon and Google’s AI Revenue Is From “Just Anthropic and OpenAI”",
+   "excerpt": "Key TakeawaysSteve Eisman says 70% of Microsoft, Amazon and Alphabet’s AI revenue comes from Anthropic and OpenAI. That makes the hyperscalers’ AI growth a concentrated bet on whether two customers can keep raising money.",
+   "url": "https://www.tikr.com/blog/big-shorts-steve-eisman-70-of-microsoft-amazon-and-googles-ai-revenue-is-from-just-anthropic-and-openai?ref=yahoofinance&tlnk=yf-261129-f7p3w239&.tsrc=rss",
+   "published": "2026-11-29T11:05:27+00:00",
+   "tickers": [
+    "MSFT",
+    "GOOGL",
+    "AMZN"
+   ],
+   "summary_ko": [
+    "스티브 아이스먼은 마이크로소프트, 아마존, 구글 AI 매출의 70%가 앤스로픽과 오픈에이아이에서 나온다고 주장했다.",
+    "이는 대형 클라우드 업체의 AI 성장이 두 고객의 자금 조달 여부에 달린 집중된 베팅이라고 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "8a1cf43c2febc260",
@@ -45,9 +123,10 @@
    "tickers": [
     "NVDA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "엔비디아의 최근 부진이 주식 시장 전체에 부담을 주었다고 언급했다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "38fc12854bc13414",
@@ -886,6 +965,43 @@
    "summary_ko": [
     "엔비디아 CEO의 복귀 소식에 코어위브 주가가 20% 이상 급등했다고 전했다.",
     "코어위브가 칩과 재정적 지원을 위해 엔비디아에 의존하고 있다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "872962d0ebd0dde3",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Reddit Dropped 31% in a Month After Huffman Warned “AI Mode Does Not Drive Traffic.” Time to Load Up?",
+   "excerpt": "Key TakeawaysReddit stock is down 31% in the past month after warning that Alphabet’s Google is sending it fewer visitors. Revenue still grew 53%, and the logged-in and app users who matter most for ads kept growing.",
+   "url": "https://www.tikr.com/blog/reddit-dropped-31-in-a-month-after-huffman-warned-ai-mode-does-not-drive-traffic-time-to-load-up?ref=yahoofinance&tlnk=yf-261128-xq52f2w3&.tsrc=rss",
+   "published": "2026-11-28T20:40:34+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "구글의 방문자 유입 감소 경고로 레딧 주가가 한 달간 하락했다고 다뤘다.",
+    "다만 매출은 성장세를 보이고 광고에 중요한 이용자는 늘었다고 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "81285684b90457f0",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Qualcomm and Nvidia Soar 20% in a Week as Chips Rebound. Qualcomm Just Set CEO Award Hurdles Up to $500",
+   "excerpt": "Key TakeawaysQualcomm shares jumped 20% in the past week, as did Nvidia, in a chip rebound. New stock awards for Qualcomm’s CEO and CFO pay out only if the shares reach $250 to $500.",
+   "url": "https://www.tikr.com/blog/qualcomm-and-nvidia-soar-20-in-a-week-as-chips-rebound-qualcomm-just-set-ceo-award-hurdles-up-to-500?ref=yahoofinance&tlnk=yf-261128-4r98xjvr&.tsrc=rss",
+   "published": "2026-11-28T20:38:24+00:00",
+   "tickers": [
+    "NVDA",
+    "QCOM"
+   ],
+   "summary_ko": [
+    "반도체 반등과 함께 퀄컴과 엔비디아 주가가 일주일간 상승했다고 다뤘다.",
+    "퀄컴은 주가가 특정 목표에 도달할 때만 지급되는 최고경영자 주식 보상 기준을 설정했다고 언급했다."
    ],
    "tone": "pos"
   },
@@ -63621,41 +63737,6 @@
     "JP모간, 아메리칸 익스프레스, 트래블러스가 배당금을 인상했다고 다뤘다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "70ee724417914f1f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Jim Cramer Will “Thank the Shortseller for a Discount” on AMD. Is the China Risk Overblown?",
-   "excerpt": "Key TakeawaysAMD fell 20% in two days, starting with an 8% drop after short seller Hunterbrook reported that a blacklisted Chinese server maker kept using newer AMD firmware. The firmware is for EPYC server CPUs, and Hunterbrook says its findings don’t prove an export violation.",
-   "url": "https://www.tikr.com/blog/jim-cramer-will-thank-the-shortseller-for-a-discount-on-amd-is-the-china-risk-overblown?ref=yahoofinance&tlnk=yf-261122-98h9mg2g&.tsrc=rss",
-   "published": "2026-11-22T11:51:55+00:00",
-   "tickers": [
-    "AMD"
-   ],
-   "summary_ko": [
-    "공매도 업체의 보고서 여파 등으로 AMD 주가가 하락했다고 다뤘다.",
-    "중국 서버 업체의 펌웨어 사용 문제가 제기되었으나 수출 위반 증거는 아니라고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "daad0c502b97b77f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Aswath Damodaran Put a “Limit Buy on Nvidia at 140.” Here’s the Math Behind His Price",
-   "excerpt": "Key TakeawaysAswath Damodaran placed a $140 limit buy on NVIDIA, and the stock closed at $125. 53 on Nov.",
-   "url": "https://www.tikr.com/blog/aswath-damodaran-put-a-limit-buy-on-nvidia-at-140-heres-the-math-behind-his-price?ref=yahoofinance&tlnk=yf-261122-2g2jvjh6&.tsrc=rss",
-   "published": "2026-11-22T11:31:56+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "애스워드 다모다란이 엔비디아에 대해 140달러 지정가 매수를 설정했다고 전했다."
-   ],
-   "tone": "neu"
   }
  ]
 }
