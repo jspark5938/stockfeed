@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:00:39.560032+00:00",
+ "updated": "2026-11-29T05:30:30.492198+00:00",
  "trends": [
   {
    "ticker": "RDDT",
@@ -14,13 +14,6 @@
    "mentions_24h": 6,
    "mentions_prev_24h": 5,
    "ratio": 1.2
-  },
-  {
-   "ticker": "COIN",
-   "name_ko": "코인베이스",
-   "mentions_24h": 7,
-   "mentions_prev_24h": 6,
-   "ratio": 1.17
   },
   {
    "ticker": "BAC",
@@ -49,6 +42,13 @@
    "mentions_24h": 3,
    "mentions_prev_24h": 3,
    "ratio": 1.0
+  },
+  {
+   "ticker": "COIN",
+   "name_ko": "코인베이스",
+   "mentions_24h": 6,
+   "mentions_prev_24h": 7,
+   "ratio": 0.86
   },
   {
    "ticker": "SHOP",
@@ -86,13 +86,6 @@
    "ratio": 0.5
   },
   {
-   "ticker": "TSLA",
-   "name_ko": "테슬라",
-   "mentions_24h": 12,
-   "mentions_prev_24h": 27,
-   "ratio": 0.44
-  },
-  {
    "ticker": "WMT",
    "name_ko": "월마트",
    "mentions_24h": 7,
@@ -114,11 +107,18 @@
    "ratio": 0.4
   },
   {
+   "ticker": "TSLA",
+   "name_ko": "테슬라",
+   "mentions_24h": 11,
+   "mentions_prev_24h": 28,
+   "ratio": 0.39
+  },
+  {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 43,
-   "mentions_prev_24h": 129,
-   "ratio": 0.33
+   "mentions_24h": 44,
+   "mentions_prev_24h": 128,
+   "ratio": 0.34
   },
   {
    "ticker": "AMZN",
