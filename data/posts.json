@@ -1,6 +1,77 @@
 {
- "updated": "2026-11-29T10:30:32.640085+00:00",
+ "updated": "2026-11-29T11:00:39.231125+00:00",
  "posts": [
+  {
+   "id": "38fc12854bc13414",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Is Nvidia a generational buying opportunity — or the AI trade's biggest trap?",
+   "excerpt": "A few reasons to take another look at Nvidia, the stock.",
+   "url": "https://finance.yahoo.com/technology/article/is-nvidia-a-generational-buying-opportunity--or-the-ai-trades-biggest-trap-110000612.html?.tsrc=rss",
+   "published": "2026-11-29T11:00:00+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아가 세대를 아우르는 매수 기회인지 AI 거래의 함정인지 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "8f066524b27144cc",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Coinbase Says Client Assets Are Safe Amid 'Rumors' That AI Cracked Modern Encryption",
+   "excerpt": "Coinbase said it is developing a custody system that supports quantum-resistant signatures, and has suggested a phased transition to new signatures.",
+   "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/coinbase-says-client-assets-are-safe-amid-rumors-that-ai-cracked-modern-encryption/cNR5POBR9nj?.tsrc=rss",
+   "published": "2026-11-29T10:23:46+00:00",
+   "tickers": [
+    "COIN"
+   ],
+   "summary_ko": [
+    "코인베이스는 AI가 암호화를 뚫었다는 소문 속에서 고객 자산이 안전하다고 밝혔다.",
+    "양자 내성 서명을 지원하는 커스터디 시스템을 개발 중이라고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "64885afc326f9f1b",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "“More Than Half” of Alphabet’s 2026 Profit Came From Markups. Anthropic’s Insider Unlock Is Alphabet’s Problem",
+   "excerpt": "Key TakeawaysAlphabet booked $127. 3 billion of gains on equity securities in the first nine months of 2026, more than its $121.",
+   "url": "https://www.tikr.com/blog/more-than-half-of-alphabets-2026-profit-came-from-markups-anthropics-insider-unlock-is-alphabets-problem?ref=yahoofinance&tlnk=yf-261129-q5g58mwp&.tsrc=rss",
+   "published": "2026-11-29T10:20:23+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "알파벳의 2026년 이익 중 절반 이상이 마크업에서 비롯되었다고 다뤘다.",
+    "앤스로픽의 내부자 보호예수 해제가 알파벳의 문제라고 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "f5d3973bf329b77a",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Amazon’s Anthropic Gains Topped Its Operating Income. The Dec. 15 Unlock Puts Them at Risk",
+   "excerpt": "Key TakeawaysAnthropic jumped 11% on Friday and closed back above its $83 IPO price. Markups on Amazon’s Anthropic stake added $62.",
+   "url": "https://www.tikr.com/blog/amazons-anthropic-gains-topped-its-operating-income-the-dec-15-unlock-puts-them-at-risk?ref=yahoofinance&tlnk=yf-261129-f4p3r35h&.tsrc=rss",
+   "published": "2026-11-29T10:05:30+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "summary_ko": [
+    "아마존의 앤스로픽 투자 이익이 영업이익을 넘어섰다고 다뤘다.",
+    "12월 15일 보호예수 해제로 인해 해당 이익이 위험에 처해 있다고 전했다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "c1a8ff13ff5c9923",
    "kind": "news",
@@ -215,6 +286,40 @@
     "일라이 릴리의 다음 성장 동력이 항암제가 될 것이라고 전망했다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "a921495e77032186",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "11 Big Funds Bought Chipotle Mexican Grill Last Quarter, While 6 Sold. Who’s Right?",
+   "excerpt": "Key TakeawaysAmong 460 tracked big funds with 13Fs for the third quarter, 11 bought Chipotle Mexican Grill and 6 sold it. Ilex Capital Partners made the biggest buy and Tremblant Capital the biggest sale, while Mane Global exited Chipotle and opened a smaller Starbucks position.",
+   "url": "https://www.tikr.com/blog/11-big-funds-bought-chipotle-mexican-grill-last-quarter-while-6-sold-whos-right?ref=yahoofinance&tlnk=yf-261129-75vrfcrx&.tsrc=rss",
+   "published": "2026-11-29T06:45:02+00:00",
+   "tickers": [
+    "SBUX"
+   ],
+   "summary_ko": [
+    "지난 분기 대형 펀드들의 치폴레 멕시칸 그릴 매수와 매도 내역을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "ced95ab783c876b8",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Cathie Wood Just Sold $6 Million of Shopify",
+   "excerpt": "Key TakeawaysCathie Wood’s ARK Invest sold 39,123 Shopify shares from its flagship ARKK fund on Friday, worth about $5. 5 million at the day’s close.",
+   "url": "https://www.tikr.com/blog/cathie-wood-just-sold-6-million-of-shopify?ref=yahoofinance&tlnk=yf-261129-c8mffw6h&.tsrc=rss",
+   "published": "2026-11-29T06:20:28+00:00",
+   "tickers": [
+    "SHOP"
+   ],
+   "summary_ko": [
+    "캐시 우드의 ARK 인베스트가 쇼피파이 주식을 매도했다고 전했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "80ca776e19a2936e",
@@ -63694,75 +63799,6 @@
     "스탠리 드러켄밀러를 포함한 다수의 대형 펀드가 지난 분기 팔란티어를 매수했으며 일부는 매도했다고 전했다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "3a2e6103ceffe858",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nike Is Down 79% From Its Peak. Here's How Much $10,000 Invested Pays in Dividends Now.",
-   "excerpt": "The sneaker giant's stock is down, but its yield is up.",
-   "url": "https://www.fool.com/investing/2026/11/22/nike-is-down-79-from-its-peak-here-s-how-much-usd10-000-invested-pays-in-dividends-now/?.tsrc=rss",
-   "published": "2026-11-22T11:00:02+00:00",
-   "tickers": [
-    "NKE"
-   ],
-   "summary_ko": [
-    "나이키 주가가 최고점 대비 하락한 가운데 배당 수익률에 대해 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "d94ab070570524b7",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "From Anthropic to Nvidia, Wall Street just had a bizarre, wild week",
-   "excerpt": "This has been a week for the ages in the investing world, no doubt.",
-   "url": "https://finance.yahoo.com/markets/article/from-anthropic-to-nvidia-wall-street-just-had-a-bizarre-wild-week-110000443.html?.tsrc=rss",
-   "published": "2026-11-22T11:00:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "월스트리트가 앤트로픽부터 엔비디아에 이르기까지 변동성이 큰 한 주를 보냈다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "6c699c8667d3e570",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Citi Just Cut Its Alibaba Target to $160. Could the Stock Really Climb 97%?",
-   "excerpt": "Key TakeawaysCiti cut its Alibaba price target to $160 from $193 on Nov. 20 and kept its Buy rating, a day after a September-quarter report in which adjusted earnings missed estimates.",
-   "url": "https://www.tikr.com/blog/citi-just-cut-its-alibaba-target-to-160-could-the-stock-really-climb-97?ref=yahoofinance&tlnk=yf-261122-2pgr8ggg&.tsrc=rss",
-   "published": "2026-11-22T10:57:18+00:00",
-   "tickers": [
-    "BABA"
-   ],
-   "summary_ko": [
-    "씨티가 알리바바의 목표주가를 하향 조정하고 매수 의견을 유지했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "be8cbb79616cad0c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Oppenheimer Raised Its Amazon Target to $310, and the Reason Has Nothing to Do With Shopping or the Cloud",
-   "excerpt": "Key TakeawaysOppenheimer raised its Amazon price target to $310 from $285 on Nov. 20, 26% above Friday’s close, and kept its Outperform rating.",
-   "url": "https://www.tikr.com/blog/oppenheimer-raised-its-amazon-target-to-310-and-the-reason-has-nothing-to-do-with-shopping-or-the-cloud?ref=yahoofinance&tlnk=yf-261122-36v9p7c7&.tsrc=rss",
-   "published": "2026-11-22T10:40:04+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "오펜하이머는 아마존의 목표주가를 310달러로 상향 조정했다고 밝혔다.",
-    "쇼핑이나 클라우드와는 무관한 이유로 목표가를 올렸다고 언급했다."
-   ],
-   "tone": "pos"
   }
  ]
 }
