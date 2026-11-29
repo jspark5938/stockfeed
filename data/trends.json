@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T22:00:38.913034+00:00",
+ "updated": "2026-11-29T22:30:30.611987+00:00",
  "trends": [
   {
    "ticker": "CRM",
@@ -75,8 +75,8 @@
    "ticker": "AMZN",
    "name_ko": "아마존",
    "mentions_24h": 22,
-   "mentions_prev_24h": 19,
-   "ratio": 1.16
+   "mentions_prev_24h": 18,
+   "ratio": 1.22
   },
   {
    "ticker": "AMD",
@@ -121,18 +121,11 @@
    "ratio": 0.8
   },
   {
-   "ticker": "AAPL",
-   "name_ko": "애플",
-   "mentions_24h": 6,
-   "mentions_prev_24h": 8,
-   "ratio": 0.75
-  },
-  {
    "ticker": "TSLA",
    "name_ko": "테슬라",
-   "mentions_24h": 12,
+   "mentions_24h": 14,
    "mentions_prev_24h": 18,
-   "ratio": 0.67
+   "ratio": 0.78
   },
   {
    "ticker": "SHOP",
@@ -161,6 +154,13 @@
    "mentions_24h": 2,
    "mentions_prev_24h": 3,
    "ratio": 0.67
+  },
+  {
+   "ticker": "AAPL",
+   "name_ko": "애플",
+   "mentions_24h": 5,
+   "mentions_prev_24h": 9,
+   "ratio": 0.56
   },
   {
    "ticker": "DELL",
