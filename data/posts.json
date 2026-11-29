@@ -1,6 +1,23 @@
 {
- "updated": "2026-11-29T15:00:38.551678+00:00",
+ "updated": "2026-11-29T15:30:32.278315+00:00",
  "posts": [
+  {
+   "id": "b5230384e46a44d8",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Netflix's Advertising Business Was Supposed to Be Its Next Growth Engine. What Went Wrong?",
+   "excerpt": "Netflix has the audience and the content. But building an advertising business on top of it seems more challenging than expected.",
+   "url": "https://www.fool.com/investing/2026/11/29/netflix-advertising-business-was-supposed-to-be-its-next-growth-engine-what-went-wrong/?.tsrc=rss",
+   "published": "2026-11-29T15:20:02+00:00",
+   "tickers": [
+    "NFLX"
+   ],
+   "summary_ko": [
+    "넷플릭스의 광고 사업이 예상보다 큰 난관에 부딪혔다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "4dbf90fd3e81f20e",
    "kind": "news",
@@ -2531,6 +2548,25 @@
     "이번 도입으로 AMD가 미국 정부 규모의 AI 인프라에서 주목받게 되었다고 언급했다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "3f22b94683465222",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "3 Leveraged ETFs Show How an 18% Chip Sell-Off Can Turn Into a Nearly 50% Loss",
+   "excerpt": "Leveraged ETFs like SOXL, TQQQ, and NVDL saw outsized losses during November 2026's tech and semiconductor selloff, highlighting how daily compounding can amplify volatility drag.",
+   "url": "https://www.marketbeat.com/articles/3-leveraged-etfs-show-how-an-18-chip-sell-off-can-turn-into-a-nearly-50-loss/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+   "published": "2026-11-28T15:05:00+00:00",
+   "tickers": [
+    "TQQQ",
+    "SOXL"
+   ],
+   "summary_ko": [
+    "반도체 매도세 속에서 레버리지 ETF가 큰 손실을 기록했다고 전했다.",
+    "일일 복리 효과가 변동성 손실을 증폭시킨다는 점을 다뤘다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "b66a8b264156a7db",
@@ -63594,77 +63630,6 @@
     "월마트 쇼핑객 중 다수가 1년간 쌤스클럽에 가지 않았으나 변화가 생기고 있다고 투자자에게 알렸다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "6464cd35391d05d2",
-   "kind": "youtube",
-   "source": "Bloomberg Television",
-   "author": "Bloomberg Television",
-   "title": "Rep. McCaul Seeks Answers From Jensen Huang",
-   "excerpt": "Republican Congressman Michael McCaul tells Bloomberg This Weekend that he wants answers from Nvidia’s Jensen Huang about the company’s chip sales and whether advanced AI technology reached China in violation of US export controls, amid scrutiny of Huang’s relationship with a woman accused of ties to Chinese intelligence. Speaking with hosts David Gura and Christina Ruffini, McCaul also says Vladimir Putin is an adversary rather than a US friend, calls for investment to strengthen vulnerable federal technology systems and urges Republicans to learn from their midterm losses as he prepares to leave Congress. -------- More on Bloomberg Television and Markets Like this video? Subscribe and turn on notifications so you don't miss any videos from Bloomberg Markets & Finance: Visit for business ",
-   "url": "https://www.youtube.com/watch?v=ySwb69zKsnk",
-   "published": "2026-11-22T15:11:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "마이클 맥콜 의원은 엔비디아의 젠슨 황에게 대중국 칩 판매와 수출 통제 위반 여부에 대해 답변을 요구했다고 밝혔다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "c26598d8b48459ec",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Broadcom (AVGO) Faces Reported AI Chip Order Cut From A Major Customer",
-   "excerpt": "Broadcom (NasdaqGS: AVGO) is reported to face reduced AI chip shipments to Google, affecting data center hardware supply. Google is understood to be scaling back orders for Broadcom AI accelerators used in its large scale computing infrastructure. Analysts are assessing how lower Google volumes might alter Broadcom's mix of AI related semiconductor revenue. This reported cut to Google's AI chip shipments from Broadcom is important to weigh against the rest of our Broadcom findings. Our...",
-   "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-faces-reported-ai-150805371.html?.tsrc=rss",
-   "published": "2026-11-22T15:08:05+00:00",
-   "tickers": [
-    "GOOGL",
-    "AVGO"
-   ],
-   "summary_ko": [
-    "브로드컴이 주요 고객사인 구글로부터 AI 칩 주문 축소에 직면했다고 보도되었다.",
-    "분석가들은 구글의 물량 감소가 브로드컴의 AI 관련 반도체 매출에 미칠 영향을 평가 중이다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "544f00e301c21c2f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Walmart makes tough decision that may upset shoppers",
-   "excerpt": "Sometimes, even the most powerful retailers have to made hard choices.",
-   "url": "https://www.thestreet.com/retail/walmart-closed-thanksgiving-christmas-2026?.tsrc=rss",
-   "published": "2026-11-22T15:07:00+00:00",
-   "tickers": [
-    "WMT"
-   ],
-   "summary_ko": [
-    "월마트가 쇼핑객들을 언짢게 할 수 있는 어려운 결정을 내렸다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "85efdb16bc45ef71",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Trump Backs a 10% Card Rate Cap With Democrats. That’s a Big Risk for JPMorgan and Citigroup",
-   "excerpt": "Key TakeawaysPresident Trump said Saturday he would cap credit card interest rates at 10%, against a median card rate of about 22. 2%.",
-   "url": "https://www.tikr.com/blog/trump-backs-a-10-card-rate-cap-with-democrats-thats-a-big-risk-for-jpmorgan-and-citigroup?ref=yahoofinance&tlnk=yf-261122-ggq552qx&.tsrc=rss",
-   "published": "2026-11-22T15:05:23+00:00",
-   "tickers": [
-    "JPM"
-   ],
-   "summary_ko": [
-    "트럼프 대통령이 민주당과 함께 신용카드 금리 상한선을 10%로 지지했다고 전했다.",
-    "이는 JP모간과 씨티그룹에 큰 위험이 될 수 있다고 다뤘다."
-   ],
-   "tone": "neg"
   }
  ]
 }
