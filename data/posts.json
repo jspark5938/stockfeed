@@ -1,6 +1,42 @@
 {
- "updated": "2026-11-29T09:00:37.922005+00:00",
+ "updated": "2026-11-29T09:30:30.515792+00:00",
  "posts": [
+  {
+   "id": "7fbc0cdfb983aa24",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Micron Stock Has Fallen About 47% Since June. Here's My Price Target for the End of 2030.",
+   "excerpt": "My estimate for the memory chipmaker already assumes a slump before 2030.",
+   "url": "https://www.fool.com/investing/2026/11/29/micron-stock-has-fallen-about-47-since-june-here-s-my-price-target-for-the-end-of-2030/?.tsrc=rss",
+   "published": "2026-11-29T09:07:02+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "마이크론 주가가 6월 이후 약 47% 하락했다고 다뤘다.",
+    "2030년 말까지의 목표 주가와 메모리 반도체 칩 제조업체의 침체 가능성을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "5e835d402903d16d",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "CoreWeave (CRWV) Now Faces Tighter US Rules On AI Chip Access",
+   "excerpt": "CoreWeave (NasdaqGS:CRWV) faces tighter U.S. Commerce Department rules on access to Nvidia AI chips when renting capacity to Chinese clients. The measures target neocloud platforms that resell high-end Nvidia hardware originally allocated to Chinese data centers to customers worldwide. Suppliers serving CoreWeave and peers are being pushed to redirect restricted Nvidia AI chips toward non Chinese markets and workloads. The new Commerce Department limits on Nvidia AI chips for Chinese renters...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-crwv-now-faces-tighter-090631054.html?.tsrc=rss",
+   "published": "2026-11-29T09:06:31+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "미 상무부가 중국 고객에게 AI 칩을 대여하는 코어위브에 대해 더 엄격한 규제를 직면하게 되었다고 보도했다.",
+    "공급업체들이 제한된 엔비디아 AI 칩을 비중국 시장으로 돌리도록 압박받고 있다고 전했다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "62ecc2415ed38d17",
    "kind": "news",
@@ -231,6 +267,60 @@
     "해당 주식을 전량 매도할 경우 막대한 연방 세금이 발생한다는 점을 짚었다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "dc03947ab81e916b",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Shopify Gets “Half of Every New Incremental Dollar” in E-Commerce, Says Its President. A Warning for Amazon",
+   "excerpt": "Key TakeawaysShopify President Harley Finkelstein said half of every new e-commerce dollar since January 2025 has gone to Shopify, which handles about 14% of US e-commerce. Shopify’s sales through AI agents are up 3.",
+   "url": "https://www.tikr.com/blog/shopify-gets-half-of-every-new-incremental-dollar-in-e-commerce-says-its-president-a-warning-for-amazon?ref=yahoofinance&tlnk=yf-261129-hf6pg2gr&.tsrc=rss",
+   "published": "2026-11-29T04:13:48+00:00",
+   "tickers": [
+    "AMZN",
+    "SHOP"
+   ],
+   "summary_ko": [
+    "쇼피파이의 사장이 2025년 1월 이후 새로운 전자상거래 달러의 절반을 차지했다고 주장했다.",
+    "쇼피파이가 미국 전자상거래의 약 14%를 처리하며 AI 에이전트를 통한 매출이 증가했다고 밝혔다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "a76cf01484105195",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "OpenAI Countersues Apple, Saying It Pushed Suppliers to Shun Its Jony Ive Devices. Here’s What’s at Stake",
+   "excerpt": "Key TakeawaysOpenAI filed counterclaims against Apple on Friday, Nov. 27, saying it pressured suppliers to shun OpenAI’s upcoming devices.",
+   "url": "https://www.tikr.com/blog/openai-countersues-apple-saying-it-pushed-suppliers-to-shun-its-jony-ive-devices-heres-whats-at-stake?ref=yahoofinance&tlnk=yf-261129-3284fwwp&.tsrc=rss",
+   "published": "2026-11-29T04:12:40+00:00",
+   "tickers": [
+    "AAPL"
+   ],
+   "summary_ko": [
+    "오픈AI가 애플을 상대로 공급업체들에게 조니 아이브 기기를 배척하도록 압력을 가했다고 맞소송을 제기했다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "a1b9c9982ccdb04d",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nvidia “Cannot Survive in Its Current Form,” Warns Leopold Aschenbrenner. Rising Component Costs Are His Reason",
+   "excerpt": "Key TakeawaysLeopold Aschenbrenner’s latest fund letter argues that AI labs such as Anthropic will bid up component prices until NVIDIA can’t build chips profitably. Management has guided NVIDIA’s gross margin to a 71% to 72% bottom in the January quarter as memory prices climb, then a recovery to 72% to 73% next fiscal year.",
+   "url": "https://www.tikr.com/blog/nvidia-cannot-survive-in-its-current-form-warns-leopold-aschenbrenner-rising-component-costs-are-his-reason?ref=yahoofinance&tlnk=yf-261129-r2cg6qrg&.tsrc=rss",
+   "published": "2026-11-29T04:11:36+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "레오폴드 아셴브레너는 상승하는 부품 비용으로 인해 엔비디아가 현재 형태로는 생존할 수 없다고 경고했다.",
+    "메모리 가격 상승에 따라 경영진은 1월 분기 총이익률이 71~72% 바닥을 기록한 뒤 회복될 것으로 전망했다고 전했다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "9cbf00f9b09094fa",
@@ -63748,42 +63838,6 @@
     "첨단 AI 칩에 대한 강력한 수요가 ASML 투자자들에게 호재라고 언급했다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "3b46c097a601d07d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "$1,000 Invested in Eli Lilly 5 Years Ago Is Now Worth Over $5,000. Could It Soar That Much Again by 2031?",
-   "excerpt": "The pharma giant offers investors a mix of safety and growth.",
-   "url": "https://www.fool.com/investing/2026/11/22/1000-invested-in-eli-lilly-5-years-ago-is-now-wort/?.tsrc=rss",
-   "published": "2026-11-22T09:30:00+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "summary_ko": [
-    "일라이 릴리에 5년 전에 투자한 금액이 5,000달러 이상이 되었다고 다뤘다.",
-    "이 제약 거대 기업은 안정성과 성장을 동시에 제공한다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "c9415f16975676a6",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Microsoft Stock Gave Back 8% Within 2 Weeks of Its Record. Here's How Past Quick Pullbacks Like This Played Out.",
-   "excerpt": "Quick slides like this have hit the software giant 18 times since 1995. How many finished lower a year later?",
-   "url": "https://www.fool.com/investing/2026/11/22/microsoft-stock-gave-back-8-within-2-weeks-of-its-record-here-s-how-past-quick-pullbacks-like-this-played-out/?.tsrc=rss",
-   "published": "2026-11-22T09:01:02+00:00",
-   "tickers": [
-    "MSFT"
-   ],
-   "summary_ko": [
-    "마이크로소프트 주가는 최고가 경신 후 2주 만에 8% 하락했다.",
-    "과거 유사한 단기 조정 사례들의 향후 주가 흐름을 다뤘다."
-   ],
-   "tone": "neu"
   }
  ]
 }
