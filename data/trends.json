@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T08:00:37.260306+00:00",
+ "updated": "2026-11-29T08:30:32.101058+00:00",
  "trends": [
   {
    "ticker": "OKLO",
@@ -21,13 +21,6 @@
    "mentions_24h": 6,
    "mentions_prev_24h": 5,
    "ratio": 1.2
-  },
-  {
-   "ticker": "LLY",
-   "name_ko": "일라이릴리",
-   "mentions_24h": 4,
-   "mentions_prev_24h": 4,
-   "ratio": 1.0
   },
   {
    "ticker": "DIS",
@@ -67,6 +60,13 @@
   {
    "ticker": "BAC",
    "name_ko": "뱅크오브아메리카",
+   "mentions_24h": 3,
+   "mentions_prev_24h": 5,
+   "ratio": 0.6
+  },
+  {
+   "ticker": "LLY",
+   "name_ko": "일라이릴리",
    "mentions_24h": 3,
    "mentions_prev_24h": 5,
    "ratio": 0.6
@@ -130,9 +130,9 @@
   {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 41,
-   "mentions_prev_24h": 126,
-   "ratio": 0.33
+   "mentions_24h": 42,
+   "mentions_prev_24h": 124,
+   "ratio": 0.34
   },
   {
    "ticker": "DELL",
@@ -144,23 +144,16 @@
   {
    "ticker": "AMD",
    "name_ko": "AMD",
-   "mentions_24h": 6,
-   "mentions_prev_24h": 21,
-   "ratio": 0.29
-  },
-  {
-   "ticker": "ORCL",
-   "name_ko": "오라클",
-   "mentions_24h": 3,
-   "mentions_prev_24h": 14,
-   "ratio": 0.21
+   "mentions_24h": 5,
+   "mentions_prev_24h": 22,
+   "ratio": 0.23
   },
   {
    "ticker": "AAPL",
    "name_ko": "애플",
    "mentions_24h": 6,
-   "mentions_prev_24h": 30,
-   "ratio": 0.2
+   "mentions_prev_24h": 29,
+   "ratio": 0.21
   },
   {
    "ticker": "AVGO",
@@ -189,6 +182,13 @@
    "mentions_24h": 2,
    "mentions_prev_24h": 14,
    "ratio": 0.14
+  },
+  {
+   "ticker": "ORCL",
+   "name_ko": "오라클",
+   "mentions_24h": 2,
+   "mentions_prev_24h": 15,
+   "ratio": 0.13
   }
  ]
 }
