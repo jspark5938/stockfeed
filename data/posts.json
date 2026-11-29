@@ -1,6 +1,23 @@
 {
- "updated": "2026-11-29T10:00:44.172268+00:00",
+ "updated": "2026-11-29T10:20:05.840878+00:00",
  "posts": [
+  {
+   "id": "c1a8ff13ff5c9923",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Prediction: This Will Be Nvidia’s Stock Price by the End of 2028",
+   "excerpt": "Nvidia's stock performance has been lackluster the past two years. That could be about to change.",
+   "url": "https://www.fool.com/investing/2026/11/29/prediction-this-will-be-nvidias-stock-price-by-the-end-of-2028/?.tsrc=rss",
+   "published": "2026-11-29T10:04:02+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아의 최근 주가 부진이 곧 바뀔 수 있다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "6d4562586352118d",
    "kind": "youtube",
@@ -18,6 +35,24 @@
     "존 터너스가 변화를 가져올 수 있을지 등을 팟캐스트에서 분석했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "d2ebbae37756c2a9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Amazon Stock Is Up 6% in November While the Nasdaq Is Down 5%. History Says What Followed the Other 7 Times.",
+   "excerpt": "The e-commerce giant's stock was higher a year later every time. But most of those months came before it had ever made a yearly profit.",
+   "url": "https://www.fool.com/investing/2026/11/29/amazon-stock-is-up-6-in-november-while-the-nasdaq-is-down-5-history-says-what-followed-the-other-7-times/?.tsrc=rss",
+   "published": "2026-11-29T09:57:02+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "summary_ko": [
+    "아마존 주가는 11월에 나스닥이 하락한 가운데 상승했다고 전했다.",
+    "과거 유사한 7번의 사례에서 1년 뒤 모두 주가가 높았다고 언급했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "18b6416761519ce9",
@@ -236,6 +271,24 @@
    "tone": "pos"
   },
   {
+   "id": "313ccaa3df432d02",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Cathie Wood, George Soros and Another Famous Investor Own Advanced Micro Devices. Here’s Who Sold Recently",
+   "excerpt": "Key TakeawaysCathie Wood’s ARK Invest cut its Advanced Micro Devices stake 52% in the third quarter, while David Tepper’s Appaloosa and Stanley Druckenmiller’s Duquesne Family Office sold all their shares. George Soros’ fund and Ken Fisher’s Fisher Investments still held AMD on Sept.",
+   "url": "https://www.tikr.com/blog/cathie-wood-george-soros-and-another-famous-investor-own-advanced-micro-devices-heres-who-sold-recently?ref=yahoofinance&tlnk=yf-261129-jhh2qv5c&.tsrc=rss",
+   "published": "2026-11-29T06:07:39+00:00",
+   "tickers": [
+    "AMD"
+   ],
+   "summary_ko": [
+    "캐시 우드의 펀드가 3분기에 AMD 지분을 줄였다고 밝혔다.",
+    "일부 유명 투자사들은 AMD 주식을 전량 매도했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
    "id": "7a1529bba3f24093",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -304,6 +357,24 @@
     "일론 머스크의 경고와 관련된 AI 이슈를 다뤘다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "47f3a23aedb65816",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Musk Says Big GPU Cluster Rents Are “Increasing, Sometimes Very Significantly.” Small Ones Are Falling. Here’s Who Wins",
+   "excerpt": "Key TakeawaysElon Musk said rents for SpaceX’s large training clusters are rising, while rents for clusters below about 5,000 GPUs are falling. The split favors big-cluster owners like SpaceX and CoreWeave, plus Nvidia, which sells them chips, over smaller neoclouds.",
+   "url": "https://www.tikr.com/blog/musk-says-big-gpu-cluster-rents-are-increasing-sometimes-very-significantly-small-ones-are-falling-heres-who-wins?ref=yahoofinance&tlnk=yf-261129-47rx9mg8&.tsrc=rss",
+   "published": "2026-11-29T04:24:21+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "일론 머스크는 대형 GPU 클러스터 임대료가 크게 오르고 있다고 밝혔다.",
+    "이러한 현상이 대형 클러스터 소유자와 엔비디아에 유리하다고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "b82da79bbc96d864",
@@ -63745,99 +63816,6 @@
     "스탠리 드러켄밀러와 데이비드 테퍼를 포함한 대형 펀드들이 지난 분기에 AMD 주식을 매도했다고 다뤘다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "833f6294bb9a2a04",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Elon Musk's Tesla and SpaceX Each Formed a Special Committee to Explore a Merger as His AI Spending Accelerates. Here's Why Combining Them Could Reshape How Investors Value Tesla's Robotaxi Business.",
-   "excerpt": "A Tesla-SpaceX merger could give the automaker's robotaxi business a boost.",
-   "url": "https://www.fool.com/investing/2026/11/22/elon-musks-tesla-and-spacex-committee-merger/?.tsrc=rss",
-   "published": "2026-11-22T10:20:00+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라와 스페이스X가 합병을 검토하기 위해 특별委員會를 구성했다고 다뤘다.",
-    "이번 합병이 테슬라의 로보택시 사업 가치 평가에 영향을 줄 수 있다고 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "b4542b4be2cbb68d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Starbucks (SBUX) Stock Could Be 33% Overvalued Despite Turnaround Bonus Push",
-   "excerpt": "Starbucks has delivered a solid 23.8% gain over the past year, which puts a fresh spotlight on a simple question for anyone looking at the shares today. Is the current price around US$103 being supported by the cash the business is expected to generate over time, or has sentiment moved ahead of those underlying flows? The 23.8% 1 year return raises the stakes for buyers because more of the expected future cash generation may already be reflected in the quote. New programs like quarterly...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/starbucks-sbux-stock-could-33-100818823.html?.tsrc=rss",
-   "published": "2026-11-22T10:08:18+00:00",
-   "tickers": [
-    "SBUX"
-   ],
-   "summary_ko": [
-    "스타벅스 주가가 지난 1년간 견조한 상승세를 보였다고 다뤘다.",
-    "현재 주가가 향후 창출될 현금 흐름에 비해 고평가되었을 가능성을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "53fa01cbed568c7c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "“The Selloff Does Not End When Fundamentals Improve,” Warns Gene Munster. Nvidia Looks Like 2012 Apple",
-   "excerpt": "Key TakeawaysNVIDIA stock is 47% below its October high, even after a beat-and-raise quarter and higher earnings estimates. Gene Munster compares NVIDIA to Apple in 2012, and he’s right that better fundamentals alone won’t end the selloff.",
-   "url": "https://www.tikr.com/blog/the-selloff-does-not-end-when-fundamentals-improve-warns-gene-munster-nvidia-looks-like-2012-apple?ref=yahoofinance&tlnk=yf-261122-jwx4m5q4&.tsrc=rss",
-   "published": "2026-11-22T10:07:16+00:00",
-   "tickers": [
-    "NVDA",
-    "AAPL"
-   ],
-   "summary_ko": [
-    "진 먼스터가 펀더멘털 개선만으로 매도세가 끝나지 않는다고 경고하며 엔비디아를 2012년의 애플에 비유했다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "03a0ada2e888529a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Plot Twist: As CFO, Nvidia’s Interim CEO Said “Over 99%” of Singapore Billings Were for U.S. Customers",
-   "excerpt": "Key TakeawaysNVIDIA fell 14% on Friday after Reuters reported that the SEC’s probe of the chipmaker is examining possible accounting issues. As CFO in August 2025, interim CEO Colette Kress said over 99% of data center compute revenue billed to Singapore was for U.",
-   "url": "https://www.tikr.com/blog/plot-twist-as-cfo-nvidias-interim-ceo-said-over-99-of-singapore-billings-were-for-u-s-customers?ref=yahoofinance&tlnk=yf-261122-mmcx4jc4&.tsrc=rss",
-   "published": "2026-11-22T10:04:27+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 주가가 SEC의 회계 조사 보도 여파로 하락했다고 다뤘다.",
-    "싱가포르 청구 매출의 99% 이상이 미국 고객용이었다고 언급했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "a19e21999807faa1",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Jason Calacanis Will “Catch Every Knife” With SpaceX, Tesla and Google. Only Some Are Cheap",
-   "excerpt": "Key TakeawaysStocks had their worst week of 2026, and angel investor Jason Calacanis said he’ll put any free cash he has into SpaceX, Tesla, Uber, Shopify and Google. He says big tech trades at its lowest P/Es since the dot-com era.",
-   "url": "https://www.tikr.com/blog/jason-calacanis-will-catch-every-knife-with-spacex-tesla-and-google-only-some-are-cheap?ref=yahoofinance&tlnk=yf-261122-4rm83mgv&.tsrc=rss",
-   "published": "2026-11-22T10:03:30+00:00",
-   "tickers": [
-    "TSLA",
-    "GOOGL",
-    "UBER",
-    "SHOP"
-   ],
-   "summary_ko": [
-    "투자자 제이슨 칼라카니스가 여유 자금을 스페이스X, 테슬라, 우버, 쇼피파이, 구글에 투자하겠다고 밝혔다.",
-    "빅테크 주식이 닷컴 버블 이후 가장 낮은 주가수익비율을 기록하고 있다고 주장했다."
-   ],
-   "tone": "pos"
   }
  ]
 }
