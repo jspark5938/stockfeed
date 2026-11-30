@@ -1,6 +1,61 @@
 {
- "updated": "2026-11-30T22:00:37.435141+00:00",
+ "updated": "2026-11-30T22:30:30.499713+00:00",
  "posts": [
+  {
+   "id": "7dd55379a707a71f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "What Could UnitedHealth Group (UNH) Gain From Pharmacy Based Rural Care?",
+   "excerpt": "UnitedHealth Group (NYSE:UNH) insurer UnitedHealthcare and CPESN USA introduced a new care delivery model using community pharmacies in rural and underserved areas. The collaboration positions local pharmacies as hubs for telehealth visits, point of care testing, and ongoing chronic disease support. Pharmacy teams are being embedded into broader care networks to coordinate with physicians, health plans, and local providers on patient care pathways. The new UnitedHealthcare and CPESN USA...",
+   "url": "https://finance.yahoo.com/healthcare/articles/could-unitedhealth-group-unh-gain-220621801.html?.tsrc=rss",
+   "published": "2026-11-30T22:06:21+00:00",
+   "tickers": [
+    "UNH"
+   ],
+   "summary_ko": [
+    "유나이티드헬스케어와 CPESN USA가 농어촌 지역의 약국 기반 돌봄 모델을 도입했다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "0bb43be444fb2e8e",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
+   "excerpt": "Dow Jones Futures: Anthropic, Elon Musk-led SpaceX and Tesla rallied Monday. Nvidia's Jensen Huang is set to testify Tuesday.",
+   "url": "https://finance.yahoo.com/m/931aa0a7-7c36-3fb3-8c5b-44795d9c2189/dow-jones-futures%3A-anthropic%2C.html?.tsrc=rss",
+   "published": "2026-11-30T22:00:18+00:00",
+   "tickers": [
+    "NVDA",
+    "TSLA"
+   ],
+   "summary_ko": [
+    "스페이스X와 테슬라 등의 종목이 랠리를 보였다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "a81a4c3a789929e0",
+   "kind": "youtube",
+   "source": "Schwab Network",
+   "author": "Schwab Network",
+   "title": "Monday's Final Takeaways: SPCX & TSLA Hit Gas on Merger, AMZN Expands AI Footprint",
+   "excerpt": "Nvidia (NVDA) faces more pressures from a company set to become its own AI chip manufacturer: Amazon (AMZN). Elsewhere in tech, reports indicate that SpaceX (SPCX) and Tesla (TSLA) aim to merger by the end of 2026. Marley Kayden carries investors through her top takeaways of November's final trading day. ======== Schwab Network ======== Empowering every investor and trader, every market day. Subscribe to the Market Minute newsletter - Download the iOS app - Download the Amazon Fire Tv App - Watch on Sling - Watch on Vizio - Watch on DistroTV - Follow us on X – Follow us on Facebook – Follow us on LinkedIn - About Schwab Network:",
+   "url": "https://www.youtube.com/watch?v=NjoGJY64v4A",
+   "published": "2026-11-30T22:00:12+00:00",
+   "tickers": [
+    "NVDA",
+    "TSLA",
+    "AMZN"
+   ],
+   "summary_ko": [
+    "아마존이 자체 AI 칩 제조사로 자리 잡으며 엔비디아가 압박을 받고 있다고 전했다.",
+    "스페이스X와 테슬라가 2026년 말까지 합병을 목표로 하고 있다는 보도를 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "e29a7d8758b13279",
    "kind": "youtube",
@@ -268,6 +323,23 @@
     "로빈후드가 1월 주말 주식 거래 서비스 출시를 목표로 하고 있다고 보도했다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "059d54648a52502a",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Musk Moves to Merge Tesla and SpaceX",
+   "excerpt": "Musk wants to merge Tesla and SpaceX. He might not meet much resistance.",
+   "url": "https://app.moby.co/home/news/news-musk-moves-to-merge-tesla-and-spacex?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+   "published": "2026-11-30T21:12:25+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "머스크가 테슬라와 스페이스X의 합병을 추진하고 있다고 전했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "43b34e9a4a6e79a1",
@@ -60338,484 +60410,6 @@
     "구글의 제미니 4 네온이 개발자들 사이에서 모멘텀을 얻고 있으며 오픈소스 모델 경쟁에 집중할 것이라고 전했다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "c96fb2d41427830b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Jensen Huang back at Nvidia after staff reported humiliating threats, insults — 'thinks he can get away with anything'",
-   "excerpt": "Huang’s return won Wall Street’s approval. But allegations of workplace abuse raise questions about the cost of his comeback.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-back-nvidia-staff-223000688.html?.tsrc=rss",
-   "published": "2026-11-23T22:30:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "젠슨 황의 복귀가 월스트리트의 환영을 받았으나 직장내 괴롭힘 의혹도 함께 제기되었다고 보도했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "67e31b4b3e94040f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Has Buying Evergy Stock At A High Paid Off?",
-   "excerpt": "Today's big story: Reported SEC Probe: Could Nvidia Stock Fall To $92.",
-   "url": "https://www.trefis.com/stock/evrg/articles/627671/has-buying-evergy-stock-at-a-high-paid-off/2026-11-23?.tsrc=rss",
-   "published": "2026-11-23T22:29:12+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "에버기 주가의 고점 매수 성과를 다룬 게시물에서 엔비디아 관련 소식을 함께 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "d4ea50a075578ffc",
-   "kind": "youtube",
-   "source": "CNBC Television",
-   "author": "CNBC Television",
-   "title": "Nasdaq surges in its best day since April 2025 as Jensen Huang returns to Nvidia",
-   "excerpt": "U.S. equities surged on Monday after Nvidia reinstated Jensen Huang as CEO, reviving the artificial intelligence trade and pushing major indexes higher after all three major market averages ended Friday in a correction.",
-   "url": "https://www.youtube.com/watch?v=KhSvhUOyUcs",
-   "published": "2026-11-23T22:28:56+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 3
-  },
-  {
-   "id": "434320981bea18d4",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Update: US Equity Indexes Soar as Nvidia's Unexpected Move to Reinstate Jensen Huang as CEO Energizes AI Trade",
-   "excerpt": "(Updates with index/price moves, macroeconomic data, and company news from the first paragraph.)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-soar-nvidia-222851998.html?.tsrc=rss",
-   "published": "2026-11-23T22:28:51+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "젠슨 황의 예상치 못한 CEO 복귀가 AI 투자 열기를 자극하며 미국 증시 상승을 이끌었다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "e6bd60fa97d1a3e9",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Jensen Huang returns to Nvidia headquarters to cheering employees",
-   "excerpt": "Jensen Huang returned to Nvidia headquarters after he was reinstated as CEO on Nov. 23. See video of employees' reaction.",
-   "url": "https://www.usatoday.com/story/money/2026/11/23/jensen-huang-nvidia-return-video/92932153007/?.tsrc=rss",
-   "published": "2026-11-23T22:28:16+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "CEO로 재선임된 젠슨 황이 본사로 복귀하여 직원들의 환호를 받았다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "e0597fa0a519a4ac",
-   "kind": "youtube",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Elon Musk stood by Jensen Huang when the chips were down",
-   "excerpt": "Elon Musk’s support of Jensen Huang continues. Nvidia’s board voted unanimously on Monday to bring Huang back as CEO, and the stock closed up 31%.",
-   "url": "https://www.youtube.com/watch?v=rXgmrc56PFQ",
-   "published": "2026-11-23T22:27:11+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 3
-  },
-  {
-   "id": "34f5d42148125348",
-   "kind": "youtube",
-   "source": "Bloomberg Television",
-   "author": "Bloomberg Television",
-   "title": "Reinstating Nvidia's Huang Is a Terrible Mistake, Says Elson",
-   "excerpt": "Charles Elson, University of Delaware founding director of the Weinburg center for corporate governance, says it was a \"terrible mistake\" for Nvidia to bring back Jensen Huang as ceo and president. He speaks on \"Bloomberg The Close.\" -------- More on Bloomberg Television and Markets Like this video? Subscribe and turn on notifications so you don't miss any videos from Bloomberg Markets & Finance: Visit for business news & analysis, up-to-the-minute market data, features, profiles and more. Connect with Bloomberg Television on: X: Facebook: Instagram: Connect with Bloomberg Business on: X: Facebook: Instagram: TikTok: Reddit: LinkedIn: More from Bloomberg: Bloomberg Radio: Bloomberg Surveillance: Bloomberg Politics: Bloomberg Originals: Watch more on YouTube: Bloomberg Technology: Bloomberg",
-   "url": "https://www.youtube.com/watch?v=l3ZF8JpZimY",
-   "published": "2026-11-23T22:26:54+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 3
-  },
-  {
-   "id": "c069e533d0d72629",
-   "kind": "youtube",
-   "source": "Bloomberg Television",
-   "author": "Bloomberg Television",
-   "title": "John Belton: This Volatility Isn’t Healthy for the Market",
-   "excerpt": "John Belton, Gabelli Funds Portfolio Manager, Growth Portfolios MD, discusses a sharp reversal in markets after last week’s broad selloff: Nvidia added about $950 billion in market value, the largest one-day increase for any stock, while the Philadelphia Semiconductor Index rose 13% and CoreWeave gained 21%. Investors treated Jensen Huang’s return as a pivotal event for the AI economy, with Nvidia’s outsized influence likened to that of a central bank. He speaks with Romaine Bostick on \"The Close.\" -------- More on Bloomberg Television and Markets Like this video? Subscribe and turn on notifications so you don't miss any videos from Bloomberg Markets & Finance: Visit for business news & analysis, up-to-the-minute market data, features, profiles and more. Connect with Bloomberg Television o",
-   "url": "https://www.youtube.com/watch?v=8A0ncHRY5u8",
-   "published": "2026-11-23T22:26:44+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 3
-  },
-  {
-   "id": "0a995794c8814d98",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "How Rare Is AMC's Record Profit Margin?",
-   "excerpt": "Today's big story: Reported SEC Probe: Could Nvidia Stock Fall To $92.",
-   "url": "https://www.trefis.com/stock/amc/articles/627673/how-rare-is-amc-s-record-profit-margin/2026-11-23?.tsrc=rss",
-   "published": "2026-11-23T22:22:44+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 주가 하락 가능성과 SEC 조사 보도를 주요 소식으로 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "1b0900ec043fe642",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia’s Board Had Other Options: Robert Maciejko",
-   "excerpt": "By Robert Maciejko Jensen Huang is back at Nvidia Corp. (Nasdaq: NVDA). The stock jumped more than 30% on the news, after losing about a third of its value in two weeks. I understand why. What interests me more than the last decision is what the board could have done in the eleven days before […] The post Nvidia’s Board Had Other Options: Robert Maciejko appeared first on CorpGov.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-board-had-other-options-222213836.html?.tsrc=rss",
-   "published": "2026-11-23T22:22:13+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "젠슨 황 복귀 소식에 엔비디아 주가가 급등했다고 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "4f8b1e9a2eaf42ac",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Morning Movers: Nvidia skyrockets following reinstatement of CEO Jensen Huang",
-   "excerpt": "Stock futures are sharply higher as technology and semiconductor shares lead a broad premarket rebound. Nvidia, Broadcom and AMD are among the notable gainers. The rally followed a bruising week that pushed the S&P 500 and Dow into correction territory, while the Nasdaq also suffered a significant retreat. The rebound comes as investors look to buy beaten-down AI and technology stocks following concerns about elevated valuations, enormous infrastructure spending and the sustainability of AI dema",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/morning-movers-nvidia-skyrockets-following-222119736.html?.tsrc=rss",
-   "published": "2026-11-23T22:21:19+00:00",
-   "tickers": [
-    "NVDA",
-    "AMD",
-    "AVGO"
-   ],
-   "summary_ko": [
-    "젠슨 황의 복귀 소식과 함께 기술주들이 상승세를 보였다고 전했다.",
-    "엔비디아를 비롯한 반도체 관련 종목들이 주요 상승 주도주로 언급됐다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "ab64f7c69017c448",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Stock Market Today, Nov. 23: Micron Surges 19% as Nvidia CEO Change Calms AI Spending Fears",
-   "excerpt": "Today, Nov. 23, 2026, memory chipmaker Micron's rally came on volume well above its three-month average.",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/11/23/stock-market-today-nov-23-micron-surges-19-as-nvidia-ceo-change-calms-ai-spending-fears/?.tsrc=rss",
-   "published": "2026-11-23T22:20:02+00:00",
-   "tickers": [
-    "NVDA",
-    "MU"
-   ],
-   "summary_ko": [
-    "엔비디아 CEO 교체로 AI 지출 우려가 완화되면서 마이크론 주가가 급등했다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "0241e43c7d345511",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Micron Stock Jumps 19%. Why the Rally Has Legs.",
-   "excerpt": "Don’t call it a comeback just yet, but the memory-chip maker is finally showing signs of life following a brutal selloff.",
-   "url": "https://finance.yahoo.com/m/3f1f89c7-5433-3bc0-990f-eab9250e8983/micron-stock-jumps-19%25.-why.html?.tsrc=rss",
-   "published": "2026-11-23T22:17:00+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 3
-  },
-  {
-   "id": "4e4aa6d3e8295641",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "These BTC miner stocks explode on shocking Nvidia news",
-   "excerpt": "MARA, Cipher Mining, and other Bitcoin mining stocks are rallying as Nvidia jumps more than 33% following Jensen Huang’s return as CEO.",
-   "url": "https://www.thestreet.com/crypto/markets/these-btc-miner-stocks-explode-on-shocking-nvidia-news?.tsrc=rss",
-   "published": "2026-11-23T22:15:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 3
-  },
-  {
-   "id": "ffa7b5adea0edfc7",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Retiring On $2 Million? Sell BND Before SCHD",
-   "excerpt": "Today's big story: Reported SEC Probe: Could Nvidia Stock Fall To $92.",
-   "url": "https://www.trefis.com/stock/voo/articles/627666/retiring-on-2-million-sell-bnd-before-schd/2026-11-23?.tsrc=rss",
-   "published": "2026-11-23T22:14:27+00:00",
-   "tickers": [
-    "NVDA",
-    "SCHD"
-   ],
-   "summary_ko": [
-    "엔비디아 주가 하락 가능성과 SEC 조사 보도를 주요 소식으로 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "d7ed0a81dbc2000f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Jensen Huang Is Back and Nvidia Soared 31%. A 67-Year-Old’s 3,000 Shares Are Worth Nearly $500,000 and Pay Him $3,000 a Year. Here’s the Income That Stake Could Buy Now",
-   "excerpt": "Nvidia closed 31% higher Monday after Jensen Huang's return. A retiree's 3,000 shares are worth about $495,000 and pay $3,000 a year in dividends. The same money in 10-year Treasurys would pay about $25,000.",
-   "url": "https://247wallst.com/investing/2026/11/23/jensen-huang-is-back-and-nvidia-soared-31-a-67-year-olds-3000-shares-are-worth-nearly-500000-and-pay-him-3000-a-year-heres-the-income-that-stake-could-buy-now/?.tsrc=rss",
-   "published": "2026-11-23T22:14:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 3
-  },
-  {
-   "id": "2e27b3f98f408ef7",
-   "kind": "youtube",
-   "source": "The Compound",
-   "author": "The Compound",
-   "title": "Why Apple Is Crushing Nvidia in 2026",
-   "excerpt": "On this episode of What Are Your Thoughts, Downtown Josh Brown and Michael Batnick are back to discuss: Nvidia earnings, the fallout from Jensen Huang’s departure, and which companies stand to benefit from Nvidia’s troubles. They break down the risks of concentrated stock positions, whether the semiconductor selloff is creating a buying opportunity, and why investors are dumping tech stocks. Plus, the Anthropic IPO, Michael makes the case for JC Parets’ housing boom thesis, and Josh brings a mystery chart! COMPOUND MERCH: instagram: Twitter: TikTok: Linkedin: Sign up for The Compound newsletter: Listen to our podcasts: TCAF: Animal Spirits: Ask The Compound: Talking Wealth: Investing involves the risk of loss. This podcast is for informational purposes only and should not be relied upon fo",
-   "url": "https://www.youtube.com/watch?v=8PAynJH7gH8",
-   "published": "2026-11-23T22:13:46+00:00",
-   "tickers": [
-    "NVDA",
-    "AAPL"
-   ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 3
-  },
-  {
-   "id": "23449b147cfc842a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia Adds Nearly $1 Trillion in Value as Trump Hails Huang as a “National Treasure.” It’s Still Cheaper Than Walmart",
-   "excerpt": "Key TakeawaysNVIDIA shares jumped 31% today after its board reinstated Jensen Huang as CEO, adding nearly $1 trillion of market value. The November selloff priced in a leadership crisis while analysts kept raising NVIDIA’s earnings estimates.",
-   "url": "https://www.tikr.com/blog/nvidia-adds-nearly-1-trillion-in-value-as-trump-hails-huang-as-a-national-treasure-its-still-cheaper-than-walmart?ref=yahoofinance&tlnk=yf-261123-v5m7h4gg&.tsrc=rss",
-   "published": "2026-11-23T22:13:00+00:00",
-   "tickers": [
-    "NVDA",
-    "WMT"
-   ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 3
-  },
-  {
-   "id": "d220894304819121",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Jensen Huang is back: Does Washington have a seat in the boardroom?",
-   "excerpt": "As Nvidia reinstates Jensen Huang and investors add a trillion dollars to the stock, Deirdre Bosa dives into the White House's role in his return and asks General Catalyst's Madhu Namburi, who spent 25 years advising tech boards at J.P. Morgan, how boards, CEOs and dealmakers operate under the new rules.",
-   "url": "https://finance.yahoo.com/video/jensen-huang-is-back-does-washington-have-a-seat-in-the-boardroom-221214249.html?.tsrc=rss",
-   "published": "2026-11-23T22:12:14+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아의 젠슨 황 재선임 과정에서 백악관의 역할과 이사회 운영 방식을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "ed35f12385347a5a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Walt Disney (DIS) Plans To Merge Hulu Into Disney+ By December 2026",
-   "excerpt": "Walt Disney (NYSE:DIS) plans to merge Hulu into Disney+ in a single streaming app rollout targeted for December 2026. The combined platform is expected to offer Hulu originals, Disney franchises, and broader general entertainment within one subscription interface. Management aims to use the unified app to simplify user discovery across franchises and reduce duplication in streaming operations. The Hulu integration into Disney+ reshapes how Disney packages streaming access, which is only one...",
-   "url": "https://finance.yahoo.com/media-advertising/articles/walt-disney-dis-plans-merge-221202990.html?.tsrc=rss",
-   "published": "2026-11-23T22:12:02+00:00",
-   "tickers": [
-    "DIS"
-   ],
-   "summary_ko": [
-    "월트 디즈니는 2026년 12월까지 훌루를 디즈니플러스에 통합할 계획이라고 밝혔다.",
-    "단일 스트리밍 앱을 통해 사용자 탐색을 단순화하고 운영 중복을 줄이려는 목적이다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "1b3b3f13cecde2e2",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Ex-Nvidia employee: 'Stability and accountability can coexist'",
-   "excerpt": "Amulya Vishwanath, Techable VC Founder and Managing Partner and a former Nvidia (NVDA) employee, joins Yahoo Finance's Deirdre Bosa to discuss how Jensen Huang's return as CEO is good for founders and the company's execution and who must own the question of accountability.",
-   "url": "https://finance.yahoo.com/video/ex-nvidia-employee-stability-and-accountability-can-coexist-221105947.html?.tsrc=rss",
-   "published": "2026-11-23T22:11:05+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아의 전 직원이 젠슨 황의 CEO 복귀가 창업자와 회사 실행력에 긍정적이라고 논의했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "9779681faa4160bf",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Stock Market Today, Nov. 23: Advanced Micro Devices Climbs on AI-Chip Rebound After Nvidia Reinstates Jensen Huang as CEO",
-   "excerpt": "On Nov. 23, 2026, investors rotated back into AI-chip names, with sector sentiment lifting shares across the group.",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/11/23/stock-market-today-nov-23-advanced-micro-devices-climbs-on-ai-chip-rebound-after-nvidia-reinstates-jensen-huang-as-ceo/?.tsrc=rss",
-   "published": "2026-11-23T22:10:40+00:00",
-   "tickers": [
-    "NVDA",
-    "AMD"
-   ],
-   "summary_ko": [
-    "젠슨 황의 엔비디아 CEO 복귀 소식에 힘입어 AI 반도체 관련 종목들이 상승세를 보였다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "022c405e9e01d05e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Stock Market Today, Nov. 23: CoreWeave Surges 22% as Nvidia Reinstates Jensen Huang as CEO",
-   "excerpt": "Today, Nov. 23, 2026, AI cloud names rallied as CoreWeave closed sharply higher on renewed sector optimism and heavy trading volume.",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/11/23/stock-market-today-nov-23-coreweave-surges-22-as-nvidia-reinstates-jensen-huang-as-ceo/?.tsrc=rss",
-   "published": "2026-11-23T22:09:10+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "젠슨 황의 엔비디아 CEO 복귀와 함께 AI 클라우드 종목들이 긍정적 분위기 속에서 상승했다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "296edcc71bec860f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Tesla (TSLA) Is Advancing Toward A $3.5 Trillion Merger",
-   "excerpt": "Tesla (NasdaqGS:TSLA) plans a wide release of its Full Self-Driving v15 software with the Tesla Reality View interface in the coming weeks. Company insiders describe Tesla Reality View as a rebuilt driving visualisation system designed to give drivers a richer real time view of the car's surroundings. People familiar with discussions say Tesla and SpaceX are exploring a potential merger that could value the combined group at about US$3.5 trillion. The planned FSD v15 rollout and the...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-advancing-toward-3-220707866.html?.tsrc=rss",
-   "published": "2026-11-23T22:07:07+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라는 실시간 주변 시각화 기능을 강화한 FSD v15 소프트웨어의 광범위한 출시를 앞두고 있다고 전했다.",
-    "테슬라와 스페이스엑스가 약 3조 5천억 달러 가치의 합병을 모색하고 있다고 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "11179efce269a52b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Steve Eisman Says “Stock Picking Is Back” Now That AI Is “No Longer One Trade”",
-   "excerpt": "Jensen Huang is back as NVIDIA's CEO, and the stock exploded in a single session. Yet six big AI names tell wildly different stories this year, and one famous Big Short investor says that gap should change how your retirement fund looks.",
-   "url": "https://247wallst.com/investing/2026/11/23/steve-eisman-says-stock-picking-is-back-now-that-ai-is-no-longer-one-trade/?.tsrc=rss",
-   "published": "2026-11-23T22:07:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "젠슨 황의 엔비디아 CEO 복귀로 주가가 급등했으며, AI 종목별로 다른 양상을 보이고 있다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "ff2874058cbb2797",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Adobe (ADBE) Faces A Valuation Test, Is It A Bargain?",
-   "excerpt": "Adobe (ADBE) is back in focus after StreamWork brought its review-and-approval plugins for Premiere, Photoshop and InDesign into the Adobe Marketplace, integrating creative workflows directly with Adobe Creative Cloud for existing StreamWork team customers. For context, Adobe shares have retreated sharply this year. The 30-day share price return is down 17.48% and the year-to-date share price return is down 34.68%. The 1-year total shareholder return has declined 31.69% and the 5-year total...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-adbe-faces-valuation-test-220628881.html?.tsrc=rss",
-   "published": "2026-11-23T22:06:28+00:00",
-   "tickers": [
-    "ADBE"
-   ],
-   "summary_ko": [
-    "스트림워크 플러그인의 어도비 마켓플레이스 통합으로 어도비가 다시 주목받고 있다고 다뤘다.",
-    "최근 어도비 주가가 하락세를 보여왔음을 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "0ff01e7b2a1ef283",
-   "kind": "youtube",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Jensen Huang Is Back. Washington Just Changed the Rules | Deirdre Bosa Live",
-   "excerpt": "Jensen Huang is back as CEO of Nvidia, and Deirdre Bosa argues the rules for how Big Tech and Washington work just changed. General Catalyst's Madhu Namburi on what Jensen faces now, from competition to Nvidia's margins. In an exclusive, OpenAI president Greg Brockman and Cisco president Jeetu Patel unveil a new open-source project that lets systems defend themselves before a patch is ready. Unconventional AI CEO Naveen Rao on what the reversal means for Nvidia's board, and former Nvidia executive Amulya Vishwanath on accountability. Plus, Google's Logan Kilpatrick on why Gemini Neon is catching on with developers. Presented by Factory. Timestamps 0:00 Jensen Huang returns, and the market rallies 0:47 The new rules for Big Tech and Washington 2:36 General Catalyst's Madhu Namburi 5:23 What",
-   "url": "https://www.youtube.com/watch?v=LA7bT16wB64",
-   "published": "2026-11-23T22:03:49+00:00",
-   "tickers": [
-    "NVDA",
-    "GOOGL"
-   ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 3
-  },
-  {
-   "id": "1ccb2e339f1ca66c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Should You Swap Tech For Johnson & Johnson Stock?",
-   "excerpt": "Today's big story: Reported SEC Probe: Could Nvidia Stock Fall To $92.",
-   "url": "https://www.trefis.com/stock/jnj/articles/627623/should-you-swap-tech-for-johnson-johnson-stock/2026-11-23?.tsrc=rss",
-   "published": "2026-11-23T22:02:04+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 주가와 관련된 SEC 조사 보도 내용을 주요 소식으로 다뤘다."
-   ],
-   "tone": "neu"
   }
  ]
 }
