@@ -1,6 +1,27 @@
 {
- "updated": "2026-11-30T03:00:39.754749+00:00",
+ "updated": "2026-11-30T03:30:32.489781+00:00",
  "posts": [
+  {
+   "id": "8c85b3f9c857b93f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Amazon Prepares To Sell Its AI Chips To External Customers – Here’s How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins",
+   "excerpt": "Anthropic and OpenAI are major users for Amazon’s Trainium chips, while Pinterest, Uber and Nasdaq have emerged as corporate customers, Bloomberg reported.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/amazon-prepares-to-sell-its-ai-chips-to-external-customers-here-s-how-trainium-stacks-up-against-google-tp-us-and-nvidia-vera-rubins/cNR4GGOR9nr?.tsrc=rss",
+   "published": "2026-11-30T03:14:19+00:00",
+   "tickers": [
+    "NVDA",
+    "GOOGL",
+    "AMZN",
+    "UBER"
+   ],
+   "summary_ko": [
+    "아마존이 외부 고객에게 인공지능 칩 판매를 준비하고 있다고 전했다.",
+    "앤스로픽과 오픈아이가 트레이니움 칩의 주요 사용자라고 언급했다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "1d491983ceb9550d",
    "kind": "news",
@@ -50,6 +71,23 @@
    ],
    "summary_ko": [
     "스페이스X가 테슬라를 인수할 경우의 지분 교환 시나리오를 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "8c96b3bbe4137328",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Operational Risk to Australian Financial System Rising, RBA Says",
+   "excerpt": "Australia’s financial system is facing a heightened risk of operational disruptions, a senior Reserve Bank official said, just weeks after a Microsoft Corp. software outage disrupted firms across the world.",
+   "url": "https://finance.yahoo.com/economy/policy/articles/operational-risk-australian-financial-system-022000595.html?.tsrc=rss",
+   "published": "2026-11-30T02:20:00+00:00",
+   "tickers": [
+    "MSFT"
+   ],
+   "summary_ko": [
+    "호주 중앙은행 고위 관계자가 금융권의 운영 리스크가 커지고 있다고 경고했다."
    ],
    "tone": "neu"
   },
@@ -63834,59 +63872,6 @@
     "애플이 고점 근처에 머무는 동안 S&P 500의 저점 형성은 어려울 수 있다고 진단했다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "e7963ab84028925d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Worried About Nvidia? Buy This Fantastic Artificial Intelligence (AI) Stock Instead",
-   "excerpt": "This company is driving AI, but it's a lot more.",
-   "url": "https://www.fool.com/investing/2026/11/22/worried-about-nvidia-buy-this-fantastic-artificial-intelligence-ai-stock-instead/?.tsrc=rss",
-   "published": "2026-11-23T03:20:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 대신 투자할 수 있는 인공지능 관련 종목을 다뤘다.",
-    "이 기업이 인공지능 분야를 이끌고 있으며 그 이상의 가치가 있다고 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "cc730649485f42d3",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Comcast vs. Walt Disney: Which Media Stock Is a Better Buy?",
-   "excerpt": "Comcast's cash machine and Disney's prized franchises pull in opposite directions, and the valuation gap between them is hard to ignore.",
-   "url": "https://www.fool.com/coverage/better-buy/2026/11/22/comcast-vs-walt-disney-which-media-stock-is-a-better-buy/?.tsrc=rss",
-   "published": "2026-11-23T03:20:02+00:00",
-   "tickers": [
-    "DIS"
-   ],
-   "summary_ko": [
-    "컴캐스트와 월트 디즈니 중 어느 미디어 주식이 더 나은 선택인지 다뤘다.",
-    "두 기업의 상반된 사업 특징과 밸류에이션 차이를 조명했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "4646b64ec1d9248f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Michael Burry on Nvidia Board? ‘Big Short’ Investor Jokes He’d ‘Volunteer’ as NVDA Stock Sinks 40%",
-   "excerpt": "Investor Michael Burry joked that he would volunteer for the boards of Nvidia Corp. (NASDAQ:NVDA) and Lululemon Athletica Inc. (NASDAQ:LULU), two beaten-down stocks, as the artificial intelligence chip giant reels from the scandal surrounding former CEO Jensen Huang. Stocks Deep in the Red Nvidia shares have slumped more than 40% over the past month and are down 33.53% year to date, while Lululemon is down 51.32% so far this year. “I would volunteer to be on $NVDA’s and $LULU’s board at this poi",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-nvidia-board-big-031945302.html?.tsrc=rss",
-   "published": "2026-11-23T03:19:45+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "마이클 베리가 주가 하락 속에서 엔비디아와 룰루레몬 이사회에 자원하겠다고 농담했다고 보도했다."
-   ],
-   "tone": "neg"
   }
  ]
 }
