@@ -1,6 +1,25 @@
 {
- "updated": "2026-11-30T00:00:43.213433+00:00",
+ "updated": "2026-11-30T00:30:30.665739+00:00",
  "posts": [
+  {
+   "id": "d46d3f8537422e1e",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Walmart, Amazon, and Target set holiday returns policies",
+   "excerpt": "Some retailers offer more time, and some have gotten stricter due to return fraud.",
+   "url": "https://www.thestreet.com/retail/holiday-return-policies-change-at-walmart-amazon-and-target?.tsrc=rss",
+   "published": "2026-11-30T00:17:00+00:00",
+   "tickers": [
+    "AMZN",
+    "WMT"
+   ],
+   "summary_ko": [
+    "월마트, 아마존, 타겟 등이 홀리데이 시즌 반품 정책을 마련했다고 전했다.",
+    "반품 사기 문제로 인해 일부 유통업체는 기간을 늘리거나 규정을 강화했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "72702254b66837bd",
    "kind": "news",
@@ -87,6 +106,24 @@
     "아마존이 헤지펀드들이 꼽은 가장 인기 있는 주식 순위에서 1위를 차지했다고 밝혔다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "d40228d749aefdbb",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Disney Flops at Holiday Box Office. Movie Studios Are Still Eyeing a Record Year.",
+   "excerpt": "The weekend was a tough comparison to the movie slate a year ago.",
+   "url": "https://finance.yahoo.com/m/3f141ada-e3d3-33ec-9b49-f9354816f2ea/disney-flops-at-holiday-box.html?.tsrc=rss",
+   "published": "2026-11-29T23:09:00+00:00",
+   "tickers": [
+    "DIS"
+   ],
+   "summary_ko": [
+    "디즈니가 홀리데이 박스오피스에서 부진한 성적을 거두었다고 보도했다.",
+    "다만 영화 스튜디오들은 여전히 기록적인 해를 기대하고 있다고 전했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "fb259200b2052aaf",
@@ -798,6 +835,24 @@
     "경제 성장과 주식 시장에 대해 낙관적인 시각을 유지했다고 전했다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "8027531a4202c0b2",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Rate Hike Bets, Nvidia Testimony and Other Key Things to Watch this Week",
+   "excerpt": "Rate hike bets and Nvidia's trip to Capitol Hill set the stage for a busy week. Persistent inflation and resilient labor data have traders pricing a possible Fed hike in December.",
+   "url": "https://www.barchart.com/story/news/9049495/rate-hike-bets-nvidia-testimony-and-other-key-things-to-watch-this-week?.tsrc=rss",
+   "published": "2026-11-29T18:00:02+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "금리 인상 전망과 엔비디아의 의회 증언 등이 이번 주 주요 관심사라고 다뤘다.",
+    "인플레이션과 고용 데이터로 인해 12월 연준의 금리 인상 가능성이 거론된다고 언급했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "2b0909202a599c0c",
@@ -63725,42 +63780,6 @@
    "summary_ko": [
     "짐 크레이머가 구글 주식 투자자들에게 강력한 신호를 보냈다고 다뤘다.",
     "그는 자신의 주장을 뒷받침하기 위해 차트 전문가를 동원했다고 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "07a388a85b300fea",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Elon Musk Could Use His Nvidia Chip Orders to Push for Jensen Huang’s Return, Analyst Says",
-   "excerpt": "Elon Musk wants Jensen Huang back at Nvidia Corp., and Musk’s chip orders could give him a way to pressure the board, Seaport Research Partners analyst Jay Goldberg told Benzinga. \"Elon could almost single-handedly force a change,\" Goldberg said. He...",
-   "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-could-nvidia-chip-003007166.html?.tsrc=rss",
-   "published": "2026-11-23T00:30:07+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "일론 머스크의 엔비디아 칩 주문이 이사회에 영향력을 행사할 수 있다고 분석가가 언급했다.",
-    "머스크가 엔비디아에 젠슨 황의 복귀를 압박하는 수단이 될 수 있다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "0842cb99a4f58bf8",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Apple Will Have “One of the Top Three Agents in the World” Within 24 Months, Predicts Jason Calacanis",
-   "excerpt": "Key TakeawaysApple is building an AI agent that browses the web, works across apps and writes code, Bloomberg reports. Jason Calacanis predicts it will rank among the world’s top three agents within 24 months.",
-   "url": "https://www.tikr.com/blog/apple-will-have-one-of-the-top-three-agents-in-the-world-within-24-months-predicts-jason-calacanis?ref=yahoofinance&tlnk=yf-261123-2q94f7ph&.tsrc=rss",
-   "published": "2026-11-23T00:26:24+00:00",
-   "tickers": [
-    "AAPL"
-   ],
-   "summary_ko": [
-    "애플이 웹 브라우징과 코딩 등이 가능한 AI 에이전트를 구축 중이라고 보도됐다.",
-    "제이슨 칼라카니스는 애플의 에이전트가 24개월 내에 세계 상위 3위 안에 들 것이라고 전망했다."
    ],
    "tone": "pos"
   }
