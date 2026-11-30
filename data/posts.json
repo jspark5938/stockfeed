@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:30:29.910662+00:00",
+ "updated": "2026-11-30T23:41:57.448438+00:00",
  "posts": [
   {
    "id": "0967f6274a390c2f",
@@ -349,6 +349,24 @@
     "테슬라(TSLA)와 관련된 할인 코드 및 스폰서 링크 정보를 담고 있다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "55244d2c6fea4b30",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Stock Market Today: Dow Gains As Alphabet Surges; Bill Ackman Makes This Bullish Call (Live Coverage)",
+   "excerpt": "Stock Market Today: The Dow Jones index gains Monday while Anthropic and Alphabet surge. Investor Bill Ackman makes a bullish call.",
+   "url": "https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-dow-gains.html?.tsrc=rss",
+   "published": "2026-11-30T21:52:38+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "월요일 증시에서 다우존스 지수와 알파벳 등이 상승세를 보였다고 전했다.",
+    "투자자 빌 애크먼이 강세 전망을 내놓았다고 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "4475a7e13006f00f",
@@ -60163,147 +60181,6 @@
     "트럼프 대통령이 기업들에 미국 내 데이터센터 구축을 촉구했다고 다뤘다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "8506a0119f99f3e8",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Dow Jones Futures: Tech Stocks, Nvidia Snap Back On Jensen Huang's Return; Elon Musk-Led SpaceX, Tesla Rally",
-   "excerpt": "Dow Jones Futures: Tech stocks and Nvidia stock surged Monday on the return of Jensen Huang. Elon Musk-led SpaceX and Tesla rallied.",
-   "url": "https://finance.yahoo.com/m/be493228-4ecf-338d-9017-054d3d6efc36/dow-jones-futures%3A-tech.html?.tsrc=rss",
-   "published": "2026-11-23T23:40:09+00:00",
-   "tickers": [
-    "NVDA",
-    "TSLA"
-   ],
-   "summary_ko": [
-    "젠슨 황의 복귀로 기술주와 엔비디아 주가가 급등했다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "93f9395fcb025e6a",
-   "kind": "youtube",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Naveen Rao: Jensen Huang's Return \"Doesn't Look Great\" for Nvidia's Board",
-   "excerpt": "Jensen Huang is back as CEO of Nvidia, and Unconventional AI CEO Naveen Rao tells Deirdre Bosa the reversal doesn't look great for Nvidia's board. He explains why Jensen, who owns a small slice of the company, may reshape the board around him, why he sees Washington's role as closer to a banking-crisis rescue than favoritism, and what the return means for open-source AI and hardware startups. He also argues the saga left Nvidia a little weaker, with employees who never looked before now exploring other jobs. Presented by Factory. Timestamps 0:00 Jensen Huang returns to Nvidia 0:24 An unprecedented comeback 1:07 What happens to Nvidia's board? 2:25 Will founders demand more control? 3:16 Washington and political risk 4:45 Open source after Jensen's return 6:07 Does Jensen's return slow the ",
-   "url": "https://www.youtube.com/watch?v=LlybdOdq7D8",
-   "published": "2026-11-23T23:35:07+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "젠슨 황의 복귀가 엔비디아 이사회에 좋아 보이지 않는다고 주장했다.",
-    "이번 사태로 인해 회사가 다소 약화되었고 직원들이 이직을 모색 중이라고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "0a537875c9bd1607",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "S&P 500, Nasdaq End Best Session Since April Last Year On Optimism Led By Jensen Huang’s Reinstatement — NVDA, NASA, TTWO, AMZN In Focus",
-   "excerpt": "Nvidia’s board reinstated Jensen Huang as Nvidia’s CEO following pressure from President Donald Trump.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-best-session-since-april-on-optimism-led-by-jensen-huang-s-reinstatement-nvda-nasa-ttwo-amzn-in-focus/cNbpKSnR9jY?.tsrc=rss",
-   "published": "2026-11-23T23:33:25+00:00",
-   "tickers": [
-    "NVDA",
-    "AMZN"
-   ],
-   "summary_ko": [
-    "트럼프 대통령의 압박에 따라 엔비디아 이사회가 젠슨 황을 CEO로 재선임했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "4eaf4c66f7f235c3",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Huang's return at Nvidia puts spotlight on chipmaker's board",
-   "excerpt": "Nvidia directors' decision to rehire Jensen Huang shows a \"lack of courage,\" according to one prominent governance expert.",
-   "url": "https://www.cbsnews.com/news/nvidia-board-reinstates-ceo-jensen-huang/?.tsrc=rss",
-   "published": "2026-11-23T23:33:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 이사회의 젠슨 황 재고용 결정이 용기 부족을 보여준다고 지적했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "0712b19a6a59099c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Retirees: Is Now the Time to Ditch S&P 500 Funds?",
-   "excerpt": "The recent Nvidia scandal underscores just how vulnerable the broad index can be to tech stocks.",
-   "url": "https://www.fool.com/investing/2026/11/23/retirees-is-now-the-time-to-ditch-s-and-p-500-funds/?.tsrc=rss",
-   "published": "2026-11-23T23:33:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 관련 이슈가 광범위한 지수의 기술주 취약성을 보여준다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "4f14a834092d6939",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Palo Alto Has “a Really Good Chance of Being a Trillion Dollar Business,” Says Chamath. Here’s What It Takes",
-   "excerpt": "Key TakeawaysChamath Palihapitiya says Palo Alto Networks could become a trillion-dollar business within a decade, more than triple its market value. Analysts see revenue growth around 15% a year after this fiscal year, and the stock trades at 79x forward earnings, against a five-year average of 57x.",
-   "url": "https://www.tikr.com/blog/palo-alto-has-a-really-good-chance-of-being-a-trillion-dollar-business-says-chamath-heres-what-it-takes?ref=yahoofinance&tlnk=yf-261123-f9mpmcjw&.tsrc=rss",
-   "published": "2026-11-23T23:32:50+00:00",
-   "tickers": [
-    "PANW"
-   ],
-   "summary_ko": [
-    "차마트 팔리하피티야는 팔로알토 네트웍스가 향후 1조 달러 규모의 기업이 될 가능성이 높다고 주장했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "c92e96b5451408df",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Netflix Cuts About 1,000 Jobs and Its Content Chief. YouTube Already Has Twice Its TV Share",
-   "excerpt": "Key TakeawaysNetflix fired its chief content officer and about 1,000 employees in October as its growth slows. YouTube took 15.",
-   "url": "https://www.tikr.com/blog/netflix-cuts-about-1000-jobs-and-its-content-chief-youtube-already-has-twice-its-tv-share?ref=yahoofinance&tlnk=yf-261123-qvgmg437&.tsrc=rss",
-   "published": "2026-11-23T23:31:46+00:00",
-   "tickers": [
-    "NFLX"
-   ],
-   "summary_ko": [
-    "넷플릭스는 성장 둔화 속에 10월 콘텐츠 책임자와 직원 약 1천 명을 해고했다고 전했다.",
-    "유튜브는 이미 넷플릭스의 TV 시청 점유율의 두 배를 차지했다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "af91cce0ad336163",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Forget JPMorgan: Upstart Has More to Lose From a 10% Card Rate Cap",
-   "excerpt": "Key TakeawaysPresident Trump said on Nov. 21 that he would work with the incoming Democratic Congress to cap credit card interest rates at 10%, which would hit card issuers like JPMorgan and Capital One.",
-   "url": "https://www.tikr.com/blog/forget-jpmorgan-upstart-has-more-to-lose-from-a-10-card-rate-cap?ref=yahoofinance&tlnk=yf-261123-2gmrm77f&.tsrc=rss",
-   "published": "2026-11-23T23:31:38+00:00",
-   "tickers": [
-    "JPM"
-   ],
-   "summary_ko": [
-    "트럼프 대통령은 신용카드 금리를 10%로 상한선을 두기 위해 민주당 의회와 일할 것이라고 밝혔다.",
-    "이 조치는 JP모건과 캐피탈원 같은 카드 발행사에 타격을 줄 것이라고 다뤘다."
-   ],
-   "tone": "neg"
   }
  ]
 }
