@@ -1,6 +1,25 @@
 {
- "updated": "2026-11-30T08:30:30.324047+00:00",
+ "updated": "2026-11-30T09:00:41.616168+00:00",
  "posts": [
+  {
+   "id": "dd6f9a99e46f9858",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Broadcom Stock Is Down 30% and Is a Beneficiary of Nvidia's Fall. Here's What I'm Doing With the Stock.",
+   "excerpt": "Broadcom is in a great spot to thrive.",
+   "url": "https://www.fool.com/investing/2026/11/30/broadcom-stock-is-down-30-and-is-a-beneficiary-of-nvidia-s-fall-here-s-what-i-m-doing-with-the-stock/?.tsrc=rss",
+   "published": "2026-11-30T08:50:02+00:00",
+   "tickers": [
+    "NVDA",
+    "AVGO"
+   ],
+   "summary_ko": [
+    "브로드컴 주가는 30% 하락했으며 엔비디아 하락의 수혜주라고 언급했다.",
+    "브로드컴이 번창하기에 좋은 위치에 있다고 평가했다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "7f9ad9b224f17008",
    "kind": "news",
@@ -103,6 +122,25 @@
     "힐베르트 그룹은 데리빗에서의 거래를 중단하고 전액 배상을 요구하고 있다고 밝혔다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "d778008c313f1023",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Amazon Wants to Take on Nvidia’s AI Chip Empire with Trainium, But There’s One Big Problem: Developers Are Hooked on CUDA",
+   "excerpt": "Amazon.com, Inc. (NASDAQ:AMZN) is preparing to take its artificial intelligence chip business beyond Amazon Web Services, but challenging Nvidia Corp.’s (NASDAQ:NVDA) dominance could require more than competitive hardware. Amazon Plans External Trainium Chip Sales In 2027 Over the weekend, Shay Boloor, chief market strategist at Futurum Equities, said on X that Amazon is preparing to sell Trainium chips to customers for deployment in their own data centers starting in late 2027. Amazon CEO Andy",
+   "url": "https://finance.yahoo.com/technology/ai/articles/amazon-wants-nvidia-ai-chip-072848366.html?.tsrc=rss",
+   "published": "2026-11-30T07:28:48+00:00",
+   "tickers": [
+    "NVDA",
+    "AMZN"
+   ],
+   "summary_ko": [
+    "아마존이 2027년 후반부터 외부 고객에게 트레이니엄 칩 판매를 준비하고 있다고 전했다.",
+    "다만 개발자들이 엔비디아의 CUDA에 익숙하다는 점이 큰 걸림돌이라고 지적했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "863073eab41b0fe8",
@@ -1259,6 +1297,24 @@
     "AMD는 2027년 80% 이상의 매출 성장과 AI 기회 등이 언급되었다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "08109e9d8edf656c",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Why JPMorgan says 2027 will be \"a big and strange year in AI Capex\"",
+   "excerpt": "Investing.com - Global artificial intelligence capital expenditure is set to nearly double to almost $1.4 trillion in 2027 before growth rates slow sharply in 2028, forcing technology giants to rely far more heavily on equity and internal cash flow as debt markets approach capacity limits, J.P. Morgan said in a research report.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/why-jpmorgan-says-2027-big-195029907.html?.tsrc=rss",
+   "published": "2026-11-29T19:50:29+00:00",
+   "tickers": [
+    "JPM"
+   ],
+   "summary_ko": [
+    "JP모건은 2027년 AI 설비투자가 약 1조 4천억 달러로 급증할 것이라고 전망했다.",
+    "부채 시장 한계로 기술 기업들이 자기자본과 내부 현금에 더 의존하게 될 것이라고 전했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "2a7737e55c8220d0",
@@ -63582,78 +63638,6 @@
     "로켓랩과 네비우스 주가가 고점 대비 약 66% 하락한 상태라고 언급했다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "75032ac91b9ff838",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Adobe's Next Report Is Dec. 9. Here's How the Stock Reacted to Each of the Last 10.",
-   "excerpt": "The software giant's shares have dropped after six of its past 10 December reports. Does this year's setup look any different?",
-   "url": "https://www.fool.com/investing/2026/11/23/adobe-s-next-report-is-dec-9-here-s-how-the-stock-reacted-to-each-of-the-last-10/?.tsrc=rss",
-   "published": "2026-11-23T08:53:02+00:00",
-   "tickers": [
-    "ADBE"
-   ],
-   "summary_ko": [
-    "어도비의 다음 실적 발표가 12월 9일로 예정되어 있다고 전했다.",
-    "과거 10번의 12월 실적 발표 중 6번 주가가 하락했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "0621c72ab8ea3f58",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "JPMorgan AM Says AI Borrowing Binge Is Holding Back Bond Rally",
-   "excerpt": "Sovereign bond yields are unlikely to fall much from current levels until the AI-related debt binge starts to fade, according to the head of global rates at JPMorgan Asset Management.",
-   "url": "https://finance.yahoo.com/markets/options/articles/jpmorgan-am-says-ai-borrowing-084139309.html?.tsrc=rss",
-   "published": "2026-11-23T08:41:39+00:00",
-   "tickers": [
-    "JPM"
-   ],
-   "summary_ko": [
-    "JP모건 자산운용은 AI 관련 차입 증가가 채권 랠리를 가로막고 있다고 진단했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "769223e9fda19362",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia vs. SpaceX: Here's Which Stock I'd Put $1,000 Towards Right Now",
-   "excerpt": "Both AI stocks come with risks, but one has a clear edge over the other.",
-   "url": "https://www.fool.com/investing/2026/11/23/nvidia-vs-spacex-here-s-which-stock-i-d-put-usd1-000-towards-right-now/?.tsrc=rss",
-   "published": "2026-11-23T08:38:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아와 스페이스X 중 어디에 투자할지 비교하는 내용을 다뤘다.",
-    "두 AI 주식 모두 위험이 존재하지만 한쪽이 명확한 우위에 있다고 주장했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "de135ea96ab94600",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Musk Says Cybercab “Would Win Even at Price Parity.” That’s a Problem for Uber and Lyft",
-   "excerpt": "Key TakeawaysElon Musk said Tesla’s Cybercab would win riders even at the same price as rivals, replying to a post about Dallas riders turning down discounts. If that holds, Uber and Lyft can’t win those riders back by matching fares, and their robotaxi partners Lucid and Mobileye face a car riders already prefer.",
-   "url": "https://www.tikr.com/blog/musk-says-cybercab-would-win-even-at-price-parity-thats-a-problem-for-uber-and-lyft?ref=yahoofinance&tlnk=yf-261123-hqxfppgq&.tsrc=rss",
-   "published": "2026-11-23T08:35:14+00:00",
-   "tickers": [
-    "TSLA",
-    "UBER"
-   ],
-   "summary_ko": [
-    "일론 머스크는 테슬라의 사이버캐브가 가격이 같아도 경쟁사 대비 우위에 설 것이라고 주장했다고 전했다.",
-    "이로 인해 우버와 리프트 등이 타격을 받을 수 있다고 다뤘다."
-   ],
-   "tone": "neu"
   }
  ]
 }
