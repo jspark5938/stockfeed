@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:00:40.476390+00:00",
+ "updated": "2026-11-30T21:30:32.078809+00:00",
  "trends": [
   {
    "ticker": "META",
@@ -37,13 +37,6 @@
    "ratio": 10.0
   },
   {
-   "ticker": "BA",
-   "name_ko": "보잉",
-   "mentions_24h": 10,
-   "mentions_prev_24h": 0,
-   "ratio": 10.0
-  },
-  {
    "ticker": "PLTR",
    "name_ko": "팔란티어",
    "mentions_24h": 10,
@@ -51,11 +44,25 @@
    "ratio": 10.0
   },
   {
+   "ticker": "BA",
+   "name_ko": "보잉",
+   "mentions_24h": 9,
+   "mentions_prev_24h": 1,
+   "ratio": 9.0
+  },
+  {
    "ticker": "NKE",
    "name_ko": "나이키",
    "mentions_24h": 8,
    "mentions_prev_24h": 1,
    "ratio": 8.0
+  },
+  {
+   "ticker": "CRWD",
+   "name_ko": "크라우드스트라이크",
+   "mentions_24h": 15,
+   "mentions_prev_24h": 2,
+   "ratio": 7.5
   },
   {
    "ticker": "TSLA",
@@ -67,13 +74,6 @@
   {
    "ticker": "COIN",
    "name_ko": "코인베이스",
-   "mentions_24h": 13,
-   "mentions_prev_24h": 2,
-   "ratio": 6.5
-  },
-  {
-   "ticker": "CRWD",
-   "name_ko": "크라우드스트라이크",
    "mentions_24h": 13,
    "mentions_prev_24h": 2,
    "ratio": 6.5
@@ -121,6 +121,13 @@
    "ratio": 4.5
   },
   {
+   "ticker": "NFLX",
+   "name_ko": "넷플릭스",
+   "mentions_24h": 9,
+   "mentions_prev_24h": 2,
+   "ratio": 4.5
+  },
+  {
    "ticker": "CRM",
    "name_ko": "세일즈포스",
    "mentions_24h": 13,
@@ -130,9 +137,9 @@
   {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 202,
-   "mentions_prev_24h": 48,
-   "ratio": 4.21
+   "mentions_24h": 204,
+   "mentions_prev_24h": 50,
+   "ratio": 4.08
   },
   {
    "ticker": "MU",
@@ -149,10 +156,10 @@
    "ratio": 4.0
   },
   {
-   "ticker": "NFLX",
-   "name_ko": "넷플릭스",
-   "mentions_24h": 8,
-   "mentions_prev_24h": 2,
+   "ticker": "APP",
+   "name_ko": "앱러빈",
+   "mentions_24h": 4,
+   "mentions_prev_24h": 0,
    "ratio": 4.0
   },
   {
@@ -165,9 +172,9 @@
   {
    "ticker": "AMZN",
    "name_ko": "아마존",
-   "mentions_24h": 79,
+   "mentions_24h": 81,
    "mentions_prev_24h": 22,
-   "ratio": 3.59
+   "ratio": 3.68
   },
   {
    "ticker": "ADBE",
@@ -205,15 +212,15 @@
    "ratio": 3.0
   },
   {
-   "ticker": "APP",
-   "name_ko": "앱러빈",
+   "ticker": "BAC",
+   "name_ko": "뱅크오브아메리카",
    "mentions_24h": 3,
-   "mentions_prev_24h": 0,
+   "mentions_prev_24h": 1,
    "ratio": 3.0
   },
   {
-   "ticker": "BAC",
-   "name_ko": "뱅크오브아메리카",
+   "ticker": "PANW",
+   "name_ko": "팔로알토",
    "mentions_24h": 3,
    "mentions_prev_24h": 1,
    "ratio": 3.0
@@ -233,18 +240,18 @@
    "ratio": 3.0
   },
   {
+   "ticker": "UNH",
+   "name_ko": "유나이티드헬스",
+   "mentions_24h": 3,
+   "mentions_prev_24h": 1,
+   "ratio": 3.0
+  },
+  {
    "ticker": "XOM",
    "name_ko": "엑슨모빌",
    "mentions_24h": 3,
    "mentions_prev_24h": 0,
    "ratio": 3.0
-  },
-  {
-   "ticker": "GOOGL",
-   "name_ko": "알파벳(구글)",
-   "mentions_24h": 47,
-   "mentions_prev_24h": 17,
-   "ratio": 2.76
   },
   {
    "ticker": "INTC",
@@ -254,6 +261,27 @@
    "ratio": 2.75
   },
   {
+   "ticker": "GOOGL",
+   "name_ko": "알파벳(구글)",
+   "mentions_24h": 46,
+   "mentions_prev_24h": 18,
+   "ratio": 2.56
+  },
+  {
+   "ticker": "HOOD",
+   "name_ko": "로빈후드",
+   "mentions_24h": 5,
+   "mentions_prev_24h": 2,
+   "ratio": 2.5
+  },
+  {
+   "ticker": "TSM",
+   "name_ko": "TSMC",
+   "mentions_24h": 5,
+   "mentions_prev_24h": 2,
+   "ratio": 2.5
+  },
+  {
    "ticker": "COST",
    "name_ko": "코스트코",
    "mentions_24h": 6,
@@ -261,22 +289,8 @@
    "ratio": 2.0
   },
   {
-   "ticker": "HOOD",
-   "name_ko": "로빈후드",
-   "mentions_24h": 4,
-   "mentions_prev_24h": 2,
-   "ratio": 2.0
-  },
-  {
    "ticker": "IONQ",
    "name_ko": "아이온큐",
-   "mentions_24h": 4,
-   "mentions_prev_24h": 2,
-   "ratio": 2.0
-  },
-  {
-   "ticker": "TSM",
-   "name_ko": "TSMC",
    "mentions_24h": 4,
    "mentions_prev_24h": 2,
    "ratio": 2.0
@@ -291,13 +305,6 @@
   {
    "ticker": "NVO",
    "name_ko": "노보노디스크",
-   "mentions_24h": 2,
-   "mentions_prev_24h": 1,
-   "ratio": 2.0
-  },
-  {
-   "ticker": "PANW",
-   "name_ko": "팔로알토",
    "mentions_24h": 2,
    "mentions_prev_24h": 1,
    "ratio": 2.0
@@ -328,13 +335,6 @@
    "name_ko": "스노우플레이크",
    "mentions_24h": 2,
    "mentions_prev_24h": 0,
-   "ratio": 2.0
-  },
-  {
-   "ticker": "UNH",
-   "name_ko": "유나이티드헬스",
-   "mentions_24h": 2,
-   "mentions_prev_24h": 1,
    "ratio": 2.0
   },
   {
