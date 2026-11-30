@@ -1,6 +1,43 @@
 {
- "updated": "2026-11-30T06:00:37.651659+00:00",
+ "updated": "2026-11-30T06:30:35.416737+00:00",
  "posts": [
+  {
+   "id": "f335e2bca2c41b44",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Jensen Huang’s Congress Hearings, Reports From Marvell And Salesforce To Keep AI Investors Busy This Week",
+   "excerpt": "Multiple investigations into Nvidia remain ongoing, including probes by the Justice Department and Nvidia’s own board.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-s-congress-hearings-reports-from-marvell-and-salesforce-to-keep-ai-investors-busy-this-week/cNR45u1R9FG?.tsrc=rss",
+   "published": "2026-11-30T06:15:00+00:00",
+   "tickers": [
+    "NVDA",
+    "CRM"
+   ],
+   "summary_ko": [
+    "젠슨 황의 의회 청문회와 마블 및 세일즈포스의 실적 발표가 AI 투자자들의 주목을 끌 것으로 예상했다.",
+    "법무부와 엔비디아 이사회의 조사를 포함해 엔비디아를 둘러싼 여러 조사가 여전히 진행 중이라고 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "b97a06b37d3b678e",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "3 US Chip Stocks Facing Export Controls Investors Should Watch",
+   "excerpt": "Export controls on Nvidia and high end semiconductors have turned a once niche policy story into a live risk and potential opening for investors who care about where chips are made and who can buy them. Rules are shifting, political pressure is building, and capital is reacting. This article unpacks that backdrop and then walks through three stocks from our US Onshore Semiconductor Manufacturing and Equipment screener that are directly exposed to this news. The three stocks covered below are...",
+   "url": "https://finance.yahoo.com/technology/articles/3-us-chip-stocks-facing-061000107.html?.tsrc=rss",
+   "published": "2026-11-30T06:10:00+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "수출 통제가 엔비디아와 고성능 반도체에 미치는 위험과 투자 기회 요인을 다뤘다.",
+    "규제 변화와 정치적 압박 속에서 미국 내 반도체 제조 및 장비 관련 종목들을 조명했다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "25cc0ed415238ee7",
    "kind": "news",
@@ -63762,62 +63799,6 @@
    "summary_ko": [
     "니오는 올해 매출이 150억 달러를 넘어설 것으로 예상된다고 밝혔다.",
     "모닝스타는 할인 공세가 마익스 이익을 깎아내릴 수 있다고 경고했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "7ffb50275ba9f3ca",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia Just Reported Its First Quarter Without Jensen Huang. If the AI Trade Is Cracking, Warren Buffett’s Advice Comes Down to 1 Move.",
-   "excerpt": "Buffett has age-old advice that can help you survive different market paradigms.",
-   "url": "https://www.fool.com/investing/2026/11/23/nvidia-just-reported-its-first-quarter-without-jensen-huang-if-the-ai-trade-is-cracking-warren-buffett-s-advice-comes-down-to-1-move/?.tsrc=rss",
-   "published": "2026-11-23T06:20:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아가 젠슨 황 없이 첫 분기를 보고했다고 다뤘다.",
-    "AI 투자 열풍이 흔들릴 때 워런 버핏의 조언을 다룬 글이다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "206ad85475e44487",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Good News for Micron: Citi Says Ending Nvidia’s Financing Would Cut DRAM Demand Only 12%",
-   "excerpt": "Key TakeawaysCiti estimates even a full stop to Nvidia-linked financing would cut DRAM demand about 12% and NAND demand about 7%. Micron says 75% of its 2027 output is already sold, yet the stock trades as if a far deeper bust is coming.",
-   "url": "https://www.tikr.com/blog/good-news-for-micron-citi-says-ending-nvidias-financing-would-cut-dram-demand-only-12?ref=yahoofinance&tlnk=yf-261123-m6g4jpcr&.tsrc=rss",
-   "published": "2026-11-23T06:15:41+00:00",
-   "tickers": [
-    "NVDA",
-    "MU"
-   ],
-   "summary_ko": [
-    "씨티는 엔비디아 관련 자금 조달이 중단되어도 DRAM 수요 감소는 12%에 그칠 것으로 추정했다.",
-    "마이크론은 2027년 생산량의 75%가 이미 판매되었다고 밝혔다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "bc9e7df568abdd40",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Anthropic Stock Trend, Jensen Huang’s Potential Return As Nvidia CEO And Dell’s Q4 Results To Keep Tech Investors Busy This Week",
-   "excerpt": "President Donald Trump has backed Huang’s reinstatement.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-stock-trend-jensen-huang-s-potential-return-as-nvidia-ceo-and-dell-s-q4-results-to-keep-tech-investors-busy-this-week/cNbYAtgR9Sf?.tsrc=rss",
-   "published": "2026-11-23T06:14:45+00:00",
-   "tickers": [
-    "NVDA",
-    "DELL"
-   ],
-   "summary_ko": [
-    "앤트로픽 주가 동향과 엔비디아 CEO의 복귀 가능성 등을 다뤘다.",
-    "도널드 트럼프 대통령이 젠슨 황의 복귀를 지지했다고 전했다."
    ],
    "tone": "neu"
   }
