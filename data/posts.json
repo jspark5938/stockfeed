@@ -1,6 +1,76 @@
 {
- "updated": "2026-11-30T03:30:32.489781+00:00",
+ "updated": "2026-11-30T04:00:37.216576+00:00",
  "posts": [
+  {
+   "id": "126e0ba1bf804569",
+   "kind": "youtube",
+   "source": "The Compound",
+   "author": "The Compound",
+   "title": "Anthropic Traded More Than All of Europe Combined",
+   "excerpt": "Join Downtown Josh Brown and Michael Batnick for another episode of What Are Your Thoughts as they break down the chaotic aftermath of Anthropic’s record-breaking IPO, the massive AI selloff, and what it all means for OpenAI’s plans to go public. They discuss the ongoing SaaS apocalypse, the CrowdStrike-Zscaler merger, and whether the data center bubble has officially burst. Plus, why retail stocks are making a comeback, Walmart and Target’s resurgence, the People’s Index, Josh makes the case, and Michael brings a mystery chart! COMPOUND MERCH: instagram: Twitter: TikTok: Linkedin: Sign up for The Compound newsletter: Listen to our podcasts: TCAF: Animal Spirits: Ask The Compound: Talking Wealth: Investing involves the risk of loss. This podcast is for informational purposes only and shoul",
+   "url": "https://www.youtube.com/watch?v=rzIPwQsQ35A",
+   "published": "2026-11-30T03:52:56+00:00",
+   "tickers": [
+    "CRWD",
+    "WMT"
+   ],
+   "summary_ko": [
+    "앤스로픽의 IPO 이후 혼란과 AI 관련 주식 매도세를 다뤘다.",
+    "오픈AI의 상장 계획과 데이터센터 버블 여부 등을 논의했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "a0bd536644125031",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Here's Why the AI Stock Meltdown Has Created a Generational Buying Opportunity",
+   "excerpt": "The AI meltdown is harder to justify now that Jensen Huang has returned to Nvidia.",
+   "url": "https://www.fool.com/investing/2026/11/29/here-s-why-the-ai-stock-meltdown-has-created-a-generational-buying-opportunity/?.tsrc=rss",
+   "published": "2026-11-30T03:50:02+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "젠슨 황의 복귀로 AI 주식 하락세에 대한 설명이 어려워졌다고 언급했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "dcabe0ef53509df7",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Samsung takes on Tesla over a 2-hour daily household problem",
+   "excerpt": "The electronics giant’s newest technology could eventually give Americans something more valuable than another smartphone: their time.",
+   "url": "https://www.thestreet.com/technology/samsung-takes-on-tesla-over-a-2-hour-daily-household-problem?.tsrc=rss",
+   "published": "2026-11-30T03:47:00+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "삼성의 새로운 기술이 가정 내 시간 절감에 도움을 줄 수 있다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "9fe4c807f59877ed",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "SpaceX and Tesla near all-stock merger deal, WSJ reports",
+   "excerpt": "Investing.com-- SpaceX and Tesla have been in talks about an all-stock combination and could reach an agreement before the end of the year or shortly after, the Wall Street Journal reported on Sunday, citing people familiar with the matter.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-near-stock-merger-033230313.html?.tsrc=rss",
+   "published": "2026-11-30T03:32:30+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "월스트리트저널은 스페이스X와 테슬라가 주식 교환 방식의 합병을 논의 중이라고 보도했다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "8c85b3f9c857b93f",
    "kind": "news",
@@ -267,6 +337,24 @@
     "그는 AI와 관련 기업들이 S&P 500 지수의 최소 60%를 차지할 수 있다고 언급했다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "252a6401b364319b",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "U.S. stock index futures rise with tech rebound, Nvidia in focus",
+   "excerpt": "Investing.com-- U.S. stock index futures rose on Monday, heralding a recovery on Wall Street as it rebounded from deep losses through October and November.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-011240454.html?.tsrc=rss",
+   "published": "2026-11-30T01:12:40+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "미국 주가지수 선물은 기술주 반등과 함께 상승세를 보였다.",
+    "월스트리트는 10지와 11월의 깊은 손실에서 회복하는 모습을 나타냈다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "b452e1d5bc7e345f",
@@ -63855,23 +63943,6 @@
     "트럼프가 젠슨 황의 엔비디아 CEO 복귀를 지지한다고 밝혔다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "69e0ef0dded55d27",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "BTIG's Krinsky Says S&P 500 Bottom Unlikely While Apple Holds Near Highs",
-   "excerpt": "BTIG's Jonathan Krinsky says an S&P 500 bottom is unlikely while Apple sits near highs, citing a decade of data.",
-   "url": "https://beincrypto.com/sp-500-bottom-unlikely-apple-krinsky/?.tsrc=rss",
-   "published": "2026-11-23T04:00:00+00:00",
-   "tickers": [
-    "AAPL"
-   ],
-   "summary_ko": [
-    "애플이 고점 근처에 머무는 동안 S&P 500의 저점 형성은 어려울 수 있다고 진단했다."
-   ],
-   "tone": "neu"
   }
  ]
 }
