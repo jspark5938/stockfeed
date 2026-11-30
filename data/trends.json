@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T07:00:38.558944+00:00",
+ "updated": "2026-11-30T07:30:31.948398+00:00",
  "trends": [
   {
    "ticker": "CRM",
@@ -58,18 +58,18 @@
    "ratio": 2.0
   },
   {
-   "ticker": "OKLO",
-   "name_ko": "오클로",
-   "mentions_24h": 2,
-   "mentions_prev_24h": 1,
-   "ratio": 2.0
-  },
-  {
    "ticker": "MU",
    "name_ko": "마이크론",
    "mentions_24h": 5,
    "mentions_prev_24h": 3,
    "ratio": 1.67
+  },
+  {
+   "ticker": "NVDA",
+   "name_ko": "엔비디아",
+   "mentions_24h": 68,
+   "mentions_prev_24h": 45,
+   "ratio": 1.51
   },
   {
    "ticker": "AMZN",
@@ -86,13 +86,6 @@
    "ratio": 1.5
   },
   {
-   "ticker": "NVDA",
-   "name_ko": "엔비디아",
-   "mentions_24h": 68,
-   "mentions_prev_24h": 47,
-   "ratio": 1.45
-  },
-  {
    "ticker": "WMT",
    "name_ko": "월마트",
    "mentions_24h": 7,
@@ -102,13 +95,6 @@
   {
    "ticker": "DIS",
    "name_ko": "디즈니",
-   "mentions_24h": 3,
-   "mentions_prev_24h": 3,
-   "ratio": 1.0
-  },
-  {
-   "ticker": "LLY",
-   "name_ko": "일라이릴리",
    "mentions_24h": 3,
    "mentions_prev_24h": 3,
    "ratio": 1.0
@@ -186,6 +172,13 @@
   {
    "ticker": "DELL",
    "name_ko": "델",
+   "mentions_24h": 2,
+   "mentions_prev_24h": 4,
+   "ratio": 0.5
+  },
+  {
+   "ticker": "LLY",
+   "name_ko": "일라이릴리",
    "mentions_24h": 2,
    "mentions_prev_24h": 4,
    "ratio": 0.5
