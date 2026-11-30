@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:30:32.558749+00:00",
+ "updated": "2026-11-30T06:00:37.651659+00:00",
  "trends": [
   {
    "ticker": "CRM",
@@ -30,11 +30,18 @@
    "ratio": 3.0
   },
   {
+   "ticker": "TSM",
+   "name_ko": "TSMC",
+   "mentions_24h": 3,
+   "mentions_prev_24h": 0,
+   "ratio": 3.0
+  },
+  {
    "ticker": "MSFT",
    "name_ko": "마이크로소프트",
-   "mentions_24h": 10,
+   "mentions_24h": 11,
    "mentions_prev_24h": 4,
-   "ratio": 2.5
+   "ratio": 2.75
   },
   {
    "ticker": "IONQ",
@@ -51,18 +58,18 @@
    "ratio": 2.0
   },
   {
-   "ticker": "TSM",
-   "name_ko": "TSMC",
-   "mentions_24h": 2,
-   "mentions_prev_24h": 0,
-   "ratio": 2.0
-  },
-  {
    "ticker": "TSLA",
    "name_ko": "테슬라",
-   "mentions_24h": 24,
+   "mentions_24h": 25,
    "mentions_prev_24h": 13,
-   "ratio": 1.85
+   "ratio": 1.92
+  },
+  {
+   "ticker": "GOOGL",
+   "name_ko": "알파벳(구글)",
+   "mentions_24h": 19,
+   "mentions_prev_24h": 11,
+   "ratio": 1.73
   },
   {
    "ticker": "AMZN",
@@ -72,18 +79,11 @@
    "ratio": 1.67
   },
   {
-   "ticker": "GOOGL",
-   "name_ko": "알파벳(구글)",
-   "mentions_24h": 18,
-   "mentions_prev_24h": 11,
-   "ratio": 1.64
-  },
-  {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
    "mentions_24h": 66,
-   "mentions_prev_24h": 48,
-   "ratio": 1.38
+   "mentions_prev_24h": 47,
+   "ratio": 1.4
   },
   {
    "ticker": "MU",
