@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-01T07:30:31.370109+00:00",
+ "updated": "2026-12-01T08:00:43.660756+00:00",
  "posts": [
+  {
+   "id": "cc8c9558c969e17d",
+   "kind": "youtube",
+   "source": "Bloomberg Television",
+   "author": "Bloomberg Television",
+   "title": "Dangote Refinery’s Record IPO Offers Blueprint for African Listings",
+   "excerpt": "Anthropic and OpenAI’s CEOs call for tighter controls on advanced AI systems as debate grows over how quickly frontier models should be developed. Anthropic gains after delaying pretraining of a new model by six weeks and says recent cryptography findings do not threaten its systems, while OpenAI is reported to be restricting research into breaking encryption. Nvidia strengthens its national-security and export-control compliance as it considers major changes to its board. US officials also warn that new Chinese rules could increase risks across global supply chains, while China steps up its crackdown on cross-border betting to curb capital flight. Global stocks rise as the AI trade regains momentum. Treasuries fall ahead of US jobs data and the Fed meeting, while the dollar strengthens. M",
+   "url": "https://www.youtube.com/watch?v=LTbMdkTLPJI",
+   "published": "2026-12-01T07:48:09+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "AI 거래가 다시 모멘텀을 얻으면서 글로벌 주가가 상승했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "b4c9b76c0d3cb346",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Huang to Answer Questions on Ties to Alleged Spy, Trump",
+   "excerpt": "Nvidia's Jensen Huang heads to Congress today, as lawmakers examine the conduct by the chipmaker and its CEO. Republicans and Democrats are demanding answers following revelations of Huang's secret affair with an alleged Chinese spy. They are also focusing on whether the company has complied with US export controls that restrict sales of its AI chips to China. Bloomberg's Rosalind Mathieson reports.",
+   "url": "https://finance.yahoo.com/video/huang-answer-questions-ties-alleged-071429625.html?.tsrc=rss",
+   "published": "2026-12-01T07:14:29+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "미국 의회가 엔비디아와 젠슨 황 CEO의 중국 간첩 연루 의혹 등을 조사할 예정이라고 보도했다.",
+    "의원들은 대중국 AI 칩 수출 통제 준수 여부도 집중적으로 살펴볼 것이라고 전했다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "b7ed02066c5c57ce",
    "kind": "youtube",
@@ -38,6 +73,23 @@
    "tone": "neu"
   },
   {
+   "id": "4bca32c722dc14c2",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "OpenAI Beats Anthropic’s Claude Fable 5.2 on Legal Tasks at 14x Lower Cost, per SemiAnalysis. Google Leads the Field",
+   "excerpt": "Key TakeawaysSemiAnalysis’s new legal results gave OpenAI’s GPT-6. 2 Sol 36.",
+   "url": "https://www.tikr.com/blog/openai-beats-anthropics-claude-fable-5-2-on-legal-tasks-at-14x-lower-cost-per-semianalysis-google-leads-the-field?ref=yahoofinance&tlnk=yf-261201-53wfcmwq&.tsrc=rss",
+   "published": "2026-12-01T06:54:35+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "SemiAnalysis 조사 결과 OpenAI가 법률 업무에서 비용 효율적인 성능을 보였다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
    "id": "c2945e7005eeb220",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -71,6 +123,23 @@
     "2027년은 스페이스X와의 경쟁과 AI 도구 확산 속에서 양극화될 것이라고 전망했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "5fe27c52b645f3dd",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Zacks Investment Ideas feature highlights: Nvidia",
+   "excerpt": "NVDA faces intense Washington scrutiny over China chip exports and governance, but record revenue, soaring earnings and strong guidance keep its growth story in focus.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-063700121.html?.tsrc=rss",
+   "published": "2026-12-01T06:37:00+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아가 워싱턴의 엄격한 조사를 받고 있으나, 기록적인 매출과 실적이 성장 스토리를 유지한다고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "821a0c58458b7227",
@@ -58992,217 +59061,6 @@
     "마이크로소프트 주식을 대형 펀드 다수가 매수한 반면 일부는 매도했다고 다뤘다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "49abf8060fcec340",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Tesla And SpaceX Reportedly Name 5 Directors To Lead Merger Discussions — Investor Says Talks Are Moving At ‘Warp Speed’",
-   "excerpt": "After Nvidia reinstated Jensen Huang, New Street’s Pierre Ferragu called a Tesla-SpaceX merger the “next move.”",
-   "url": "https://stocktwits.com/news-articles/markets/equity/tesla-spacex-5-directors-lead-merger-discussions-investor-talks-warp-speed/cNbsbrxR9ke?.tsrc=rss",
-   "published": "2026-11-24T08:00:14+00:00",
-   "tickers": [
-    "NVDA",
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라와 스페이스X가 합병 논의를 위한 이사를 지명했다는 보도가 나왔다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "296cb00b765155f9",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Trump, Nvidia and power: could we be nearing the end of tech’s Gilded Age?",
-   "excerpt": "Oligarchs believe they’re untouchable – the blue wave offers hope that the rampant corruption of the Trump era may soon be over",
-   "url": "https://finance.yahoo.com/technology/ai/articles/trump-nvidia-power-could-nearing-080011472.html?.tsrc=rss",
-   "published": "2026-11-24T08:00:11+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "트럼프와 엔비디아 등을 둘러싸고 테크 산업의 과도한 호황이 저물고 있는지에 대한 시각을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "ca401911bf25300f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Jim Cramer Says Rocket Lab Has Gotten “Too Cheap” After a 60% Crash",
-   "excerpt": "Key TakeawaysJim Cramer said on Nov. 18 that Rocket Lab (RKLB:NASDAQ) “has gotten too cheap” after a fall of about 60% from its high, but he still calls the stock “a spec.",
-   "url": "https://www.tikr.com/blog/rocket-lab-stock-too-cheap-jim-cramer?ref=yahoofinance&tlnk=yf-261124-mc28x37q&.tsrc=rss",
-   "published": "2026-11-24T08:00:10+00:00",
-   "tickers": [
-    "RKLB"
-   ],
-   "summary_ko": [
-    "짐 크레이머는 로켓랩 주가가 고점 대비 하락해 너무 저렴해졌다고 언급했다.",
-    "다만 여전히 해당 종목을 투기적인 성격으로 보고 있다고 평가했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "fc1dd95f8e7833dd",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Jim Cramer Calls Nvidia’s Quarter “Fabulous” but Says Buy Anthropic Instead. I’ll Take the Other Side",
-   "excerpt": "Key TakeawaysJim Cramer called Nvidia’s (NVDA:NASDAQ) quarter “fabulous” but said investors would rather own Anthropic (ANT:NASDAQ), which went public on Nov. 19.",
-   "url": "https://www.tikr.com/blog/jim-cramer-nvidia-vs-anthropic-stock?ref=yahoofinance&tlnk=yf-261124-27574whw&.tsrc=rss",
-   "published": "2026-11-24T07:58:31+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "짐 크레이머가 엔비디아의 실적을 긍정적으로 평가하면서도 앤스로픽에 대한 투자 의견을 언급했다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "b71c1b3bec3d746c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Grayscale Says Bitcoin Looks Oversold, Warns Of Near-Term AI Risks As Nvidia And Anthropic Developments Put Markets In Focus",
-   "excerpt": "Investors are paying more for Bitcoin options to hedge against additional losses, as crypto exchange-traded funds globally lost more than $2 billion last week.",
-   "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/grayscale-bitcoin-oversold-ai-risks-nvidia-anthropic/cNbsGFxR9kI?.tsrc=rss",
-   "published": "2026-11-24T07:57:36+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "비트코인 시장이 과매도 국면을 보이는 가운데 AI 관련 리스크가 시장의 주목을 받고 있다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "1e426c402151d929",
-   "kind": "youtube",
-   "source": "Bloomberg Television",
-   "author": "Bloomberg Television",
-   "title": "Is Nvidia's Rally Overlooking Risks Around Jensen Huang's Return?",
-   "excerpt": "Insight with Haslinda Amin, a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter. The show features prominent leaders spanning the worlds of business, finance, politics and culture. Chapters: 00:00:00 - Insight with Haslinda Amin begins 00:01:46 - Asian stocks rise as Jensen Huang's return lifts AI trade 00:06:11 - Fed Balance Sheet Task Force Co-Chair Raghuram Rajan on Huang's reinstatement 00:19:06 - Raghuram Rajan on market turmoil and implications for Fed policy 00:26:59 - Nvidia rehires Huang in stunning reversal 00:30:44 - Franklin Templeton Institute Head and Chief Market Strategist Stephen Dover on Nvidia's stock rally 00:34:38 - Stephen Dover on corporate governance and the outlook for Nvidia ",
-   "url": "https://www.youtube.com/watch?v=2Crysey-k4s",
-   "published": "2026-11-24T07:55:55+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "젠슨 황의 복귀가 AI 관련 투자 심리를 자극하며 아시아 증시를 끌어올렸다고 다뤘다.",
-    "전문가들은 엔비디아의 주가 반등과 지배구조에 대한 다양한 전망을 내놓았다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "6e51d2ecdada0ff5",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Black Friday Comes to Tech Stocks: 3 Artificial Intelligence (AI) Names I’d Buy on Sale",
-   "excerpt": "Micron, Nvidia, and Broadcom have all been thrown in the bargain bin ahead of Black Friday.",
-   "url": "https://www.fool.com/investing/2026/11/24/black-friday-comes-to-tech-stocks-3-artificial-intelligence-ai-names-id-buy-on-sale/?.tsrc=rss",
-   "published": "2026-11-24T07:54:02+00:00",
-   "tickers": [
-    "NVDA",
-    "AVGO",
-    "MU"
-   ],
-   "summary_ko": [
-    "마이크론, 엔비디아, 브로드컴 등 인공지능 관련 종목들이 할인된 가격대에 접어들었다고 주장했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "4f7aee5dbc64c55f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Apple Is Barely Off Its High as Chips Crash. A Strategist Says It “Definitely Needs to Correct”",
-   "excerpt": "Key TakeawaysChip stocks had their worst week since 2001, yet Apple closed Nov. 23 just 2% below its record.",
-   "url": "https://www.tikr.com/blog/apple-is-barely-off-its-high-as-chips-crash-a-strategist-says-it-definitely-needs-to-correct?ref=yahoofinance&tlnk=yf-261124-vcm3jcr2&.tsrc=rss",
-   "published": "2026-11-24T07:53:12+00:00",
-   "tickers": [
-    "AAPL"
-   ],
-   "summary_ko": [
-    "칩 주식의 부진 속에서도 애플 주가는 최고가 근처에서 거래되고 있다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "69b0d148717b978f",
-   "kind": "youtube",
-   "source": "Bloomberg Television",
-   "author": "Bloomberg Television",
-   "title": "Nvidia Reinstates Huang as CEO as US Sanctions Iran’s Shadow Banking Network",
-   "excerpt": "Nvidia reinstates Jensen Huang as CEO in a dramatic reversal, sending Asian chipmakers higher and reviving the AI trade. Huang says he intends to be a better chief executive the second time around, while his return keeps national-security questions in focus ahead of expected Senate testimony next week. Ryan Zurrer of Dialectic says bringing Huang back does not end the scrutiny around Nvidia, arguing the board underestimated the level of support for him. Trump’s push for Huang’s return is also helping put a floor under sentiment toward the broader AI trade. Elsewhere in technology, CrowdStrike reaches a $44 billion cybersecurity deal for Zscaler, while Megaspeed is added to a US trade blacklist. European auto sales extend gains, helped by stronger electric-vehicle demand. US-Iran tensions r",
-   "url": "https://www.youtube.com/watch?v=L2i2i6lObXA",
-   "published": "2026-11-24T07:50:55+00:00",
-   "tickers": [
-    "NVDA",
-    "CRWD"
-   ],
-   "summary_ko": [
-    "엔비디아가 젠슨 황을 CEO로 재선임하면서 관련 주가와 AI 테마가 반등했다고 전했다.",
-    "황의 복귀에도 불구하고 국가 안보 관련 질문과 감시는 계속 이어질 것이라고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "a1725bcdd876d930",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "The man behind Nvidia: Jensen Huang’s rise and dramatic return",
-   "excerpt": "A look at Jensen Huang’s extraordinary journey from founding Nvidia to building it into an AI giant, and the scandal that preceded his shock return as CEO.View on euronews",
-   "url": "https://www.euronews.com/2026/11/24/the-man-behind-nvidia-jensen-huangs-rise-and-dramatic-return?.tsrc=rss",
-   "published": "2026-11-24T07:44:56+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아를 AI 거물로 키워낸 젠슨 황의 여정과 CEO 복귀 과정을 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "27f6c41cb2ceb8e3",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Who Sold Bitcoin's Nvidia Rally? The Answer Sits in Wall Street's Fund Data",
-   "excerpt": "US crypto ETFs lost about $650 million on the day Huang's Nvidia return lifted stocks, with major funds in the red.",
-   "url": "https://beincrypto.com/bitcoin-etf-outflows-huang-return-rally/?.tsrc=rss",
-   "published": "2026-11-24T07:36:59+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 관련 소식으로 주가가 상승한 날 미국 가상화폐 ETF는 손실을 보았다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "fc6565c8bd1b8133",
-   "kind": "youtube",
-   "source": "Fox Business",
-   "author": "Fox Business",
-   "title": "Nvidia SKYROCKETS after worst week since 2008",
-   "excerpt": "FOX Business correspondent Lauren Simonetti reports on the technology stock rally following Jensen Huang’s reinstatement as Nvidia CEO on ‘Kudlow.’ #foxbusiness #nvidia #jensenhuang Subscribe to Fox Business: Watch more Fox Business Video: Watch Fox Business Network Live: FOX Business Network (FBN) is a financial news channel delivering real-time information across all platforms that impact both Main Street and Wall Street. Headquartered in New York — the business capital of the world — FBN launched in October 2007 and is one of the leading business networks on television. In 2025 it opened the year posting double-digit advantages across business day, market hours and total day viewers in January. Additionally, the network continued to lead business news programming, with each business day",
-   "url": "https://www.youtube.com/watch?v=0rM0SjIYNPc",
-   "published": "2026-11-24T07:30:37+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "젠슨 황의 엔비디아 CEO 복귀 소식 이후 기술주들이 급등세를 보였다고 보도했다."
-   ],
-   "tone": "pos"
   }
  ]
 }
