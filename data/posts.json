@@ -1,6 +1,77 @@
 {
- "updated": "2026-12-01T01:00:37.962038+00:00",
+ "updated": "2026-12-01T01:30:31.429173+00:00",
  "posts": [
+  {
+   "id": "f862f52a075d04ec",
+   "kind": "youtube",
+   "source": "CNBC Television",
+   "author": "CNBC Television",
+   "title": "Lightning Round: SoundHound AI should have made money by now, says Jim Cramer",
+   "excerpt": "'Mad Money' host Jim Cramer weighs in on stocks including: SoundHound AI, D-Wave Quantum, GFL Environment, and IREN Limited.",
+   "url": "https://www.youtube.com/watch?v=WVln_ZA8Yv0",
+   "published": "2026-12-01T01:14:20+00:00",
+   "tickers": [
+    "QBTS"
+   ],
+   "summary_ko": [
+    "짐 크레이머는 SoundHound AI 등이 수익을 냈어야 한다고 주장했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "ac5777cb0b081721",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "My 2 Favorite AI Stocks to Buy on the Dip",
+   "excerpt": "Alphabet and Amazon are two of my favorite AI stocks to buy on this dip.",
+   "url": "https://www.fool.com/investing/2026/11/30/my-2-favorite-ai-stocks-to-buy-on-the-dip/?.tsrc=rss",
+   "published": "2026-12-01T01:03:02+00:00",
+   "tickers": [
+    "GOOGL",
+    "AMZN"
+   ],
+   "summary_ko": [
+    "알파벳과 아마존을 하락 시 매수하기 좋은 AI 주식으로 꼽았다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "394170bca7465b4f",
+   "kind": "youtube",
+   "source": "Schwab Network",
+   "author": "Schwab Network",
+   "title": "AI Chips Stabilize Despite NVDA Weakness; Fed's Key Role in Small Caps",
+   "excerpt": "Some tech stocks are trading at \"extreme\" discounts while other sectors like healthcare are currently seeing premium prices, argues Gina Martin Adams. She says the greater semiconductor space, minus Nvidia (NVDA), have seen strong signs of stabilization. Gina takes investors through her key takeaways on the current market environment and the future she sees for AI-tied companies. She turns to small caps and the key role the Fed plays in future price action. ======== Schwab Network ======== Empowering every investor and trader, every market day. Subscribe to the Market Minute newsletter - Download the iOS app - Download the Amazon Fire Tv App - Watch on Sling - Watch on Vizio - Watch on DistroTV - Follow us on X – Follow us on Facebook – Follow us on LinkedIn - About Schwab Network: #nvidia",
+   "url": "https://www.youtube.com/watch?v=6KnQluf0g1M",
+   "published": "2026-12-01T01:00:39+00:00",
+   "tickers": [
+    "NVDA",
+    "AMZN"
+   ],
+   "summary_ko": [
+    "일부 기술주가 극단적 할인 상태라고 지나 마틴 아담스가 주장했다.",
+    "엔비디아 외 반도체 분야는 강한 안정화 조짐을 보였다고 언급했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "4991b94cb02df46b",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Cohesity Data Protection Technology Helps Extend AWS Backup to On-Premises and Self-Managed Workloads",
+   "excerpt": "Cohesity, the leader in AI and data security, an Amazon Web Services Partner, today announced that AWS Backup has expanded protection to on-premises and self-managed workloads, using Cohesity's data protection technology.",
+   "url": "https://finance.yahoo.com/technology/articles/cohesity-data-protection-technology-helps-010000979.html?.tsrc=rss",
+   "published": "2026-12-01T01:00:00+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "summary_ko": [
+    "코히시티의 기술로 AWS 백업 보호가 확장되었다고 발표했다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "046843d32ac576ec",
    "kind": "youtube",
@@ -2095,6 +2166,23 @@
    "tone": "neu"
   },
   {
+   "id": "2acccc62933bf3c4",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "As Qualcomm Diversifies Revenue, Leadership Stability Is Likely to Support Growth",
+   "excerpt": "Qualcomm is giving its CEO a $50 million long-term incentive package.",
+   "url": "https://www.barchart.com/story/news/9062379/as-qualcomm-diversifies-revenue-leadership-stability-is-likely-to-support-growth?.tsrc=rss",
+   "published": "2026-11-30T19:17:19+00:00",
+   "tickers": [
+    "QCOM"
+   ],
+   "summary_ko": [
+    "퀄컴은 CEO에게 5천만 달러의 장기 인센티브 패키지를 제공한다."
+   ],
+   "tone": "pos"
+  },
+  {
    "id": "c8a569b3b49f5a31",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -2321,6 +2409,23 @@
     "컴포트 시스템즈가 데이터 센터 냉각 시스템을 개발하며 AI 관련주로 주목받고 있음을 다뤘다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "b394edcf05e91f05",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "AMD Stock Faces New China Questions From Hunterbrook. How to Play Shares Here.",
+   "excerpt": "AMD faces new Hunterbrook questions on China ties and export rules after a record quarter. Here is what these claims mean for investors and what to watch.",
+   "url": "https://www.barchart.com/story/news/9062209/amd-stock-faces-new-china-questions-from-hunterbrook-how-to-play-shares-here?.tsrc=rss",
+   "published": "2026-11-30T19:02:24+00:00",
+   "tickers": [
+    "AMD"
+   ],
+   "summary_ko": [
+    "헌터브룩이 AMD의 중국 연관성과 수출 규정에 대해 의문을 제기했다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "0325b0d65582edbd",
@@ -59944,178 +60049,6 @@
     "제슨 황의 복귀가 실리콘밸리 본사에서 환영받으며 AI 핵심 인물로서의 입지를 굳혔다고 다뤘다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "59f1fefee2527db0",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "'He's Not Quite a God': Palmer Luckey Opens Up About Facebook Firing, Explains Why He'd Still Make a Deal With Mark Zuckerberg",
-   "excerpt": "Anduril Industries Founder Palmer Luckey says former Oculus executives, rather than Meta Platforms, Inc. CEO Mark Zuckerberg, were responsible for his 2017 departure from Facebook. However, he remains open to partnering with Meta for U.S. military applications. Palmer Luckey Says...",
-   "url": "https://finance.yahoo.com/technology/articles/hes-not-quite-god-palmer-013007219.html?.tsrc=rss",
-   "published": "2026-11-24T01:30:07+00:00",
-   "tickers": [
-    "META"
-   ],
-   "summary_ko": [
-    "앤두릴 창업자 팔머 루키는 2017년 페이스북 퇴사가 저커버그가 아닌 오큘러스 임원들 때문이었다고 밝혔다.",
-    "미국 군사 애플리케이션 분야에서 메타와 다시 협력할 의향이 있다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "3ea89b9b103656a5",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "CFO Colette Kress Just Made This Subtle Shift That Could Save Nvidia Shareholders",
-   "excerpt": "Nvidia may now take a more deliberate approach to customer financing.",
-   "url": "https://www.fool.com/investing/2026/11/23/cfo-colette-kress-just-made-this-subtle-shift-that-could-save-nvidia-shareholders/?.tsrc=rss",
-   "published": "2026-11-24T01:26:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아의 CFO 코렛 크레스가 고객 자금 조달에 대해 신중한 접근법으로 전환할 수 있다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "1a1e6e8df2090f14",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia’s Asian Suppliers Rally as Jensen Huang Returns as CEO: SK Hynix Jumps 8%, SoftBank Shares Rise in Tokyo",
-   "excerpt": "Jensen Huang‘s return as chief executive of Nvidia Corp. (NASDAQ:NVDA) sent shares of its Asian partners and suppliers sharply higher on Tuesday. Asian Markets Rally as US Futures Hold Gains S&P 500 futures edged up 14.25 points, or 0.20%, to 7,268.75 as of around 7:42 p.m. EST on Monday. The Nasdaq 100 futures climbed 1,751.75 points, or 6.97%, to 26,878.25, while the Dow Jones Industrial Average futures rose 1,447.98 points, or 3%, to 49,595.31. In Asia, South Korea’s KOSPI jumped 5.81%, to 4,",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-asian-suppliers-rally-jensen-012213841.html?.tsrc=rss",
-   "published": "2026-11-24T01:22:13+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "제슨 황의 엔비디아 CEO 복귀 소식에 힘입어 SK하이닉스를 비롯한 아시아 협력사들의 주가가 급등했다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "a992de19a660402a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia reinstates Jensen Huang as CEO",
-   "excerpt": "Nvidia said Monday that it has restored Jensen Huang as the chipmaker's chief executive, calling him the \"right person\" to lead the company.",
-   "url": "https://www.cbsnews.com/news/nvidia-reinstates-jensen-huang-ceo/?.tsrc=rss",
-   "published": "2026-11-24T01:19:26+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아는 젠슨 황을 적임자로 평가하며 최고경영자로 재선임했다고 밝혔다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "57fa93a07a3d82e3",
-   "kind": "youtube",
-   "source": "CNBC Television",
-   "author": "CNBC Television",
-   "title": "Jim Cramer talks where Nvidia could be headed following Jensen Huang's return",
-   "excerpt": "'Mad Money' host Jim Cramer shares his thoughts on Jensen Huang returning as CEO of Nvidia.",
-   "url": "https://www.youtube.com/watch?v=cCVEZgLzqB4",
-   "published": "2026-11-24T01:18:31+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "짐 크레이머는 젠슨 황의 복귀 이후 엔비디아의 향후 행보에 대한 생각을 공유했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "198ec5a7e5693a86",
-   "kind": "youtube",
-   "source": "CNBC Television",
-   "author": "CNBC Television",
-   "title": "Nvidia's tech still beats rivals despite selloff, says Deepwater's Gene Munster",
-   "excerpt": "Gene Munster, Deepwater Asset Management, joins 'Fast Money' with reaction to Jensen Huang returning as Nvidia CEO.",
-   "url": "https://www.youtube.com/watch?v=VlMhS7HlD1I",
-   "published": "2026-11-24T01:14:38+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "진 문스터는 매각세에도 불구하고 엔비디아의 기술이 여전히 경쟁사들을 앞서고 있다고 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "39a1bc9f3571d3d7",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Bloom Energy Stock What Changed in AI Data Center Demand",
-   "excerpt": "Bloom Energy has reported strong demand for its fuel cell systems tied to AI data centers, raised its 2026 revenue forecast, and secured attention through links to Oracle’s Project Jupiter contract and renewed AI infrastructure spending. The real story is the growing need for on-site power as data centers strain local grids, which directly aligns with Bloom Energy’s core business of providing fuel cell based electricity solutions for power hungry AI facilities. We will now look at how Bloom...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-stock-changed-ai-011325575.html?.tsrc=rss",
-   "published": "2026-11-24T01:13:25+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "블룸에너지가 AI 데이터센터 수요에 힘입어 연료 전지 시스템의 강한 수요를 보고하고 2026년 매출 전망을 상향했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "6d657d65b9e42e2b",
-   "kind": "youtube",
-   "source": "CNBC Television",
-   "author": "CNBC Television",
-   "title": "CrowdStrike CEO on deal to buy Zscaler",
-   "excerpt": "CrowdStrike Co-founder and CEO George Kurtz joins 'Mad Money' host Jim Cramer to talk its deal to buy Zscaler, the state of the cybersecurity trade, AI agents, and more.",
-   "url": "https://www.youtube.com/watch?v=cEnIJdtfYAY",
-   "published": "2026-11-24T01:10:53+00:00",
-   "tickers": [
-    "CRWD"
-   ],
-   "summary_ko": [
-    "크라우드스트라이크 CEO는 짐 크레이머와 함께 즈스케일러 인수 계약에 대해 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "401e8b0036d52a93",
-   "kind": "youtube",
-   "source": "CNBC Television",
-   "author": "CNBC Television",
-   "title": "Nvidia's roadmap is unaffected by Huang saga, says Moor Insight's Patrick Moorhead",
-   "excerpt": "Moor Insights Founder and CEO Patrick Moorhead joins 'Closing Bell Overtime' with reaction to Nvidia's blockbuster trading day after the return of CEO Jensen Huang.",
-   "url": "https://www.youtube.com/watch?v=sIn7T1ORwZo",
-   "published": "2026-11-24T01:09:52+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "패트릭 무어헤드는 젠슨 황의 복귀 이후 엔비디아의 로드맵이 영향을 받지 않는다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "ff833fc28db8da5a",
-   "kind": "youtube",
-   "source": "Schwab Network",
-   "author": "Schwab Network",
-   "title": "Will NVDA Repair Lost Trust? Max Weinbach on Company's Strategic Importance",
-   "excerpt": "The stock market is rallying on Jensen Huang's return as Nvidia (NVDA) CEO, but as Max Weinbach points out, there's still trust lost between Nvidia and its many partners. Max adds that attention from President Trump and the U.S. government show Nvidia's strategic importance to the U.S. AI buildout. However, he argues it curbs the board's reliability due to their previous stance on not bringing Huang back. ======== Schwab Network ======== Empowering every investor and trader, every market day. Subscribe to the Market Minute newsletter - Download the iOS app - Download the Amazon Fire Tv App - Watch on Sling - Watch on Vizio - Watch on DistroTV - Follow us on X – Follow us on Facebook – Follow us on LinkedIn - About Schwab Network: #nvidia #jensenhuang #usgovernment #economy #finance #invest",
-   "url": "https://www.youtube.com/watch?v=2p6DKZYoBjg",
-   "published": "2026-11-24T01:00:38+00:00",
-   "tickers": [
-    "NVDA",
-    "AMZN"
-   ],
-   "summary_ko": [
-    "맥스 와인버흐는 젠슨 황의 복귀가 주가 반등을 이끌었으나 파트너사들과의 신뢰 회복이 과제로 남아있다고 주장했다."
-   ],
-   "tone": "neu"
   }
  ]
 }
