@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:41:57.448438+00:00",
+ "updated": "2026-12-01T00:00:40.520476+00:00",
  "trends": [
   {
    "ticker": "AVGO",
@@ -93,18 +93,18 @@
    "ratio": 6.0
   },
   {
-   "ticker": "TSLA",
-   "name_ko": "테슬라",
-   "mentions_24h": 85,
-   "mentions_prev_24h": 15,
-   "ratio": 5.67
-  },
-  {
    "ticker": "JPM",
    "name_ko": "JP모건",
    "mentions_24h": 17,
    "mentions_prev_24h": 3,
    "ratio": 5.67
+  },
+  {
+   "ticker": "TSLA",
+   "name_ko": "테슬라",
+   "mentions_24h": 85,
+   "mentions_prev_24h": 16,
+   "ratio": 5.31
   },
   {
    "ticker": "APP",
@@ -170,6 +170,13 @@
    "ratio": 4.33
   },
   {
+   "ticker": "INTC",
+   "name_ko": "인텔",
+   "mentions_24h": 13,
+   "mentions_prev_24h": 3,
+   "ratio": 4.33
+  },
+  {
    "ticker": "MU",
    "name_ko": "마이크론",
    "mentions_24h": 25,
@@ -186,9 +193,9 @@
   {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 211,
-   "mentions_prev_24h": 55,
-   "ratio": 3.84
+   "mentions_24h": 212,
+   "mentions_prev_24h": 56,
+   "ratio": 3.79
   },
   {
    "ticker": "SHOP",
@@ -226,17 +233,17 @@
    "ratio": 3.25
   },
   {
-   "ticker": "INTC",
-   "name_ko": "인텔",
-   "mentions_24h": 13,
-   "mentions_prev_24h": 4,
-   "ratio": 3.25
-  },
-  {
    "ticker": "TSM",
    "name_ko": "TSMC",
    "mentions_24h": 6,
    "mentions_prev_24h": 2,
+   "ratio": 3.0
+  },
+  {
+   "ticker": "ABNB",
+   "name_ko": "에어비앤비",
+   "mentions_24h": 3,
+   "mentions_prev_24h": 1,
    "ratio": 3.0
   },
   {
@@ -343,13 +350,6 @@
    "mentions_24h": 2,
    "mentions_prev_24h": 0,
    "ratio": 2.0
-  },
-  {
-   "ticker": "ABNB",
-   "name_ko": "에어비앤비",
-   "mentions_24h": 3,
-   "mentions_prev_24h": 2,
-   "ratio": 1.5
   },
   {
    "ticker": "OKLO",
