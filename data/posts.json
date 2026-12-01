@@ -1,6 +1,43 @@
 {
- "updated": "2026-12-01T01:30:31.429173+00:00",
+ "updated": "2026-12-01T02:00:42.698311+00:00",
  "posts": [
+  {
+   "id": "def56c1a3c4cc195",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Michael Burry Wants ‘No Part’ Of A Tesla-SpaceX Merger — Kimbal Musk Says Deal Could Create An AI Winner",
+   "excerpt": "CLSA estimates that Tesla holders could receive four SpaceX shares per Tesla share, implying a 35% premium.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-no-part-tesla-spacex-merger-kimbal-musk-deal-ai-winner/cNPCuwuR981?.tsrc=rss",
+   "published": "2026-12-01T01:42:59+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "마이클 버리는 테슬라와 스페이스X의 합병을 원치 않는다고 밝혔다.",
+    "반면 킴벌 머스크는 이번 거래가 AI 승자를 만들 수 있다고 주장했다.",
+    "CLSA는 합병 시 테슬라 주주가 35% 프리미엄을 시사하는 스페이스X 주식을 받을 것으로 추정했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "750bb157577dd86b",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "CoreWeave's $4.3 billion loan sends a warning to AI stock investors",
+   "excerpt": "Behind this deal linked to Meta Platforms lies a bigger problem.",
+   "url": "https://www.thestreet.com/investing/stocks/coreweave-meta-loan-ai-debt-risk?.tsrc=rss",
+   "published": "2026-12-01T01:37:00+00:00",
+   "tickers": [
+    "META"
+   ],
+   "summary_ko": [
+    "코어위브의 43억 달러 규모 대출이 AI 주식 투자자들에게 경고를 보냈다고 다뤘다.",
+    "메타 플랫폼들과 연계된 이번 거래 뒤에는 더 큰 문제가 숨겨져 있다고 언급했다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "f862f52a075d04ec",
    "kind": "youtube",
@@ -17,6 +54,24 @@
     "짐 크레이머는 SoundHound AI 등이 수익을 냈어야 한다고 주장했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "ac76ff4dadc37bc5",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "What Is SK Hynix (KOSE:A000660) Signaling With Its Bigger Buyback And First US Fab?",
+   "excerpt": "SK hynix (KOSE:A000660) has announced a plan to double its existing share buyback program, according to its latest update. The chipmaker also plans to construct its first US memory plant on Intel's Ohio campus, expanding its manufacturing footprint. Construction of the Ohio facility is planned alongside Intel's own build out of the site, positioning SK hynix within a major chip hub. The expanded buyback and Ohio factory plan only capture part of what may shape SK hynix's outlook from here...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-kose-a000660-signaling-011143708.html?.tsrc=rss",
+   "published": "2026-12-01T01:11:43+00:00",
+   "tickers": [
+    "INTC"
+   ],
+   "summary_ko": [
+    "SK하이닉스가 기존 자사주 매입 프로그램을 두 배로 늘릴 계획이라고 밝혔다.",
+    "또한 인텔의 오하이오 캠퍼스에 첫 미국 메모리 공장을 건설할 계획이라고 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "ac5777cb0b081721",
@@ -124,6 +179,24 @@
    "summary_ko": [
     "웰스파고는 팔로알토 네트웍스의 목표주가를 510달러로 제시했다.",
     "매도가 과도했다고 보며 1분기 매출이 39% 성장했다고 언급했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "d47d14b6c5cab9c9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Jensen Huang’s Return as Nvidia CEO Changes US-China Chip Trade Outlook Overnight, Says BofA — But a Bigger Chip Fight Could Be Coming",
+   "excerpt": "Bank of America economist Helen Qiao said investors are seeing a “turnaround overnight” in concerns over U.S. chip restrictions on China following Jensen Huang’s return as Nvidia Corp. CEO, while questioning whether U.S.-China stability will hold in 2027. Uncertainty Around...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-return-nvidia-ceo-003006984.html?.tsrc=rss",
+   "published": "2026-12-01T00:30:06+00:00",
+   "tickers": [
+    "NVDA",
+    "BAC"
+   ],
+   "summary_ko": [
+    "뱅크오브아메리카는 젠슨 황의 복귀로 미·중 반도체 무역 전망이 급변했다고 전했다."
    ],
    "tone": "pos"
   },
@@ -344,6 +417,23 @@
    "tone": "neg"
   },
   {
+   "id": "14ac8866d79cbf31",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "S&P 500, Nasdaq Gain As AI Trade Steams Ahead, But Drop For Second Straight Month — ANT, NVDA, HOOD, BE In Focus",
+   "excerpt": "The S&P 500, Nasdaq and Dow Jones stock indices ended November in the red in a month in which all three benchmarks fell into correction territory.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-gain-as-ai-trade-steams-ahead-but-drop-for-second-straight-month-ant-nvda-hood-be-in-focus/cNR4HyoR98L?.tsrc=rss",
+   "published": "2026-11-30T23:49:26+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "AI 거래가 이어지는 가운데 S&P 500과 나스닥이 상승했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
    "id": "61c8b78ab4e41f91",
    "kind": "youtube",
    "source": "Stock Moe",
@@ -359,6 +449,42 @@
     "월스트리트저널을 인용해 테슬라와 스페이스X의 주식 교환 방식 합병이 임박했으며 주주 투표를 위해 20% 이상의 프리미엄이 필요할 수 있다고 다뤘다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "81500d75e46e01d2",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Wall Street Split: Ives Calls Potential TSLA-SPCX Merger Positive For Both Names; Gerber Says It Will Be A Wash",
+   "excerpt": "The Wall Street Journal reported over the weekend that the two Musk-led companies are discussing an all-stock merger which could come before the year-end or soon after.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/wall-street-split-ives-calls-potential-tsla-spcx-merger-positive-for-both-names-gerber-says-it-will-be-a-wash/cNR4HLPR98W?.tsrc=rss",
+   "published": "2026-11-30T23:29:06+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "아이브스는 테슬라와 스페이스X의 합병 가능성을 긍정적으로 평가했다고 전했다.",
+    "반면 거버는 이번 합병이 별다른 이득이 없을 것이라고 주장했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "a823d63c743045fc",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "HOOD Stock Gains 2%: Robinhood To Reportedly Launch Weekend Stock Trading From Next Month",
+   "excerpt": "Exchanges and rival brokerages race toward nonstop equity markets.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/hood-stock-gains-2-robinhood-to-reportedly-launch-weekend-stock-trading-from-next-month/cNR4HWtR98g?.tsrc=rss",
+   "published": "2026-11-30T23:28:25+00:00",
+   "tickers": [
+    "HOOD"
+   ],
+   "summary_ko": [
+    "로빈후드가 다음 달부터 주말 주식 거래를 출시할 예정이라고 보도했다.",
+    "이로 인해 로빈후드 주가가 2% 상승했다고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "0967f6274a390c2f",
@@ -973,6 +1099,23 @@
    "tone": "pos"
   },
   {
+   "id": "7dbb83ab714d0ac0",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Walmart Wins On Black Friday, Leans In On Grocery",
+   "excerpt": "The retailer is outpacing others as shoppers intensify their quest for better deals.",
+   "url": "https://www.mediapost.com/publications/article/419756/walmart-wins-on-black-friday-leans-in-on-grocery.html?.tsrc=rss",
+   "published": "2026-11-30T21:32:48+00:00",
+   "tickers": [
+    "WMT"
+   ],
+   "summary_ko": [
+    "월마트가 블랙프라이데이에서 성과를 거두며 식료품 부문에 집중하고 있다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
    "id": "4f1fda7b4082210b",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -1223,6 +1366,25 @@
     "옥타의 실적 발표를 앞두고 주요 보안 기업들과의 입지를 다뤘다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "b42e3511d5caf618",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Michael Burry Plans To Bet Against PANW and CRWD, While Revealing 10 Short Positions",
+   "excerpt": "Investor Michael Burry warned that defensive market leaders trade at stretched valuations with low implied returns.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-plans-to-bet-against-panw-and-crwd-while-revealing-10-short-positions/cNR4AKTR98O?.tsrc=rss",
+   "published": "2026-11-30T21:00:25+00:00",
+   "tickers": [
+    "CRWD",
+    "PANW"
+   ],
+   "summary_ko": [
+    "마이클 버리가 PANW와 CRWD에 대한 숏 포지션을 계획하고 있다고 밝혔다.",
+    "방어적 시장 주도주들의 밸류에이션이 과도하고 내재 수익률이 낮다고 경고했다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "6ffdf3af4e2c5d1b",
@@ -1954,6 +2116,23 @@
    ],
    "summary_ko": [
     "시장 일부에서 AI 관련 주식 매도세가 과도할 수 있다는 점을 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "aa52951ecb4ace77",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Dear Arm Stock Fans, Nvidia’s CEO Drama May Have Just Handed You a Huge Win",
+   "excerpt": "Nvidia's CEO drama secured Arm's leadership continuity through 2033 as Rene Haas pursues a $2 billion AI processor opportunity. But does ARM stock's premium valuation justify buying?",
+   "url": "https://www.barchart.com/story/news/9062602/dear-arm-stock-fans-nvidias-ceo-drama-may-have-just-handed-you-a-huge-win?.tsrc=rss",
+   "published": "2026-11-30T19:38:25+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아 CEO 관련 이슈가 암의 리더십 연속성 확보에 기여했다고 다뤘다."
    ],
    "tone": "pos"
   },
@@ -59978,77 +60157,6 @@
     "엔비디아 CEO의 해임과 재임명 과정이 이사회 승계 계획에 대한 주주들의 광범위한 대화를 촉발해야 한다고 밝혔다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "bcbe51e2e3165b5a",
-   "kind": "youtube",
-   "source": "Schwab Network",
-   "author": "Schwab Network",
-   "title": "Jessica Inskip on Key NVDA Questions After Jensen Huang's Return #shorts",
-   "excerpt": "While Nvidia (NVDA) has rallied after reinstating Jensen Huang as CEO, Jessica Inskip (@jessicainskip) has questions surrounding the company's outlook. ======== Schwab Network ======== Empowering every investor and trader, every market day. Subscribe to the Market Minute newsletter - Download the iOS app - Download the Amazon Fire Tv App - Watch on Sling - Watch on Vizio - Watch on DistroTV - Follow us on X – Follow us on Facebook – Follow us on LinkedIn - About Schwab Network: #nvidia #jensenhuang #earnings #economy #finance #investing #marketnews #stock #shorts #trading #live #schwabnetwork #nvda #ai #artificialintelligence #chips #ceo #datacenter #blackwell #verarubin #aiinfrastructure #guidance #volatility #vix",
-   "url": "https://www.youtube.com/watch?v=QaIR50LLkjw",
-   "published": "2026-11-24T02:00:37+00:00",
-   "tickers": [
-    "NVDA",
-    "AMZN"
-   ],
-   "summary_ko": [
-    "제슨 황의 복귀 이후 엔비디아의 주가 반등에도 불구하고, 향후 전망에 대해 의문을 제기하는 목소리가 있다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "40c8bf02dde42e5c",
-   "kind": "youtube",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Why Jensen Huang's Return Won't Solve Nvidia's Biggest Problems",
-   "excerpt": "Jensen Huang is back at Nvidia, but General Catalyst's Madhu Namburi, who spent 25 years advising tech boards at J.P. Morgan, says his return doesn't solve the company's biggest challenges. He explains the competition from custom chips and CUDA alternatives, why Nvidia's margins could come down, and why cheaper GPUs could actually be good for AI. He also weighs whether AI is a supercycle or a normal boom-and-bust cycle, how neoclouds face pressure from rising rates, and why he expects more cybersecurity deals after CrowdStrike and Zscaler. Presented by Factory. Timestamps 0:00 Did Washington rescue the market? 0:21 Jensen's three challenges 1:53 Custom chips and CUDA rivals 2:46 What happens to Nvidia's margins? 3:57 Why cheaper GPUs could help AI 4:47 Supercycle or normal cycle? 5:11 What",
-   "url": "https://www.youtube.com/watch?v=HDNsi5IyoEE",
-   "published": "2026-11-24T01:56:46+00:00",
-   "tickers": [
-    "NVDA",
-    "CRWD"
-   ],
-   "summary_ko": [
-    "제슨 황의 복귀가 엔비디아의 주요 과제들을 해결하지 못할 것이며 맞춤형 칩 경쟁과 마진 하락 우려 등이 있다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "0062e5d8d79322ea",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "US Blacklists Alibaba-Owned Company in Setback to AI Ambitions",
-   "excerpt": "The Trump administration blacklisted a Singaporean subsidiary of Alibaba Group Holding Ltd. along with several entities affiliated with Megaspeed International, the firm at the heart of a scandal that briefly cost Jensen Huang his job as Nvidia Corp. chief executive officer.",
-   "url": "https://finance.yahoo.com/technology/ai/articles/us-blacklists-alibaba-owned-company-014536273.html?.tsrc=rss",
-   "published": "2026-11-24T01:45:36+00:00",
-   "tickers": [
-    "NVDA",
-    "BABA"
-   ],
-   "summary_ko": [
-    "트럼프 행정부가 알리바바 자회사 등을 블랙리스트에 올리며 AI 사업에 타격을 주었다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "16ac659f660b4c15",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia rejoices at Jensen Huang’s second coming as White House takes victory lap",
-   "excerpt": "Huang receives hero’s welcome at firm’s Silicon Valley headquarters as return cements role as key AI figure",
-   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-rejoices-jensen-huang-second-013439777.html?.tsrc=rss",
-   "published": "2026-11-24T01:34:39+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "제슨 황의 복귀가 실리콘밸리 본사에서 환영받으며 AI 핵심 인물로서의 입지를 굳혔다고 다뤘다."
-   ],
-   "tone": "pos"
   }
  ]
 }
