@@ -1,6 +1,77 @@
 {
- "updated": "2026-12-01T09:30:33.774371+00:00",
+ "updated": "2026-12-01T10:00:41.097512+00:00",
  "posts": [
+  {
+   "id": "a23969c211de865f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nvidia debuts space-based AI server for orbital data centers at GTC DC event",
+   "excerpt": "Nvidia says it will begin launching orbital data center racks next year.",
+   "url": "https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html?.tsrc=rss",
+   "published": "2026-12-01T10:00:00+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아가 GTC DC 행사에서 우주 기반 AI 서버를 공개했다고 밝혔다.",
+    "내년에 궤도 데이터 센터 랙을 발사하기 시작할 계획이라고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "44caf811fb894a11",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Warren Buffett's Berkshire Hathaway Holds These 2 Tech Stocks. Should You Buy Them?",
+   "excerpt": "Apple and Alphabet have become two of Berkshire Hathaway's largest holdings.",
+   "url": "https://www.fool.com/investing/2026/12/01/warren-buffett-berkshire-hathaway-hold-tech-stocks-should-you-buy-apple-alphabet/?.tsrc=rss",
+   "published": "2026-12-01T09:35:02+00:00",
+   "tickers": [
+    "AAPL",
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "애플과 알파벳이 버크셔 해서웨이의 주요 보유 종목이 되었다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "df3cd8c0efe20250",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Huang to meet with U.S. lawmakers; Marvell to report - what’s moving markets",
+   "excerpt": "Investing.com - Futures linked to the main U.S. stock indices advance, as investors look ahead to Nvidia CEO Jensen Huang’s much-anticipated meeting with lawmakers on Capitol Hill. A reading of manufacturing sector activity is due out, while returns from Marvell Technology could offer fresh insight into the state of the artificial intelligence boom.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/huang-meet-u-lawmakers-marvell-092904774.html?.tsrc=rss",
+   "published": "2026-12-01T09:29:04+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아 CEO 젠슨 황의 미 의회 회동을 앞두고 미국 주가지수 선물이 상승했다고 전했다.",
+    "마벨 테크놀로지의 실적이 인공지능 호황의 상태를 보여줄 단서가 될 것이라고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "d1debfa300b81da8",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "President Donald Trump's Investment Team Dumped Home Depot in September and Purchased Shares of Nvidia on 4 Separate Occasions",
+   "excerpt": "President Trump’s independent, third-party investment team bought shares of Nvidia ahead of the Jensen Huang scandal in November.",
+   "url": "https://www.fool.com/investing/2026/12/01/donald-trump-investment-team-dumped-home-depot-in-september-purchased-nvidia-on-4-separate-occasions/?.tsrc=rss",
+   "published": "2026-12-01T09:26:02+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "트럼프 대통령의 투자팀이 홈디포를 매각하고 엔비디아 주식을 매수했다고 밝혔다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "db7e98aba56ae5d8",
    "kind": "news",
@@ -125,6 +196,23 @@
    "tone": "pos"
   },
   {
+   "id": "c9440bf030e845af",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Markel unveils AI-powered Marine War Breach Agent to help keep global trade moving through high-risk regions",
+   "excerpt": "Markel Insurance, the insurance operation within Markel Group Inc. (NYSE: MKL), today announced the launch of its new AI-powered Marine War Breach Agent, first unveiled at Microsoft's Power Platform Community Conference (PPCC) in Las Vegas.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/markel-unveils-ai-powered-marine-090000498.html?.tsrc=rss",
+   "published": "2026-12-01T09:00:00+00:00",
+   "tickers": [
+    "MSFT"
+   ],
+   "summary_ko": [
+    "마켈 그룹이 고위험 지역의 글로벌 무역을 돕는 AI 기반 해양 전쟁 위반 에이전트를 공개했다고 밝혔다."
+   ],
+   "tone": "pos"
+  },
+  {
    "id": "eb8ebcb12a2a3c54",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -159,6 +247,23 @@
     "또한 2027년 유럽 운송 전망에서 머스크를 가장 위험에 노출된 종목으로 지목했다고 다뤘다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "ea05ca0a4e03005b",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "The Zacks Analyst Blog Highlights Tesla, GE Vernova, Vertex and United Bancorp",
+   "excerpt": "TSLA, GEV and VRTX headline new analyst research, with growth opportunities, strategic investments and key risks shaping their outlook alongside UBCP.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-tesla-082500960.html?.tsrc=rss",
+   "published": "2026-12-01T08:25:00+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "애널리스트 보고서에서 테슬라를 포함한 종목들의 성장 기회와 위험 요소를 다뤘다고 전했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "b912b62b52452721",
@@ -918,6 +1023,24 @@
    ],
    "summary_ko": [
     "마이클 버리는 시장의 대형주들이 가장 나중에 하락한다고 경고하며 코스트코를 그 대상에 포함했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "6829123bdd856bcf",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Anthropic Will “Replace as Many Third-Party Dependencies as We Can.” That’s a Big Problem for Salesforce and ServiceNow",
+   "excerpt": "Key TakeawaysAnthropic CEO Dario Amodei wrote on Monday that the company is working to replace as many third-party dependencies as it can with software it builds itself. He framed it as a security step, giving any large software buyer a ready case for fewer outside vendors.",
+   "url": "https://www.tikr.com/blog/anthropic-will-replace-as-many-third-party-dependencies-as-we-can-thats-a-big-problem-for-salesforce-and-servicenow?ref=yahoofinance&tlnk=yf-261201-7gh8fmhp&.tsrc=rss",
+   "published": "2026-12-01T02:46:38+00:00",
+   "tickers": [
+    "CRM"
+   ],
+   "summary_ko": [
+    "앤스로픽이 자체 소프트웨어로 최대한 많은 타사 의존성을 교체하려 한다고 밝혔다.",
+    "이러한 움직임이 세일즈포스 등 외부 공급업체에 큰 문제가 될 수 있다고 다뤘다."
    ],
    "tone": "neg"
   },
@@ -58662,162 +58785,6 @@
     "아마존이 데카르트의 AI 최적화 기술을 인수한다고 다뤘다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "621c82f9919a7aac",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia's long-time CFO and now former interim CEO Colette Kress was left in the dark about Jensen Huang's return: Report",
-   "excerpt": "She has been the CFO of Nvidia (NVDA) since 2013, helping to build the company at the center of the AI boom right alongside founder and public face Jensen Huang.",
-   "url": "https://finance.yahoo.com/markets/stocks/article/nvidias-long-time-cfo-and-now-former-interim-ceo-colette-kress-was-left-in-the-dark-about-jensen-huangs-return-report-095913169.html?.tsrc=rss",
-   "published": "2026-11-24T09:59:13+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "콜레트 크레스가 젠슨 황의 복귀에 대해 사전에 알지 못했다고 보도했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "5be50f30da49b42a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "George Soros and 49 Other Big Funds Bought Intel Last Quarter, While 15 Sold. Who’s Right?",
-   "excerpt": "Key TakeawaysOf the 460 big funds that have filed 13Fs for the quarter ended Sept. 30, 50 bought Intel and 15 sold.",
-   "url": "https://www.tikr.com/blog/george-soros-and-49-other-big-funds-bought-intel-last-quarter-while-15-sold-whos-right?ref=yahoofinance&tlnk=yf-261124-4pggx64v&.tsrc=rss",
-   "published": "2026-11-24T09:50:37+00:00",
-   "tickers": [
-    "INTC"
-   ],
-   "summary_ko": [
-    "조지 소로스를 포함한 대형 펀드들이 지난 분기에 인텔을 매수했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "6d88aab9beced068",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Anthropic’s IPO Safety Net Is Gone: Morgan Stanley “Can No Longer” Buy Below $83. That’s a Risk for Amazon",
-   "excerpt": "Key TakeawaysMorgan Stanley used Anthropic’s full greenshoe option a day into trading, so it can no longer buy shares in the market to support the stock below its $83 IPO price. Anthropic fell 8.",
-   "url": "https://www.tikr.com/blog/anthropics-ipo-safety-net-is-gone-morgan-stanley-can-no-longer-buy-below-83-thats-a-risk-for-amazon?ref=yahoofinance&tlnk=yf-261124-vcwwm7x7&.tsrc=rss",
-   "published": "2026-11-24T09:50:30+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "모건 스탠리가 공모가 이하 방어를 위한 추가 매수를 할 수 없게 되었다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "e48c226e3adbac34",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Micron Just Dropped 19% in a Month. Is It Time to Sell, or Load Up?",
-   "excerpt": "Key TakeawaysMicron stock is down 19% in the past month as Nvidia’s CEO turmoil dragged AI-hardware stocks lower, and Sandisk fell even harder. The one blow specific to Micron was a reported pause of a $4.",
-   "url": "https://www.tikr.com/blog/micron-just-dropped-19-in-a-month-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261124-8fvqwgxg&.tsrc=rss",
-   "published": "2026-11-24T09:46:16+00:00",
-   "tickers": [
-    "NVDA",
-    "MU"
-   ],
-   "summary_ko": [
-    "마이크론 주가가 한 달 동안 하락했다고 다뤘다.",
-    "인공지능 하드웨어 관련주 약세와 투자의 일시 중단 등이 영향을 미쳤다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "830d579a990a568f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "‘Big Short’ Investor Steve Eisman Says Bitcoin Is ‘Nothing’ — Claims Crypto Just Tracks Nvidia: ‘Never’ Would He Buy It",
-   "excerpt": "Eisman said that, while he knows many who have made a fortune on gold, he stays out of it because he doesn't expect the U.S. deficit to cause \"a calamity anytime soon.\"",
-   "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/big-short-investor-steve-eisman-says-bitcoin-is-nothing-claims-crypto-just-tracks-nvidia-never-would-he-buy-it/cNbs2mBR9kQ?.tsrc=rss",
-   "published": "2026-11-24T09:46:06+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "스티브 아이스먼이 비트코인을 언급하며 암호화폐에 투자하지 않겠다고 밝혔다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "02ff0225c36f7206",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia stock falls after epic rally on Jensen Huang's return as CEO",
-   "excerpt": "Nvidia is expected to see volatile trading over the next few sessions.",
-   "url": "https://finance.yahoo.com/markets/stocks/article/nvidia-stock-falls-after-epic-rally-on-jensen-huangs-return-as-ceo-094535877.html?.tsrc=rss",
-   "published": "2026-11-24T09:45:35+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "젠슨 황의 복귀 이후 급등세를 보였던 엔비디아 주가가 하락했다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "f9733200434b9a9d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Jensen Huang Is Back at Nvidia, but Bettors Are Already Wagering on His Exit and Divorce",
-   "excerpt": "Jensen Huang may be back as Nvidia Corp.’s (NASDAQ:NVDA) CEO, but prediction markets are already taking bets on his next exit. Polymarket Bets on Huang Proliferate The betting crowd on Polygon (CRYPTO: POL)-based Polymarket sees a 5% chance of Huang...",
-   "url": "https://www.benzinga.com/markets/prediction-markets/26/11/63569511/jensen-huang-ceo-nvidia-polymarket-prediction-market-exit-odds?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-   "published": "2026-11-24T09:43:35+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "예측 시장에서 젠슨 황의 퇴임 가능성에 대한 베팅이 이루어지고 있다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "7933a38b7338a9fa",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "NIO Just Dropped 22% in a Month. Is It a Buy Before Its Dec. 1 Report?",
-   "excerpt": "Key TakeawaysNIO stock fell 22% in the past month, more than the Nasdaq 100, as Chinese EV makers XPeng and Li Auto sold off with it. October’s 34,246 deliveries were down 15.",
-   "url": "https://www.tikr.com/blog/nio-just-dropped-22-in-a-month-is-it-a-buy-before-its-dec-1-report?ref=yahoofinance&tlnk=yf-261124-mq89mrjg&.tsrc=rss",
-   "published": "2026-11-24T09:41:22+00:00",
-   "tickers": [
-    "NIO"
-   ],
-   "summary_ko": [
-    "니오 주가가 한 달 동안 급락했다고 보도했다.",
-    "10차 인도량이 전년 동기 대비 감소했다고 언급했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "2893960ac97c9f3d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Huang comeback in focus; Fed’s Williams on rates - what’s moving markets",
-   "excerpt": "Investing.com - And catch your breath. Following a sharp spike in shares on Monday, U.S. stock futures have oscillated around the flatline as traders digested the implications of Nvidia CEO Jensen Huang’s unexpected reinstatement. Shares in Taiwan and South Korea join the global rally, although some doubts linger around the artificial intelligence trade despite Huang’s return.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/huang-comeback-focus-fed-williams-093606508.html?.tsrc=rss",
-   "published": "2026-11-24T09:36:06+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "트레이더들이 엔비디아 CEO의 예상치 못한 복귀 영향을 소화하고 있다고 전했다."
-   ],
-   "tone": "neu"
   }
  ]
 }
