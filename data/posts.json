@@ -1,6 +1,80 @@
 {
- "updated": "2026-12-02T05:00:38.259622+00:00",
+ "updated": "2026-12-02T05:30:29.860745+00:00",
  "posts": [
+  {
+   "id": "7d2aaca751108607",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tencent, Alibaba, ByteDance shift Nvidia budgets to Chinese chips, Reuters report",
+   "excerpt": "Investing.com -- Tencent, Alibaba and ByteDance are redirecting part of their planned spending on Nvidia chips and computing capacity towards domestic suppliers, as tighter U.S. export restrictions threaten Chinese companies' access to advanced artificial intelligence processors, Reuters reported on Wednesday.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/tencent-alibaba-bytedance-shift-nvidia-052402523.html?.tsrc=rss",
+   "published": "2026-12-02T05:24:02+00:00",
+   "tickers": [
+    "NVDA",
+    "BABA"
+   ],
+   "summary_ko": [
+    "로이터 통신은 텐센트, 알리바바, 바이트댄스가 엔비디아 예산을 중국산 칩으로 돌리고 있다고 보도했다.",
+    "미국의 강화된 수출 제한으로 첨단 AI 프로세서 접근이 위협받기 때문이라고 전했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "cfcb85bdc306dd9c",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Intel’s Custom Chip Run Rate Tops $5B Under CEO Lip-Bu Tan — Now It’s Coming For Arm’s Server Chip Designs",
+   "excerpt": "Intel hopes to win an Arm-to-x86 server chip design in 2027. But it has yet to name a customer.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/intel-custom-chip-run-rate-5b-ceo-lip-bu-tan-arm-server-chip-designs/cN5T4nHR9YZ?.tsrc=rss",
+   "published": "2026-12-02T05:12:10+00:00",
+   "tickers": [
+    "INTC"
+   ],
+   "summary_ko": [
+    "인텔은 림부 탄 CEO 체제에서 맞춤형 칩 런레이트가 50억 달러를 넘어섰다고 밝혔다.",
+    "2027년 Arm 기반 서버 칩 디자인 수주를 희망하고 있으나 아직 고객사는 공개하지 않았다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "1603bd66d7b3b5ee",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Is Nvidia Stock a Buy as the White House Reportedly Eyes a Stake in the Company?",
+   "excerpt": "The Intel deal is the closest template, but the chip giant doesn't need Washington's money.",
+   "url": "https://www.fool.com/investing/2026/12/01/is-nvidia-stock-a-buy-as-the-white-house-reportedly-eyes-a-stake-in-the-company/?.tsrc=rss",
+   "published": "2026-12-02T05:07:01+00:00",
+   "tickers": [
+    "NVDA",
+    "INTC"
+   ],
+   "summary_ko": [
+    "백악관이 엔비디아 지분 인수를 검토 중이라는 보도가 나온 가운데 엔비디아 주식 매수 여부를 다뤘다.",
+    "인텔 딜이 가장 유사한 선례지만, 칩 거인이 워싱턴의 자금을 필요로 하지는 않는다고 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "5688956fe57ece98",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Asian stocks lose momentum as Nvidia scrutiny revives AI trade jitters",
+   "excerpt": "Investing.com -- Asian stocks turned mixed on Wednesday as reports that Nvidia had overlooked warning signs of potential chip smuggling to China, alongside lawmakers' dissatisfaction with Chief Executive Jensen Huang's congressional testimony, reignited concerns over the artificial-intelligence trade.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/asian-stocks-lose-momentum-nvidia-045452618.html?.tsrc=rss",
+   "published": "2026-12-02T04:54:52+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아의 대중국 밀수 경고 무시 보도와 의회 증언에 대한 불만으로 아시아 주식이 모멘텀을 잃었다고 다뤘다.",
+    "이러한 상황이 인플레이션이나 AI 거래 불안을 다시 지폈다고 전했다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "5d0e0cc44dd459cc",
    "kind": "news",
@@ -60006,109 +60080,6 @@
     "말레이시아항공 모회사인 말레이시아 항공 그룹이 보잉 787 10대를 구매할 계획이라고 전했다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "c8996306c51db1c6",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "‘Not All Of It Was Forthcoming’: Singapore PM Lawrence Wong Knocks US Cooperation In Nvidia Megaspeed Chip Probe",
-   "excerpt": "Singapore Prime Minister Lawrence Wong said Tuesday that his government needs more information from U.S. authorities to trace chips Megaspeed bought from Nvidia Corp. (NASDAQ:NVDA) that were routed through the city-state to other countries. Chips Were Routed Through Singapore Speaking during a visit to Canberra, Australia, Wong said chips Megaspeed bought from Nvidia “did not even enter Singapore” but were routed through it to other countries, and Singapore cannot investigate what happens in thi",
-   "url": "https://finance.yahoo.com/technology/articles/not-forthcoming-singapore-pm-lawrence-052954958.html?.tsrc=rss",
-   "published": "2026-11-25T05:29:54+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "싱가포르 총리는 엔비디아 칩 조사와 관련해 미국 당국의 협조가 더 필요하다고 밝혔다.",
-    "해당 칩들은 싱가포르를 거쳐 다른 국가로 우회되었으며 싱가포르 내로 들어오지 않았다고 설명했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "616a39c06388fed1",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Dell Technologies: 3 Key Takeaways for Long-Term Investors",
-   "excerpt": "Proprietary storage keeps gaining share, and Dell screens every AI order before production, a discipline the next few quarters will test.",
-   "url": "https://www.fool.com/earnings/takeaways/2026/11/25/dell-technologies-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-   "published": "2026-11-25T05:29:45+00:00",
-   "tickers": [
-    "DELL"
-   ],
-   "summary_ko": [
-    "델 테크놀로지의 장기 투자자를 위한 3가지 주요 시사점을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "c9dc56fc694ec567",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Xiaomi’s Memory-Squeezed Phone Sales Are Bad News for Qualcomm. Here’s the Number That Matters",
-   "excerpt": "Key TakeawaysXiaomi’s revenue fell 5. 2% in the September quarter as memory costs pushed it to cut production of budget phones.",
-   "url": "https://www.tikr.com/blog/xiaomis-memory-squeezed-phone-sales-are-bad-news-for-qualcomm-heres-the-number-that-matters?ref=yahoofinance&tlnk=yf-261125-m6342pj2&.tsrc=rss",
-   "published": "2026-11-25T05:23:47+00:00",
-   "tickers": [
-    "QCOM"
-   ],
-   "summary_ko": [
-    "샤오미의 9월 분기 매출이 메모리 비용 압박으로 감소했다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "3e2c11f2f13a43cc",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Donald Trump Floats Jensen Huang Pardon, US Stake In Nvidia – But NVDA Loses Momentum",
-   "excerpt": "Trump has been actively backing Huang and urged the Nvidia board to rehire him moments before it announced his return as CEO.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/donald-trump-floats-jensen-huang-pardon-us-stake-in-nvidia-but-nvda-loses-momentum/cNbHPnyR9lL?.tsrc=rss",
-   "published": "2026-11-25T05:20:52+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "트럼프가 젠슨 황 사면과 엔비디아 미국 지분 보유 가능성을 언급했다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "4f9d52d06339315e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Costco Hasn't Split Its Stock Since 2000. Here's Why 2027 Could Be the Year.",
-   "excerpt": "A four-digit share price has investors wondering if a stock split is on the table next year.",
-   "url": "https://www.fool.com/investing/2026/11/25/costco-hasn-t-split-its-stock-since-2000-here-s-why-2027-could-be-the-year/?.tsrc=rss",
-   "published": "2026-11-25T05:20:02+00:00",
-   "tickers": [
-    "COST"
-   ],
-   "summary_ko": [
-    "코스토코의 주가 상승으로 인해 향후 주식 분할 가능성에 대한 투자자들의 궁금증을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "ce60073480ee4ce7",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Backed by Samsung, SK Hynix, and the Korean government, Rebellions CEO Sunghyun Park wants to prove sovereign AI pays off",
-   "excerpt": "The startup is part of a wave of challengers targeting Nvidia—focusing not on training AI models, but running them cheaply.",
-   "url": "https://finance.yahoo.com/technology/ai/articles/backed-samsung-sk-hynix-korean-050100443.html?.tsrc=rss",
-   "published": "2026-11-25T05:01:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "스타트업 리벨리온이 모델 학습이 아닌 저렴한 구동에 초점을 맞춰 엔비디아에 대응하고 있다고 다뤘다."
-   ],
-   "tone": "neu"
   }
  ]
 }
