@@ -1,6 +1,109 @@
 {
- "updated": "2026-12-02T10:00:39.670715+00:00",
+ "updated": "2026-12-02T10:30:39.532966+00:00",
  "posts": [
+  {
+   "id": "88067a2087400625",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Donald Trump Jr.'s 1789 Capital backed 5 of the same AI companies as Nvidia, drawing Democratic concerns",
+   "excerpt": "Trump’s intervention to help reinstate Nvidia’s CEO has drawn attention to the overlap between the chipmaker’s investments and his family’s.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/donald-trump-jr-1789-capital-101500849.html?.tsrc=rss",
+   "published": "2026-12-02T10:15:00+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "트럼프 주니어의 1789 캐피털이 엔비디아와 같은 AI 기업 5곳에 투자한 사실이 민주당의 우려를 낳았다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "26ecec3fe6f4e31b",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Pfizer (PFE) Holds Its Infant Pneumonia Vaccine Edge After Rival Setback",
+   "excerpt": "Pfizer (NYSE:PFE) maintained an edge in pediatric pneumonia vaccines after Vaxcyte’s infant shot missed key immune-response targets against Pfizer’s product. Vaxcyte reported that its experimental candidate did not show superior immune responses in head-to-head measures with Pfizer’s established infant pneumonia vaccine. The setback follows recent attention on Pfizer’s in vivo CAR-T deals, which shifted focus back to the resilience of its pediatric vaccine franchise. Vaxcyte’s failure to top...",
+   "url": "https://finance.yahoo.com/healthcare/articles/pfizer-pfe-holds-infant-pneumonia-101022247.html?.tsrc=rss",
+   "published": "2026-12-02T10:10:22+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "summary_ko": [
+    "화이자는 백신 경쟁사의 유아용 폐렴구균 백신 후보가 주요 면역 반응 목표를 달성하지 못하면서 우위를 유지했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "b9ddd90e74da2e3e",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Infleqtion (INFQ) Stock Looks Overvalued Despite Its 53% Slump",
+   "excerpt": "Infleqtion has seen its stock rebound recently after a difficult stretch this year. This puts fresh attention on a simple question for you as an investor: given where the share price now sits, is the current market value of the business supported by its sales base? The stock is down about 53.0% year to date, which makes the link between today’s market value and the company’s sales profile particularly important. News around the Nvidia and memQ collaborations points to potential new use cases...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/infleqtion-infq-stock-looks-overvalued-100851772.html?.tsrc=rss",
+   "published": "2026-12-02T10:08:51+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "인플렉션 주가가 연초 대비 크게 하락했음에도 현재 시장 가치가 매출에 비해 고평가되었다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "3c34c2c1943ddad0",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "HPE and Nvidia expand AI agent management and cost visibility tools",
+   "excerpt": "New capabilities add governance, cost monitoring, and recovery controls as enterprises scale autonomous AI agents across critical workflows.",
+   "url": "https://www.verdict.co.uk/hpe-nvidia-ai-agent-management/?.tsrc=rss",
+   "published": "2026-12-02T10:05:37+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "HPE와 엔비디아가 기업들의 자율형 AI 에이전트 확장을 위해 관리 및 비용 가시성 도구를 확장했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "88a52eff22a37e49",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Stock Futures Turn Mixed As AI Stocks Retreat — MU, MRVL, NVDA, AMD In Focus",
+   "excerpt": "Brent and WTI futures climbed as attacks on shipping in the Strait of Hormuz fuelled concerns about potential supply disruptions.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-turn-mixed-as-ai-stocks-retreat-mu-mrvl-nvda-amd-in-focus/cN5TWXmR9p3?.tsrc=rss",
+   "published": "2026-12-02T10:01:11+00:00",
+   "tickers": [
+    "NVDA",
+    "AMD"
+   ],
+   "summary_ko": [
+    "AI 관련 주식이 주춤한 가운데 주식 선물 시장이 혼조세를 보였으며 마이크론, 마블, 엔비디아 등이 주목받았다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "3eddfc6a20ff420b",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Walmart reopens next-generation store formats in Mexico",
+   "excerpt": "The reopenings form part of an announced commitment supported by investment in technology, store remodelling, and supply chains.",
+   "url": "https://www.retail-insight-network.com/news/walmart-next-generation-store-formats-mexico/?.tsrc=rss",
+   "published": "2026-12-02T09:57:25+00:00",
+   "tickers": [
+    "WMT"
+   ],
+   "summary_ko": [
+    "월마트가 기술 투자와 공급망 개선 등을 통해 멕시코에서 차세대 매장 포맷을 재개장했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "d70e6ddaf58c8931",
    "kind": "news",
@@ -15,6 +118,23 @@
    ],
    "summary_ko": [
     "로빈후드 마켓이 1월 주말 거래 도입을 계획하고 있음을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "73bf6b266ba4c5b0",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Cathie Wood, George Soros and Another Famous Investor Own Broadcom. Here’s Who Bought and Sold Recently",
+   "excerpt": "Key TakeawaysCathie Wood’s ARK Invest nearly doubled its Broadcom stake in the third quarter, while David Tepper’s Appaloosa sold all 150,000 of its shares. George Soros’ fund and Ken Fisher’s firm kept their stakes about the same, and Fisher’s is by far the largest at $5.",
+   "url": "https://www.tikr.com/blog/cathie-wood-george-soros-and-another-famous-investor-own-broadcom-heres-who-bought-and-sold-recently?ref=yahoofinance&tlnk=yf-261202-c8j4f976&.tsrc=rss",
+   "published": "2026-12-02T09:45:35+00:00",
+   "tickers": [
+    "AVGO"
+   ],
+   "summary_ko": [
+    "캐시 우드의 ARK 인베스트가 브로드컴 지분을 크게 늘린 반면, 데이비드 테퍼의 아팔루사는 전량 매도했다고 다뤘다."
    ],
    "tone": "neu"
   },
@@ -124,6 +244,23 @@
     "백악관 고위 관리들이 엔비디아의 정부 지분 참여를 심각하게 보고 있다고 전했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "143ca9c0678184a3",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Cathie Wood Just Bought $6 Million of Robinhood Markets",
+   "excerpt": "Key TakeawaysARK Invest bought 82,708 Robinhood shares for its fintech ETF on Tuesday, worth about $6. 1 million at the day’s close.",
+   "url": "https://www.tikr.com/blog/cathie-wood-just-bought-6-million-of-robinhood-markets?ref=yahoofinance&tlnk=yf-261202-v4w6xjp4&.tsrc=rss",
+   "published": "2026-12-02T09:17:06+00:00",
+   "tickers": [
+    "HOOD"
+   ],
+   "summary_ko": [
+    "캐시 우드의 ARK 인베스트가 핀테크 ETF를 통해 로빈후드 주식을 매수했다고 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "dd52110ad5f833d1",
@@ -1154,6 +1291,23 @@
    "tone": "pos"
   },
   {
+   "id": "cf498321aa1fb5f9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "CrowdStrike CEO: Fortune 50 Customers Paused Frontier-Lab Rollouts Until They Were “Secured by CrowdStrike”",
+   "excerpt": "Key TakeawaysCrowdStrike CEO George Kurtz said several Fortune 50 customers paused full rollouts of Anthropic’s Cowork and OpenAI’s Codex until CrowdStrike could secure them. For some of the largest U.",
+   "url": "https://www.tikr.com/blog/crowdstrike-ceo-fortune-50-customers-paused-frontier-lab-rollouts-until-they-were-secured-by-crowdstrike?ref=yahoofinance&tlnk=yf-261202-jw924878&.tsrc=rss",
+   "published": "2026-12-02T04:25:23+00:00",
+   "tickers": [
+    "CRWD"
+   ],
+   "summary_ko": [
+    "크라우드스트라이크 CEO는 일부 포춘 50대 고객이 보안 적용 전까지 AI 모델 도입을 일시 중단했다고 밝혔다."
+   ],
+   "tone": "pos"
+  },
+  {
    "id": "e6fd5948352a3f85",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -1273,6 +1427,23 @@
    "summary_ko": [
     "아마존이 칩 분야의 주요 주자로 부상하고 있다고 전했다.",
     "이는 앤스로픽에 긍정적인 소식이라고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "a39e377c79dcf312",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Musk Eyes “8 to 10GW” at Starbase. Oracle Needs the Same Bloom Fuel Cells",
+   "excerpt": "Key TakeawaysSpaceX plans about 4. 3 gigawatts of Bloom Energy fuel cells at Starbase, Texas, and Elon Musk says site power will probably reach 8 to 10 gigawatts.",
+   "url": "https://www.tikr.com/blog/musk-eyes-8-to-10gw-at-starbase-oracle-needs-the-same-bloom-fuel-cells?ref=yahoofinance&tlnk=yf-261202-qfj88gw6&.tsrc=rss",
+   "published": "2026-12-02T03:49:56+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "summary_ko": [
+    "스페이스X가 스타베이스에 블룸에너지 연료전지 도입을 계획 중이며 일론 머스크가 전력 규모를 언급했다고 다뤘다."
    ],
    "tone": "pos"
   },
@@ -59953,228 +60124,6 @@
     "구겐하임은 화이자에 대해 매수 등급을 유지하고 목표주가를 제시했다고 다뤘다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "2bc5ab975c6657c7",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Dell stock tanks after blowout earnings. Wall Street Just Isn't Impressed.",
-   "excerpt": "Dell's stock takes it on the chin despite a blowout quarter.",
-   "url": "https://finance.yahoo.com/markets/stocks/article/dell-stock-tanks-after-blowout-earnings-wall-street-just-isnt-impressed-103036530.html?.tsrc=rss",
-   "published": "2026-11-25T10:30:36+00:00",
-   "tickers": [
-    "DELL"
-   ],
-   "summary_ko": [
-    "델의 실적 호조에도 불구하고 월스트리트는 깊은 인상을 받지 못해 주가가 하락했다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "34cb297fd813dea2",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Warren Buffett's Successor, Greg Abel, Has Quietly Purchased 3 Stocks Since the Start of the Fourth Quarter, Including Shares of a Legal Monopoly",
-   "excerpt": "The Oracle of Omaha’s protégé is getting greedy when others are fearful.",
-   "url": "https://www.fool.com/investing/2026/11/25/warren-buffett-successor-greg-abel-purchased-3-stocks-since-start-fourth-quarter-including-legal-monopoly/?.tsrc=rss",
-   "published": "2026-11-25T10:26:02+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "워런 버핏의 후임인 그렉 아벨이 4분기 시작 이후 3개 종목을 조용히 매수했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "c27e64855ff412e8",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Salesforce Is 28% Off Its High: Why Guggenheim Still Sees 55% Upside Ahead of Earnings",
-   "excerpt": "Key TakeawaysGuggenheim reiterated its Buy rating and $300 target on Salesforce on Nov. 24, 55% above that day’s close, after surveying 50 Salesforce partners.",
-   "url": "https://www.tikr.com/blog/salesforce-is-28-off-its-high-why-guggenheim-still-sees-55-upside-ahead-of-earnings?ref=yahoofinance&tlnk=yf-261125-vqxvfcxq&.tsrc=rss",
-   "published": "2026-11-25T10:25:36+00:00",
-   "tickers": [
-    "CRM"
-   ],
-   "summary_ko": [
-    "구겐하임은 파트너 설문을 바탕으로 세일즈포스에 대한 매수 의견과 목표주가를 유지했다고 밝혔다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "52443b02910e8938",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Not Tesla. Not Nvidia. This \"Magnificent Seven\" Stock Could Be Overdue for a Big Rally.",
-   "excerpt": "Wall Street is punishing this internet giant for its AI spending, but the business is performing well.",
-   "url": "https://www.fool.com/investing/2026/11/25/not-tesla-nvidia-magnificent-seven-stock-big-rally/?.tsrc=rss",
-   "published": "2026-11-25T10:25:00+00:00",
-   "tickers": [
-    "NVDA",
-    "TSLA"
-   ],
-   "summary_ko": [
-    "월스트리트가 AI 지출을 이유로 특정 인터넷 거대 기업을 처벌하고 있지만 사업은 양호하다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "339e8e53d94c8066",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Michael Saylor Bought $100M In Bitcoin Before Strategy Did, Says The Man Who Convinced Him To Buy It — Now That Bet Is Around $589M",
-   "excerpt": "Weiss said Saylor predicted Apple's headset would fail while others in the room were eager to buy one.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/michael-saylor-100m-bitcoin-purchase-589m-bet/cNbHOY3R9lH?.tsrc=rss",
-   "published": "2026-11-25T10:22:23+00:00",
-   "tickers": [
-    "AAPL"
-   ],
-   "summary_ko": [
-    "마이클 세일러가 전략 회사보다 먼저 비트코인을 매수했으며 애플 헤드셋 실패를 예측했다고 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "d98b7ef34e72c3ce",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Will Nvidia Stock Continue to Soar Now That Jensen Huang Is Back? Here Are the Bull and Bear Cases.",
-   "excerpt": "Nvidia stock had dropped 24% during Huang’s brief absence.",
-   "url": "https://www.fool.com/investing/2026/11/25/will-nvidia-stock-continue-to-soar-now-that-jensen-huang-is-back-here-are-the-bull-and-bear-cases/?.tsrc=rss",
-   "published": "2026-11-25T10:22:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "젠슨 황의 복귀 이후 엔비디아 주가의 향방에 대한 강세론과 약세론의 주장을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "546bdc2999c1a00b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Market Chatter: Meta Platforms' Muse Seen Boosting Advertising Revenue Via Instagram",
-   "excerpt": "Meta Platforms' (META) ad-free Muse personal artificial intelligence agent is helping boost its adve",
-   "url": "https://finance.yahoo.com/media-advertising/articles/market-chatter-meta-platforms-apos-102004084.html?.tsrc=rss",
-   "published": "2026-11-25T10:20:04+00:00",
-   "tickers": [
-    "META"
-   ],
-   "summary_ko": [
-    "메타 플랫폼스의 뮤즈 AI 에이전트가 인스타그램을 통한 광고 수익 증대에 기여하고 있다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "936d894ab23c7d62",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia shares fall 5% premarket after Huang return rally wanes",
-   "excerpt": "Investing.com - Nvidia shares fell by more than 4% in premarket U.S. trading on Wednesday, indicating an extension to a decline in the stock from the prior session, as euphoria around the stunning return of CEO Jensen Huang faded.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-fall-5-premarket-101944403.html?.tsrc=rss",
-   "published": "2026-11-25T10:19:44+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "최고경영자 복귀에 따른 기대감이 잦아들면서 엔비디아 주가가 프리마켓에서 하락세를 보였다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "e21603146624f376",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Jack Bogle Told Investors to Own the Market ‘Warts and All.’ Then Nvidia Soared 31% and Moved a 68-Year-Old’s $1 Million S&P 500 Index Fund by $16,000 in a Day",
-   "excerpt": "Jack Bogle told investors to own the market \"warts and all.\" Nvidia's two-day swing showed a 68-year-old with $1 million in an S&P 500 index fund what that means: about $16,000 of Monday's gain came from one stock.",
-   "url": "https://247wallst.com/investing/2026/11/25/jack-bogle-told-investors-to-own-the-market-warts-and-all-then-nvidia-soared-31-and-moved-a-68-year-olds-1-million-sp-500-index-fund-by-16000-in-a-day/?.tsrc=rss",
-   "published": "2026-11-25T10:12:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아의 주가 변동이 S&P 500 인덱스 펀드 투자자의 자산에 미친 영향을 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "309c6e6a52e4572e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Is Palo Alto Networks (PANW) Above Fair Value On Strong Earnings And Raised Guidance?",
-   "excerpt": "Palo Alto Networks (PANW) just opened its new fiscal year with first quarter results that put fresh numbers behind the cybersecurity story investors have been tracking all year. The share price tells the story. Palo Alto Networks has a 7 day share price return of 14.13% and a year to date share price return of 96.79%. The 1 year total shareholder return of 89.50% and 5 year total shareholder return of 287.23% show momentum that has built over several years, as investors weigh strong recent...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-panw-above-100954637.html?.tsrc=rss",
-   "published": "2026-11-25T10:09:54+00:00",
-   "tickers": [
-    "PANW"
-   ],
-   "summary_ko": [
-    "팔로 알토 네트웍스가 강력한 1분기 실적과 상향된 가이던스를 발표했다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "2f8c6b6f4e03f360",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Michael Burry Sells Remaining Nasdaq-100 Puts, Eyes Fresh Nvidia Short Near $200: ‘I Am Long Undervalued Common Stocks’",
-   "excerpt": "Michael Burry exits Nasdaq-100 puts, holds 25% cash, and prefers undervalued international stocks.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-sells-remaining-nasdaq-100-puts-eyes-fresh-nvidia-short-near-200/cNbHOX0R9lu?.tsrc=rss",
-   "published": "2026-11-25T10:09:40+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "마이클 버리가 나스닥 100 풋옵션을 청산하고 저평가된 해외 주식을 선호한다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "4d69275764bd2985",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Archer Aviation (ACHR) Plans Insitu Deal That Could Recast Its Defense Story",
-   "excerpt": "Archer Aviation (NYSE:ACHR) plans to acquire Boeing's defense drone subsidiary Insitu, expanding beyond its core urban air taxi focus. The deal would make Boeing the largest shareholder in Archer Aviation through a mix of equity and other consideration tied to Insitu. Insitu brings an established portfolio of military drone contracts, adding ongoing defense revenue streams to Archer's primarily pre-commercial operations. Archer Aviation's move to buy Insitu and pivot into defense work is a...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/archer-aviation-achr-plans-insitu-100929512.html?.tsrc=rss",
-   "published": "2026-11-25T10:09:29+00:00",
-   "tickers": [
-    "BA"
-   ],
-   "summary_ko": [
-    "아처 에비에이션이 보잉의 방산 드론 자회사 인수 계획을 다루며 방산 분야로의 사업 확장을 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "04fc4ccfb768d9ac",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Shopify Keeps Sliding After Its Q3 Miss: Why Piper Sandler Still Sees 30% Upside",
-   "excerpt": "Key TakeawaysShopify closed at $132. 31 on Nov.",
-   "url": "https://www.tikr.com/blog/shopify-keeps-sliding-after-its-q3-miss-why-piper-sandler-still-sees-30-upside?ref=yahoofinance&tlnk=yf-261125-ch439v4q&.tsrc=rss",
-   "published": "2026-11-25T10:06:50+00:00",
-   "tickers": [
-    "SHOP"
-   ],
-   "summary_ko": [
-    "쇼피파이가 3분기 실적 부진 이후 하락세를 보이고 있다고 다뤘다."
-   ],
-   "tone": "neu"
   }
  ]
 }
