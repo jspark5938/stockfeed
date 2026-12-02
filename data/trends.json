@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T10:30:39.532966+00:00",
+ "updated": "2026-12-02T10:51:21.022361+00:00",
  "trends": [
   {
    "ticker": "BABA",
@@ -23,6 +23,13 @@
    "ratio": 3.5
   },
   {
+   "ticker": "BAC",
+   "name_ko": "뱅크오브아메리카",
+   "mentions_24h": 13,
+   "mentions_prev_24h": 4,
+   "ratio": 3.25
+  },
+  {
    "ticker": "ARM",
    "name_ko": "ARM",
    "mentions_24h": 3,
@@ -44,25 +51,18 @@
    "ratio": 2.75
   },
   {
-   "ticker": "BAC",
-   "name_ko": "뱅크오브아메리카",
-   "mentions_24h": 13,
-   "mentions_prev_24h": 5,
-   "ratio": 2.6
-  },
-  {
    "ticker": "ORCL",
    "name_ko": "오라클",
-   "mentions_24h": 28,
+   "mentions_24h": 29,
    "mentions_prev_24h": 11,
-   "ratio": 2.55
+   "ratio": 2.64
   },
   {
    "ticker": "PLTR",
    "name_ko": "팔란티어",
-   "mentions_24h": 27,
-   "mentions_prev_24h": 12,
-   "ratio": 2.25
+   "mentions_24h": 26,
+   "mentions_prev_24h": 13,
+   "ratio": 2.0
   },
   {
    "ticker": "NVO",
@@ -123,8 +123,8 @@
   {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 330,
-   "mentions_prev_24h": 243,
+   "mentions_24h": 333,
+   "mentions_prev_24h": 245,
    "ratio": 1.36
   },
   {
@@ -140,6 +140,13 @@
    "mentions_24h": 4,
    "mentions_prev_24h": 3,
    "ratio": 1.33
+  },
+  {
+   "ticker": "AAPL",
+   "name_ko": "애플",
+   "mentions_24h": 29,
+   "mentions_prev_24h": 23,
+   "ratio": 1.26
   },
   {
    "ticker": "TSM",
@@ -163,10 +170,10 @@
    "ratio": 1.21
   },
   {
-   "ticker": "AAPL",
-   "name_ko": "애플",
-   "mentions_24h": 29,
-   "mentions_prev_24h": 24,
+   "ticker": "CRM",
+   "name_ko": "세일즈포스",
+   "mentions_24h": 17,
+   "mentions_prev_24h": 14,
    "ratio": 1.21
   },
   {
@@ -182,13 +189,6 @@
    "mentions_24h": 21,
    "mentions_prev_24h": 19,
    "ratio": 1.11
-  },
-  {
-   "ticker": "CRM",
-   "name_ko": "세일즈포스",
-   "mentions_24h": 16,
-   "mentions_prev_24h": 15,
-   "ratio": 1.07
   },
   {
    "ticker": "INTC",
@@ -240,11 +240,18 @@
    "ratio": 0.97
   },
   {
+   "ticker": "GOOGL",
+   "name_ko": "알파벳(구글)",
+   "mentions_24h": 46,
+   "mentions_prev_24h": 52,
+   "ratio": 0.88
+  },
+  {
    "ticker": "MU",
    "name_ko": "마이크론",
-   "mentions_24h": 30,
-   "mentions_prev_24h": 32,
-   "ratio": 0.94
+   "mentions_24h": 29,
+   "mentions_prev_24h": 33,
+   "ratio": 0.88
   },
   {
    "ticker": "COIN",
@@ -254,11 +261,11 @@
    "ratio": 0.86
   },
   {
-   "ticker": "GOOGL",
-   "name_ko": "알파벳(구글)",
-   "mentions_24h": 45,
-   "mentions_prev_24h": 53,
-   "ratio": 0.85
+   "ticker": "APP",
+   "name_ko": "앱러빈",
+   "mentions_24h": 5,
+   "mentions_prev_24h": 6,
+   "ratio": 0.83
   },
   {
    "ticker": "AVGO",
@@ -266,6 +273,13 @@
    "mentions_24h": 25,
    "mentions_prev_24h": 31,
    "ratio": 0.81
+  },
+  {
+   "ticker": "META",
+   "name_ko": "메타",
+   "mentions_24h": 11,
+   "mentions_prev_24h": 14,
+   "ratio": 0.79
   },
   {
    "ticker": "ASML",
@@ -289,24 +303,10 @@
    "ratio": 0.73
   },
   {
-   "ticker": "META",
-   "name_ko": "메타",
-   "mentions_24h": 10,
-   "mentions_prev_24h": 14,
-   "ratio": 0.71
-  },
-  {
    "ticker": "NFLX",
    "name_ko": "넷플릭스",
    "mentions_24h": 6,
    "mentions_prev_24h": 9,
-   "ratio": 0.67
-  },
-  {
-   "ticker": "APP",
-   "name_ko": "앱러빈",
-   "mentions_24h": 4,
-   "mentions_prev_24h": 6,
    "ratio": 0.67
   },
   {
@@ -338,11 +338,18 @@
    "ratio": 0.62
   },
   {
+   "ticker": "UNH",
+   "name_ko": "유나이티드헬스",
+   "mentions_24h": 3,
+   "mentions_prev_24h": 5,
+   "ratio": 0.6
+  },
+  {
    "ticker": "TSLA",
    "name_ko": "테슬라",
    "mentions_24h": 45,
-   "mentions_prev_24h": 79,
-   "ratio": 0.57
+   "mentions_prev_24h": 78,
+   "ratio": 0.58
   },
   {
    "ticker": "LLY",
@@ -380,13 +387,6 @@
    "ratio": 0.46
   },
   {
-   "ticker": "UNH",
-   "name_ko": "유나이티드헬스",
-   "mentions_24h": 2,
-   "mentions_prev_24h": 5,
-   "ratio": 0.4
-  },
-  {
    "ticker": "RKLB",
    "name_ko": "로켓랩",
    "mentions_24h": 5,
@@ -396,9 +396,9 @@
   {
    "ticker": "DELL",
    "name_ko": "델",
-   "mentions_24h": 3,
-   "mentions_prev_24h": 12,
-   "ratio": 0.25
+   "mentions_24h": 2,
+   "mentions_prev_24h": 13,
+   "ratio": 0.15
   }
  ]
 }
