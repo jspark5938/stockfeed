@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-02T02:30:31.733516+00:00",
+ "updated": "2026-12-02T03:00:45.532272+00:00",
  "posts": [
+  {
+   "id": "5c78b8a0ef9f3fa1",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Dow Jones Futures: Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
+   "excerpt": "The market rally cleared a hurdle, with more to come. GitLab, Okta lead key overnight earnings. Warren Buffett has died at age 96.",
+   "url": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-techs-fall.html?.tsrc=rss",
+   "published": "2026-12-02T02:55:53+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "의원들이 엔비디아 CEO 젠슨 황을 비판하면서 기술주가 하락했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "c1434fb4855cc2f5",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Beyond Nvidia: 2 AI Stocks the Market Is Overlooking",
+   "excerpt": "Nvidia continues to sell many chips, all of which require electricity to operate.",
+   "url": "https://www.fool.com/investing/2026/12/01/beyond-nvidia-2-ai-stocks-the-market-is-overlooking/?.tsrc=rss",
+   "published": "2026-12-02T02:39:01+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "시장이 간과하고 있는 엔비디아 외의 AI 관련 주식 2종목에 대해 다뤘다.",
+    "엔비디아가 계속 칩을 판매하고 있으며 모든 칩에는 전기가 필요하다고 언급했다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "2e0c7287a291e738",
    "kind": "news",
@@ -104,6 +139,24 @@
     "버크셔 해서웨이의 워런 버핏이 별세함에 따라 그가 남긴 투자 철학이 기업과 리더십에 이어질 것이라고 전했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "0e9c8e43ff53c3e1",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Ives Backs Nvidia AI Trade Even If 20% of Data Centers Never Get Built",
+   "excerpt": "Dan Ives backs the Nvidia AI trade even if 20% of data centers stall, as Jensen Huang faces closed-door House questions.",
+   "url": "https://beincrypto.com/ives-bullish-nvidia-ai-trade-huang/?.tsrc=rss",
+   "published": "2026-12-02T01:57:00+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "댄 아이브스는 데이터 센터의 20%가 건설되지 않아도 엔비디아의 AI 거래를 지지한다고 밝혔다.",
+    "젠슨 황은 하원 비공개 질의를 마주하고 있다고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "60716a4c21a27231",
@@ -60003,147 +60056,6 @@
    ],
    "summary_ko": [
     "엔비디아 CEO 젠슨 황이 승계 계획이 불필요한 계층 구조를 낳을 수 있다고 언급한 내용을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "b4002267e48e9e37",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Amazon ‘Trying to Trick’ You With Black Friday Offers That Aren’t Really Deals, Says Elizabeth Warren: E-Commerce Giant Pushes Back",
-   "excerpt": "Sen. Elizabeth Warren (D-Mass.) is calling out Amazon.com, Inc. (NASDAQ:AMZN) over its Black Friday pricing practices, citing a new report that found nearly one in three promoted deals offered shoppers no genuine savings. Elizabeth Warren Calls Out Amazon Over Black Friday Deals On Tuesday, Warren took to X to accuse Amazon of misleading consumers with discounts that don’t necessarily translate into lower prices. “1 in 3 Amazon Black Friday ‘deals’ aren’t real deals,” Warren wrote. She alleged t",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-trying-trick-black-friday-025557873.html?.tsrc=rss",
-   "published": "2026-11-25T02:55:57+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "엘리자베스 워런 상원의원이 아마존의 블랙프라이데이 할인 행사를 비판했다.",
-    "아마존 측은 이에 대해 반박했다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "2c621318c8f90b2a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Dell Says AI Demand Remains ‘Firm,’ Every Order ‘Fully Vetted’ – But DELL Stock Barely Moves After Beat-And-Raise Quarter",
-   "excerpt": "Dell booked over $60 billion in AI server orders, taking its backlog to $132.3 billion.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/dell-says-ai-demand-remains-firm-every-order-fully-vetted-but-dell-stock-barely-moves-after-beat-and-raise-quarter/cNbu6VGR9lI?.tsrc=rss",
-   "published": "2026-11-25T02:50:24+00:00",
-   "tickers": [
-    "DELL"
-   ],
-   "summary_ko": [
-    "델은 AI 서버 주문이 600억 달러를 넘었고 백로그가 1,323억 달러라고 밝혔다.",
-    "델은 AI 수요가 견고하다고 언급했으나 실적 호조에도 주가는 거의 움직이지 않았다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "c761c9fb275086f7",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Jensen Huang's Return Could Make a Tesla/SpaceX Merger More Likely",
-   "excerpt": "The regulatory environment looks more forgiving after Huang's return.",
-   "url": "https://www.fool.com/investing/2026/11/24/jensen-huang-s-return-could-make-a-tesla-spacex-merger-more-likely/?.tsrc=rss",
-   "published": "2026-11-25T02:50:02+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "젠슨 황의 복귀로 규제 환경이 더 완화되어 보일 수 있다는 내용을 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "04852d2999501615",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "NFLX Stock Edges Lower Overnight: Streaming Giant Buys Historic ‘Seinfeld’ Studio Lot In Reported $380M Deal",
-   "excerpt": "While Netflix did not disclose the deal value, according to a report from Los Angeles Times, the purchase was completed at a value of $380 million.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/nflx-stock-edges-lower-overnight-streaming-giant-buys-historic-seinfeld-studio-lot-in-reported-380-m-deal/cNbu6SoR9l4?.tsrc=rss",
-   "published": "2026-11-25T02:46:32+00:00",
-   "tickers": [
-    "NFLX"
-   ],
-   "summary_ko": [
-    "넷플릭스가 역사적인 사이언펠드 스튜디오 부지를 인수했다고 다뤘다.",
-    "LA타임스 보도에 따르면 이번 인수는 3억 8,000만 달러 규모로 완료되었다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "f84e393d62950dfb",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Breaking down Nvidia’s ‘boardroom blunder’",
-   "excerpt": "On the latest episode of “CNN Breaks It Down,” CNN Senior Reporter Matt Egan explains why corporate governance experts say Nvidia’s board of directors should resign after reinstating Jensen Huang as CEO. Go to cnn.com/BreaksItDown to watch.",
-   "url": "https://www.cnn.com/2026/11/24/business/video/kiss-cam-bid-vod-hrzn?cid=external-feeds_iluminar_yahoo&.tsrc=rss",
-   "published": "2026-11-25T02:45:48+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "일부 기업 지배구조 전문가들이 젠슨 황을 CEO로 재선임한 엔비디아 이사회의 사임을 주장했다고 보도했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "df47ad0173811493",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Dow Jones Futures Fall; Trump Says 'Not Too Late' For U.S. To Take Nvidia Stake",
-   "excerpt": "Futures fell after AI stocks tumbled but medicals, retailers and more rose. President Trump mused about an Nvidia stake. Fed inflation data looms.",
-   "url": "https://finance.yahoo.com/m/d96603c1-fe7f-3bf3-8158-0728b464d469/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
-   "published": "2026-11-25T02:45:28+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "AI 주식 하락 속에서 다우존스 선물은 하락했다고 전했다.",
-    "트럼프 대통령은 미국이 엔비디아 지분을 보유하는 것이 늦지 않았다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "d1a5316c4bb2a795",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Tech firms back in crosshairs as Huang rally reverses",
-   "excerpt": "Technology firms once again tumbled Wednesday as the euphoria that greeted the return of Nvidia's Jensen Huang was washed away by the now-common panic and uncertainty over the AI boom.He said \"professional investors (were) apparently using the opening provided by the Jensen Huang comeback to unload technology exposure rather than rebuild it\".",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/tech-firms-back-crosshairs-huang-024219799.html?.tsrc=rss",
-   "published": "2026-11-25T02:42:19+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아의 젠슨 황 복귀에 대한 기대감이 사라지며 기술주가 하락했다고 다뤘다.",
-    "전문 투자자들이 기술주 비중을 줄이고 있다는 분석을 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "1dfcf4f824f78dad",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Never say never: how Jensen Huang got his job back at Nvidia",
-   "excerpt": "“Full admission: We were wrong.” On this week’s “CNN Breaks It Down,” AI Correspondent Hadas Gold discusses Jensen Huang’s reinstatement as Nvidia CEO with Phil Mattingly and Matt Egan. Go to cnn.com/BreaksItDown to watch.",
-   "url": "https://www.cnn.com/2026/11/24/business/video/we-were-wrong-bid-vod-hrzn?cid=external-feeds_iluminar_yahoo&.tsrc=rss",
-   "published": "2026-11-25T02:39:47+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "젠슨 황이 엔비디아 CEO로 복귀하게 된 과정과 관련 내용을 다뤘다."
    ],
    "tone": "neu"
   }
