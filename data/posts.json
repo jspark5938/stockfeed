@@ -1,6 +1,59 @@
 {
- "updated": "2026-12-03T06:00:38.602887+00:00",
+ "updated": "2026-12-03T06:30:35.318372+00:00",
  "posts": [
+  {
+   "id": "2223bb7c22c856c4",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Amazon.com Unveils AI Migration Tools, Partner Training at AWS Keynote",
+   "excerpt": "Amazon.com (NASDAQ:AMZN) unveiled new cloud migration, artificial intelligence and partner training initiatives at its AWS Partner Keynote in Las Vegas, as executives urged technology partners to redesign business processes around AI agents. Amazon Web Services introduced an agentic experience for",
+   "url": "https://www.marketbeat.com/instant-alerts/event-amazoncom-unveils-ai-migration-tools-partner-training-at-aws-keynote-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+   "published": "2026-12-03T06:12:21+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "summary_ko": [
+    "아마존이 AWS 파트너 키노트에서 새로운 클라우드 이전 및 인공지능 마이그레이션 도구를 공개했다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "cb2685e6ff297751",
+   "kind": "youtube",
+   "source": "Bloomberg Television",
+   "author": "Bloomberg Television",
+   "title": "BYD Bets on Stronger China Margins at Bloomberg Invest Tokyo",
+   "excerpt": "“Bloomberg: The China Show” is your definitive source for news and analysis on the world's second-biggest economy. From politics and policy to tech and trends, Yvonne Man and David Ingles give global investors unique insight, delivering in-depth discussions with the newsmakers who matter. Chapters: 00:00:00 - Bloomberg: The China Show opens 00:03:23 - US lawmakers say Nvidia's top lawyer contradicted Jensen Huang 00:09:35 - Live from Bloomberg Invest Tokyo: The New Global Map: Capex, Capital and Growth 00:35:22 - China markets open mixed despite AI momentum across Asia 00:38:21 - Live from Bloomberg Invest Tokyo: BYD's Qian Li on company's technology priorities 01:03:13 - Live from Bloomberg Invest Tokyo: Buying at Scale: The New Cross-Border Playbook 01:27:10 - Bloomberg Invest makes Toky",
+   "url": "https://www.youtube.com/watch?v=9k5V5LX1hHE",
+   "published": "2026-12-03T06:12:08+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "블룸버그 인베스트 도쿄 행사에서 미국 의원들이 엔비디아 최고 법률 책임자의 발언이 젠슨 황과 모순된다고 주장한 내용을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "62f90cdbef88e695",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "ASML Holding (NasdaqGS:ASML) After Micron Capex Buzz And The Valuation Debate",
+   "excerpt": "Why Micron’s Spending Plans Matter For ASML Holding Conversation around Micron’s future capital spending is rippling into ASML Holding (NasdaqGS:ASML). Fund manager Gavin Baker recently highlighted expectations for a 78% jump in Micron’s fiscal 2027 capex, a key budget that can support equipment providers. ASML Holding’s share price has been under pressure recently, with the stock down about 14% over the past month and 20% over the past quarter, even though the year to date share price return...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-nasdaqgs-asml-micron-061154140.html?.tsrc=rss",
+   "published": "2026-12-03T06:11:54+00:00",
+   "tickers": [
+    "MU",
+    "ASML"
+   ],
+   "summary_ko": [
+    "마이크론의 자본 지출 전망이 ASML 홀딩에 미치는 영향과 밸런타인 논쟁을 다뤘다.",
+    "마이크론의 향후 설비투자 증가 예상과 최근 ASML 주가 하락 흐름을 언급했다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "c9b24255616afe6c",
    "kind": "youtube",
@@ -61469,75 +61522,6 @@
    ],
    "summary_ko": [
     "엔비디아가 키옥시아 메모리 수정을 테스트하면서 관련 종목들이 상승했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "e8a8a8197c53ddc8",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia stops shipping AI servers to 4 Southeast Asian countries- FT",
-   "excerpt": "Investing.com-- Nvidia has told its manufacturing partners to halt server shipments to four Southeast Asian countries amid tighter U.S. export controls, the Financial Times reported on Thursday.",
-   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-stops-shipping-ai-servers-062916311.html?.tsrc=rss",
-   "published": "2026-11-26T06:29:16+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "파이낸셜타임스는 엔비디아가 미국의 강화된 수출 통제 속에서 동남아 4개국으로의 AI 서버 선적을 중단했다고 보도했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "ddfff9bda9a4e2aa",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Kioxia jumps 14% after Nvidia collaboration as chip stocks rebound",
-   "excerpt": "Investing.com -- Kioxia Holdings shares surged on Thursday, extending a sharp rebound in Japanese semiconductor stocks after the memory chipmaker announced a collaboration with Nvidia to expand effective GPU memory capacity using its solid-state drives.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/kioxia-jumps-14-nvidia-collaboration-062844097.html?.tsrc=rss",
-   "published": "2026-11-26T06:28:44+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "키옥시아는 엔비디아와의 협업 발표 이후 주가가 급등했다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "a47d48b90855dd2a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "IonQ Stock Has The Bull Case Changed After Raised Revenue Guidance",
-   "excerpt": "IonQ reported its sixth consecutive record quarter, with third quarter revenue of US$173.8 million and higher 2026 guidance of US$505 million to US$515 million, supported by a stronger backlog, government contracts such as a DARPA agreement, and continued investment in quantum hardware, networking and sensing. The company coupled this operational momentum with technical progress, including a reported 99.99% two qubit gate fidelity and government validation through DARPA’s Quantum...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/ionq-stock-bull-case-changed-061727547.html?.tsrc=rss",
-   "published": "2026-11-26T06:17:27+00:00",
-   "tickers": [
-    "IONQ"
-   ],
-   "summary_ko": [
-    "아이온큐는 3분기 매출과 향후 가이던스를 상향 조정하며 6분기 연속 최대 실적을 기록했다고 밝혔다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "0ba9ea076dc9ba8e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Joby Aviation (JOBY) Climbs Ahead of Major Dubai Milestone",
-   "excerpt": "Joby Aviation Inc. (NYSE:JOBY) is one of the 10 Stocks Stealing the Spotlight. Joby Aviation grew its share price by 11.11 percent on Wednesday to end at $3.9 apiece as investor optimism grew ahead of its upcoming electric air taxi test flight in Dubai. Earlier this year, Joby Aviation Inc. (NYSE:JOBY) revised its Dubai air […]",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/joby-aviation-joby-climbs-ahead-061436621.html?.tsrc=rss",
-   "published": "2026-11-26T06:14:36+00:00",
-   "tickers": [
-    "JOBY"
-   ],
-   "summary_ko": [
-    "조비 에비에이션은 두바이 에어택시 시험 비행을 앞두고 주가가 상승했다고 다뤘다.",
-    "투자자들의 기대감이 커지면서 주가가 11.11퍼센트 올랐다고 전했다."
    ],
    "tone": "pos"
   }
