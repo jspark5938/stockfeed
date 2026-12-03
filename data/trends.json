@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:30:32.787034+00:00",
+ "updated": "2026-12-03T06:00:38.602887+00:00",
  "trends": [
   {
    "ticker": "JOBY",
@@ -39,9 +39,9 @@
   {
    "ticker": "CRM",
    "name_ko": "세일즈포스",
-   "mentions_24h": 38,
+   "mentions_24h": 39,
    "mentions_prev_24h": 17,
-   "ratio": 2.24
+   "ratio": 2.29
   },
   {
    "ticker": "BA",
@@ -114,10 +114,24 @@
    "ratio": 1.17
   },
   {
+   "ticker": "BAC",
+   "name_ko": "뱅크오브아메리카",
+   "mentions_24h": 15,
+   "mentions_prev_24h": 15,
+   "ratio": 1.0
+  },
+  {
    "ticker": "WMT",
    "name_ko": "월마트",
    "mentions_24h": 10,
    "mentions_prev_24h": 10,
+   "ratio": 1.0
+  },
+  {
+   "ticker": "PANW",
+   "name_ko": "팔로알토",
+   "mentions_24h": 9,
+   "mentions_prev_24h": 9,
    "ratio": 1.0
   },
   {
@@ -149,13 +163,6 @@
    "ratio": 1.0
   },
   {
-   "ticker": "BAC",
-   "name_ko": "뱅크오브아메리카",
-   "mentions_24h": 14,
-   "mentions_prev_24h": 15,
-   "ratio": 0.93
-  },
-  {
    "ticker": "TSM",
    "name_ko": "TSMC",
    "mentions_24h": 11,
@@ -170,27 +177,6 @@
    "ratio": 0.91
   },
   {
-   "ticker": "ORCL",
-   "name_ko": "오라클",
-   "mentions_24h": 24,
-   "mentions_prev_24h": 27,
-   "ratio": 0.89
-  },
-  {
-   "ticker": "PANW",
-   "name_ko": "팔로알토",
-   "mentions_24h": 8,
-   "mentions_prev_24h": 9,
-   "ratio": 0.89
-  },
-  {
-   "ticker": "TSLA",
-   "name_ko": "테슬라",
-   "mentions_24h": 42,
-   "mentions_prev_24h": 49,
-   "ratio": 0.86
-  },
-  {
    "ticker": "HOOD",
    "name_ko": "로빈후드",
    "mentions_24h": 11,
@@ -198,11 +184,25 @@
    "ratio": 0.85
   },
   {
+   "ticker": "TSLA",
+   "name_ko": "테슬라",
+   "mentions_24h": 42,
+   "mentions_prev_24h": 50,
+   "ratio": 0.84
+  },
+  {
    "ticker": "NVO",
    "name_ko": "노보노디스크",
    "mentions_24h": 5,
    "mentions_prev_24h": 6,
    "ratio": 0.83
+  },
+  {
+   "ticker": "ORCL",
+   "name_ko": "오라클",
+   "mentions_24h": 23,
+   "mentions_prev_24h": 28,
+   "ratio": 0.82
   },
   {
    "ticker": "DELL",
@@ -257,15 +257,15 @@
    "ticker": "NVDA",
    "name_ko": "엔비디아",
    "mentions_24h": 253,
-   "mentions_prev_24h": 344,
-   "ratio": 0.74
+   "mentions_prev_24h": 345,
+   "ratio": 0.73
   },
   {
    "ticker": "AMZN",
    "name_ko": "아마존",
-   "mentions_24h": 73,
-   "mentions_prev_24h": 103,
-   "ratio": 0.71
+   "mentions_24h": 70,
+   "mentions_prev_24h": 106,
+   "ratio": 0.66
   },
   {
    "ticker": "MSFT",
