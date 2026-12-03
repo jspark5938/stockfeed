@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-03T09:30:31.575002+00:00",
+ "updated": "2026-12-03T10:00:39.195539+00:00",
  "posts": [
+  {
+   "id": "a85c15ea753b1f93",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Market Chatter: Uber's South African EV Partner Raises $42 Million for Fleet Expansion",
+   "excerpt": "Uber Technologies' (UBER) South African electric-vehicle partner, Valternative, raised 737 million r",
+   "url": "https://finance.yahoo.com/energy/articles/market-chatter-uber-apos-south-094258657.html?.tsrc=rss",
+   "published": "2026-12-03T09:42:58+00:00",
+   "tickers": [
+    "UBER"
+   ],
+   "summary_ko": [
+    "우버의 남아프리카공화국 전기차 파트너사가 차량 함대 확장을 위해 자금을 조달했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "86fc2bf20ce189b6",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Huang to make public testimony; Salesforce shares slide - what’s moving markets",
+   "excerpt": "Investing.com - U.S. stock futures are lower ahead of Nvidia CEO Jensen Huang’s public testimony before a Senate committee, while investors were also gearing up for the release of an all-important U.S. employment report later this week. Elsewhere, Salesforce shares slump as the software group’s underwhelming outlook raises worries about growing AI competition.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/huang-public-testimony-salesforce-shares-093519233.html?.tsrc=rss",
+   "published": "2026-12-03T09:35:19+00:00",
+   "tickers": [
+    "NVDA",
+    "CRM"
+   ],
+   "summary_ko": [
+    "엔비디아 CEO의 상원 청문회 증언과 고용 보고서 발표를 앞두고 주가지수 선물이 하락했다고 다뤘다.",
+    "세일즈포스는 부진한 전망으로 AI 경쟁 우려가 커지며 주가가 하락했다고 언급했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "362c8481bc1a3625",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Why Nvidia's Employee Ratings Matter After the CEO's Return",
+   "excerpt": "Nvidia's workers rated its leadership among the best in the country before the recent scandal.",
+   "url": "https://www.fool.com/investing/2026/12/03/why-nvidia-s-employee-ratings-matter-after-the-ceo-s-return/?.tsrc=rss",
+   "published": "2026-12-03T09:35:02+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "최근 스캔들 이전에 엔비디아 직원들이 리더십을 높게 평가했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "c54a297bc3ff6fbe",
+   "kind": "youtube",
+   "source": "Fox Business",
+   "author": "Fox Business",
+   "title": "FEDERAL SCRUTINY: DOJ investigates Megaspeed over alleged Nvidia chip smuggling to China",
+   "excerpt": "Rep. Claudia Tenney, R-N.Y., discusses national security concerns as lawmakers press Nvidia CEO Jensen Huang in closed-door hearings on ‘The Evening Edit.’ #business #fox #us Subscribe to Fox Business: Watch more Fox Business Video: Watch Fox Business Network Live: FOX Business Network (FBN) is a financial news channel delivering real-time information across all platforms that impact both Main Street and Wall Street. Headquartered in New York — the business capital of the world — FBN launched in October 2007 and is one of the leading business networks on television. In 2025 it opened the year posting double-digit advantages across business day, market hours and total day viewers in January. Additionally, the network continued to lead business news programming, with each business day progra",
+   "url": "https://www.youtube.com/watch?v=7egMuWPNT68",
+   "published": "2026-12-03T09:30:09+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "법무부가 중국으로의 엔비디아 칩 밀반입 의혹과 관련해 메가스피드를 조사하고 있다고 전했다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "1bb0fa914956d8e0",
    "kind": "youtube",
@@ -53,6 +123,24 @@
    "tone": "neu"
   },
   {
+   "id": "2cf9712ffa84f927",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nvidia Slide Puts Monolithic Power Systems Stock And AI Chip Alternatives In Focus",
+   "excerpt": "AI chip politics just jumped from the backroom to the front page, with Nvidia’s bruising 4% slide around the Senate hearing showing how fast export rules can shake prices. That kind of shock can punish crowded trades while opening space for other semiconductor stocks linked to AI hardware. This piece unpacks that shift and spotlights three companies that now sit closer to the crossfire than most investors realise. The three stocks in this article are just a starter pack. The full screen...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-slide-puts-monolithic-power-091545855.html?.tsrc=rss",
+   "published": "2026-12-03T09:15:45+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "상원 청문회와 맞물린 엔비디아의 주가 하락과 수출 규정의 영향을 다뤘다.",
+    "이러한 변화가 다른 AI 반도체 종목들에 미치는 영향을 조명했다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
    "id": "feca1d82391b32da",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -66,6 +154,23 @@
    ],
    "summary_ko": [
     "이익 성장에 힘입어 12월에 투자한 금액이 5년 뒤 크게 불어날 수 있다고 언급했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "ef967c5c4d014c8b",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Qualcomm (QCOM) Stock Looks Near Fair Value On Fresh AI Rally Optimism",
+   "excerpt": "QUALCOMM has ridden several waves in AI chips and wireless technology, yet the real question for anyone looking at the stock today is whether its current price is properly grounded in the cash the business can generate over time. Over the past 3 years the share price has returned 36.5%, which puts fresh focus on whether that gain lines up with the cash flows investors expect QUALCOMM to produce. Recent developments around AI hardware, ARM based processors and automotive partnerships may...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-qcom-stock-looks-near-091440345.html?.tsrc=rss",
+   "published": "2026-12-03T09:14:40+00:00",
+   "tickers": [
+    "QCOM"
+   ],
+   "summary_ko": [
+    "AI 랠리 낙관론 속에서 퀄컴의 주가가 적정 가치 근처에 있는지 평가했다고 다뤘다."
    ],
    "tone": "pos"
   },
@@ -1092,6 +1197,23 @@
    "tone": "neu"
   },
   {
+   "id": "d111b36cbb0fbc32",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tesla’s November Registrations Rose 66% in 7 European Countries, With France Up 479%. Good News for Q4",
+   "excerpt": "Key TakeawaysTesla registered 20,792 cars across seven European countries in November, up 66% year over year, led by 9,211 in France. The rebound is good news for Tesla’s fourth quarter and the car sales funding its robotaxi and Optimus spending.",
+   "url": "https://www.tikr.com/blog/teslas-november-registrations-rose-66-in-7-european-countries-with-france-up-479-good-news-for-q4?ref=yahoofinance&tlnk=yf-261203-g66fqrv2&.tsrc=rss",
+   "published": "2026-12-03T02:21:53+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "유럽 7개국에서 테슬라의 11월 차량 등록 대수가 전년 동기 대비 증가했다고 밝혔다."
+   ],
+   "tone": "pos"
+  },
+  {
    "id": "da67e8a4e86bd1ce",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -1176,6 +1298,25 @@
    "summary_ko": [
     "스노우플레이크의 주가가 매출 급증에 힘입어 급등했다고 전했다.",
     "해당 클라우드 데이터 관리 기업은 4분기 연속 성장세가 빨라졌다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "83ac6cce62e1b21b",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Disney Is Now “Just 10% Away” From Netflix’s Market Cap as Streaming Profit Nearly Doubles",
+   "excerpt": "Key TakeawaysDisney’s market value is now about 10% short of Netflix’s, after the stock rose more than 40% from its March low. Disney’s streaming operating income rose 97% in fiscal 2026, a scale Skydance and Comcast are still working toward.",
+   "url": "https://www.tikr.com/blog/disney-is-now-just-10-away-from-netflixs-market-cap-as-streaming-profit-nearly-doubles?ref=yahoofinance&tlnk=yf-261203-r4m45mrx&.tsrc=rss",
+   "published": "2026-12-03T01:13:13+00:00",
+   "tickers": [
+    "NFLX",
+    "DIS"
+   ],
+   "summary_ko": [
+    "디즈니의 시가총액이 넷플릭스를 바짝 추격하고 있다고 전했다.",
+    "디즈니의 스트리밍 영업이익이 크게 증가했다고 다뤘다."
    ],
    "tone": "pos"
   },
@@ -61503,78 +61644,6 @@
     "반면 구글, 메타, 애플의 수장들은 이에 대해 입장을 밝히지 않았다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "e8aeb039e0392752",
-   "kind": "youtube",
-   "source": "Fox Business",
-   "author": "Fox Business",
-   "title": "Gordon Chang: This is just common sense",
-   "excerpt": "Gatestone Institute senior fellow Gordon Chang warns that the scandal surrounding Nvidia CEO Jensen Huang could shake up U.S.-China relations on ‘Kudlow.’ #fox #foxbusiness #media Subscribe to Fox Business: Watch more Fox Business Video: Watch Fox Business Network Live: FOX Business Network (FBN) is a financial news channel delivering real-time information across all platforms that impact both Main Street and Wall Street. Headquartered in New York — the business capital of the world — FBN launched in October 2007 and is one of the leading business networks on television. In 2025 it opened the year posting double-digit advantages across business day, market hours and total day viewers in January. Additionally, the network continued to lead business news programming, with each business day p",
-   "url": "https://www.youtube.com/watch?v=g0a5CP3roR8",
-   "published": "2026-11-26T10:00:19+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "고든 창은 엔비디아 CEO 젠슨 황과 관련된 스캔들이 미·중 관계를 흔들 수 있다고 경고했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "0a0caf50a8a2a1ff",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "ASML Can’t Build Enough Machines for 2028. Is a 20% China Risk a Reason to Sell, or Buy More?",
-   "excerpt": "Key TakeawaysDutch lawmakers urged their government to resist the MATCH Act, which Congress may attach to its annual defense bill before the outgoing session ends. ASML expects China to supply about 20% of 2026 sales, or roughly €9 billion on guidance of €44 billion to €45 billion.",
-   "url": "https://www.tikr.com/blog/asml-cant-build-enough-machines-for-2028-is-a-20-china-risk-a-reason-to-sell-or-buy-more?ref=yahoofinance&tlnk=yf-261126-c9rcg432&.tsrc=rss",
-   "published": "2026-11-26T09:54:20+00:00",
-   "tickers": [
-    "ASML"
-   ],
-   "summary_ko": [
-    "ASML의 2026년 중국 매출 비중과 네덜란드 의회의 움직임에 대해 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "039a1f6148264b09",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Dell’s Jeff Clarke: Dell Is “Now a Different Company.” A $132 Billion Backlog Backs Him Up",
-   "excerpt": "Key TakeawaysDell Technologies grew third-quarter revenue 103% to $54. 9 billion and raised its fiscal 2027 forecast to $202 billion, but the stock got little credit.",
-   "url": "https://www.tikr.com/blog/dells-jeff-clarke-dell-is-now-a-different-company-a-132-billion-backlog-backs-him-up?ref=yahoofinance&tlnk=yf-261126-27hg7x9w&.tsrc=rss",
-   "published": "2026-11-26T09:51:02+00:00",
-   "tickers": [
-    "DELL"
-   ],
-   "summary_ko": [
-    "델의 제프 클라크는 회사가 완전히 달라졌다고 밝혔다.",
-    "3분기 매출 급증과 실적 전망 상향을 백로그가 뒷받침한다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "abe961e878564f4e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Arm Drops 20% in a Week as AI Chips Slide. CEO Rene Haas Has “Never Been More Confident”",
-   "excerpt": "Key TakeawaysArm fell 20% in a week as AI chips sold off, AMD and Micron with them. Only news was good: CEO Rene Haas signed on through 2033, ending the Nvidia talk.",
-   "url": "https://www.tikr.com/blog/arm-drops-20-in-a-week-as-ai-chips-slide-ceo-rene-haas-has-never-been-more-confident?ref=yahoofinance&tlnk=yf-261126-r223pw7j&.tsrc=rss",
-   "published": "2026-11-26T09:31:08+00:00",
-   "tickers": [
-    "NVDA",
-    "AMD",
-    "MU"
-   ],
-   "summary_ko": [
-    "AI 칩 주가 하락과 함께 ARM 주가도 일주일간 하락했다고 전했다.",
-    "ARM CEO는 여전히 강한 자신감을 보였다고 다뤘다."
-   ],
-   "tone": "neg"
   }
  ]
 }
