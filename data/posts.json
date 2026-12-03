@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-03T03:30:31.927413+00:00",
+ "updated": "2026-12-03T04:00:38.569555+00:00",
  "posts": [
+  {
+   "id": "e03c60fb2a3a40a7",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Google gives American parents 3 new ways to manage screen time",
+   "excerpt": "A new artificial intelligence tool could make a familiar parenting challenge a little easier.",
+   "url": "https://www.thestreet.com/investing/google-parents-ask-family-link-gemini-ai-assistant-to-manage-childrens-screen-time?.tsrc=rss",
+   "published": "2026-12-03T03:47:00+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "구글이 미국 부모들을 위한 새로운 스크린 타임 관리 기능을 공개했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "729f5826a6f5a410",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Is Netflix Stock a Buy With Disney Closing In on Its Market Value?",
+   "excerpt": "The streaming giant began 2026 worth almost twice as much as Disney, but its lead is down to around 10%.",
+   "url": "https://www.fool.com/investing/2026/12/02/is-netflix-stock-a-buy-with-disney-closing-in-on-its-market-value/?.tsrc=rss",
+   "published": "2026-12-03T03:27:01+00:00",
+   "tickers": [
+    "NFLX",
+    "DIS"
+   ],
+   "summary_ko": [
+    "디즈니가 넷플릭스의 시장 가치를 추격하는 상황에서 넷플릭스 주식에 대해 다뤘다.",
+    "넷플릭스는 2026년 초 디즈니 가치의 약 2배였으나 격차가 10%로 줄었다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "248c7d286247c137",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tesla (TSLA) Faces Chip Venture Delays As Fremont Racism Case Adds Fresh Risk",
+   "excerpt": "Tesla (NasdaqGS:TSLA) and SpaceX's planned Terafab AI chip venture is facing timing setbacks, according to people briefed on the project. Tesla is reported to be in early talks with Intel about manufacturing advanced AI chips for its vehicle and robotics roadmap. A California court issued a preliminary finding that Tesla's Fremont factory fostered a pervasive culture of racism affecting Black workers. The Terafab delay and the Fremont racism finding may influence how investors view the...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/tesla-tsla-faces-chip-venture-031910564.html?.tsrc=rss",
+   "published": "2026-12-03T03:19:10+00:00",
+   "tickers": [
+    "TSLA",
+    "INTC"
+   ],
+   "summary_ko": [
+    "테슬라와 스페이스X의 Terafab AI 칩 합작 사업이 지연에 직면했다고 보도했다.",
+    "캘리포니아 법원은 프리몬트 공장의 인종차별 문제에 대해 예비 판정을 내렸다고 전했다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "b705d76312a0bef1",
    "kind": "news",
@@ -18,6 +73,23 @@
     "스노우플레이크가 제품 매출 전망 상향과 함께 오라클 및 네비우스와의 클라우드 협력 확대를 밝혔다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "6e654748301144ac",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "UnitedHealth Group (UNH) Exits South America On A View The Stock Still Looks Undervalued",
+   "excerpt": "UnitedHealth Group (UNH) has completed the sale of its healthcare operations in Chile and Colombia to Patria Investments in a deal valued at about US$1 billion, marking a clear exit from South America. At a share price of US$359.25, UnitedHealth Group has seen a 1-day share price return of 2.47% and a 7-day gain of 3.77%. However, the 30-day share price return is down 10.29% and the 90-day move is down 10.40%, suggesting recent selling pressure after earlier strength. Over a longer window,...",
+   "url": "https://finance.yahoo.com/healthcare/articles/unitedhealth-group-unh-exits-south-031454372.html?.tsrc=rss",
+   "published": "2026-12-03T03:14:54+00:00",
+   "tickers": [
+    "UNH"
+   ],
+   "summary_ko": [
+    "유나이티드헬스 그룹이 칠레와 콜롬비아의 헬스케어 사업 매각을 완료하며 남미에서 철수했다고 밝혔다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "4f0930f7293445ad",
@@ -85,6 +157,23 @@
    ],
    "summary_ko": [
     "스튜어트 바니가 엔비디아 CEO 젠슨 황의 중국 관련 증언과 감시 상황을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "04477999c3ef42f8",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Disney Nets Character.AI License for $20M, Company Says Deal Is ‘Not a Sale of User Data’",
+   "excerpt": "Character Technologies Inc., also known as Character.AI, said Wednesday that a bankruptcy auction ended with a sale of its chatbot platform and a separate deal to license some of its content and technology to a subsidiary of The Walt Disney Co. (NYSE:DIS). Two Deals Await Court Approval Smirks and Pangs Acquisition LLC was selected as the successful bidder for the platform, including the brand, website, mobile apps, and AI models, with a bid of more than $32 million in cash and valuable consider",
+   "url": "https://finance.yahoo.com/technology/ai/articles/disney-nets-character-ai-license-025428764.html?.tsrc=rss",
+   "published": "2026-12-03T02:54:28+00:00",
+   "tickers": [
+    "DIS"
+   ],
+   "summary_ko": [
+    "디즈니가 Character.AI와 2,000만 달러 규모의 라이선스 계약을 체결했다고 다뤘다."
    ],
    "tone": "neu"
   },
@@ -61354,93 +61443,6 @@
    ],
    "summary_ko": [
     "추수감사절 이전 시장이 변동성을 보인 가운데 다우와 엔비디아 등이 저점에서 반등했다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "2718c04da3d7b177",
-   "kind": "youtube",
-   "source": "The Compound",
-   "author": "The Compound",
-   "title": "The Upper Middle Class Has a New Status Symbol",
-   "excerpt": "On episode 491, Michael Batnick and Ben Carlson discuss: Jensen’s resignation, what this means for Nvidia, why the stock market isn’t down more, hubris is a risk, the end of the AI bubble, semiconductor valuations, hedge fund herding is getting worse, how to bring inflation down, the crypto crash, we need to build more small houses, Bogleheads in Vegas, why action movies were better in the 1990s and more. 👕 Check out The Compound shop: 🎙️Listen to our podcasts: TCAF: Animal Spirits: Ask The Compound: The Compound Newsletter: Linkedin: Instagram: Twitter: Tik Tok: Investing involves the risk of loss. This podcast is for informational purposes only and should not be or regarded as personalized investment advice or relied upon for investment decisions. Josh Brown and Michael Batnick are emplo",
-   "url": "https://www.youtube.com/watch?v=GXLVThq6bYA",
-   "published": "2026-11-26T03:50:26+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "팟캐스트에서 엔비디아의 젠슨 사임과 주가 영향 등을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "3f5ec5ee07984e13",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Michael Burry Says He’s Shorting The Market’s ‘Generals’ As Apple Flashes A Warning Last Seen In 2002",
-   "excerpt": "Burry said he was shorting the market’s “generals” after puts on his preferred targets grew expensive.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-shorting-market-generals-apple-warning-last-seen-in-2002/cNbx7IxR9Ze?.tsrc=rss",
-   "published": "2026-11-26T03:44:40+00:00",
-   "tickers": [
-    "AAPL"
-   ],
-   "summary_ko": [
-    "마이클 베리가 시장의 주요 종목들을 공스하고 있다고 밝혔다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "09d465b2ed000c8c",
-   "kind": "youtube",
-   "source": "Meet Kevin",
-   "author": "Meet Kevin",
-   "title": "THE F**KING BOTTOM",
-   "excerpt": "🚀 Code BlackFriday = LOWEST PRICE EVER on ReinvestOne LIFETIME ACCESS 👉 (ends 11-27, 11:59pm PT)💎 SIGNUP FOR LIQUID with (sponsor) 🔥 Use code MeetKevin when you sign up for Kalshi, and get $25 when you make your first trade! - (Sponsor)💥 Has the stock market hit the bottom? My biggest tell is the Anthropic IPO: it keeps holding its -10% to -20% range, not what a recession sell-off looks like. I cover leverage in Anthropic vs. other AI stocks, the two canaries (the AI bubble and the labor market), GDP and quits, Trump, the election and tariffs, oil, Nvidia on credit watch, SpaceX and Tesla, and why I own a basket of about 34 stocks. 0:00 Has the market hit the bottom? 0:24 Anthropic's $135 price target 1:28 Is AI spending slowing? 3:30 Anthropic's lines and leverage 6:35 The 2 canaries: AI ",
-   "url": "https://www.youtube.com/watch?v=JpC9T7K9NYI",
-   "published": "2026-11-26T03:37:31+00:00",
-   "tickers": [
-    "NVDA",
-    "TSLA"
-   ],
-   "summary_ko": [
-    "증시가 바닥을 쳤는지와 앤트로픽의 주가 범위 등을 다뤘다.",
-    "AI 버블과 노동시장 등 주식 시장의 여러 리스크를 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "6c5696c9d65c4fb4",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "DIS Stock Breaks Above $125 For First Time Since 2022: Disney Retail Bulls Are Talking About A ‘Santa Claus Rally’",
-   "excerpt": "Disney stock hit a four-year high, supported by strong earnings and streaming growth.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/dis-stock-breaks-above-125-for-first-time-since-2022-disney-retail-bulls-are-talking-about-a-santa-claus-rally/cNbxeCdR9ZI?.tsrc=rss",
-   "published": "2026-11-26T03:35:24+00:00",
-   "tickers": [
-    "DIS"
-   ],
-   "summary_ko": [
-    "디즈니 주가가 탄탄한 실적과 스트리밍 성장에 힘입어 상승했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "eb8da709a0217f83",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Cathie Wood Buys More SpaceX Amid Tesla Merger Talks — Ron Baron Says SpaceX Could Make $50B A Year From One Data Center",
-   "excerpt": "Influencer Alexandra Merz says Goldman Sachs and Morgan Stanley give SpaceX a merger edge because they helped take it public and lent it money.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-buys-spacex-tesla-merger-talks-ron-baron-spacex-50b-one-data-center/cNbxeDKR9Z4?.tsrc=rss",
-   "published": "2026-11-26T03:32:35+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "캐시 우드가 테슬라 합병설 속에서 스페이스X 주식을 매수했다고 다뤘다."
    ],
    "tone": "pos"
   }
