@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-03T10:30:33.305411+00:00",
+ "updated": "2026-12-03T11:00:42.601091+00:00",
  "posts": [
+  {
+   "id": "7383e504c2748feb",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "SpaceX Is Trading Around Its $135 IPO Price. Here’s What a $5,000 Investment Could Be Worth By 2027.",
+   "excerpt": "A SpaceX and Tesla merger would alter this projection.",
+   "url": "https://www.fool.com/investing/2026/12/03/spacex-is-trading-around-its-usd135-ipo-price-here-s-what-a-usd5-000-investment-could-be-worth-by-2027/?.tsrc=rss",
+   "published": "2026-12-03T10:50:02+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "스페이스X는 135달러 수준에서 거래되고 있으며 2027년까지의 투자 가치를 다뤘다.",
+    "테슬라와의 합병 가능성이 해당 전망에 영향을 미칠 것이라고 언급했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "afdca6c3e77c3910",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Marc Benioff Just Called It ‘Another Exceptional Quarter.’ Salesforce Stock Sank Anyway. Here’s What Happened the Last 9 Times It Fell This Hard After Earnings",
+   "excerpt": "Salesforce posted record revenue and sank about 10% after hours on a forecast 1% short of estimates. It has fallen 8% or more after earnings 9 times before, and it was higher a year later 8 times.",
+   "url": "https://247wallst.com/investing/2026/12/03/marc-benioff-just-called-it-another-exceptional-quarter-salesforce-stock-sank-anyway-heres-what-happened-the-last-9-times-it-fell-this-hard-after-earnings/?.tsrc=rss",
+   "published": "2026-12-03T10:43:00+00:00",
+   "tickers": [
+    "CRM"
+   ],
+   "summary_ko": [
+    "세일즈포스는 최고 실적을 기록했으나 전망치가 예상치를 밑돌며 시간외 거래에서 하락했다고 전했다.",
+    "과거 실적 발표 후 급락했던 9번의 사례 중 1년을 제외하고는 모두 주가가 상승했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "8ef1a7e67e4e2b16",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "This Super Semiconductor Stock Is Obliterating Nvidia in 2026, and It Could Soar Further in 2027",
+   "excerpt": "This company supplies critical equipment to the semiconductor industry.",
+   "url": "https://www.fool.com/investing/2026/12/03/this-super-semiconductor-stock-obliterating-nvidia-2026-could-soar-2027/?.tsrc=rss",
+   "published": "2026-12-03T10:39:02+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "한 반도체 관련 주식이 2026년에 엔비디아를 앞서고 있으며 2027년에도 추가 상승할 수 있다고 주장했다.",
+    "해당 기업은 반도체 산업에 핵심 장비를 공급한다고 밝혔다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "ba5c7d98635bf1ad",
    "kind": "news",
@@ -21,6 +75,25 @@
    "tone": "pos"
   },
   {
+   "id": "71cba971dd05240c",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Wall Street Futures Decline Ahead of Nvidia Senate Hearing as Salesforce Falls on Weak Outlook: Dow Jones, S&P, Nasdaq",
+   "excerpt": "US stock futures moved lower on Thursday as investors awaited public testimony from Nvidia (NASDAQ:NVDA) Chief Executive Jensen Huang before a Senate committee and Friday’s closely watched US employment report. Meanwhile, Salesforce shares declined sharply in extended trading after the software company issued quarterly guidance below analyst expectations, raising concerns about increasing competition in artificial intelligence.",
+   "url": "https://investorshub.advfn.com/market-news/article/41142/wall-street-futures-decline-ahead-of-nvidia-senate-hearing-as-salesforce-falls-on-weak-outlook-dow-jones-sp-nasdaq?.tsrc=rss",
+   "published": "2026-12-03T10:22:22+00:00",
+   "tickers": [
+    "NVDA",
+    "CRM"
+   ],
+   "summary_ko": [
+    "엔비디아 CEO의 상원 청문회 증언과 고용 보고서 발표를 앞두고 증시 선물 하락세를 다뤘다.",
+    "세일즈포스는 예상치를 밑도는 가이던스로 실망 매물이 출회하며 주가가 하락했다고 전했다."
+   ],
+   "tone": "neg"
+  },
+  {
    "id": "55b454964517b11a",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -36,6 +109,42 @@
     "아마존이 재활용 포장재 개발을 위해 1억 달러 규모의 AI 연구 프로그램을 추진한다고 전했다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "33a17d4568122e25",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Amazon (AMZN) Stock May Be A Bargain After $13B AI Notes Sale",
+   "excerpt": "Amazon.com has delivered strong multi year gains and is pouring money into AI, cloud and data center projects. This raises a simple question for you as a shareholder or prospective buyer: Is the current share price really in line with the cash flows that these investments are expected to produce over time? Over the past 3 years, Amazon.com has returned 81.6%, so a lot of future cash flow strength may already be reflected in expectations. Heavy spending on AI chips, data centers and related...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-amzn-stock-may-bargain-101004121.html?.tsrc=rss",
+   "published": "2026-12-03T10:10:04+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "summary_ko": [
+    "아마존은 AI, 클라우드, 데이터센터에 막대한 자금을 투자하고 있다고 전했다.",
+    "최근 3년간의 높은 상승률로 인해 미래 현금 흐름 기대가 이미 주가에 반영되었을 수 있다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "160d5d82502151a8",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Jensen Huang Was “Gone for a Couple of Weeks.” NVIDIA Is Down 25% in a Month. Time to Load Up?",
+   "excerpt": "Key TakeawaysNVIDIA is down 25% in the past month. Most of that came after Jensen Huang’s China scandal pushed him out as CEO and set off federal and state probes, even though the board brought him back 11 days later.",
+   "url": "https://www.tikr.com/blog/jensen-huang-was-gone-for-a-couple-of-weeks-nvidia-is-down-25-in-a-month-time-to-load-up?ref=yahoofinance&tlnk=yf-261203-7754qgv5&.tsrc=rss",
+   "published": "2026-12-03T10:05:20+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아 주가가 한 달 동안 25% 하락했다고 전했다.",
+    "중국 관련 스캔들로 CEO가 물러났다가 복귀하는 과정에서 연방 및 주 차원의 조사가 진행되었다고 다뤘다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "db6d00f8d74f2ec3",
@@ -106,6 +215,24 @@
     "세일즈포스의 4분기 실적 전망치가 예상치에 미치지 못하면서 주가가 하락했다고 전했다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "1edb580fe62d90c1",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tesla Soars 12% in a Week as CLSA Says It and SpaceX Are “Speeding Towards a Merger”",
+   "excerpt": "Key TakeawaysTesla stock rose 12% in a week, more than twice the Nasdaq 100’s gain, after reports that Tesla and SpaceX are close to an all-stock merger. CLSA upgraded Tesla to Outperform and raised its target to $520 from $400.",
+   "url": "https://www.tikr.com/blog/tesla-soars-12-in-a-week-as-clsa-says-it-and-spacex-are-speeding-towards-a-merger?ref=yahoofinance&tlnk=yf-261203-5pp4fr9f&.tsrc=rss",
+   "published": "2026-12-03T09:50:35+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "테슬라와 스페이스X의 주식 합병설이 제기되면서 테슬라 주가가 일주일간 상승했다고 전했다.",
+    "CLSA는 테슬라의 투자의견을 상향 조정하고 목표가를 높였다고 밝혔다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "a85c15ea753b1f93",
@@ -454,6 +581,24 @@
    "tone": "neg"
   },
   {
+   "id": "c22e747498cb81e2",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Anthropic, Apple Join Call For Encryption Overhaul on AI Threat",
+   "excerpt": "Anthropic PBC, Apple Inc. and other major technology companies backed a call by the US government to overhaul how encryption works due to rapidly evolving threats from artificial intelligence.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-apple-join-call-encryption-082024658.html?.tsrc=rss",
+   "published": "2026-12-03T08:20:24+00:00",
+   "tickers": [
+    "AAPL"
+   ],
+   "summary_ko": [
+    "앤스로픽과 애플 등 주요 기술 기업들이 미국 정부의 암호화 방식 개편 요구를 지지했다고 전했다.",
+    "인공지능 발전으로 인한 위험 증가가 배경이라고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
    "id": "6663d300fc299735",
    "kind": "youtube",
    "source": "Bloomberg Television",
@@ -635,6 +780,43 @@
    "tone": "neu"
   },
   {
+   "id": "2f40c00a756554da",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "40% Upside for Broadcom? Mizuho Thinks So, and Here’s How",
+   "excerpt": "Key TakeawaysMizuho cut its Broadcom price target to $475 from $530 because chip-industry multiples are falling, and kept its Outperform rating, leaving 40% upside. $475 needs only earnings growth: it’s about 16x analysts’ fiscal 2028 EPS estimate, below the stock’s current 20x and its 24x five-year average.",
+   "url": "https://www.tikr.com/blog/40-upside-for-broadcom-mizuho-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261203-4jxpxf9m&.tsrc=rss",
+   "published": "2026-12-03T06:43:59+00:00",
+   "tickers": [
+    "AVGO"
+   ],
+   "summary_ko": [
+    "미즈호는 브로드컴의 목표가를 하향 조정하면서도 투자의견은 유지했다고 전했다.",
+    "향후 실적 성장을 바탕으로 40%의 상승 여력이 있다고 전망했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "2b7f02c10d1485a5",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tencent May Move Up to Half Its Nvidia Budget to Chinese Chips. That’s a Lasting Problem for Nvidia",
+   "excerpt": "Key TakeawaysReuters reports that Tencent may move up to half of the at least $4. 2 billion it planned to spend on Nvidia chips in 2027 to Chinese suppliers, and that Alibaba is moving part of its budget too.",
+   "url": "https://www.tikr.com/blog/tencent-may-move-up-to-half-its-nvidia-budget-to-chinese-chips-thats-a-lasting-problem-for-nvidia?ref=yahoofinance&tlnk=yf-261203-r9j88c5g&.tsrc=rss",
+   "published": "2026-12-03T06:38:55+00:00",
+   "tickers": [
+    "NVDA",
+    "BABA"
+   ],
+   "summary_ko": [
+    "텐센트가 엔비디아 칩 구매 예산의 절반을 중국산 칩으로 전환할 가능성이 있다고 보도했다.",
+    "이는 엔비디아에게 지속적인 문제가 될 수 있다고 지적했다."
+   ],
+   "tone": "neg"
+  },
+  {
    "id": "29bdd009616a59dc",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -724,6 +906,25 @@
    "tone": "neu"
   },
   {
+   "id": "5dda1eb5c790a223",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "AMD’s CFO Expects Revenue to Grow “More Than 80%” in 2027. Here’s What the Stock Prices In",
+   "excerpt": "Key TakeawaysAMD CFO Jean Hu expects 2027 revenue to grow more than 80%, faster than the 75% Nvidia reaffirmed for its next fiscal year. Dell’s record $132.",
+   "url": "https://www.tikr.com/blog/amds-cfo-expects-revenue-to-grow-more-than-80-in-2027-heres-what-the-stock-prices-in?ref=yahoofinance&tlnk=yf-261203-53x284mr&.tsrc=rss",
+   "published": "2026-12-03T05:43:57+00:00",
+   "tickers": [
+    "NVDA",
+    "AMD",
+    "DELL"
+   ],
+   "summary_ko": [
+    "AMD의 최고재무책임자는 2027년 매출이 80% 이상 성장할 것으로 예상한다고 밝혔다."
+   ],
+   "tone": "pos"
+  },
+  {
    "id": "506eac7dc69663c3",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -740,6 +941,24 @@
     "의회가 엔비디아의 대중국 반도체 밀반출 의혹을 조사 중이라고 언급했다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "a4e54a46990a14e3",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Andy Jassy Puts Amazon’s Open Ergo Model “in the Ballpark of the Leading Closed Ones.” That’s a Problem for Anthropic",
+   "excerpt": "Key TakeawaysAmazon launched Ergo, an open-weights coding model, at AWS re:Invent on Dec. 1.",
+   "url": "https://www.tikr.com/blog/andy-jassy-puts-amazons-open-ergo-model-in-the-ballpark-of-the-leading-closed-ones-thats-a-problem-for-anthropic?ref=yahoofinance&tlnk=yf-261203-9j3gvh3c&.tsrc=rss",
+   "published": "2026-12-03T05:32:36+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "summary_ko": [
+    "아마존의 앤디 재시는 오픈 모델인 에르고의 성능이 선두 유료 모델 수준에 근접했다고 밝혔다.",
+    "이는 앤스로픽에게 위협이 될 수 있다고 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "ad95a1539d595f9e",
@@ -2999,6 +3218,24 @@
     "마이크론이 전 거래일보다 1.49% 하락한 720.71달러로 마감했다고 다뤘다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "847a414e329f5e36",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Snowflake surges 7% on strong revenue beat, raised guidance",
+   "excerpt": "Investing.com - Snowflake (NYSE: SNOW) shares rose 7% in premarket trade on Thursday, after the company reported fiscal third-quarter revenue above analyst expectations and raised its full-year product revenue and operating margin forecasts.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-surges-7-strong-revenue-214442019.html?.tsrc=rss",
+   "published": "2026-12-02T21:44:42+00:00",
+   "tickers": [
+    "SNOW"
+   ],
+   "summary_ko": [
+    "스노우플레이크는 예상치를 웃도는 분기 매출을 기록했다고 전했다.",
+    "연간 제품 매출과 영업이익 전망치를 상향 조정한 뒤 프리마켓에서 주가가 상승했다고 밝혔다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "f68389c78a7e316c",
@@ -61607,111 +61844,6 @@
     "11월 24일 화요일에 ETF들이 애플 주식을 매수했다고 전했다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "3fc6fa7329563b6d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Is Nvidia's Drop A Roth Conversion Bargain?",
-   "excerpt": "A fall in your IRA hurts. It also lowers the tax on moving those shares into a Roth IRA. Converting means you pay income tax now on the amount you move. Later, qualified withdrawals from the Roth come out tax-free.",
-   "url": "https://www.trefis.com/stock/qqq/articles/629193/is-nvidia-s-drop-a-roth-conversion-bargain/2026-11-26?.tsrc=rss",
-   "published": "2026-11-26T11:00:34+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 주가 하락이 로스 IRA 전환 시 세금 부담을 낮추는 기회가 될 수 있음을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "d736704c1dd8e588",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Micron's Margins Peaked Before. How Far Did MU Fall?",
-   "excerpt": "Micron Technology kept 86.8% of its sales as gross profit in the three months to Sep 3, 2026. That share is called gross margin. It is what Micron keeps from its sales after paying to make its chips. It is the highest of the 115 quarters in our data, back to February 1998.",
-   "url": "https://www.trefis.com/stock/mu/articles/629179/micron-s-margins-peaked-before-how-far-did-mu-fall/2026-11-26?.tsrc=rss",
-   "published": "2026-11-26T11:00:34+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "마이크론 테크놀로지의 분기 매출 대비 총이익 비중이 역대 최고 수준을 기록했다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "b8e57d96f86e12d0",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia Reportedly Halts AI Server Shipments to Four Southeast Asian Countries Amid Tighter US Export Controls",
-   "excerpt": "Nvidia (NASDAQ:NVDA) has instructed its manufacturing partners to suspend shipments of servers containing its advanced artificial intelligence processors to four Southeast Asian countries following the introduction of tighter US export restrictions, the Financial Times reported on Thursday. Citing three people familiar with the matter, the newspaper said manufacturing partners, including Dell and Supermicro, had informed customers in Malaysia, Singapore, Thailand and Indonesia that Nvidia would",
-   "url": "https://investorshub.advfn.com/market-news/article/40759/nvidia-reportedly-halts-ai-server-shipments-to-four-southeast-asian-countries-amid-tighter-us-export-controls?.tsrc=rss",
-   "published": "2026-11-26T10:59:10+00:00",
-   "tickers": [
-    "NVDA",
-    "SMCI",
-    "DELL"
-   ],
-   "summary_ko": [
-    "미국의 강화된 수출 통제로 엔비디아가 동남아 4개국으로의 AI 서버 선적을 중단했다고 보도했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "72ca7a8dc1beb31f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Micron’s Taiwan Expansion Plans Face Uncertainty Amid Ongoing Labour Dispute",
-   "excerpt": "Micron Technology (NASDAQ:MU) could reconsider its planned investments in Taiwan as an unresolved labour dispute raises concerns over the US memory chipmaker’s future manufacturing expansion, according to a report published by Taiwan’s Commercial Times on Thursday. The report cited Wealth Magazine chairman Hsieh Chin-ho, who warned that deteriorating labour relations could prompt Micron’s board to reassess planned investments totalling NT$1.",
-   "url": "https://investorshub.advfn.com/market-news/article/40757/microns-taiwan-expansion-plans-face-uncertainty-amid-ongoing-labour-dispute?.tsrc=rss",
-   "published": "2026-11-26T10:57:45+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "대만 마이크론이 미해결 노사 분쟁으로 인해 대만 내 투자 계획을 재검토할 수 있다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "f8d7c14561efa4b3",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Lilly, Novo Supplier Bachem Hit by Share Drop After Growth Plans Disappoint",
-   "excerpt": "Bachem Holding shares fell after the Swiss peptide maker, a supplier to both Novo Nordisk and Eli Lilly, outlined plans to boost spending and issued new targets that analysts saw as weaker than anticipated.",
-   "url": "https://www.wsj.com/business/earnings/lilly-novo-supplier-bachem-hit-by-share-drop-after-growth-plans-disappoint-d3bcf6fa?.tsrc=rss",
-   "published": "2026-11-26T10:55:00+00:00",
-   "tickers": [
-    "LLY",
-    "NVO"
-   ],
-   "summary_ko": [
-    "일라이릴리와 노보 노디스크의 공급사인 바켐이 부진한 성장 계획을 발표한 후 주가가 하락했다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "9a3d5f3fe0e99c6c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Jensen Huang Is Back. Here's My Nvidia Stock Prediction for 2027.",
-   "excerpt": "Nvidia shareholders have been on a wild ride over the last couple of weeks.",
-   "url": "https://www.fool.com/investing/2026/11/26/jensen-huang-back-my-nvidia-stock-prediction-2027/?.tsrc=rss",
-   "published": "2026-11-26T10:49:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "최근 엔비디아 주주들이 겪은 변동성 장세를 언급했다."
-   ],
-   "tone": "neu"
   }
  ]
 }
