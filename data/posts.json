@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-03T00:00:41.945580+00:00",
+ "updated": "2026-12-03T00:30:30.744225+00:00",
  "posts": [
+  {
+   "id": "53ebc4e10c93fb32",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Salesforce Inc (CRM) (Q3 2027) Earnings Call Highlights: Record $11. ...",
+   "excerpt": "AI-generated: Salesforce Inc (CRM) topped guidance with 13% revenue growth, explosive AI and Slack momentum, and a $175 million guidance raise, even as FX headwinds and a Q4 cRPO step-down drew investor scrutiny.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-inc-crm-q3-2027-002030359.html?.tsrc=rss",
+   "published": "2026-12-03T00:20:30+00:00",
+   "tickers": [
+    "CRM"
+   ],
+   "summary_ko": [
+    "세일즈포스가 13%의 매출 성장을 기록하며 가이던스를 상회했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "e317a77f4e1df071",
+   "kind": "youtube",
+   "source": "CNBC Television",
+   "author": "CNBC Television",
+   "title": "Jensen Huang testifies while Nvidia GTC is in D.C.",
+   "excerpt": "Nvidia CEO Jensen Huang made a surprise appearance at the company’s GTC conference in Washington, D.C., on Wednesday. The CEO was absent from the conference’s first day as he testified on Capitol Hill. CNBC’s Seema Mody has the details.",
+   "url": "https://www.youtube.com/watch?v=ODd0xE1JlqY",
+   "published": "2026-12-03T00:15:00+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아 CEO 젠슨 황이 워싱턴 D.C. GTC 행사에 깜짝 등장했다고 전했다.",
+    "첫날에는 의회 증언으로 행사에 참석하지 못했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "fd7867b404f8228a",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Exxon called Venezuela 'uninvestable' — now it's touring a heavy crude project there, partly owned by Russia",
+   "excerpt": "President Trump's administration is promoting a $100 billion reconstruction plan for Venezuela's dilapidated energy sector, following the capture of Nicolas Maduro.",
+   "url": "https://finance.yahoo.com/energy/articles/exxon-called-venezuela-uninvestable-now-001500286.html?.tsrc=rss",
+   "published": "2026-12-03T00:15:00+00:00",
+   "tickers": [
+    "XOM"
+   ],
+   "summary_ko": [
+    "트럼프 행정부가 베네수엘라 에너지 부문을 위한 1,000억 달러 규모의 재건 계획을 추진 중이라고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "dafe3c445325b52e",
+   "kind": "youtube",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Why AI Startups Can't Get Enough Computing Power",
+   "excerpt": "Tech giants are pouring billions into AI infrastructure, but Maverick co-founder and CEO Adam Blake says startups are struggling to get the computing power they need. The former Department of Energy official explains why data center financing favors investment-grade hyperscalers, why training a model requires thousands of networked GPUs that are nearly impossible for startups to find, and why so many GPUs sit idle under take-or-pay leases. He also weighs Amazon's new open-weight model in the race with China, Nvidia's US manufacturing push and why GPU futures could lower the cost of capital. Timestamps 0:00 Maverick's Adam Blake 0:21 Salesforce and the AI-native company 1:36 Why startups can't get compute 3:06 Why financing favors the hyperscalers 3:27 A \"GPU bubble\"? 4:25 Why so many GPUs ",
+   "url": "https://www.youtube.com/watch?v=EwH5ENKBZrE",
+   "published": "2026-12-03T00:00:07+00:00",
+   "tickers": [
+    "NVDA",
+    "AMZN",
+    "CRM"
+   ],
+   "summary_ko": [
+    "AI 스타트업들이 필요한 컴퓨팅 파워를 확보하는 데 어려움을 겪고 있다고 다뤘다.",
+    "데이터 센터 자금 조달이 대형 우량 기업에 유리하다고 설명했다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "21b9e9d1e81b13ec",
    "kind": "youtube",
@@ -3884,6 +3956,24 @@
     "이는 과거 굿윌 인더스트리즈에 대한 투자의 연장선이라고 덧붙였다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "f36b7ce9cb3d10e8",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Jeff Bezos Sees a Fourth Pillar for Amazon. Should Nvidia Investors Be Worried?",
+   "excerpt": "Amazon's $7.5 billion Decart AI deal could help the company turn its massive investments in computing infrastructure into a lucrative new source of revenue.",
+   "url": "https://www.barchart.com/story/news/9105547/jeff-bezos-sees-a-fourth-pillar-for-amazon-should-nvidia-investors-be-worried?.tsrc=rss",
+   "published": "2026-12-02T17:57:25+00:00",
+   "tickers": [
+    "NVDA",
+    "AMZN"
+   ],
+   "summary_ko": [
+    "아마존의 AI 관련 거래가 새로운 수익원으로 이어질 수 있는지 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "fc4d6718b268ffc3",
@@ -61295,59 +61385,6 @@
    "summary_ko": [
     "일론 머스크가 빈곤을 없앨 유일한 방법이 있다고 주장했다.",
     "테슬라가 그 해답을 구축하고 있다고 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "e5e0567e3bf39514",
-   "kind": "youtube",
-   "source": "Bloomberg Television",
-   "author": "Bloomberg Television",
-   "title": "Vance: Don’t Think Jensen Huang Needs a Pardon",
-   "excerpt": "\"Balance of Power\" focuses on the intersection of politics and global business. On today's show, Decision Tree Research Founder and CEO Gregory Allen says Jensen Huang should expect intense scrutiny from both Democrats and Republicans when the Nvidia CEO testifies on Capitol Hill next week. Former White House Acting Chief of Staff Mick Mulvaney says President Donald Trump appears out of touch with voters in his handling of the controversy surrounding Nvidia CEO Jensen Huang. American Action Forum President Douglas Holtz-Eakin says a half-point Federal Reserve rate hike would send an important message that policymakers are serious about returning inflation to target. Chapters: 00:01:09 Bloomberg’s Alicia Diaz on Trump Unveils New Round of Tariffs 00:04:32 Power Moves: Top Financial Moves 00",
-   "url": "https://www.youtube.com/watch?v=laGSQbQ7-3I",
-   "published": "2026-11-26T00:11:50+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 CEO 젠슨 황이 의회 청문회에서 양당의 거센 검증을 받을 것이라고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "ab1d51a96bf9c960",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "S&P 500, Nasdaq End Lower But Dow Rebounds As Traders Rotate Out Of AI — NVDA, SPCX, PANW In Focus",
-   "excerpt": "The Nasdaq 100 briefly touched bear market territory on Wednesday before paring some losses.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-but-dow-rebounds-as-traders-rotate-out-of-ai-nvda-spcx-panw-in-focus/cNbx21AR9mC?.tsrc=rss",
-   "published": "2026-11-26T00:09:50+00:00",
-   "tickers": [
-    "NVDA",
-    "PANW"
-   ],
-   "summary_ko": [
-    "투자자들이 AI 관련 종목에서 순환매를 보이면서 나스닥 등은 하락 마감했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "551b1c5c6a3102cf",
-   "kind": "youtube",
-   "source": "Stock Moe",
-   "author": "Stock Moe",
-   "title": "Once in a Lifetime 🚨 Buying Opportunity ‼️ BUYING EVERY SHARE",
-   "excerpt": "1️⃣ *🚨 Black Friday deal Is LIVE Save 50% code BF50!* ➡ 2️⃣ *🚨 Trade $25 Get $50!* ➡ 3️⃣ *🎁 FREE month of Earner Plus + 12 free fractional shares worth up to $3,600 from Webull* ➡ 4️⃣ *🚨Stock Moe's Free Sunday Edition Newsletter* 4️⃣ *🚨 Stock Moe's 4 Step Framework Learning Webinar* ➡ Webull Stock Moe Promotion Terms and Conditions: 📬 FREE SUNDAY NEWSLETTER, COSTS NOTHING Stock Moe just started putting 90% of his dry powder to work in the Nasdaq 100. In this video Moe shows his opening buy (100 shares of QQQM at $260.40, about 17% below the record), why he picked QQQM over QQQ, and the exact plan for the rest: equal weekly buys, 10% held back in cash, and rules written down before he needs them. Then we backtest it. Every 15% drop in the Nasdaq 100 since 1985, what happened 1 year and 3 ye",
-   "url": "https://www.youtube.com/watch?v=T6wxq-zmGjM",
-   "published": "2026-11-26T00:08:36+00:00",
-   "tickers": [
-    "QQQ"
-   ],
-   "summary_ko": [
-    "스톡 모는 현금의 90%를 나스닥 100에 투자하기 시작했다고 밝혔다.",
-    "QQQM을 선택한 이유와 구체적인 매수 계획을 영상에서 다뤘다."
    ],
    "tone": "pos"
   }
