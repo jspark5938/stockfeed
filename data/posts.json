@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-03T04:00:38.569555+00:00",
+ "updated": "2026-12-03T04:30:36.479066+00:00",
  "posts": [
+  {
+   "id": "2e2738136a62c8b4",
+   "kind": "youtube",
+   "source": "Fox Business",
+   "author": "Fox Business",
+   "title": "We must win this ‘ECONOMIC WAR’: Rep Claudia Tenney #shorts",
+   "excerpt": "Rep. Claudia Tenney, R-N.Y., discusses national security concerns as lawmakers press Nvidia CEO Jensen Huang in closed-door hearings on ‘The Evening Edit.’ #business Subscribe to Fox Business: Watch more Fox Business Video: Watch Fox Business Network Live: FOX Business Network (FBN) is a financial news channel delivering real-time information across all platforms that impact both Main Street and Wall Street. Headquartered in New York — the business capital of the world — FBN launched in October 2007 and is one of the leading business networks on television. In 2025 it opened the year posting double-digit advantages across business day, market hours and total day viewers in January. Additionally, the network continued to lead business news programming, with each business day program placing",
+   "url": "https://www.youtube.com/watch?v=keTMaDCf4J8",
+   "published": "2026-12-03T04:00:22+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "클라우디아 테니 하원의원이 국가안보 우려와 엔비디아 CEO 젠슨 황과의 비공개 청문회에 대해 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "e03c60fb2a3a40a7",
    "kind": "news",
@@ -1328,6 +1345,25 @@
    ],
    "summary_ko": [
     "월트 디즈니가 디즈니플러스 앱에 헐루 콘텐츠와 라이브 TV를 통합했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "bc8e86c8d5280ffe",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "INTC Stock Could Win as Tesla Reportedly Looks to Intel for AI Chip Help",
+   "excerpt": "Tesla is reportedly in talks with Intel over custom AI chip production. Here’s what the news really means for INTC shares.",
+   "url": "https://www.barchart.com/story/news/9109362/intc-stock-could-win-as-tesla-reportedly-looks-to-intel-for-ai-chip-help?.tsrc=rss",
+   "published": "2026-12-02T22:13:51+00:00",
+   "tickers": [
+    "TSLA",
+    "INTC"
+   ],
+   "summary_ko": [
+    "테슬라가 맞춤형 AI 칩 생산을 위해 인텔과 협력 논의 중이라는 보도를 다뤘다.",
+    "해당 소식이 인텔 주가에 어떤 의미를 갖는지 분석했다."
    ],
    "tone": "pos"
   },
@@ -61341,108 +61377,6 @@
    ],
    "summary_ko": [
     "제프리스가 알리바바에 대한 매수 의견을 유지하며 목표주가를 제시한 내용을 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "a719672666013e5a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "MegazoneCloud Launches Its Amazon Quick Center of Excellence to Turn Enterprise Data Into Autonomous Action",
-   "excerpt": "MegazoneCloud (CEO: Doug Yeum), a leading AI and cloud company, today announced the official launch of its Amazon Quick Center of Excellence (CoE). The dedicated delivery practice is built for the last mile of enterprise AI where most initiatives stall between a promising pilot and a governed production system people actually use. It directly addresses the defining question on every leadership agenda: how much work should run autonomously, and under whose oversight?",
-   "url": "https://finance.yahoo.com/technology/ai/articles/megazonecloud-launches-amazon-quick-center-042800157.html?.tsrc=rss",
-   "published": "2026-11-26T04:28:00+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "메가존클라우드가 기업 데이터를 자율형 실행으로 전환하기 위해 아마존 퀵 탁월성 센터를 출범했다고 밝혔다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "230049ef4a864b94",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia Reportedly Sold Its Most Advanced AI Chips to US Firms Controlled by Chinese Parents as Jensen Huang Set to Face Congress",
-   "excerpt": "Nvidia Corp. (NASDAQ:NVDA) has reportedly sold its most advanced chips to at least two U.S. companies controlled by Chinese-owned firms, as CEO Jensen Huang prepares to face lawmakers next week. Firms Hold Nvidia Partner Status Ricloud AI Inc., Nvidia’s cloud partner headquartered in San Jose, is controlled by Yuxing InfoTech Investment Holdings, based in Shenzhen and listed in Hong Kong, while Aivres Systems Inc., based in Fremont, was formerly known as Inspur, after its Chinese parent, accordi",
-   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-reportedly-sold-most-advanced-042255874.html?.tsrc=rss",
-   "published": "2026-11-26T04:22:55+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아가 중국계 모기업이 통제하는 미국 기업들에 최첨단 칩을 판매했다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "0f8d8fb83e8ef32c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Kioxia and NVIDIA Collaborate to Expand Effective High-Bandwidth Memory Capacity with SSDs",
-   "excerpt": "TOKYO, November 26, 2026--Kioxia and NVIDIA collaborate to extend effective GPU memory capacity to petabyte scale using NVIDIA SCADA software and Kioxia SSDs.",
-   "url": "https://finance.yahoo.com/technology/ai/articles/kioxia-nvidia-collaborate-expand-effective-041900475.html?.tsrc=rss",
-   "published": "2026-11-26T04:19:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "키오시아와 엔비디아가 SSD를 활용해 고대역폭 메모리 용량을 확장하기 위해 협력한다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "380b637d8b7badf5",
-   "kind": "youtube",
-   "source": "Solving The Money Problem",
-   "author": "Solving The Money Problem",
-   "title": "Ark Invest On Tesla's INSANE Reality View, FSD 15 & Robotaxi Rollout",
-   "excerpt": "► AG1 (FREE Welcome Kit: Vitamin D3+K2 & Travel Packs) ► My 20-year Tesla & SpaceX Valuation: ► Browse NEW Merch! ► Join Patreon: ► Subscribe on X (early access): ► UNLOCK 350+ Exclusive Videos: Want More Content? Early Access? My 20-year Tesla & SpaceX Valuation Model? Check the pinned comment! AFFILIATE DISCLOSURE: I earn a commission on every purchase made through my links. 🚀 SUPPORT THE CHANNEL ON PATREON ◆ Patreon BECOME A MEMBER OF THE CHANNEL ◆ Join CHANNEL MERCH ◆ Merch Store ◆ Don’t Bet Against Elon Mug ◆ Don’t Bet Against Elon Hat ◆ Don’t Bet Against Elon Tee ◆ Don’t Bet Against Elon Premium Hoodie AFFILIATES - Health/Wellness/Peak Performance ◆ AG1 (Comprehensive and Convenient Daily Nutrition) FREE Welcome Kit including Vitamin D3+K2 and AG1 Travel Packs AFFILIATE DISCLOSURE: I",
-   "url": "https://www.youtube.com/watch?v=XXAP6Jq-52c",
-   "published": "2026-11-26T04:15:24+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "아크 인베스트가 테슬라의 FSD 15와 로보택시 출시 등을 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "d337d6481ba25a2b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "‘I Don’t Think He Needs a Pardon at All’: JD Vance Defends Nvidia CEO Jensen Huang as Crypto Bettors Put Him Atop Trump’s List",
-   "excerpt": "Vice President JD Vance said on Wednesday he has seen no evidence that Jensen Huang committed a crime, even as prediction markets wagered on the reinstated Nvidia Corp. (NASDAQ:NVDA) CEO’s pardon. Vance Says Huang Isn’t Under Investigation In a CBS...",
-   "url": "https://www.benzinga.com/markets/prediction-markets/26/11/63659548/jd-vance-jensen-huang-trump-pardon-nvidia?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-   "published": "2026-11-26T04:14:03+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "JD 밴스 부통령은 엔비디아 CEO 젠슨 황이 범죄를 저질렀다는 증거를 보지 못했다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "c252944f769ae234",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Dow Jones Futures Rise After Nasdaq Slashes Losses In Wild Market Ride",
-   "excerpt": "The market went on a wild ride before Thanksgiving, but the Dow and Anthropic reversed higher while the Nasdaq and Nvidia came well off lows.",
-   "url": "https://finance.yahoo.com/m/158e82fc-b889-34b6-8704-99a49e9a83ae/dow-jones-futures-rise-after.html?.tsrc=rss",
-   "published": "2026-11-26T04:06:32+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "추수감사절 이전 시장이 변동성을 보인 가운데 다우와 엔비디아 등이 저점에서 반등했다고 전했다."
    ],
    "tone": "pos"
   }
