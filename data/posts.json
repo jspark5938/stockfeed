@@ -1,6 +1,59 @@
 {
- "updated": "2026-12-04T08:00:38.809709+00:00",
+ "updated": "2026-12-04T08:23:44.864264+00:00",
  "posts": [
+  {
+   "id": "f38c37402a62f2ba",
+   "kind": "youtube",
+   "source": "Bloomberg Television",
+   "author": "Bloomberg Television",
+   "title": "Houthi Missile Debris Injures 4 in Riyadh, Eisenkot Faces Sunday Deadline",
+   "excerpt": "Saudi authorities say debris from an intercepted Houthi missile injured four people after falling on a Riyadh office tower, as renewed attacks keep regional security and oil supply risks in focus. Oil holds recent declines as traders balance Middle East tensions against concerns about a global supply glut. Nvidia CEO Jensen Huang faces growing scrutiny after bruising congressional testimony over chip diversion, national-security risks and undisclosed relationships. Senators signal that more questions are coming, while Huang says he remains confident Nvidia chips are not being diverted to China. Ivana Delevska of Spear Invest says the hearings are largely a non-event compared with broader national-security concerns. Markets remain volatile. Asian stocks rise, but Bitcoin falls toward a two-",
+   "url": "https://www.youtube.com/watch?v=IPVbvM_c2u8",
+   "published": "2026-12-04T08:19:01+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아 젠슨 황 CEO가 의회 청문회에서 안보 리스크 등에 대해 증언했다고 다뤘다.",
+    "황 CEO는 중국으로의 칩 우회 유출 우려에 대해 자신감을 보였다고 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "81d8db38164b22b4",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Bill Gates warns Congress AI will soon beat people at most tasks and erase many jobs for good",
+   "excerpt": "Microsoft co-founder Bill Gates joined the growing list of tech heavyweights warning about artificial intelligence this week.",
+   "url": "https://finance.yahoo.com/technology/article/bill-gates-warns-congress-ai-will-soon-beat-people-at-most-tasks-and-erase-many-jobs-for-good-080200172.html?.tsrc=rss",
+   "published": "2026-12-04T08:02:00+00:00",
+   "tickers": [
+    "MSFT"
+   ],
+   "summary_ko": [
+    "빌 게이츠가 AI가 곧 대부분의 업무에서 인간을 추월할 것이라고 경고했다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "ddc3c83287c80426",
+   "kind": "youtube",
+   "source": "Bloomberg Television",
+   "author": "Bloomberg Television",
+   "title": "AI Stocks Tumble as OpenAI Concerns Spark Fresh Selloff",
+   "excerpt": "Bloomberg Daybreak Europe is your essential morning viewing to stay ahead. Live from Brussels, we set the agenda for your day, catching you up with overnight markets news from the US and Asia. And we'll tell you what matters for investors in Europe, giving you insight before trading begins. Stocks dropped along with US equity-index futures and precious metals after a report that OpenAI was falling short of internal revenue targets revived doubts about the durability of the AI trade. Jensen Huang’s three hours of public testimony laid bare the bipartisan frustration over Nvidia’s security practices and signaled his leadership of the world’s leading AI-chip company will remain under scrutiny. The cryptocurrency market’s total value fell below $2 trillion for the first time in two years as fe",
+   "url": "https://www.youtube.com/watch?v=zGBccCtLuKM",
+   "published": "2026-12-04T08:01:25+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "오픈AI의 매출 부진 우려로 AI 관련 주가가 하락했다고 보도했다.",
+    "젠슨 황 CEO가 의회 청문회에서 보안 관행 등에 대해 질의를 받았다고 전했다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "c93d85963655e13e",
    "kind": "news",
@@ -75,6 +128,23 @@
    "tone": "neg"
   },
   {
+   "id": "7b08b081421ad12e",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "The Zacks Analyst Blog Highlights Eli Lilly, Mastercard, Marvell and Spruce Power",
+   "excerpt": "LLY, MA, MRVL and SPRU feature in new analyst reports, highlighting growth drivers, strategic opportunities and key business risks.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-eli-070500739.html?.tsrc=rss",
+   "published": "2026-12-04T07:05:00+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "summary_ko": [
+    "일라이릴리를 비롯한 기업들의 성장 동력과 리스크를 분석 보고서가 다뤘다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
    "id": "33523915530b5227",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -92,6 +162,25 @@
     "미국 3대 지수는 주간 상승 마감을 앞두고 있으며 QQQ가 선두를 차지했다고 다뤘다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "05a5d96116910dae",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "The Zacks Analyst Blog Highlights Costco, Walmart and BJ's Wholesale Club",
+   "excerpt": "COST's November sales climbed 11.9%, driven by strong comparable sales and digital growth, while WMT and BJ also delivered solid retail momentum.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-costco-065100647.html?.tsrc=rss",
+   "published": "2026-12-04T06:51:00+00:00",
+   "tickers": [
+    "COST",
+    "WMT"
+   ],
+   "summary_ko": [
+    "코스트코의 11월 매출이 비교 매출과 디지털 성장에 힘입어 11.9% 증가했다고 밝혔다.",
+    "월마트와 BJ즈도 견조한 소매 성세를 보였다고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "34acd070eea7e533",
@@ -72468,25 +72557,6 @@
    "summary_ko": [
     "엔비디아가 젠슨 황을 CEO로 재선임하면서 기술주가 급등했다고 전했다.",
     "그러나 최근의 변동성이 AI 투자에 새로운 국면을 의미하는지 우려가 이어진다고 보도했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "1cf7181e48325cb0",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Airbnb CEO Brian Chesky says staff call him a ‘control freak’—but that he learned it from Apple’s Steve Jobs",
-   "excerpt": "Aribnb's billionaire CEO Brian Chesky called Apple’s Steve Jobs a 'control freak,' before admitting Airbnb workers probably say the same about him.",
-   "url": "https://finance.yahoo.com/small-business/articles/airbnb-ceo-brian-chesky-says-080100881.html?.tsrc=rss",
-   "published": "2026-11-27T08:01:00+00:00",
-   "tickers": [
-    "AAPL",
-    "ABNB"
-   ],
-   "summary_ko": [
-    "에어비앤비 CEO 브라이언 체스키가 애플의 스티브 잡스에게서 통제 광적인 성향을 배웠다고 언급했다.",
-    "자신도 직원들로부터 그런 말을 듣는다고 인정했다고 전했다."
    ],
    "tone": "neu"
   }
