@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-04T08:30:31.037015+00:00",
+ "updated": "2026-12-04T09:00:38.375903+00:00",
  "posts": [
+  {
+   "id": "5c1b14c0a31ce98f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "European shares slip as AI doubts and Nvidia grilling snap six-day streak",
+   "excerpt": "Investing.com - European equities retreated on Friday, poised to snap a six-session winning streak as fresh cracks in the artificial intelligence narrative battered semiconductor stocks and caution gripped trading floors ahead of a U.S. jobs report that could fuel wagers for steeper interest rate hikes.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-slip-ai-doubts-084044560.html?.tsrc=rss",
+   "published": "2026-12-04T08:40:44+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "인공지능에 대한 의구심과 엔비디아 관련 우려로 유럽 증시가 하락했다고 전했다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "f38c37402a62f2ba",
    "kind": "youtube",
@@ -92,6 +109,42 @@
    "tone": "neg"
   },
   {
+   "id": "331547fb687c5cef",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler",
+   "excerpt": "CRM, CSCO, CRWD, TSM and MDB offer big data exposure, backed by AI demand, strong guidance, expanding platforms and improving earnings prospects.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-salesforce-074600231.html?.tsrc=rss",
+   "published": "2026-12-04T07:46:00+00:00",
+   "tickers": [
+    "TSM",
+    "CRM",
+    "CRWD"
+   ],
+   "summary_ko": [
+    "세일즈포스, 크라우드스트라이크, 대만 반도체 등이 AI 수요와 실적 개선 전망에 힘입어 빅데이터 노출을 제공한다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "4c16b4ead2ed8412",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "‘At Least 50% Below Where It Should Be’: Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave China Chaos Behind",
+   "excerpt": "Futurum Group CEO Daniel Newman believes Nvidia Corp. (NASDAQ:NVDA) could be worth more than $300 per share based on its earnings potential, arguing that geopolitical uncertainty and company-specific controversies are keeping investors cautious. Daniel Newman Sees Nvidia Stock At $320 On Thursday, Newman took to X and said Nvidia shares were significantly undervalued, adding that the stock was \"at least 50% below where it should be\" under normal circumstances. Sharing a clip from his Fox News ap",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/least-50-below-where-futurum-074124716.html?.tsrc=rss",
+   "published": "2026-12-04T07:41:24+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "퓨투룸 그룹 CEO는 지정학적 불확실성이 해소된다면 엔비디아 주가가 300달러를 넘어설 수 있다고 전망했다."
+   ],
+   "tone": "pos"
+  },
+  {
    "id": "c93d85963655e13e",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -145,6 +198,23 @@
     "투자자들은 변동성이 낮고 시가총액이 큰 펀드를 선호했다고 다뤘다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "5bc73b3e258094f8",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Jensen Huang Faces Bipartisan Grilling During Hearing on Capitol Hill",
+   "excerpt": "Senators from both sides of the aisle questioned Jensen Huang about chip smuggling and his relationship with Alice Huang. WSJ's Amrith Ramkumar breaks down the three-hour hearing and what's next for the Nvidia CEO.",
+   "url": "https://finance.yahoo.com/video/jensen-huang-faces-bipartisan-grilling-071300636.html?.tsrc=rss",
+   "published": "2026-12-04T07:13:00+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아 CEO 젠슨 황이 의회 청문회에서 양당 의원들의 질의를 받았다고 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "787ab6abdf2596cc",
@@ -72524,40 +72594,6 @@
    "summary_ko": [
     "SPHD가 10년 동안 SCHD보다 성과가 부진했다고 다뤘다.",
     "AI 투자 열기가 식고 성장주 선호가 꺾이면 SPHD가 유리할 수 있다고 전망했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "b4169ea274e09dd0",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Is Netflix Stock Underperforming the Nasdaq?",
-   "excerpt": "Netflix has trailed the Nasdaq considerably, although Wall Street maintains a positive stance on its longer-term prospects.",
-   "url": "https://www.barchart.com/story/news/9028797/is-netflix-stock-underperforming-the-nasdaq?.tsrc=rss",
-   "published": "2026-11-27T08:51:57+00:00",
-   "tickers": [
-    "NFLX"
-   ],
-   "summary_ko": [
-    "넷플릭스는 나스닥에 비해 부진했으나 월스트리트는 장기 전망을 긍정적으로 본다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "c90f34e3d1b8b42d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Uber Secures Approximately 87% of Delivery Hero Shares Following End of Additional Acceptance Period",
-   "excerpt": "SAN FRANCISCO, November 27, 2026--Uber International Technologies II Corporation (the \"Bidder\"), an indirect wholly-owned subsidiary of Uber Technologies, Inc. (NYSE: UBER; together with its subsidiaries, including the Bidder, \"Uber\"), today announced the final results of its voluntary public takeover offer for all outstanding registered shares of Delivery Hero SE (\"Delivery Hero\", ISIN DE000A2E4K43) not already held by the Bidder (the \"Offer\").",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/uber-secures-approximately-87-delivery-084500592.html?.tsrc=rss",
-   "published": "2026-11-27T08:45:00+00:00",
-   "tickers": [
-    "UBER"
-   ],
-   "summary_ko": [
-    "우버가 딜리버리 히어로의 공개 매수 최종 결과 지분 약 87%를 확보했다고 발표했다."
    ],
    "tone": "neu"
   }
