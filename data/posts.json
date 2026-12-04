@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-04T00:00:47.609264+00:00",
+ "updated": "2026-12-04T00:30:44.627573+00:00",
  "posts": [
+  {
+   "id": "7d35b493be629cb3",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Dell Technologies Sees $60 Billion in AI Orders as Supply Crunch Looms in 2027",
+   "excerpt": "Dell Technologies (NYSE:DELL) is seeing strong demand for AI infrastructure and traditional servers, with supply constraints expected to widen in calendar 2027, Vice Chairman and Chief Operating Officer Jeff Clarke said at the UBS Global Tech Conference. Clarke said Dell booked $60 billion in AI or",
+   "url": "https://www.marketbeat.com/instant-alerts/event-dell-technologies-sees-60-billion-in-ai-orders-as-supply-crunch-looms-in-2027-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+   "published": "2026-12-04T00:14:28+00:00",
+   "tickers": [
+    "DELL"
+   ],
+   "summary_ko": [
+    "델 테크놀로지스가 AI 인프라 등에서 강력한 수요를 확인했다고 밝혔다.",
+    "2027년에는 공급 제약이 더 심화될 것이라고 전망했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "d6717d76b50b83a2",
+   "kind": "youtube",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nvidia's China Problem Just Got a Lot More Expensive",
+   "excerpt": "Jensen Huang said for the first time that computers loaded with Nvidia chips are being smuggled into China, and Deirdre Bosa explains why Washington is about to make tracking every chip Nvidia's job. Octahedron Capital founder and CIO Ram Parameswaran explains why AI supply chains are so hard to police, whether chips could end up regulated like banks, what it would mean for Nvidia if sales to China and affiliated countries dried up, and why he stepped away from the stock more than a year ago. Timestamps 0:00 The admission that could cost Nvidia 1:23 Should Nvidia have to track every chip? 4:23 Lessons from the Super Micro case 4:56 Can chipmakers police their supply chains? 6:07 Will chips be regulated like banks? 7:22 What if China sales disappear? 8:37 Why Ram stepped away from Nvidia #n",
+   "url": "https://www.youtube.com/watch?v=jxcRhiy2tRQ",
+   "published": "2026-12-04T00:00:39+00:00",
+   "tickers": [
+    "NVDA",
+    "SMCI"
+   ],
+   "summary_ko": [
+    "엔비디아 칩이 중국으로 밀반입되고 있다는 사실이 언급되었다.",
+    "워싱턴이 칩 추적을 엔비디아의 책임으로 만들 가능성을 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "d8af31caf225b155",
+   "kind": "youtube",
+   "source": "Schwab Network",
+   "author": "Schwab Network",
+   "title": "Stock Market Today: Bitcoin Taps August 2024 Lows, NVDA CEO Testifies, BIIB 3-Year High #shorts",
+   "excerpt": "Cybersecurity stocks rallied as Big Tech companies call for stronger encryption technology, though the headline hit Bitcoin and other cryptocurrencies. Nvidia (NVDA) CEO Jensen Huang has publicly testified to Senate leaders in Washington, D.C. Biogen (BIIB) closed at a three-year high as an experimental lupus treatment sees mixed results. Marley Kayden takes investors through Thursday's trading day. ======== Schwab Network ======== Empowering every investor and trader, every market day. Subscribe to the Market Minute newsletter - Download the iOS app - Download the Amazon Fire Tv App - Watch on Sling - Watch on Vizio - Watch on DistroTV - Follow us on X – Follow us on Facebook – Follow us on LinkedIn - About Schwab Network: #nvidia #bitcoin #biogen #economy #finance #investing #marketnews ",
+   "url": "https://www.youtube.com/watch?v=F9NbRyCva9w",
+   "published": "2026-12-04T00:00:27+00:00",
+   "tickers": [
+    "NVDA",
+    "AMZN"
+   ],
+   "summary_ko": [
+    "엔비디아 CEO 젠슨 황이 워싱턴에서 상원 지도부 앞에 증언했다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "7c1e974e066e5447",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Coinbase Declares ‘Code Red’: What Does It Mean for Markets?",
+   "excerpt": "Coinbase CEO Brian Armstrong declares Code Red amid AI and quantum security fears. What does it mean for Bitcoin, institutional investors and crypto markets?",
+   "url": "https://beincrypto.com/coinbase-code-red-bitcoin-quantum-security-threat/?.tsrc=rss",
+   "published": "2026-12-03T23:58:01+00:00",
+   "tickers": [
+    "COIN"
+   ],
+   "summary_ko": [
+    "코인베이스 CEO가 AI 및 양자 보안 우려 속에서 코드 레드 상황을 선언했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "4af8b8cf7e5e4031",
    "kind": "youtube",
@@ -15,6 +87,24 @@
    ],
    "summary_ko": [
     "엔비디아 CEO 젠슨 황의 증언 이후 정치인들과 전문가들이 프로그램에서 이에 대해 논의했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "23f0edaef2b7827c",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "No Rush On Tesla Cybercab Sales Until Remote Tools Are Ready To Get It Out Of Jams, Says Elon Musk",
+   "excerpt": "“The reason we're a little bit slow on, say, selling Cybercab is that there's no steering wheel and pedals. If it gets in a jam, there's not an easy manual override to get it out of a jam,” Musk said.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/no-rush-on-tesla-cybercab-sales-until-remote-tools-are-ready-to-get-it-out-of-jams-says-elon-musk/cN5d38aR9AA?.tsrc=rss",
+   "published": "2026-12-03T23:52:52+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "일론 머스크는 핸들과 페달이 없는 사이버캡 판매를 서두르지 않는 이유를 설명했다.",
+    "주행 중 난감한 상황에서 수동으로 벗어날 방법이 아직 미비하다고 밝혔다."
    ],
    "tone": "neu"
   },
@@ -71890,41 +71980,6 @@
    ],
    "summary_ko": [
     "월마트와 타겟, 코스트코 등 주요 유통업체의 블랙프라이데이 영업 시간을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "7ed0ea51271925fd",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "1 Incredibly Cheap Artificial Intelligence (AI) Stock to Buy Before It Doubles in 2027",
-   "excerpt": "The booming demand for AI servers is translating into phenomenal growth for Dell Technologies.",
-   "url": "https://www.fool.com/investing/2026/11/26/1-incredibly-cheap-artificial-intelligence-ai-stock-to-buy-before-it-doubles-in-2027/?.tsrc=rss",
-   "published": "2026-11-27T00:28:02+00:00",
-   "tickers": [
-    "DELL"
-   ],
-   "summary_ko": [
-    "인공지능 서버 수요 급증이 델 테크놀로지의 폭발적인 성장으로 이어지고 있다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "45fc31630c253bcc",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "These 2 AI Chip Stocks Are Down 36% to 39% From Their Highs. Here’s What History Says Happens Next.",
-   "excerpt": "Nvidia and Broadcom shares have pulled back sharply even as AI demand holds up. Past sell-offs offer clues for long-term investors.",
-   "url": "https://www.fool.com/investing/2026/11/26/these-2-ai-chip-stocks-are-down-36-to-39-from-their-highs-here-s-what-history-says-happens-next/?.tsrc=rss",
-   "published": "2026-11-27T00:20:02+00:00",
-   "tickers": [
-    "NVDA",
-    "AVGO"
-   ],
-   "summary_ko": [
-    "AI 수요가 유지되는 가운데 엔비디아와 브로드컴 주가가 고점 대비 하락했다고 다뤘다."
    ],
    "tone": "neu"
   }
