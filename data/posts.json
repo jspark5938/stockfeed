@@ -1,6 +1,298 @@
 {
- "updated": "2026-12-04T11:00:40.573753+00:00",
+ "updated": "2026-12-04T11:30:31.931538+00:00",
  "posts": [
+  {
+   "id": "0debf13f921f007c",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks",
+   "excerpt": "Tech futures tumble as OpenAI news hits Anthropic, Nvidia on renewed AI fears. The jobs report looms.",
+   "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-rise-but.html?.tsrc=rss",
+   "published": "2026-12-04T11:24:10+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "오픈AI 관련 소식으로 엔비디아 등 AI 주식이 하락세를 보였다고 전했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "ba9284fe09ee1aae",
+   "kind": "youtube",
+   "source": "Bloomberg Television",
+   "author": "Bloomberg Television",
+   "title": "OpenAI Revenue Shortfall Report Sparks Fresh AI Stock Selloff",
+   "excerpt": "Stocks fell as the artificial intelligence trade suffered a fresh blow from a report that OpenAI is falling short of revenue goals. Investors are pulling back at any sign that the AI boom’s vast spending may not pay off, highlighting the fragility of equity markets after a volatile November. Jensen Huang’s three hours of public testimony laid bare the bipartisan frustration over Nvidia's security practices and signaled his leadership of the world’s leading AI-chip company will remain under scrutiny. Bitcoin has extended its sharp decline as fears over the threat posed by advances in artificial intelligence and quantum computing to digital asset security intensified a broader cryptocurrency rout. Today's guests: Vincent Mortier, Amundi CIO; Yuiry Ryzhenkov, Metinvest CEO; Katherine Ogundiya",
+   "url": "https://www.youtube.com/watch?v=WfKPTaH9hRY",
+   "published": "2026-12-04T11:20:36+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "오픈AI의 매출 목표 미달 보도가 인공지능 관련 주식의 매도세를 촉발했다고 전했다.",
+    "젠슨 황의 의회 증언이 엔비디아의 보안 관행에 대한 우려를 부각했다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "8439c1ff27ee8aaf",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tesla's UK Car Registrations Surge 37.5% While Ford Declines 33.6% in November",
+   "excerpt": "UK new car registrations for Tesla (TSLA) rose 37.5% year-on-year in November to 5,188 units, liftin",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-apos-uk-car-registrations-111913583.html?.tsrc=rss",
+   "published": "2026-12-04T11:19:13+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "11월 영국의 테슬라 신규 차량 등록 대수가 전년 동기 대비 증가했다고 밝혔다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "641c0073cfdc4495",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nvidia slips 3% amid renewed AI jitters, Huang testimony fallout",
+   "excerpt": "Investing.com - Nvidia shares fell by more than 3% in premarket U.S. trading on Friday as fresh doubts emerged around the payoff from the artificial intelligence trade, while traders were parsing the fallout from CEO Jensen Huang’s high-profile testimony before U.S. lawmakers on Capitol Hill.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-slips-3-amid-renewed-111445605.html?.tsrc=rss",
+   "published": "2026-12-04T11:14:45+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "AI 투자 수익에 대한 의구심과 CEO 증언 여파로 엔비디아 주가가 하락했다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "2c2417421a1cc915",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Rockwell Automation (ROK) Expands AI Partnership, Is It Still Above Fair Value?",
+   "excerpt": "Rockwell Automation (ROK) moved into the spotlight after unveiling a new integration with NVIDIA that uses artificial intelligence agents for industrial automation while keeping sensitive plant data and proprietary code on site. Over the past month Rockwell Automation’s share price fell 8.8%, although a 5.7% 7 day share price return and a 1 day gain of 1.6% suggest near term momentum is improving from a softer patch. Total shareholder return sits at 2.1% over the last year, with a much...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/rockwell-automation-rok-expands-ai-111343534.html?.tsrc=rss",
+   "published": "2026-12-04T11:13:43+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "로크웰 오토메이션이 엔비디아와의 AI 파트너십 확장을 발표했다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "380eb67316d7fb1e",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Can Apple Turn $10,000 Into $11 Million Again?",
+   "excerpt": "Today's big story: What's Next With Nvidia Stock.",
+   "url": "https://www.trefis.com/stock/aapl/articles/631200/can-apple-turn-10-000-into-11-million-again/2026-12-04?.tsrc=rss",
+   "published": "2026-12-04T11:07:02+00:00",
+   "tickers": [
+    "NVDA",
+    "AAPL"
+   ],
+   "summary_ko": [
+    "엔비디아 주가의 향방에 대한 이야기를 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "7264c716b4161b17",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nasdaq Futures Sink 2% Today After OpenAI Report. What It Costs a 66-Year-Old Retiree With $1 Million in QQQ, and Why All 20 of the Fund’s Best Days Since 2000 Came Within Days of a Drop Like This",
+   "excerpt": "Nasdaq futures fell about 2% before Friday's open after a report that OpenAI's revenue has stalled. Here is what that costs a 66-year-old retiree with $1 million in QQQ, what the fund did after its other 2% drops since 2000, why a fall early in retirement costs more than the same fall later, and the plain rule for what to sell today.",
+   "url": "https://247wallst.com/investing/2026/12/04/nasdaq-futures-sink-2-today-after-openai-report-what-it-costs-a-66-year-old-retiree-with-1-million-in-qqq-and-why-all-20-of-the-funds-best-days-since-2000-came-within-days-of-a-drop-like-this/?.tsrc=rss",
+   "published": "2026-12-04T11:07:00+00:00",
+   "tickers": [
+    "QQQ"
+   ],
+   "summary_ko": [
+    "오픈AI 매출 부진 보도 이후 나스닥 선물 지수가 하락했다고 전했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "2d7ba5c1ffdc1cc9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Own Microsoft? Falls This Deep Usually End Within Months",
+   "excerpt": "If you own Microsoft, Thursday's close put the stock about 16% below its record from early November, the first time it has closed that far down in this fall. Microsoft's own history says falls this deep usually end within months. Whether this one does rests less on the mood around the AI boom than on something you can check yourself: whether Microsoft's own cash still covers what it spends building for AI.",
+   "url": "https://www.trefis.com/stock/msft/articles/631304/own-microsoft-falls-this-deep-usually-end-within-months/2026-12-04?.tsrc=rss",
+   "published": "2026-12-04T11:02:46+00:00",
+   "tickers": [
+    "MSFT"
+   ],
+   "summary_ko": [
+    "마이크로소프트의 주가 하락이 과거 유사한 사례처럼 몇 달 안에 마무리될지 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "82888874ebff5167",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Why Salesforce Stock Looks Cheap After The Drop",
+   "excerpt": "If you're asking whether the drop in Salesforce stock is a chance to buy, look past the sales line to the cash the business keeps for its owners. The stock fell about 5% on Thursday, the first trading day after the company reported its October quarter, while the S&P 500 barely moved. At that close, the cash Salesforce keeps for shareholders works out to about 7% of the share price, more than at almost any point since 2019. On its own cash, then, the stock looks cheap. The catch is that borrowed",
+   "url": "https://www.trefis.com/stock/crm/articles/631294/why-salesforce-stock-looks-cheap-after-the-drop/2026-12-04?.tsrc=rss",
+   "published": "2026-12-04T11:02:46+00:00",
+   "tickers": [
+    "CRM"
+   ],
+   "summary_ko": [
+    "세일즈포스의 주가 하락 이후 주주 보유 현금 기준으로 주식이 저렴해 보인다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "2d824fb59ecbc1ab",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Is The Stock Market Fall Over?",
+   "excerpt": "Today's big story: What's Next With Nvidia Stock.",
+   "url": "https://www.trefis.com/stock/spy/articles/629553/is-the-stock-market-fall-over/2026-12-04?.tsrc=rss",
+   "published": "2026-12-04T11:00:40+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아 주가의 향방에 대한 내용을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "0c872c63c7c283e1",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Inflation Fell All 8 Times Gas Price Gains Faded",
+   "excerpt": "Today's big story: What's Next With Nvidia Stock.",
+   "url": "https://www.trefis.com/stock/xom/articles/629954/inflation-fell-all-8-times-gas-price-gains-faded/2026-12-04?.tsrc=rss",
+   "published": "2026-12-04T11:00:40+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아 주식과 관련된 이야기를 주요 소식으로 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "d29834d3bf6d6463",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Own IonQ? Past Jumps Hint At Some Give-Back",
+   "excerpt": "If you own IonQ, Thursday was a good day, because the stock rose about 20%. The question now is whether you get to keep it. IonQ's own record after big one-day jumps says the stock has more often slipped over the following month than kept climbing, but owners have usually held on to part of the gain.",
+   "url": "https://www.trefis.com/stock/ionq/articles/631286/own-ionq-past-jumps-hint-at-some-give-back/2026-12-04?.tsrc=rss",
+   "published": "2026-12-04T11:00:40+00:00",
+   "tickers": [
+    "IONQ"
+   ],
+   "summary_ko": [
+    "아이온큐의 주가 급등 이후 과거 기록을 바탕으로 향후 주가 움직임을 전망했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "28a0f4c7706bda5f",
+   "kind": "youtube",
+   "source": "The Motley Fool",
+   "author": "The Motley Fool",
+   "title": "Tesla and SpaceX Merger: Would Anything Change?",
+   "excerpt": "Podcast: Tesla and SpaceX merger rumors: what a deal could mean for investors, with SpaceX reportedly the acquirer. Motley Fool Hidden Gems hosts discuss the reported 20-25% premium for Tesla shareholders, the synergies between the two companies, and why one host calls it mostly a governance move. Hear more on Motley Fool Hidden Gems Investing, available on Apple Podcasts. #Shorts #Tesla #SpaceX #ElonMusk ------------------------------------------------------------------------ This video is brought to you by The Motley Fool. The Motley Fool Stock Advisor returns are 927% as of 8/5/2026 and measured against the S&P 500 returns of 211% as of 8/5/2026. Past performance is not an indicator of future results. All investing involves a risk of loss. Individual investment results may vary, not all",
+   "url": "https://www.youtube.com/watch?v=8ZCghuhbZak",
+   "published": "2026-12-04T11:00:20+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "테슬라와 스페이스X의 합병 루머가 투자자들에게 미칠 영향을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "ab7091824da4897b",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "With Jensen Huang Back, Should You Buy Nvidia Before 2027?",
+   "excerpt": "The CEO drama grabbed the headlines, but Nvidia's own cash flow statement raises a bigger question about how the AI boom is being paid for.",
+   "url": "https://www.fool.com/investing/2026/12/04/with-jensen-huang-back-should-you-buy-nvidia-before-2027/?.tsrc=rss",
+   "published": "2026-12-04T11:00:01+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "CEO 관련 이슈와 함께 엔비디아의 현금흐름표가 AI 붐의 자금 조달에 대한 의문을 제기한다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "a23127d41beb6851",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "From Amazon's Early Days to Building Brands in America",
+   "excerpt": "Mitch Gould, founder of Nutritional Products International, reflects on a landmark $40 million Amazon purchase order and the business principles that continue to drive NPI's growth today.BOCA RATON, FL / ACCESS Newswire / December 4, 2026 / Before Amazon became a dominant force in health and wellness retail, the online marketplace faced a significant challenge: convincing established consumer brands to embrace a new distribution channel.",
+   "url": "https://finance.yahoo.com/small-business/articles/amazons-early-days-building-brands-110000577.html?.tsrc=rss",
+   "published": "2026-12-04T11:00:00+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "summary_ko": [
+    "아마존의 초기 유통망 구축 과정과 관련된 사업 원칙을 회고했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "f54ffd3277d22ad1",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "JP Morgan expects sharp divergence across European internet stocks in 2027",
+   "excerpt": "JP Morgan expects pronounced differences in the performance of European internet companies to persist in 2027, favouring selective stock picking over a broad recovery as artificial intelligence (AI) disruption and higher interest rates weigh on valuations. The bank sees limited scope for a...",
+   "url": "https://www.proactiveinvestors.com/companies/news/1102977/jp-morgan-expects-sharp-divergence-across-european-internet-stocks-in-2027-1102977.html?.tsrc=rss",
+   "published": "2026-12-04T11:00:00+00:00",
+   "tickers": [
+    "JPM"
+   ],
+   "summary_ko": [
+    "JP모간은 2027년 유럽 인터넷 기업들의 실적 차별화가 심화될 것으로 전망했다.",
+    "AI 충격과 고금리가 밸류에이션에 부담을 주어 선별적 종목 선정이 유리하다고 분석했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "f58657360e712ea4",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Is Palantir Still a Millionaire-Maker Stock?",
+   "excerpt": "The AI data analytics company's business has never looked better, and longtime shareholders have already scored big.",
+   "url": "https://www.fool.com/investing/2026/12/04/is-palantir-still-a-millionaire-maker-stock/?.tsrc=rss",
+   "published": "2026-12-04T10:53:02+00:00",
+   "tickers": [
+    "PLTR"
+   ],
+   "summary_ko": [
+    "AI 데이터 분석 기업의 사업이 호조를 보이고 있다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "583e11f03046563c",
    "kind": "news",
@@ -16,9 +308,10 @@
     "AVGO",
     "ORCL"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "오픈AI의 매출이 500억 달러로 정체되었다는 보도가 나온 후 관련 종목들이 하락했다고 전했다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "226dbda4d7957bfe",
@@ -33,9 +326,27 @@
     "NVDA",
     "AMZN"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "AI 관련 우려로 기술주 중심의 주가지수 선물 하락세를 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "d40452eb99f13fff",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Starbucks Stock Yields 2.3%. Here's How Much $10,000 Invested Pays in 2027, Even Without Another Raise.",
+   "excerpt": "The stock is up 29% this year, but the yield is still attractive.",
+   "url": "https://www.fool.com/investing/2026/12/04/starbucks-yields-23-heres-how-much-10000-invested-pays-2027/?.tsrc=rss",
+   "published": "2026-12-04T10:45:02+00:00",
+   "tickers": [
+    "SBUX"
+   ],
+   "summary_ko": [
+    "스타벅스의 올해 주가 상승과 배당 수익률에 대해 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "cea437dcc0a93e0d",
@@ -49,9 +360,10 @@
    "tickers": [
     "BABA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "알리바바 주가가 52주 신저가 근처에 머물고 있다고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "8c08d1e549fcac89",
@@ -102,9 +414,10 @@
     "MSFT",
     "GOOGL"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "트럼프 AI 태스크포스가 주요 빅테크 기업들에 외부 감사 도입을 요구했다고 전했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "be73acc74b261813",
@@ -152,9 +465,10 @@
    "tickers": [
     "MU"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "골드만삭스가 마이크론에 대한 투자의견을 상향 조정했다고 밝혔다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "6d619f5da7ee97de",
@@ -511,9 +825,10 @@
    "tickers": [
     "AAPL"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "소로스 펀드 마니페스트가 3분기에 애플 지분을 축소했다고 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "65989901a0737943",
@@ -719,9 +1034,10 @@
    "tickers": [
     "PLTR"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "팔란티어 관계자가 AI 도입 확산에 대한 우려와 백래시 가능성을 언급했다고 전했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "331547fb687c5cef",
@@ -1006,9 +1322,10 @@
    "tickers": [
     "TSLA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "테슬라의 자율주행 주행거리가 1,000만 마일을 넘었다고 밝혔다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "fc5b5102501e988d",
@@ -1044,6 +1361,23 @@
     "엔비디아 CEO가 의회에서 의원들의 질문을 받았다고 다뤘다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "b76be4171f62acbd",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Analysts Keep Cutting Their NIO Targets. Freedom Capital Markets Still Sees 60% Upside",
+   "excerpt": "Key TakeawaysFreedom Capital Markets upgraded NIO to Buy from Hold on Dec. 3 and kept its $4 target, 60% above the stock’s Dec.",
+   "url": "https://www.tikr.com/blog/analysts-keep-cutting-their-nio-targets-freedom-capital-markets-still-sees-60-upside?ref=yahoofinance&tlnk=yf-261204-jx66x25w&.tsrc=rss",
+   "published": "2026-12-04T05:35:08+00:00",
+   "tickers": [
+    "NIO"
+   ],
+   "summary_ko": [
+    "프리덤 캐피털 마켓이 니오에 대한 투자의견을 상향 조정했다고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "79c5c566e304ab8c",
@@ -1096,9 +1430,10 @@
    "tickers": [
     "HOOD"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "캘리포니아주가 칼시를 불법 스포츠 플랫폼으로 규정해 소송을 제기했다고 다뤘다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "31b63ca23859af2e",
@@ -1271,9 +1606,10 @@
    "tickers": [
     "ORCL"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "오라클의 아빌린 AI 데이터센터 매출과 관련해 비용 대비 수익성을 분석한 의견을 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "1be462a76a1e08df",
@@ -1287,9 +1623,10 @@
    "tickers": [
     "NVDA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "엔비디아의 GPU 판매 전망과 AI 버블 관련 우려를 제기한 전문가의 주장을 다뤘다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "ee0e63d52b261028",
@@ -1303,9 +1640,11 @@
    "tickers": [
     "NIO"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "니오 CEO는 중국에서 자사 차량이 메르세데스보다 15% 비싸게 팔린다고 밝혔다.",
+    "하지만 4분기 인도량 전망치를 전년 동기 대비 하향 조정한 후 주가는 7% 하락했다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "434eabfa24cb9c72",
@@ -72302,655 +72641,6 @@
     "학생 학습에 미치는 AI의 영향에 대한 우려로 학교들이 대체 검색 공급자를 고려 중이라고 다뤘다."
    ],
    "tone": "neg"
-  },
-  {
-   "id": "12259bd05342d87c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Uber Secures 87.13% of Delivery Hero Shares in Takeover Bid",
-   "excerpt": "The ride-hailing and food delivery company expects to complete the acquisition in the second half of 2027.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/uber-secures-87-13-delivery-113009640.html?.tsrc=rss",
-   "published": "2026-11-27T11:30:09+00:00",
-   "tickers": [
-    "UBER"
-   ],
-   "summary_ko": [
-    "우버가 인수 제안을 통해 딜리버리 히어로 지분 87.13%를 확보했다고 밝혔다.",
-    "해당 기업은 인수 작업을 2027년 하반기에 완료할 것으로 예상한다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "fd242f53d4c72edb",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Quote Of The Day By Michael Dell: 'Ideas Are Commodities. Execution Of Them Is...'",
-   "excerpt": "Michael Dell founded one of the most successful tech companies in history at 19, and he's proven over and over that some elbow greace can go a long way.",
-   "url": "https://www.moneydigest.com/2323170/quote-of-the-day-michael-dell-executing-ideas/?.tsrc=rss",
-   "published": "2026-11-27T11:30:00+00:00",
-   "tickers": [
-    "DELL"
-   ],
-   "summary_ko": [
-    "마이클 델은 아이디어는 상품에 불과하며 실행력이 중요하다는 견해를 밝혔다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "3289c87fc2d8dec4",
-   "kind": "youtube",
-   "source": "Bloomberg Television",
-   "author": "Bloomberg Television",
-   "title": "SAP Weighs 10,000 Job Cuts as AI Reshapes Tech Industry",
-   "excerpt": "US stocks are set to rally strongly when trade resumes after Thanksgiving as a rebound in the artificial intelligence trade gathers pace, with waning demand for havens sending Treasuries lower. Bloomberg has learned SAP is preparing a plan to eliminate at least 10,000 positions to transform its software business for the artificial intelligence era, following reductions at Oracle and Microsoft. Spain is gearing up for its fifth general election in just over a decade after Socialist Prime Minister Pedro Sánchez called a snap vote, arguing that his minority government needs broader support to pass pending reforms. After eight years in power, Sánchez is facing an uphill battle to hold onto his position. His main rival is Alberto Núñez Feijóo, who leads the center-right People’s Party. Today’s ",
-   "url": "https://www.youtube.com/watch?v=gI6s-qmQ3-c",
-   "published": "2026-11-27T11:23:21+00:00",
-   "tickers": [
-    "MSFT",
-    "ORCL"
-   ],
-   "summary_ko": [
-    "SAP이 인공지능 시대에 대응하기 위해 1만 명 이상의 감원을 준비 중이라고 보도했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "29acb26605ea0da4",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia Sellers Deliver a Stark Warning. These AI Stocks Could Feel the Pressure",
-   "excerpt": "Nvidia's New China Restrictions Put CoreWeave and Other Neocloud Stocks in the Hot Seat",
-   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-sellers-deliver-stark-warning-111929474.html?.tsrc=rss",
-   "published": "2026-11-27T11:19:29+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아의 대중국 제한 조치로 인해 코어위브 등 네오클라우드 주식이 압박을 받을 수 있다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "f478c6809d135fc5",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Micron vs. SanDisk: Which Is the Better AI Stock to Buy for 2027?",
-   "excerpt": "SanDisk Is Growing Faster Than Micron. Here's Which AI Stock Looks Cheaper for 2027",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-vs-sandisk-better-ai-111815853.html?.tsrc=rss",
-   "published": "2026-11-27T11:18:15+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "샌디스크가 마이크론보다 빠르게 성장하고 있는 가운데 어떤 종목이 더 저렴한지 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "4240b3b769ff9165",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Micron Technology Has a New Threat -- Huawei Is Coming for the AI Memory Market",
-   "excerpt": "China Wants to Challenge the AI Chip Giants. Huawei Is Making Its Move",
-   "url": "https://finance.yahoo.com/technology/ai/articles/micron-technology-threat-huawei-coming-111412741.html?.tsrc=rss",
-   "published": "2026-11-27T11:14:12+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "중국의 화웨이가 AI 메모리 시장에 진입하며 마이크론 테크놀로지에 새로운 위협이 되고 있다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "56c359fbc3e5318c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Huge News For Rocket Lab Stock Investors",
-   "excerpt": "Rocket Lab Completes 101st Mission With Fresh Japanese Satellite Deployment",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/huge-news-rocket-lab-stock-111320135.html?.tsrc=rss",
-   "published": "2026-11-27T11:13:20+00:00",
-   "tickers": [
-    "RKLB"
-   ],
-   "summary_ko": [
-    "로켓랩이 일본 위성을 성공적으로 발사하며 101번째 임무를 완료했다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "ed14a618a209c20c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "President Trump Says 'Huang Is Happy to Return as Nvidia CEO'",
-   "excerpt": "Trump Calls Huang's Nvidia Comeback a Win as National Security Questions Mount",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/president-trump-says-huang-happy-111035641.html?.tsrc=rss",
-   "published": "2026-11-27T11:10:35+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "트럼프 대통령이 황젠슨의 엔비디아 복귀를 반겼다고 언급한 내용을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "6e3742f8d1c914b0",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "What JPMorgan U.S. Tech Leaders ETF (JTEK) Bought: Synopsys Leads on Nov. 25",
-   "excerpt": "The $3.86 billion fund bought $4.7 million of Synopsys and sold $12.1 million of Lam Research in Wednesday's session.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-u-tech-leaders-etf-110516067.html?.tsrc=rss",
-   "published": "2026-11-27T11:05:16+00:00",
-   "tickers": [
-    "JPM"
-   ],
-   "summary_ko": [
-    "JPMorgan U.S. Tech Leaders ETF가 시놉시스를 매수하고 램 리서치를 매도했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "7b8f019265d2a7d5",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "iShares Russell 3000 ETF (IWV) Adds Apple and Microsoft on Nov. 25",
-   "excerpt": "The fund bought $80.9 million of stocks, lifting 2,471 positions and trimming none, on assets of $19.74 billion.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/ishares-russell-3000-etf-iwv-110513086.html?.tsrc=rss",
-   "published": "2026-11-27T11:05:13+00:00",
-   "tickers": [
-    "AAPL",
-    "MSFT"
-   ],
-   "summary_ko": [
-    "iShares Russell 3000 ETF가 애플과 마이크로소프트의 주식을 매수해 포지션을 늘렸다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "36f54ad91c0e1ca7",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Direxion NASDAQ-100 Equal Weighted (QQQE) Adds IDEXX and Walmart on Nov. 25",
-   "excerpt": "The $1.46 billion fund bought $87.9 million of stock and sold nothing, lifting all 101 positions.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/direxion-nasdaq-100-equal-weighted-110509309.html?.tsrc=rss",
-   "published": "2026-11-27T11:05:09+00:00",
-   "tickers": [
-    "WMT"
-   ],
-   "summary_ko": [
-    "Direxion NASDAQ-100 Equal Weighted 펀드가 IDEXX와 월마트 주식을 매수했다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "c06343e8001e5972",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "iShares S&P 500 Growth (IVW) Adds Microsoft and Nvidia on Wednesday",
-   "excerpt": "The fund bought $98.5 million of stock, lifting all 152 positions and selling nothing.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/ishares-p-500-growth-ivw-110506557.html?.tsrc=rss",
-   "published": "2026-11-27T11:05:06+00:00",
-   "tickers": [
-    "NVDA",
-    "MSFT"
-   ],
-   "summary_ko": [
-    "iShares S&P 500 Growth 펀드가 마이크로소프트와 엔비디아 주식을 매수했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "21e902c912ff765d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "iShares Paris-Aligned Climate (PABU) Buys $9.4 Million More Apple on Wednesday",
-   "excerpt": "The ETF added $106.5 million in net new positions, lifting 85 holdings while trimming just one, in a session with $108.4 million in gross trades.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/ishares-paris-aligned-climate-pabu-110455750.html?.tsrc=rss",
-   "published": "2026-11-27T11:04:55+00:00",
-   "tickers": [
-    "AAPL"
-   ],
-   "summary_ko": [
-    "iShares Paris-Aligned Climate ETF가 애플 주식을 추가로 매수했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "061f0de455431c09",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "What ARK Autonomous Technology & Robotics ETF (ARKQ) Sold: Tesla Leads on Nov. 25",
-   "excerpt": "The fund sold $149.6 million of stock, cutting 33 positions and adding none, with Tesla and SpaceX the largest reductions.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/ark-autonomous-technology-robotics-etf-110448164.html?.tsrc=rss",
-   "published": "2026-11-27T11:04:48+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "ARK Autonomous Technology & Robotics ETF가 테슬라와 스페이스X를 중심으로 주식을 매도했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "db98f3b1ed85f9ab",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "What iShares Russell 1000 ETF (IWB) Bought: Apple Leads on Wednesday",
-   "excerpt": "The fund added $175.8 million in new exposure on Wednesday, with Apple's $13.7 million purchase topping its list of buys.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/ishares-russell-1000-etf-iwb-110439377.html?.tsrc=rss",
-   "published": "2026-11-27T11:04:39+00:00",
-   "tickers": [
-    "AAPL"
-   ],
-   "summary_ko": [
-    "iShares Russell 1000 ETF의 매수 목록에서 애플이 가장 큰 비중을 차지했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "38dc9976a724fa25",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "What iShares Russell 1000 Value (IWD) Bought: Apple Leads on Nov. 25",
-   "excerpt": "The fund added $202.2 million in net buys on Wednesday, Nov. 25, with Apple, Amazon and Microsoft the largest additions.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/ishares-russell-1000-value-iwd-110429616.html?.tsrc=rss",
-   "published": "2026-11-27T11:04:29+00:00",
-   "tickers": [
-    "AAPL",
-    "MSFT",
-    "AMZN"
-   ],
-   "summary_ko": [
-    "iShares Russell 1000 Value 펀드가 애플, 아마존, 마이크로소프트 등을 주로 매수했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "33ac1429a5c94295",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "iShares A.I. Innovation and Tech Active ETF (BAI) Sells Broadcom and AMD on Wednesday",
-   "excerpt": "The fund sold $218.2 million of stock and bought nothing, cutting 40 positions while adding none.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/ishares-innovation-tech-active-etf-110424675.html?.tsrc=rss",
-   "published": "2026-11-27T11:04:24+00:00",
-   "tickers": [
-    "AMD",
-    "AVGO"
-   ],
-   "summary_ko": [
-    "iShares A.I. Innovation and Tech Active ETF가 브로드컴과 AMD 주식을 매도했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "e4588b79469bd10e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "What Invesco NASDAQ 100 ETF (QQQM) Bought: Apple Leads on Wednesday",
-   "excerpt": "The fund added $249.9 million in new buying across all 101 positions, with Apple's $23.0 million purchase the largest.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/invesco-nasdaq-100-etf-qqqm-110420784.html?.tsrc=rss",
-   "published": "2026-11-27T11:04:20+00:00",
-   "tickers": [
-    "AAPL"
-   ],
-   "summary_ko": [
-    "QQQM 펀드가 수요일에 애플 주식을 가장 크게 매수했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "fb0f070b5019f38f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "What JPMorgan Active Growth ETF (JGRO) Bought: Amazon Leads on Nov. 25",
-   "excerpt": "JGRO bought $4.6 million of Amazon and $4.4 million of Comfort Systems, while selling $65.5 million of Nvidia and $38.5 million of Broadcom.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-active-growth-etf-jgro-110415983.html?.tsrc=rss",
-   "published": "2026-11-27T11:04:15+00:00",
-   "tickers": [
-    "NVDA",
-    "AMZN",
-    "AVGO",
-    "JPM"
-   ],
-   "summary_ko": [
-    "JGRO 펀드가 아마존 등을 매수하고 엔비디아와 브로드컴을 매도했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "3fdb35a87f4e5338",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Direxion Daily Technology Bull 3X (TECL) Sells Apple and Microsoft on Nov. 25",
-   "excerpt": "The 3X leveraged tech fund sold $274.4 million of stock, cutting all 76 positions and adding none.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/direxion-daily-technology-bull-3x-110412564.html?.tsrc=rss",
-   "published": "2026-11-27T11:04:12+00:00",
-   "tickers": [
-    "AAPL",
-    "MSFT"
-   ],
-   "summary_ko": [
-    "레버리지 기술 펀드가 애플과 마이크로소프트 주식을 매도했다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "93bcf2bb7ff7b223",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "iShares Russell 1000 Growth (IWF) Buys $34.0 Million More NVIDIA on Wednesday",
-   "excerpt": "The ETF added $283.0 million in stocks on Wednesday, lifting 361 positions and trimming none.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/ishares-russell-1000-growth-iwf-110408142.html?.tsrc=rss",
-   "published": "2026-11-27T11:04:08+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "IWF ETF가 수요일에 엔비디아 주식을 추가 매수했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "278b05119f01baa5",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "JPMorgan Active Value ETF (JAVA) Buys $30.3 Million More Cencora on Nov. 25",
-   "excerpt": "The fund's $424.5 million of gross trading on Wednesday left it with a net outflow of $115.2 million, as 60 positions rose and 62 fell.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-active-value-etf-java-110401647.html?.tsrc=rss",
-   "published": "2026-11-27T11:04:01+00:00",
-   "tickers": [
-    "JPM"
-   ],
-   "summary_ko": [
-    "JAVA 펀드가 센코라 주식을 추가로 매수했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "3f8e35036e7a9f63",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Salesforce Before Q3 Earnings Release: Should You Buy the Stock Now?",
-   "excerpt": "Salesforce heads into Q3 earnings with strong AI and cloud demand, but lingering license revenue weakness raises questions about its near-term prospects.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-q3-earnings-release-buy-110400855.html?.tsrc=rss",
-   "published": "2026-11-27T11:04:00+00:00",
-   "tickers": [
-    "CRM"
-   ],
-   "summary_ko": [
-    "세일즈포스가 3분기 실적 발표를 앞두고 AI와 클라우드 수요를 맞이하고 있다고 다뤘다.",
-    "라이선스 매출의 부진이 단기 전망에 대한 의문을 제기한다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "8b8a000715f70cbb",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Proshares Trust (TQQQ) Adds Apple and Microsoft on Nov. 25",
-   "excerpt": "The fund bought $559.4 million of stocks, led by $51.5 million of Apple and $36.1 million of Microsoft.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/proshares-trust-tqqq-adds-apple-110356101.html?.tsrc=rss",
-   "published": "2026-11-27T11:03:56+00:00",
-   "tickers": [
-    "AAPL",
-    "MSFT",
-    "TQQQ"
-   ],
-   "summary_ko": [
-    "TQQQ 펀드가 애플과 마이크로소프트 주식을 매수했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "044974635c7856df",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "What iShares Core S&P 500 ETF (IVV) Bought: Apple Leads on Nov. 25",
-   "excerpt": "The fund added $573.3 million in net buys, with Apple the largest purchase at $48.2 million.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/ishares-core-p-500-etf-110351909.html?.tsrc=rss",
-   "published": "2026-11-27T11:03:51+00:00",
-   "tickers": [
-    "AAPL"
-   ],
-   "summary_ko": [
-    "IVV ETF가 애플 주식을 가장 큰 규모로 매수했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "b8ad3ea118dea1c7",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "iShares PHLX SOX Semiconductor (SOXX) Sells AMD and Broadcom on Nov. 25",
-   "excerpt": "The fund sold $688.8 million of stock, cutting all 30 positions and adding nothing new.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/ishares-phlx-sox-semiconductor-soxx-110345625.html?.tsrc=rss",
-   "published": "2026-11-27T11:03:45+00:00",
-   "tickers": [
-    "AMD",
-    "AVGO"
-   ],
-   "summary_ko": [
-    "SOXX ETF가 AMD와 브로드컴 주식을 매도했다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "51f2fb07d15477a1",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "What INVESCO QQQ Trust (QQQ) Bought: Apple Leads on Wednesday",
-   "excerpt": "The ETF added $2.88 billion in gross purchases, boosting all 101 positions and making Apple its largest buy at $265.0 million.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/invesco-qqq-trust-qqq-bought-110329959.html?.tsrc=rss",
-   "published": "2026-11-27T11:03:29+00:00",
-   "tickers": [
-    "AAPL",
-    "QQQ"
-   ],
-   "summary_ko": [
-    "QQQ 펀드가 수요일에 애플 주식을 최대 규모로 매수했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "b5d4e5b68885a963",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "ETFs Sold $34.5 Million of Taiwan Semiconductor (TSM) on Nov. 25",
-   "excerpt": "Six ETFs sold $34.5 million of Taiwan Semiconductor stock on Wednesday, while four bought.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/etfs-sold-34-5-million-110229859.html?.tsrc=rss",
-   "published": "2026-11-27T11:02:29+00:00",
-   "tickers": [
-    "TSM"
-   ],
-   "summary_ko": [
-    "여러 ETF가 대만반도체 주식을 순매도했다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "1f57ad12d687bd33",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "AMD's Data Center Business Leads Growth: Can the Momentum Continue?",
-   "excerpt": "AMD's Data Center revenues surge 97% to a record $8.55 billion, but can strong EPYC demand, Instinct GPUs and Helios systems sustain the growth momentum?",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/amds-data-center-business-leads-110200903.html?.tsrc=rss",
-   "published": "2026-11-27T11:02:00+00:00",
-   "tickers": [
-    "AMD"
-   ],
-   "summary_ko": [
-    "AMD의 데이터 센터 매출이 크게 급증했다고 다뤘다.",
-    "성장 모멘텀을 지속할 수 있을지에 대한 의문을 제기했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "a88891d4adcc14d2",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "ETFs Are Buying Palantir (PLTR) on Wednesday",
-   "excerpt": "ETFs bought $59.2 million of Palantir stock on Wednesday, with 38 buyers against 23 sellers.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/etfs-buying-palantir-pltr-wednesday-110139493.html?.tsrc=rss",
-   "published": "2026-11-27T11:01:39+00:00",
-   "tickers": [
-    "PLTR"
-   ],
-   "summary_ko": [
-    "일부 ETF가 수요일에 팔란티어 주식을 매수했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "48c3ea920370636a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "48 ETFs Add to Micron (MU) Holdings on Wednesday",
-   "excerpt": "ETFs bought $76.4 million of Micron stock on Wednesday, Nov. 25.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/48-etfs-add-micron-mu-110127248.html?.tsrc=rss",
-   "published": "2026-11-27T11:01:27+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "다수의 ETF가 마이크론 주식을 매수했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "a87478a2d282e5b9",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "ETFs Bought $98.7 Million of Costco (COST) on Wednesday",
-   "excerpt": "38 ETFs bought Costco shares versus 18 that sold, for a net inflow of $98.7 million.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/etfs-bought-98-7-million-110118142.html?.tsrc=rss",
-   "published": "2026-11-27T11:01:18+00:00",
-   "tickers": [
-    "COST"
-   ],
-   "summary_ko": [
-    "ETF들이 코스트코 주식을 순매수했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "1409367fb4a804a3",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "35 ETFs Add to Walmart (WMT) Holdings on Nov. 25",
-   "excerpt": "ETFs bought $133.6 million of Walmart stock on a net basis.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/35-etfs-add-walmart-wmt-110112455.html?.tsrc=rss",
-   "published": "2026-11-27T11:01:12+00:00",
-   "tickers": [
-    "WMT"
-   ],
-   "summary_ko": [
-    "여러 ETF가 월마트 보유 지분을 늘렸다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "484449fbb9c322ba",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "ETFs Bought $134.0 Million of Alphabet (GOOG) on Wednesday",
-   "excerpt": "37 ETFs bought Alphabet shares versus 16 that sold, for a net inflow of $134.0 million.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/etfs-bought-134-0-million-110107981.html?.tsrc=rss",
-   "published": "2026-11-27T11:01:07+00:00",
-   "tickers": [
-    "GOOGL"
-   ],
-   "summary_ko": [
-    "ETF들이 알파벳 주식을 순매수했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "3ac38a98f20f0812",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "ETFs Are Buying Tesla (TSLA) on Wednesday",
-   "excerpt": "ETFs bought $137.5 million of Tesla stock on Wednesday, with 36 funds buying and 18 selling.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/etfs-buying-tesla-tsla-wednesday-110102240.html?.tsrc=rss",
-   "published": "2026-11-27T11:01:02+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "수요일에 36개의 ETF가 테슬라 주식을 매수하고 18개가 매도했다고 전했다.",
-    "당일 ETF의 테슬라 순매수 규모는 1억 3,750만 달러였다고 밝혔다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "7817cb659a24eb54",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Alphabet (GOOGL) Sees $153.3 Million in Net ETF Buying on Wednesday",
-   "excerpt": "ETFs bought $153.3 million of Alphabet stock on Wednesday, with 43 funds buying and 18 selling.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-sees-153-3-110056379.html?.tsrc=rss",
-   "published": "2026-11-27T11:00:56+00:00",
-   "tickers": [
-    "GOOGL"
-   ],
-   "summary_ko": [
-    "수요일에 43개 ETF가 알파벳 주식을 사고 18개가 팔았다고 보도했다.",
-    "알파벳의 해당 일 순매수 규모는 1억 5,330만 달러였다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "b1815d06f6a4601c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "NVIDIA (NVDA) Sees $166.1 Million in Net ETF Buying on Nov. 25",
-   "excerpt": "50 ETFs bought NVIDIA shares versus 29 that sold, for net inflows of $166.1 million.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-sees-166-1-110047656.html?.tsrc=rss",
-   "published": "2026-11-27T11:00:47+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "11월 25일에 50개 ETF가 엔비디아 주식을 매수하고 29개가 매도했다고 밝혔다.",
-    "엔비디아의 순유입액은 1억 6,610만 달러를 기록했다고 전했다."
-   ],
-   "tone": "pos"
   }
  ]
 }
