@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-05T09:00:37.025222+00:00",
+ "updated": "2026-12-05T09:30:29.661893+00:00",
  "posts": [
+  {
+   "id": "4d0f6daacb934d5d",
+   "kind": "youtube",
+   "source": "Bloomberg Television",
+   "author": "Bloomberg Television",
+   "title": "Bank of America CEO Says Cybersecurity Is Top Priority",
+   "excerpt": "Bank of America’s CEO Brian Moynihan says cybersecurity in the age of AI for the bank is top of mind. He spoke with Wall Street Week host David Westin -------- More on Bloomberg Television and Markets Like this video? Subscribe and turn on notifications so you don't miss any videos from Bloomberg Markets & Finance: Visit for business news & analysis, up-to-the-minute market data, features, profiles and more. Connect with Bloomberg Television on: X: Facebook: Instagram: Connect with Bloomberg Business on: X: Facebook: Instagram: TikTok: Reddit: LinkedIn: More from Bloomberg: Bloomberg Radio: Bloomberg Surveillance: Bloomberg Politics: Bloomberg Originals: Watch more on YouTube: Bloomberg Technology: Bloomberg Originals: Bloomberg Quicktake: Bloomberg Espanol: Bloomberg Podcasts:",
+   "url": "https://www.youtube.com/watch?v=dBblTaVW3Pg",
+   "published": "2026-12-05T09:00:08+00:00",
+   "tickers": [
+    "BAC"
+   ],
+   "summary_ko": [
+    "뱅크오브아메리카의 CEO 브라이언 모이니핸은 AI 시대에 사이버 보안이 최우선 과제라고 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "f799d3e143a42d2d",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "IonQ Selected for UK’s ProQure National Quantum Computing Program; Becomes Only Company with Validation from Multiple UK and U.S. National Quantum Programs",
+   "excerpt": "COLLEGE PARK, Md. & OXFORD, England, December 05, 2026--IonQ (NYSE: IONQ), the world’s leading full-stack quantum platform and foundry, today announced it has achieved selection to a Phase 1 contract under ProQure: Scaling UK Quantum Computing. ProQure is the UK Government’s flagship program to identify, grow and deploy world-leading quantum computing capability in the UK.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/ionq-selected-uk-proqure-national-090000084.html?.tsrc=rss",
+   "published": "2026-12-05T09:00:00+00:00",
+   "tickers": [
+    "IONQ"
+   ],
+   "summary_ko": [
+    "아이온큐는 영국의 양자컴퓨팅 프로그램인 프로큐어의 1단계 계약에 선정되었다고 발표했다.",
+    "영국과 미국의 국가 양자 프로그램 모두에서 검증받은 유일한 기업이 되었다고 밝혔다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "d8652c23d21c05b8",
    "kind": "news",
@@ -342,6 +377,23 @@
    "tone": "neu"
   },
   {
+   "id": "3abce2694c56b8a5",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Robinhood Is Down 50% From Its 52-Week High. Morgan Stanley Still Sees $160",
+   "excerpt": "Key TakeawaysMorgan Stanley kept its Overweight rating and $160 target on Robinhood on Dec. 3, 132% above Friday’s close.",
+   "url": "https://www.tikr.com/blog/robinhood-is-down-50-from-its-52-week-high-morgan-stanley-still-sees-160?ref=yahoofinance&tlnk=yf-261205-vq6p44h6&.tsrc=rss",
+   "published": "2026-12-05T03:38:22+00:00",
+   "tickers": [
+    "HOOD"
+   ],
+   "summary_ko": [
+    "모건스탠리는 로빈후드에 대해 비중 확대 의견을 유지하고 목표주가 160달러를 제시했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
    "id": "1bacd6cd1b444ebb",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -358,6 +410,24 @@
     "월스트리트는 주가 상승세가 이어질 것으로 전망했다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "42c1badf4963d2e4",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Vineland Residents Sued Over “62 Gas Generators.” Nebius Has a $17.4 Billion Microsoft Deal Riding on the Site",
+   "excerpt": "Key TakeawaysVineland, New Jersey residents sued Microsoft, Nebius and DataOne over gas generators at the site behind Nebius’s $17. 4 billion Microsoft contract.",
+   "url": "https://www.tikr.com/blog/vineland-residents-sued-over-62-gas-generators-nebius-has-a-17-4-billion-microsoft-deal-riding-on-the-site?ref=yahoofinance&tlnk=yf-261205-7wj456q2&.tsrc=rss",
+   "published": "2026-12-05T03:24:51+00:00",
+   "tickers": [
+    "MSFT"
+   ],
+   "summary_ko": [
+    "뉴저지주 바인랜드 주민들은 마이크로소프트, 네비우스 등을 상대로 가스 발전기 관련 소송을 제기했다.",
+    "해당 부지는 네비우스의 174억 달러 규모 마이크로소프트 계약과 관련이 있다고 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "f73928fb6a76a1e5",
@@ -77994,112 +78064,6 @@
     "이 테스트로 플래시가 AI 서버에서 새로운 역할을 맡을 수 있다고 언급했다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "6152570619f32329",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "How Is Broadcom’s Stock Performance Compared to Other Semiconductor Stocks?",
-   "excerpt": "Broadcom stock has lagged behind other semiconductor stocks over the past year, but analysts are still bullish about its prospects.",
-   "url": "https://www.barchart.com/story/news/9041654/how-is-broadcoms-stock-performance-compared-to-other-semiconductor-stocks?.tsrc=rss",
-   "published": "2026-11-28T09:26:10+00:00",
-   "tickers": [
-    "AVGO"
-   ],
-   "summary_ko": [
-    "브로드컴의 지난 1년간 주가 수익률이 다른 반도체 주식에 비해 부진했다고 다뤘다.",
-    "그럼에도 분석가들은 여전히 향후 전망에 대해 긍정적인 입장을 유지하고 있다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "300e99c1a8f3815c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Jeff Bezos predicted Amazon would go bankrupt one day. Only one Fortune 500 No. 1 ever has",
-   "excerpt": "Bezos once told employees Amazon would go bankrupt. Now 32, it's No. 1 on the 2026 Fortune 500 and spending about $220 billion this year, mostly on AI and AWS.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jeff-bezos-predicted-amazon-bankrupt-092200454.html?.tsrc=rss",
-   "published": "2026-11-28T09:22:00+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "제프 베조스가 과거 아마존의 파산을 예측했던 일화를 다루며, 현재 아마존이 포춘 500 1위에 올랐다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "b80e6cc692c2c4cf",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "‘He Doesn’t Have Integrity’: Suze Orman Says Jensen Huang Should ‘Never, Ever, Ever Come Back’ but Won’t Sell a Single Nvidia Share",
-   "excerpt": "Suze Orman wants Nvidia's CEO gone, yet she won't sell a single share of the stock. Her reason has nothing to do with management, and the answer depends on a number sitting in your brokerage account.",
-   "url": "https://247wallst.com/personal-finance/2026/11/28/he-doesnt-have-integrity-suze-orman-says-jensen-huang-should-never-ever-ever-come-back-but-wont-sell-a-single-nvidia-share/?.tsrc=rss",
-   "published": "2026-11-28T09:16:41+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "수지 오먼은 엔비디아의 CEO를 비판하면서도 주식은 팔지 않겠다고 밝혔다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "029fa3a7f538a594",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "3 AI Chip Equipment Stocks To Watch Beyond ASML",
-   "excerpt": "AI chips are hungry for ever more advanced machinery, and ASML sits at the choke point of that build out as the key supplier of EUV tools. That spotlight brings both potential, through €32.7b in 2025 revenue and a €476b market value, and risk as US export proposals and China’s domestic push collide. This article walks through 3 stocks exposed to that story and explains why that matters for your portfolio. The three stocks covered next are only a sample of what sits around ASML in the...",
-   "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-equipment-stocks-091041808.html?.tsrc=rss",
-   "published": "2026-11-28T09:10:41+00:00",
-   "tickers": [
-    "ASML"
-   ],
-   "summary_ko": [
-    "AI 칩 수요 증가 속에서 ASML과 관련된 3개의 장비 종목을 다뤘다.",
-    "미국의 수출 제안과 중국의 자체 개발 움직임 등 잠재력과 위험을 설명했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "36abd1b6a7fd4b51",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Learn Why The Bull Case For Strategy (MSTR) Could Change Following Bitcoin Buying ادامه",
-   "excerpt": "Strategy Inc continued to buy Bitcoin despite carrying about US$11.8b in unrealized losses, while redirecting most recent equity capital toward repurchasing its Stretch preferred shares and operating against the backdrop of removal from MSCI global indexes. The business now combines a large Bitcoin treasury, nearly US$5b in cash and an expanded digital credit and preferred buyback program. Together, these elements reshape its balance sheet risk profile and funding priorities. The focus now...",
-   "url": "https://finance.yahoo.com/markets/crypto/articles/learn-why-bull-case-strategy-090826309.html?.tsrc=rss",
-   "published": "2026-11-28T09:08:26+00:00",
-   "tickers": [
-    "MSTR"
-   ],
-   "summary_ko": [
-    "스트래티지는 미실현 손실에도 비트코인 매수를 이어갔다고 다뤘다.",
-    "이번 자금 운용 변화가 재무제표의 위험 프로필을 바꾼다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "0f7abb53ac1e640a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Super Micro Computer Fell While Profit Rose",
-   "excerpt": "If you bought into Super Micro Computer as AI enthusiasm surged and analysts talked up its Data Center Building Block Solutions, you probably expected a smoother ride. Holding Super Micro Computer over the past year would have meant a 29.8% loss, including dividends. If you had committed fresh capital back on 27 November 2025, how far did that thesis really account for customer concentration, export-control risk, and the gap between forecast demand and actual deployment timing? Super Micro...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-computer-fell-while-090755957.html?.tsrc=rss",
-   "published": "2026-11-28T09:07:55+00:00",
-   "tickers": [
-    "SMCI"
-   ],
-   "summary_ko": [
-    "슈퍼마이크로컴퓨터는 이익이 증가했음에도 주가는 하락했다고 전했다.",
-    "고객 집중도와 수출 통제 위험 등이 투자 논거에 미친 영향을 다뤘다."
-   ],
-   "tone": "neg"
   }
  ]
 }
