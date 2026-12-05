@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-05T10:00:42.074488+00:00",
+ "updated": "2026-12-05T10:30:31.094447+00:00",
  "posts": [
+  {
+   "id": "d4c5203a58ccee64",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Rigetti Wins UK Government Contract to Deliver Full-Stack Quantum Computing Testbed to Accelerate Roadmap and Advance UK Quantum Ecosystem",
+   "excerpt": "BERKELEY, Calif., Dec. 05, 2026 (GLOBE NEWSWIRE) -- Rigetti UK Limited, a wholly owned subsidiary of Rigetti Computing, Inc. (Nasdaq: RGTI) (“Rigetti” or the “Company”), a pioneer in full-stack quantum-classical computing, today announced that it was selected to participate in Phase 1 of ProQure, the UK's government program delivered by Innovate UK, to accelerate the development, validation and future deployment of quantum computing technologies in the UK. The contract is worth up to £8.5 millio",
+   "url": "https://finance.yahoo.com/technology/ai/articles/rigetti-wins-uk-government-contract-100000201.html?.tsrc=rss",
+   "published": "2026-12-05T10:00:00+00:00",
+   "tickers": [
+    "RGTI"
+   ],
+   "summary_ko": [
+    "Rigetti는 영국 정부 프로그램의 1단계에 선정되어 최대 850만 파운드 규모의 계약을 체결했다고 밝혔다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "d953af01813375b4",
    "kind": "news",
@@ -322,6 +339,23 @@
    "summary_ko": [
     "팔란티어 테크놀로지스가 AI 및 국방 사업과 관련해 외국 정보기관의 표적이 되었다고 보도했다.",
     "우크라이나 지원 활동으로 인해 직원들이 괴롭힘을 겪었으며 안보 우려가 제기되었다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "00229ffd6c1015d7",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Forget Micron: Kioxia’s U.S. Listing Hits Sandisk, Which Owns 49.9% of Their Shared Flash Venture",
+   "excerpt": "Key TakeawaysKioxia confidentially filed for a U. S.",
+   "url": "https://www.tikr.com/blog/forget-micron-kioxias-u-s-listing-hits-sandisk-which-owns-49-9-of-their-shared-flash-venture?ref=yahoofinance&tlnk=yf-261205-6wcq8jvm&.tsrc=rss",
+   "published": "2026-12-05T05:06:15+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "키오시아의 미국 상장 추진이 샌디스크에 미치는 영향을 다뤘다."
    ],
    "tone": "neu"
   },
@@ -780,6 +814,23 @@
    "tone": "neu"
   },
   {
+   "id": "039f99ebdc3800aa",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Musk Is “Confident of Delivering” Tesla’s Roadster in 2028. Joby and Archer Want Flying Cars First",
+   "excerpt": "Key TakeawaysElon Musk told Tesla’s annual meeting on Dec. 3 that he’s confident Tesla will deliver the Roadster in 2028, but Tesla hasn’t settled what $250,000 will buy.",
+   "url": "https://www.tikr.com/blog/musk-is-confident-of-delivering-teslas-roadster-in-2028-joby-and-archer-want-flying-cars-first?ref=yahoofinance&tlnk=yf-261205-p8x434w5&.tsrc=rss",
+   "published": "2026-12-05T01:17:44+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "일론 머스크는 테슬라의 신형 로드스터를 2028년에 선보일 수 있다고 자신했다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
    "id": "a631fa708c87d02f",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -795,6 +846,23 @@
     "오클로는 오클라호마에서 핵폐기물 처리를 위한 심부 시추 콜드 파일럿을 완료했다고 다뤘다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "79abf473eb87e327",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Jim Cramer Says Salesforce’s “10% Free Cash Flow Yield” Makes It Too Cheap. Is Debt the Catch?",
+   "excerpt": "Key TakeawaysSalesforce fell 4. 9% on Dec.",
+   "url": "https://www.tikr.com/blog/jim-cramer-says-salesforces-10-free-cash-flow-yield-makes-it-too-cheap-is-debt-the-catch?ref=yahoofinance&tlnk=yf-261205-j8qh78fw&.tsrc=rss",
+   "published": "2026-12-05T01:15:04+00:00",
+   "tickers": [
+    "CRM"
+   ],
+   "summary_ko": [
+    "짐 크레이머는 세일즈포스의 잉여현금흐름 수익률이 높아 주가가 저렴하다고 평가했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "efd405386de071f2",
@@ -78081,41 +78149,6 @@
    ],
    "summary_ko": [
     "미국의 제재 속에서도 엔비디아의 젠슨 황 복귀와 중국의 부양 약세에 힘입어 알리바바 주가가 상승했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "2829f24b55a4712b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "UnitedHealth (UNH) Stock Still Looks Like A Bargain Despite CMS Rule Fears",
-   "excerpt": "UnitedHealth Group has been through a rough stretch for shareholders over the last few years, with the stock price moving in ways that raise a clear question for anyone looking at the ticker today. Is the current valuation that the market is placing on UnitedHealth’s earnings still reasonable given what has happened to the stock and the policy backdrop around the business? Over the past 3 years the share price has fallen 31.8%, which puts the focus squarely on whether the earnings that...",
-   "url": "https://finance.yahoo.com/healthcare/articles/unitedhealth-unh-stock-still-looks-100808350.html?.tsrc=rss",
-   "published": "2026-11-28T10:08:08+00:00",
-   "tickers": [
-    "UNH"
-   ],
-   "summary_ko": [
-    "CMS 규제 우려에도 유나이티드헬스 주식이 여전히 저렴해 보인다고 다뤘다.",
-    "지난 3년간 주가가 31.8% 하락하면서 현재 밸류에이션이 합리적인지 주목받고 있다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "d657c38c2c5b79c4",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Prediction: Here's the Netflix Stock Price I Expect at the End of 2030",
-   "excerpt": "Even while its sales growth slows, the streaming giant's earnings per share might climb over 75% by 2030.",
-   "url": "https://www.fool.com/investing/2026/11/28/prediction-here-s-the-netflix-stock-price-i-expect-at-the-end-of-2030/?.tsrc=rss",
-   "published": "2026-11-28T10:07:02+00:00",
-   "tickers": [
-    "NFLX"
-   ],
-   "summary_ko": [
-    "매출 성장 둔화에도 2030년까지 주당순이익이 75% 이상 증가할 수 있다고 전망했다."
    ],
    "tone": "pos"
   }
