@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-05T02:30:29.752071+00:00",
+ "updated": "2026-12-05T03:00:38.703251+00:00",
  "posts": [
+  {
+   "id": "c7cacb241857c054",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Alibaba (BABA) Shifts From Nvidia Chips And Signs Vehicle AI Deal",
+   "excerpt": "Alibaba Group Holding (NYSE:BABA) is shifting some AI hardware budgets from Nvidia chips to domestic suppliers after fresh US export controls. Chinese cloud and internet firms are reportedly reallocating orders toward local GPU makers as access to advanced US chips tightens. Alibaba Cloud has signed an AI framework deal with Desay SV to co-develop edge cloud AI systems for intelligent vehicles in China. The move away from Nvidia hardware and the new Desay SV auto AI agreement both feed into...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-baba-shifts-nvidia-chips-021517894.html?.tsrc=rss",
+   "published": "2026-12-05T02:15:17+00:00",
+   "tickers": [
+    "NVDA",
+    "BABA"
+   ],
+   "summary_ko": [
+    "미국의 수출 통제 강화로 알리바바가 AI 하드웨어 예산을 국내 공급업체로 전환하고 있다고 전했다.",
+    "알리바바 클라우드는 디세이 SV와 차량용 AI 시스템 공동 개발 협약을 체결했다고 밝혔다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "b530d4828393b627",
    "kind": "news",
@@ -49,6 +68,23 @@
    ],
    "summary_ko": [
     "엔비디아는 최고경영자의 스캔들 조사로 인해 분기 보고서 제출을 연기했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "cab48ae81ead42de",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nvidia delays quarterly report over Huang’s affair",
+   "excerpt": "Nvidia has delayed filing its quarterly report over the investigation into Jensen Huang’s affair with a senior executive.",
+   "url": "https://www.telegraph.co.uk/business/2026/12/05/nvidia-delays-quarterly-report-over-jensen-huang-affair/?.tsrc=rss",
+   "published": "2026-12-05T01:34:49+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아가 최고경영자 젠슨 황의 스캔들 조사로 인해 분기 보고서 제출을 연기했다고 다뤘다."
    ],
    "tone": "neg"
   },
@@ -2297,6 +2333,24 @@
    ],
    "summary_ko": [
     "디웨이브의 주가가 하락했음에도 수주 잔고는 다른 모습을 보인다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "effa7078718a6718",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Why Broadcom Is Morgan Stanley’s New Top AI Chip Stock",
+   "excerpt": "Broadcom stock trails its chip peers, yet Morgan Stanley made it a top pick. Investors should watch its $505 price target, AI growth forecast, and key risks.",
+   "url": "https://www.barchart.com/story/news/9147173/why-broadcom-is-morgan-stanleys-new-top-ai-chip-stock?.tsrc=rss",
+   "published": "2026-12-04T20:47:07+00:00",
+   "tickers": [
+    "AVGO"
+   ],
+   "summary_ko": [
+    "모건스탠리가 브로드컴을 새로운 주요 AI 반도체 종목으로 선정했다고 밝혔다.",
+    "목표가 505달러와 AI 성장 전망, 주요 리스크를 주시해야 한다고 언급했다."
    ],
    "tone": "pos"
   },
@@ -77920,24 +77974,6 @@
     "아마존이 2027년에 처음으로 해외 자동차 매장을 선보일 것이라고 다뤘다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "e409cb2f85f1d215",
-   "kind": "youtube",
-   "source": "Meet Kevin",
-   "author": "Meet Kevin",
-   "title": "Elon Musk NEW Speech JUST left them SPEECHLESS",
-   "excerpt": "🚀 Code BlackFriday = LOWEST PRICE EVER on ReinvestOne LIFETIME ACCESS 👉 (ends 11-27, 11:59pm PT) Elon Musk sat down at the New York Times DealBook Summit and covered a lot: Nvidia's board firing and then reinstating Jensen Huang, the $474 million he put behind Republicans, why he says he's \"not MAGA,\" Starlink and Starshield in Ukraine, a Tesla + SpaceX merger, his pay package, and Anthropic's compute deal with SpaceX. Here's my reaction to the parts that matter, including why I've been buying Tesla. 0:00 Elon at DealBook: what matters 0:35 Firing Jensen: the Michael Jordan line 3:19 Texas, data centers and the new governor 6:16 Is Elon about to become a Democrat? 8:33 $474 million and a routed party 11:37 Prison first, crime later? 14:37 \"I'm not MAGA\" 16:57 Immigration: the old deal 20:3",
-   "url": "https://www.youtube.com/watch?v=AXzPn8X7nh0",
-   "published": "2026-11-28T02:56:25+00:00",
-   "tickers": [
-    "NVDA",
-    "TSLA"
-   ],
-   "summary_ko": [
-    "일론 머스크는 뉴욕타임스 서밋에서 엔비디아 이사회의 젠슨 황 해임 및 복귀 등에 대해 언급했다고 다뤘다."
-   ],
-   "tone": "pos"
   }
  ]
 }
