@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:30:33.042297+00:00",
+ "updated": "2026-12-05T04:00:35.642950+00:00",
  "trends": [
   {
    "ticker": "BA",
@@ -151,9 +151,9 @@
   {
    "ticker": "TSLA",
    "name_ko": "테슬라",
-   "mentions_24h": 77,
-   "mentions_prev_24h": 69,
-   "ratio": 1.12
+   "mentions_24h": 75,
+   "mentions_prev_24h": 71,
+   "ratio": 1.06
   },
   {
    "ticker": "MU",
@@ -221,9 +221,9 @@
   {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 260,
-   "mentions_prev_24h": 345,
-   "ratio": 0.75
+   "mentions_24h": 261,
+   "mentions_prev_24h": 343,
+   "ratio": 0.76
   },
   {
    "ticker": "QBTS",
@@ -235,9 +235,9 @@
   {
    "ticker": "AMZN",
    "name_ko": "아마존",
-   "mentions_24h": 54,
+   "mentions_24h": 55,
    "mentions_prev_24h": 76,
-   "ratio": 0.71
+   "ratio": 0.72
   },
   {
    "ticker": "UBER",
@@ -264,8 +264,8 @@
    "ticker": "GOOGL",
    "name_ko": "알파벳(구글)",
    "mentions_24h": 33,
-   "mentions_prev_24h": 53,
-   "ratio": 0.62
+   "mentions_prev_24h": 52,
+   "ratio": 0.63
   },
   {
    "ticker": "BABA",
@@ -324,6 +324,13 @@
    "ratio": 0.47
   },
   {
+   "ticker": "COST",
+   "name_ko": "코스트코",
+   "mentions_24h": 5,
+   "mentions_prev_24h": 11,
+   "ratio": 0.45
+  },
+  {
    "ticker": "NIO",
    "name_ko": "니오",
    "mentions_24h": 3,
@@ -343,13 +350,6 @@
    "mentions_24h": 4,
    "mentions_prev_24h": 10,
    "ratio": 0.4
-  },
-  {
-   "ticker": "COST",
-   "name_ko": "코스트코",
-   "mentions_24h": 4,
-   "mentions_prev_24h": 11,
-   "ratio": 0.36
   },
   {
    "ticker": "CRM",
