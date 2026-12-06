@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T08:00:42.979320+00:00",
+ "updated": "2026-12-06T08:30:34.563388+00:00",
  "trends": [
   {
    "ticker": "ABNB",
@@ -14,13 +14,6 @@
    "mentions_24h": 2,
    "mentions_prev_24h": 0,
    "ratio": 2.0
-  },
-  {
-   "ticker": "NKE",
-   "name_ko": "나이키",
-   "mentions_24h": 3,
-   "mentions_prev_24h": 2,
-   "ratio": 1.5
   },
   {
    "ticker": "UBER",
@@ -44,6 +37,13 @@
    "ratio": 1.0
   },
   {
+   "ticker": "SHOP",
+   "name_ko": "쇼피파이",
+   "mentions_24h": 2,
+   "mentions_prev_24h": 2,
+   "ratio": 1.0
+  },
+  {
    "ticker": "RKLB",
    "name_ko": "로켓랩",
    "mentions_24h": 4,
@@ -60,6 +60,13 @@
   {
    "ticker": "ARM",
    "name_ko": "ARM",
+   "mentions_24h": 2,
+   "mentions_prev_24h": 3,
+   "ratio": 0.67
+  },
+  {
+   "ticker": "NKE",
+   "name_ko": "나이키",
    "mentions_24h": 2,
    "mentions_prev_24h": 3,
    "ratio": 0.67
@@ -138,8 +145,8 @@
    "ticker": "MSFT",
    "name_ko": "마이크로소프트",
    "mentions_24h": 10,
-   "mentions_prev_24h": 34,
-   "ratio": 0.29
+   "mentions_prev_24h": 33,
+   "ratio": 0.3
   },
   {
    "ticker": "COIN",
@@ -151,13 +158,6 @@
   {
    "ticker": "DIS",
    "name_ko": "디즈니",
-   "mentions_24h": 2,
-   "mentions_prev_24h": 7,
-   "ratio": 0.29
-  },
-  {
-   "ticker": "RIVN",
-   "name_ko": "리비안",
    "mentions_24h": 2,
    "mentions_prev_24h": 7,
    "ratio": 0.29
@@ -177,18 +177,18 @@
    "ratio": 0.27
   },
   {
-   "ticker": "SNOW",
-   "name_ko": "스노우플레이크",
+   "ticker": "ASML",
+   "name_ko": "ASML",
    "mentions_24h": 3,
    "mentions_prev_24h": 11,
    "ratio": 0.27
   },
   {
-   "ticker": "ASML",
-   "name_ko": "ASML",
+   "ticker": "SNOW",
+   "name_ko": "스노우플레이크",
    "mentions_24h": 3,
-   "mentions_prev_24h": 12,
-   "ratio": 0.25
+   "mentions_prev_24h": 11,
+   "ratio": 0.27
   },
   {
    "ticker": "BA",
@@ -222,7 +222,7 @@
    "ticker": "NVDA",
    "name_ko": "엔비디아",
    "mentions_24h": 52,
-   "mentions_prev_24h": 248,
+   "mentions_prev_24h": 245,
    "ratio": 0.21
   },
   {
