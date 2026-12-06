@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:29:30.208193+00:00",
+ "updated": "2026-12-06T21:30:29.053428+00:00",
  "trends": [
   {
    "ticker": "SBUX",
@@ -65,6 +65,13 @@
    "ratio": 1.5
   },
   {
+   "ticker": "GOOGL",
+   "name_ko": "알파벳(구글)",
+   "mentions_24h": 10,
+   "mentions_prev_24h": 7,
+   "ratio": 1.43
+  },
+  {
    "ticker": "META",
    "name_ko": "메타",
    "mentions_24h": 4,
@@ -77,13 +84,6 @@
    "mentions_24h": 4,
    "mentions_prev_24h": 3,
    "ratio": 1.33
-  },
-  {
-   "ticker": "GOOGL",
-   "name_ko": "알파벳(구글)",
-   "mentions_24h": 10,
-   "mentions_prev_24h": 8,
-   "ratio": 1.25
   },
   {
    "ticker": "WMT",
@@ -110,8 +110,15 @@
    "ticker": "AVGO",
    "name_ko": "브로드컴",
    "mentions_24h": 8,
-   "mentions_prev_24h": 10,
-   "ratio": 0.8
+   "mentions_prev_24h": 9,
+   "ratio": 0.89
+  },
+  {
+   "ticker": "MU",
+   "name_ko": "마이크론",
+   "mentions_24h": 9,
+   "mentions_prev_24h": 12,
+   "ratio": 0.75
   },
   {
    "ticker": "AMD",
@@ -140,13 +147,6 @@
    "mentions_24h": 5,
    "mentions_prev_24h": 7,
    "ratio": 0.71
-  },
-  {
-   "ticker": "MU",
-   "name_ko": "마이크론",
-   "mentions_24h": 9,
-   "mentions_prev_24h": 13,
-   "ratio": 0.69
   },
   {
    "ticker": "COIN",
@@ -193,9 +193,9 @@
   {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 50,
+   "mentions_24h": 49,
    "mentions_prev_24h": 107,
-   "ratio": 0.47
+   "ratio": 0.46
   },
   {
    "ticker": "MSFT",
