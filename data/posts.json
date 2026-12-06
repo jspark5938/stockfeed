@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-06T09:00:35.636714+00:00",
+ "updated": "2026-12-06T09:30:30.563546+00:00",
  "posts": [
+  {
+   "id": "0d6df33612a20f8c",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Prediction: This Is What Will Happen to Micron's Stock Price in 2027",
+   "excerpt": "With memory prices potentially set to crack in 2028, Micron stock has the potential to get cut in half next year.",
+   "url": "https://www.fool.com/investing/2026/12/06/prediction-this-is-what-will-happen-to-microns-stock-price-in-2027/?.tsrc=rss",
+   "published": "2026-12-06T09:05:02+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "2028년 메모리 가격 하락 가능성으로 인해 내년에 마이크론 주가가 반토막 날 수 있다고 전망했다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "0a4c91984ce5d5a8",
    "kind": "news",
@@ -108,6 +125,24 @@
    "summary_ko": [
     "모건스탠리는 뱅크오브아메리카의 투자의견을 하향 조정하고 목표주가를 낮췄다고 다뤘다.",
     "월가는 여전히 62달러를 전망하고 있으며, JP모건과 웰스파고의 실적도 함께 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "89a318a122cbfc9e",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Musk Calls SpaceX’s Lead in Mass to Orbit “an SI Curve.” Rocket Lab Is Chasing It",
+   "excerpt": "Key TakeawaysElon Musk said a chart claiming SpaceX has put more payload mass in orbit in 20 years than the rest of the US since 1957 “looks like an SI curve. ”SpaceX carried 81% of the world’s payload mass in 2025, though the US-only claim depends on how you count the Space Shuttle.",
+   "url": "https://www.tikr.com/blog/musk-calls-spacexs-lead-in-mass-to-orbit-an-si-curve-rocket-lab-is-chasing-it?ref=yahoofinance&tlnk=yf-261206-7cq28m8p&.tsrc=rss",
+   "published": "2026-12-06T04:49:58+00:00",
+   "tickers": [
+    "RKLB"
+   ],
+   "summary_ko": [
+    "일론 머스크는 스페이스X의 궤도 페이로드 운송량이 SI 곡선 형태를 보인다고 언급했다.",
+    "로켓랩이 이를 뒤쫓고 있으며, 스페이스X는 2025년 전 세계 페이로드 질량의 81%를 운송했다고 다뤘다."
    ],
    "tone": "neu"
   },
@@ -79010,42 +79045,6 @@
     "인공지능 지출이 데이터 스토리지 수요를 이끌고 있다고 전했다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "7fbc0cdfb983aa24",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Micron Stock Has Fallen About 47% Since June. Here's My Price Target for the End of 2030.",
-   "excerpt": "My estimate for the memory chipmaker already assumes a slump before 2030.",
-   "url": "https://www.fool.com/investing/2026/11/29/micron-stock-has-fallen-about-47-since-june-here-s-my-price-target-for-the-end-of-2030/?.tsrc=rss",
-   "published": "2026-11-29T09:07:02+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "마이크론 주가가 6월 이후 약 47% 하락했다고 다뤘다.",
-    "2030년 말까지의 목표 주가와 메모리 반도체 칩 제조업체의 침체 가능성을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "5e835d402903d16d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "CoreWeave (CRWV) Now Faces Tighter US Rules On AI Chip Access",
-   "excerpt": "CoreWeave (NasdaqGS:CRWV) faces tighter U.S. Commerce Department rules on access to Nvidia AI chips when renting capacity to Chinese clients. The measures target neocloud platforms that resell high-end Nvidia hardware originally allocated to Chinese data centers to customers worldwide. Suppliers serving CoreWeave and peers are being pushed to redirect restricted Nvidia AI chips toward non Chinese markets and workloads. The new Commerce Department limits on Nvidia AI chips for Chinese renters...",
-   "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-crwv-now-faces-tighter-090631054.html?.tsrc=rss",
-   "published": "2026-11-29T09:06:31+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "미 상무부가 중국 고객에게 AI 칩을 대여하는 코어위브에 대해 더 엄격한 규제를 직면하게 되었다고 보도했다.",
-    "공급업체들이 제한된 엔비디아 AI 칩을 비중국 시장으로 돌리도록 압박받고 있다고 전했다."
-   ],
-   "tone": "neg"
   }
  ]
 }
