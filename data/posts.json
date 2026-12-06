@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-06T18:00:36.681451+00:00",
+ "updated": "2026-12-06T18:30:30.702892+00:00",
  "posts": [
+  {
+   "id": "d4af74ec7bea92e1",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Dollar General admits Walmart beats it on price",
+   "excerpt": "Dollar General leans into something Walmart doesn’t offer",
+   "url": "https://www.thestreet.com/retail/dollar-general-leans-into-something-walmart-doesnt-offer?.tsrc=rss",
+   "published": "2026-12-06T18:17:00+00:00",
+   "tickers": [
+    "WMT"
+   ],
+   "summary_ko": [
+    "달러 제너럴이 월마트가 가격 경쟁력에서 우위에 있음을 인정했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "1e1e8583e292ec9f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First?",
+   "excerpt": "Both companies are AI leaders, but their valuations point to very different returns from here.",
+   "url": "https://www.fool.com/investing/2026/12/06/anthropic-at-usd121-or-nvidia-at-usd139-which-ai-stock-would-i-buy-first/?.tsrc=rss",
+   "published": "2026-12-06T18:11:02+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아와 앤스로픽이 AI 리더이지만 밸류에이션에 따라 서로 다른 수익률을 보일 것이라고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "785dac25af703fc5",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "At 67, He’ll Buy One of Tesla’s First Cybercabs and Let It Run Rides While He Golfs. The $40,000 It Nets Him Will Cost $5,652 in Social Security and Medicare Tax, Though He Already Collects His Check",
+   "excerpt": "A retiree already collecting Social Security thinks a driverless Cybercab can earn money while he golfs, but the IRS still wants its cut. The surprise is what that tax might do to his monthly check, for better and worse.",
+   "url": "https://247wallst.com/personal-finance/social-security/2026/12/06/at-67-hell-buy-one-of-teslas-first-cybercabs-and-let-it-run-rides-while-he-golfs-the-40000-it-nets-him-will-cost-5652-in-social-security-and-medicare-tax-though-he-already-collects-his-chec/?.tsrc=rss",
+   "published": "2026-12-06T18:04:36+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "한 은퇴자가 테슬라의 사이버캐브로 수익을 창출할 기대를 갖고 있다고 다뤘다.",
+    "자율주행 차량 수익이 사회보장 및 메디케어 세금에 미칠 영향을 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "53442cdd5bc9b699",
+   "kind": "youtube",
+   "source": "Schwab Network",
+   "author": "Schwab Network",
+   "title": "Fed Rate Hike \"Inevitable:\" Tom Bruce on Inflation Risks into December & 2027",
+   "excerpt": "A 25-basis-point rate hike is \"inevitable,\" says Tom Bruce, who anticipates renewed inflationary pressures through rising food costs and stalled AI data center buildouts as potential drivers next year. Tom also warns that geopolitical flare-ups could push inflation to new highs, potentially destabilizing other areas of the market if left unchecked. He shares his thoughts on potential catalysts for AI and the broader market. Segment originally aired Monday, November 30, 2026. ======== Schwab Network ======== Empowering every investor and trader, every market day. Subscribe to the Market Minute newsletter - Download the iOS app - Download the Amazon Fire Tv App - Watch on Sling - Watch on Vizio - Watch on DistroTV - Follow us on X – Follow us on Facebook – Follow us on LinkedIn - About Schwa",
+   "url": "https://www.youtube.com/watch?v=LAYjiZTkt2A",
+   "published": "2026-12-06T18:00:20+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "summary_ko": [
+    "톰 브루스는 인플레이션 압력으로 인해 25bp 금리 인상이 불가피하다고 주장했다.",
+    "식품 비용 상승과 AI 데이터 센터 정체 등이 내년 물가 상승의 요인이 될 수 있다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "223b0d830cec18c9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Intel vs. Nvidia: With the AI Trade Under Pressure, Which Stock Is the Better Buy for 2027?",
+   "excerpt": "Intel's turnaround faces off against Nvidia's AI dominance, but their contrasting financial performance and valuations could determine which stock offers more upside in 2027.",
+   "url": "https://www.fool.com/coverage/better-buy/2026/12/06/intel-vs-nvidia-with-the-ai-trade-under-pressure-which-stock-is-the-better-buy-for-2027/?.tsrc=rss",
+   "published": "2026-12-06T17:55:01+00:00",
+   "tickers": [
+    "NVDA",
+    "INTC"
+   ],
+   "summary_ko": [
+    "인텔의 턴어라운드와 엔비디아의 AI 지배력을 비교하며 2027년 유망한 종목을 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "ff88261887a18fa9",
    "kind": "news",
@@ -6922,6 +7010,25 @@
     "오픈AI의 매출 목표 미달 소식이 오라클 주가에 부정적인 영향을 미치고 있다고 다뤘다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "66e2fb1f4bf4eda9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Musk Says Unsupervised FSD Is Already “Greater Than an Order of Magnitude” Safer Than Human Drivers",
+   "excerpt": "Key TakeawaysElon Musk said Tesla’s focus is making unsupervised FSD more than 10x safer than human drivers. Alphabet’s Waymo already publishes that yardstick, while Uber and Lyft rely on partners’ driverless cars.",
+   "url": "https://www.tikr.com/blog/musk-says-unsupervised-fsd-is-already-greater-than-an-order-of-magnitude-safer-than-human-drivers?ref=yahoofinance&tlnk=yf-261206-r776hv3q&.tsrc=rss",
+   "published": "2026-12-04T22:40:01+00:00",
+   "tickers": [
+    "TSLA",
+    "GOOGL",
+    "UBER"
+   ],
+   "summary_ko": [
+    "일론 머스크는 테슬라의 무인 FSD가 인간 운전자보다 훨씬 더 안전하다고 주장했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "1642b23590a3c032",
@@ -79365,115 +79472,6 @@
     "스티브 코언의 포인트72가 지난 분기 마이크로소프트 지분을 크게 늘렸다고 다뤘다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "95523c8195e8b34b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "One Eli Lilly Drug Is “Outselling the Top AI Lab on the Planet.” And It Actually Makes Money",
-   "excerpt": "Key TakeawaysPeter Diamandis says Eli Lilly’s tirzepatide sold $44 billion in 2026’s first nine months, more than Anthropic’s $33. 2 billion.",
-   "url": "https://www.tikr.com/blog/one-eli-lilly-drug-is-outselling-the-top-ai-lab-on-the-planet-and-it-actually-makes-money?ref=yahoofinance&tlnk=yf-261129-97qp4rfc&.tsrc=rss",
-   "published": "2026-11-29T18:20:15+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "summary_ko": [
-    "일라이릴리의 티르제파티드가 2026년 첫 9개월간 44억 달러어치 팔렸다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "049d44a6d3275025",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Alphabet Just Shared Bad News For Broadcom Investors. Here’s Why I’m Not Selling.",
-   "excerpt": "Alphabet is reportedly cutting orders of its Broadcom chips, but it's not as bad as it looks.",
-   "url": "https://www.fool.com/investing/2026/11/29/alphabet-just-shared-bad-news-for-broadcom-investors-here-s-why-i-m-not-selling/?.tsrc=rss",
-   "published": "2026-11-29T18:20:02+00:00",
-   "tickers": [
-    "GOOGL",
-    "AVGO"
-   ],
-   "summary_ko": [
-    "알파벳이 브로드컴 칩 주문을 줄인다는 소식이 전해졌으나 우려만큼 심각하지 않다고 주장했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "2209d2979a1be94c",
-   "kind": "youtube",
-   "source": "The Compound",
-   "author": "The Compound",
-   "title": "The Next Stock Market Leaders",
-   "excerpt": "Join Downtown Josh Brown and Michael Batnick for another episode of What Are Your Thoughts as they break down the chaotic aftermath of Anthropic’s record-breaking IPO, the massive AI selloff, and what it all means for OpenAI’s plans to go public. They discuss the ongoing SaaS apocalypse, the CrowdStrike-Zscaler merger, and whether the data center bubble has officially burst. Plus, why retail stocks are making a comeback, Walmart and Target’s resurgence, the People’s Index, Josh makes the case, and Michael brings a mystery chart! COMPOUND MERCH: instagram: Twitter: TikTok: Linkedin: Sign up for The Compound newsletter: Listen to our podcasts: TCAF: Animal Spirits: Ask The Compound: Talking Wealth: Investing involves the risk of loss. This podcast is for informational purposes only and shoul",
-   "url": "https://www.youtube.com/watch?v=CITNEdC2-AA",
-   "published": "2026-11-29T18:17:53+00:00",
-   "tickers": [
-    "CRWD",
-    "WMT"
-   ],
-   "summary_ko": [
-    "앤스로픽의 IPO 이후 시장 반응과 AI 매도세를 다뤘다.",
-    "크라우드스트라이크와 제스칼라의 합병 가능성 등을 논의했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "ae5900bcc3856120",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Netflix Is Buying Back More Stock Than It Earns In Cash",
-   "excerpt": "Netflix's stock buybacks hit a record in the third quarter. Where is the cash coming from?",
-   "url": "https://www.fool.com/investing/2026/11/29/netflix-is-buying-back-more-stock-than-it-earns-in-cash/?.tsrc=rss",
-   "published": "2026-11-29T18:09:02+00:00",
-   "tickers": [
-    "NFLX"
-   ],
-   "summary_ko": [
-    "넷플릭스의 자사주 매입이 3분기에 기록적인 수준을 기록했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "36deee5c24569057",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "How New Tariffs Could Hit Arista, HPE, And Super Micro Stock",
-   "excerpt": "Tariffs are back on the front page, and this new round of U.S. import taxes is colliding directly with the AI and data center buildout that has gripped markets. Some companies now face rising hardware costs, while others benefit from exemptions that keep key AI chips flowing. This article explains how that divide could affect your portfolio and profiles 3 U.S.-listed AI and data center infrastructure stocks exposed to this policy shock. The three stocks highlighted next are just a small...",
-   "url": "https://finance.yahoo.com/economy/policy/articles/tariffs-could-hit-arista-hpe-180722405.html?.tsrc=rss",
-   "published": "2026-11-29T18:07:22+00:00",
-   "tickers": [
-    "SMCI"
-   ],
-   "summary_ko": [
-    "새로운 관세가 AI 및 데이터센터 구축에 미치는 영향을 다뤘다.",
-    "하드웨어 비용 상승과 면제 조치가 포트폴리오에 미칠 riven 분기를 설명했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "59b53261f181f4a5",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Microsoft (MSFT) Drawn Into US Air Force Cloud One Breach Questions",
-   "excerpt": "Microsoft (NasdaqGS:MSFT) is part of the US Air Force's Cloud One platform that hackers recently breached, alongside Amazon, Oracle, and Alphabet infrastructure. The intrusion targeted Cloud One, which hosts sensitive Air Force workloads, raising concerns over security practices across its commercial cloud providers. The US Air Force is assessing the scope of the Cloud One breach to determine which systems and data were accessed. The Cloud One cyber breach involving Microsoft infrastructure...",
-   "url": "https://finance.yahoo.com/technology/articles/microsoft-msft-drawn-us-air-180623231.html?.tsrc=rss",
-   "published": "2026-11-29T18:06:23+00:00",
-   "tickers": [
-    "MSFT",
-    "GOOGL",
-    "AMZN",
-    "ORCL"
-   ],
-   "summary_ko": [
-    "마이크로소프트 등이 연관된 미 공군 클라우드 브리치 문제를 다뤘다."
-   ],
-   "tone": "neg"
   }
  ]
 }
