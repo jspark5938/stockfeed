@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:30:28.418884+00:00",
+ "updated": "2026-12-06T03:00:37.516757+00:00",
  "trends": [
   {
    "ticker": "ABNB",
@@ -51,6 +51,13 @@
    "ratio": 0.75
   },
   {
+   "ticker": "BABA",
+   "name_ko": "알리바바",
+   "mentions_24h": 3,
+   "mentions_prev_24h": 4,
+   "ratio": 0.75
+  },
+  {
    "ticker": "COST",
    "name_ko": "코스트코",
    "mentions_24h": 3,
@@ -79,13 +86,6 @@
    "ratio": 0.67
   },
   {
-   "ticker": "BABA",
-   "name_ko": "알리바바",
-   "mentions_24h": 3,
-   "mentions_prev_24h": 5,
-   "ratio": 0.6
-  },
-  {
    "ticker": "NFLX",
    "name_ko": "넷플릭스",
    "mentions_24h": 3,
@@ -93,18 +93,18 @@
    "ratio": 0.6
   },
   {
+   "ticker": "MSFT",
+   "name_ko": "마이크로소프트",
+   "mentions_24h": 13,
+   "mentions_prev_24h": 31,
+   "ratio": 0.42
+  },
+  {
    "ticker": "HOOD",
    "name_ko": "로빈후드",
    "mentions_24h": 2,
    "mentions_prev_24h": 5,
    "ratio": 0.4
-  },
-  {
-   "ticker": "MSFT",
-   "name_ko": "마이크로소프트",
-   "mentions_24h": 12,
-   "mentions_prev_24h": 32,
-   "ratio": 0.38
   },
   {
    "ticker": "AVGO",
@@ -130,9 +130,9 @@
   {
    "ticker": "TSLA",
    "name_ko": "테슬라",
-   "mentions_24h": 28,
+   "mentions_24h": 29,
    "mentions_prev_24h": 82,
-   "ratio": 0.34
+   "ratio": 0.35
   },
   {
    "ticker": "CRWD",
@@ -173,8 +173,8 @@
    "ticker": "COIN",
    "name_ko": "코인베이스",
    "mentions_24h": 6,
-   "mentions_prev_24h": 23,
-   "ratio": 0.26
+   "mentions_prev_24h": 22,
+   "ratio": 0.27
   },
   {
    "ticker": "AAPL",
@@ -229,7 +229,14 @@
    "ticker": "NVDA",
    "name_ko": "엔비디아",
    "mentions_24h": 56,
-   "mentions_prev_24h": 264,
+   "mentions_prev_24h": 263,
+   "ratio": 0.21
+  },
+  {
+   "ticker": "BAC",
+   "name_ko": "뱅크오브아메리카",
+   "mentions_24h": 3,
+   "mentions_prev_24h": 14,
    "ratio": 0.21
   },
   {
@@ -254,10 +261,17 @@
    "ratio": 0.2
   },
   {
+   "ticker": "AMZN",
+   "name_ko": "아마존",
+   "mentions_24h": 10,
+   "mentions_prev_24h": 57,
+   "ratio": 0.18
+  },
+  {
    "ticker": "GOOGL",
    "name_ko": "알파벳(구글)",
    "mentions_24h": 6,
-   "mentions_prev_24h": 34,
+   "mentions_prev_24h": 33,
    "ratio": 0.18
   },
   {
@@ -275,20 +289,6 @@
    "ratio": 0.17
   },
   {
-   "ticker": "AMZN",
-   "name_ko": "아마존",
-   "mentions_24h": 8,
-   "mentions_prev_24h": 58,
-   "ratio": 0.14
-  },
-  {
-   "ticker": "BAC",
-   "name_ko": "뱅크오브아메리카",
-   "mentions_24h": 2,
-   "mentions_prev_24h": 14,
-   "ratio": 0.14
-  },
-  {
    "ticker": "CRM",
    "name_ko": "세일즈포스",
    "mentions_24h": 2,
@@ -299,7 +299,7 @@
    "ticker": "ORCL",
    "name_ko": "오라클",
    "mentions_24h": 4,
-   "mentions_prev_24h": 42,
+   "mentions_prev_24h": 41,
    "ratio": 0.1
   }
  ]
