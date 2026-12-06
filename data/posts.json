@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-06T00:00:37.966787+00:00",
+ "updated": "2026-12-06T00:30:28.443824+00:00",
  "posts": [
+  {
+   "id": "bd9881488ef41376",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tesla's European Comeback Is in Full Swing, but There's a Catch",
+   "excerpt": "After hitting a speed bump in Europe, Tesla is finding its sales-growth footing again. Here's one thing to watch.",
+   "url": "https://www.fool.com/investing/2026/12/05/tesla-s-european-comeback-is-in-full-swing-but-there-s-a-catch/?.tsrc=rss",
+   "published": "2026-12-06T00:05:02+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "테슬라의 유럽 내 판매 성장세가 다시 회복되고 있다고 다뤘다.",
+    "주목해야 할 한 가지 요소가 존재한다고 언급했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "ec23e617ecbb6996",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Price Check: Milk and cereal at Walmart, Publix, Kroger, more",
+   "excerpt": "Which chain offers the cheapest gallon of milk and box of Cheerios? The cheapest and the most expensive are sort of the same.",
+   "url": "https://www.thestreet.com/retail/price-check-milk-and-cereal-at-walmart-publix-kroger-more?.tsrc=rss",
+   "published": "2026-12-06T00:00:00+00:00",
+   "tickers": [
+    "WMT"
+   ],
+   "summary_ko": [
+    "월마트, 퍼블릭스, 크로거 등의 우유와 시리얼 가격을 비교했다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "77bfb45a5fd62eb4",
    "kind": "news",
@@ -4382,6 +4417,24 @@
     "고용 지표 부진에 따른 시장 매도세 속에서 엔비디아 주가가 급락했다고 다뤘다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "e3a99c334f5f28f9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Opinion: Nvidia Stock Can Retake Its $239 High at 11x Earnings. Its 5-Year Average Is 35x",
+   "excerpt": "Key TakeawaysNvidia fell 8% on Friday on a report that OpenAI’s revenue has stalled, then delayed its quarterly filing. At 11x analysts’ fiscal 2029 EPS estimate of $21.",
+   "url": "https://www.tikr.com/blog/opinion-nvidia-stock-can-retake-its-239-high-at-11x-earnings-its-5-year-average-is-35x?ref=yahoofinance&tlnk=yf-261205-28w9p9gq&.tsrc=rss",
+   "published": "2026-12-04T23:00:02+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아 주식이 과거 고점인 239달러를 회복할 수 있다는 의견을 다뤘다.",
+    "오픈AI 실적 부진 보도 등으로 주가가 하락했다고 언급했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "b68b72512cd1d102",
@@ -78916,42 +78969,6 @@
    ],
    "summary_ko": [
     "마이크론의 12월 17일 실적 보고서 자체보다 다음 분기 전망이 더 중요하다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "79ddf1757f7abc0c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Costco's generous return policy has a major catch",
-   "excerpt": "The warehouse club lets customers return pretty much anything, and that comes with its own set of issues.",
-   "url": "https://www.thestreet.com/retail/costcos-liberal-return-policy-causes-a-major-problem?.tsrc=rss",
-   "published": "2026-11-29T00:17:00+00:00",
-   "tickers": [
-    "COST"
-   ],
-   "summary_ko": [
-    "코스트코의 관대한 반품 정책에 주요한 함정이 있다고 다뤘다.",
-    "이 창고형 클럽이 거의 모든 품목의 반품을 허용하면서 여러 문제가 발생한다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "e48a2eb63fa7b15e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia Is Headed for Its Worst Month Since April 2022. History Says What the Stock Usually Did Next.",
-   "excerpt": "The chipmaker's stock gained in the year after seven of its nine worse months. Six months in, it was more often down than up.",
-   "url": "https://www.fool.com/investing/2026/11/28/nvidia-is-headed-for-its-worst-month-since-april-2022-history-says-what-the-stock-usually-did-next/?.tsrc=rss",
-   "published": "2026-11-29T00:07:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아가 2022년 4월 이후 최악의 달을 향해 가고 있다고 전했다.",
-    "과거 최악의 성적을 기록한 달 이후 주가가 보인 흐름을 다뤘다."
    ],
    "tone": "neu"
   }
