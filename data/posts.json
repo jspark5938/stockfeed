@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-06T23:30:28.938243+00:00",
+ "updated": "2026-12-07T00:00:34.689632+00:00",
  "posts": [
+  {
+   "id": "ba7038183308789c",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week",
+   "excerpt": "Futures are staying, 23-hour trading starts for five exchanges, the Fed meets, and Nvidia’s CEO Jensen Huang heads back to Capitol Hill.",
+   "url": "https://finance.yahoo.com/m/6e85b09d-85c4-334b-8bf3-297f89687160/stock-futures-edge-higher.html?.tsrc=rss",
+   "published": "2026-12-06T23:27:00+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "역사적인 23시간 거래 개시와 연방준비제도 회의를 앞두고 주가지수 선물은 소폭 상승했다.",
+    "엔비디아의 CEO 젠슨 황이 미 의사당을 방문할 예정이라고 전했다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "3370c5403e210c32",
    "kind": "news",
@@ -19,6 +37,79 @@
    "tone": "neu"
   },
   {
+   "id": "84a1b5dfc25edaee",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Microsoft And 2 Top Undervalued Stocks To Watch",
+   "excerpt": "With the Federal Reserve expected to lift interest rates again to tackle stubborn inflation, investors are being paid to care about cash flows. Expensive borrowing and higher discount rates can put pressure on richly priced stories, while companies that generate solid cash today yet trade below intrinsic value start to look more interesting. This article walks through three such stocks and how this cash focused lens can help. The three stocks highlighted below are just a sample set. The full...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-2-top-undervalued-stocks-231517141.html?.tsrc=rss",
+   "published": "2026-12-06T23:15:17+00:00",
+   "tickers": [
+    "MSFT"
+   ],
+   "summary_ko": [
+    "연준의 금리 인상 전망 속에서 투자자들은 현금 흐름에 주목하고 있다고 다뤘다.",
+    "내재 가치보다 낮게 거래되는 저평가 종목 세 가지를 다루는 기사다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "68663ce0d9c66948",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Dell Technologies (DELL) Built Colossus In 122 Days And Put AI Hardware In Focus",
+   "excerpt": "Dell Technologies (NYSE:DELL) built and tested the Colossus AI supercomputer for Elon Musk's xAI in 122 days. The Colossus system positions Dell as a key supplier for xAI's high-end generative AI infrastructure needs. The project underscores Dell's push into large AI compute builds that go beyond its traditional enterprise hardware work. The rapid Colossus build for xAI is important, but investors should weigh it alongside other signals around Dell. Ask Charlie what the 3 warning signs mean...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/dell-technologies-dell-built-colossus-231457326.html?.tsrc=rss",
+   "published": "2026-12-06T23:14:57+00:00",
+   "tickers": [
+    "DELL"
+   ],
+   "summary_ko": [
+    "델 테크놀로지스가 xAI의 콜로서스 AI 슈퍼컴퓨터를 122일 만에 구축했다고 밝혔다.",
+    "이번 프로젝트로 델이 AI 인프라 공급업체로서의 위치를 다졌다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "700c6f0fb486889f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Walt Disney (DIS) Locked In A Permanent AI License For $20 Million",
+   "excerpt": "Walt Disney (NYSE:DIS) has secured a permanent, nonexclusive license to use Character.AI intellectual property through that firm's bankruptcy auction. The license covers Character.AI technology and related assets, giving Disney rights to deploy the tools across its own digital products. The agreement emerges from bankruptcy proceedings that have redistributed Character.AI assets among multiple bidders rather than a single acquiring company. Disney's permanent Character.AI license is...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/walt-disney-dis-locked-permanent-231426340.html?.tsrc=rss",
+   "published": "2026-12-06T23:14:26+00:00",
+   "tickers": [
+    "DIS"
+   ],
+   "summary_ko": [
+    "월트 디즈니가 파산 경매를 통해 캐릭터 AI의 지식재산권을 2,000만 달러에 확보했다고 전했다.",
+    "이번 계약으로 디즈니는 자사 디지털 제품에 해당 기술을 활용할 권리를 얻었다고 밝혔다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "10db095decd8eb8e",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Why Are Broadcom (AVGO) Shares Falling On AI Demand And Regulatory Worries?",
+   "excerpt": "Broadcom (NasdaqGS: AVGO) dropped sharply after news that OpenAI missed internal revenue targets, triggering a sector-wide semiconductor sell-off. The sell-off followed concern that OpenAI's slower than expected sales could signal more cautious AI infrastructure spending by major customers. Traders also reacted to renewed regulatory scrutiny of the AI supply chain, including Nvidia and key chip suppliers such as Broadcom. The OpenAI revenue miss and associated semiconductor slump sit...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/why-broadcom-avgo-shares-falling-231315731.html?.tsrc=rss",
+   "published": "2026-12-06T23:13:15+00:00",
+   "tickers": [
+    "NVDA",
+    "AVGO"
+   ],
+   "summary_ko": [
+    "오픈AI의 매출 부진 소식에 반도체주 전반의 매도세가 나타났다고 전했다.",
+    "AI 인프라 지출 우려와 AI 공급망에 대한 규제 강화가 주가 하락에 영향을 미쳤다고 보도했다."
+   ],
+   "tone": "neg"
+  },
+  {
    "id": "2427b452cf5c929b",
    "kind": "youtube",
    "source": "Stock Moe",
@@ -32,6 +123,25 @@
    ],
    "summary_ko": [
     "엔비디아의 주가 움직임과 과거 나스닥 대형 스퀴즈 사례를 비교하며 향후 흐름을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "cdc7f24825adb1e4",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Walmart Says Instant Checkout Converted at “Roughly a Third” the Rate of Its Site. Amazon Was Right to Block Bots",
+   "excerpt": "Key TakeawaysWalmart found that ChatGPT’s Instant Checkout converted at roughly a third of the rate of its own site, with smaller baskets. That supports Amazon and eBay keeping outside shopping bots off their sites, where shoppers see the ads and extras that pay the bills.",
+   "url": "https://www.tikr.com/blog/walmart-says-instant-checkout-converted-at-roughly-a-third-the-rate-of-its-site-amazon-was-right-to-block-bots?ref=yahoofinance&tlnk=yf-261206-7crq5597&.tsrc=rss",
+   "published": "2026-12-06T23:05:21+00:00",
+   "tickers": [
+    "AMZN",
+    "WMT"
+   ],
+   "summary_ko": [
+    "월마트는 챗GPT의 인스턴트 체크아웃 전환율이 자사 사이트의 약 3분의 1 수준이라고 밝혔다.",
+    "이는 외부 쇼핑 봇을 차단하는 아마존의 조치를 뒷받침하는 결과라고 전했다."
    ],
    "tone": "neu"
   },
@@ -79449,59 +79559,6 @@
     "기술주가 반등 후 의회 청문회와 합병 보도 등 중요한 국면에 직면했다고 전했다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "72702254b66837bd",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Dow Jones Futures Rise After Big Market Rally. Nvidia CEO Jensen Huang Heads To Congress.",
-   "excerpt": "In a wild, powerful market week, Tesla stock leads new buys. Nvidia's Jensen Huang is heading to Capitol Hill.",
-   "url": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures-rise-after.html?.tsrc=rss",
-   "published": "2026-11-29T23:56:16+00:00",
-   "tickers": [
-    "NVDA",
-    "TSLA"
-   ],
-   "summary_ko": [
-    "시장 반등 속에서 다우존스 선물과 테슬라 주식이 주목받았다고 전했다.",
-    "엔비디아의 최고경영자 젠슨 황이 미 의사당을 방문할 예정이라고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "1a49ecdf70457a29",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Microsoft (MSFT) is Officially the #3 Stock Among Hedge Funds",
-   "excerpt": "We just published our quarterly rankings of the 30 Most Popular Stocks Among Hedge Funds and Microsoft (MSFT) ranks #3. Crushing the stock market consistently is the ultimate challenge in investing. While passive investing simply mirrors the broader market, settling for index funds guarantees average, middle-of-the-pack returns. Spotting generational businesses before Wall Street fully prices […]",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-officially-3-stock-233903756.html?.tsrc=rss",
-   "published": "2026-11-29T23:39:03+00:00",
-   "tickers": [
-    "MSFT"
-   ],
-   "summary_ko": [
-    "마이크로소프트가 헤지펀드 보유 상위 종목 3위로 공식 선정되었다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "6c20a8fecc5554bb",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Meta Platforms (META) is Officially the #2 Stock Among Hedge Funds",
-   "excerpt": "We just published our quarterly rankings of the 30 Most Popular Stocks Among Hedge Funds and Meta Platforms (META) ranks #2. Crushing the stock market consistently is the ultimate challenge in investing. While passive investing simply mirrors the broader market, settling for index funds guarantees average, middle-of-the-pack returns. Spotting generational businesses before Wall Street fully […]",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-officially-2-233200335.html?.tsrc=rss",
-   "published": "2026-11-29T23:32:00+00:00",
-   "tickers": [
-    "META"
-   ],
-   "summary_ko": [
-    "메타 플랫폼스가 헤지펀드 보유 상위 종목 2위로 공식 선정되었다고 다뤘다."
-   ],
-   "tone": "pos"
   }
  ]
 }
