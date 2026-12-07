@@ -1,6 +1,145 @@
 {
- "updated": "2026-12-07T09:00:48.485745+00:00",
+ "updated": "2026-12-07T09:30:38.827435+00:00",
  "posts": [
+  {
+   "id": "e9ef1483f1bfcae8",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Stock market today: Dow, S&P 500, Nasdaq futures dip ahead of busy week, bitcoin stabilizes",
+   "excerpt": "Stock futures slipped as the major stock exchanges moved to 23-hour stock trading and investors geared up for a busy week, featuring chip earnings, a Fed decision, and more Nvidia (NVDA) intrigue.",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html?.tsrc=rss",
+   "published": "2026-12-07T09:28:20+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "주요 거래소가 23시간 거래를 도입한 가운데, 다우와 S&P 500 등 지수 선물은 하락세를 보였다고 전했다.",
+    "이번 주는 반도체 기업 실적과 연준의 결정, 엔비디아 관련 소식이 집중된 바쁜 한 주가 될 것이라고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "51c14ac8dbb82c6d",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Google's Chrome to Stop Trusting Certain Encryption Keys in March 2027",
+   "excerpt": "Alphabet's (GOOG, GOOGL) Chrome internet browser plans to stop trusting digital certificates issued",
+   "url": "https://finance.yahoo.com/technology/articles/google-apos-chrome-stop-trusting-092019741.html?.tsrc=rss",
+   "published": "2026-12-07T09:20:19+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "알파벳의 크롬 브라우저가 2027년 3월부터 특정 디지털 인증서의 신뢰를 중단할 계획이라고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "97c6d4fc554148cb",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Axi reflects on Warren Buffett’s legacy and the lessons he leaves for the FX industry",
+   "excerpt": "SYDNEY, Dec. 07, 2026 (GLOBE NEWSWIRE) -- The global financial community is mourning the loss of Warren Buffett, the legendary investor and philanthropist who passed away on the 1st of December 2026, aged 96. Widely known as the ‘Oracle of Omaha’, Buffett leaves behind an extraordinary legacy that transformed modern investing and influenced generations of financial market participants. For six decades, Buffett led Berkshire Hathaway, transforming what was once a struggling textile manufacturer i",
+   "url": "https://finance.yahoo.com/markets/currencies/articles/axi-reflects-warren-buffett-legacy-091500470.html?.tsrc=rss",
+   "published": "2026-12-07T09:15:00+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "summary_ko": [
+    "96세를 일기로 별세한 워런 버핏의 투자 업적과 금융 시장에 남긴 유산을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "abdd21865d2f1cff",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Market Chatter: DOJ Probes Alice Huang for Possible Crimes Tied to Acting as Foreign Government Agent",
+   "excerpt": "Nvidia (NVDA) could face additional scrutiny after the US Department of Justice opened an investigat",
+   "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-doj-probes-alice-091342297.html?.tsrc=rss",
+   "published": "2026-12-07T09:13:42+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "미국 법무부가 외국정부 대행인 활동과 연관된 범죄 가능성으로 앨리스 황에 대한 조사를 시작했다고 전했다.",
+    "이로 인해 엔비디아가 추가적인 조사를 받게 될 수 있다고 언급했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "e1906d661721886b",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Here's What Tesla Shares Could Be Worth After a SpaceX Merger",
+   "excerpt": "A premium on current shares sounds great, but an all-stock deal comes with a catch every Tesla investor needs to know.",
+   "url": "https://www.fool.com/investing/2026/12/07/here-s-what-tesla-shares-could-be-worth-after-a-spacex-merger/?.tsrc=rss",
+   "published": "2026-12-07T09:10:02+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "테슬라가 스페이스X와 합병할 경우 주식 가치가 어떻게 될지에 대해 다뤘다.",
+    "전액 주식 거래에는 테슬라 투자자가 알아야 할 함정이 있다고 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "ef8d58de392c3960",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Bernstein Slashes Micron Rating, Sees Limited Upside From New Buybacks, Pricing",
+   "excerpt": "The investment research firm maintained SK Hynix and Samsung at ‘Outperform.’",
+   "url": "https://stocktwits.com/news-articles/markets/equity/bernstein-slashes-micron-rating-sees-limited-upside-from-new-buybacks-price-increases/cN5WfFMR9tU?.tsrc=rss",
+   "published": "2026-12-07T09:07:54+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "번스타인이 마이크론의 투자 등급을 낮추고 자사주 매입과 가격 책정으로 인한 상승 여력이 제한적이라고 전망했다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "35c2a4ba4ccd33f2",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Palantir vs. IBM: Here's the AI Software Stock I Think Is Better Set Up for 2027",
+   "excerpt": "The faster-growing business costs over three times as much relative to its expected 2027 earnings.",
+   "url": "https://www.fool.com/investing/2026/12/07/palantir-vs-ibm-here-s-the-ai-software-stock-i-think-is-better-set-up-for-2027/?.tsrc=rss",
+   "published": "2026-12-07T09:03:02+00:00",
+   "tickers": [
+    "PLTR"
+   ],
+   "summary_ko": [
+    "팔란티어와 IBM 중 2027년에 더 나은 실적이 예상되는 AI 소프트웨어 주식을 비교했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "f8ced3e22cf96e73",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "British rival to Palantir backed by Schroders in $30m funding deal",
+   "excerpt": "A British start-up building a battlefield-tech platform for the military has secured $30m (£23m) in funding from investment giant Schroders.",
+   "url": "https://uk.finance.yahoo.com/news/british-rival-palantir-backed-schroders-090000442.html?.tsrc=rss",
+   "published": "2026-12-07T09:00:00+00:00",
+   "tickers": [
+    "PLTR"
+   ],
+   "summary_ko": [
+    "군사작전용 전투 기술 플랫폼을 개발하는 영국의 팔란티어 라이벌 스타트업이 3천만 달러의 투자금을 유치했다고 다뤘 환."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "03d17aee83d7c667",
    "kind": "youtube",
@@ -17,6 +156,23 @@
     "워싱턴 의원들이 엔비디아의 국가 안보 리스크와 칩 우회 문제에 대해 추가적인 의문을 제기했다고 다뤘다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "8ce244cdd8a3961d",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Fantastic News for Micron Stock Investors!",
+   "excerpt": "The recent dip appears to be a buying opportunity.",
+   "url": "https://www.fool.com/investing/2026/12/07/fantastic-news-for-micron-stock-investors/?.tsrc=rss",
+   "published": "2026-12-07T08:47:02+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "최근의 주가 하락이 마이크론 투자자들에게 기회가 될 수 있다는 시각을 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "f03b44289b654a96",
@@ -227,6 +383,23 @@
    "tone": "neu"
   },
   {
+   "id": "ea31630a1613b0a5",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "The Zacks Analyst Blog Highlights CrowdStrike, MongoDB, Quanta, Vertiv, Celestica and Zscaler",
+   "excerpt": "CrowdStrike, MongoDB, Quanta, Vertiv, Celestica and Zscaler are included in this Analyst Blog.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-crowdstrike-075700722.html?.tsrc=rss",
+   "published": "2026-12-07T07:57:00+00:00",
+   "tickers": [
+    "CRWD"
+   ],
+   "summary_ko": [
+    "잭스 애널리스트 블로그에서 크라우드스트라이크, 몽고DB, 콴타, 버티브, 셀레스티카, 지스케러를 언급했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
    "id": "d9a16a9ffffad7e5",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -240,6 +413,24 @@
    ],
    "summary_ko": [
     "AMC의 CEO가 로빈후드를 포함한 16개 거래소를 상대로 법적 조치를 예고했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "b18a1ebb4f08a760",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "The Zacks Analyst Blog Highlights Intercontinental Exchange, Nasdaq, Coinbase, CME Group and Robinhood",
+   "excerpt": "Intercontinental Exchange, Nasdaq, Coinbase, CME Group and Robinhood are included in this Analyst Blog.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-intercontinental-075000335.html?.tsrc=rss",
+   "published": "2026-12-07T07:50:00+00:00",
+   "tickers": [
+    "COIN",
+    "HOOD"
+   ],
+   "summary_ko": [
+    "잭스 애널리스트 블로그에서 인터컨티넨탈 익스체인지, 나스닥, 코인베이스, CME 그룹, 로빈후드를 다뤘다."
    ],
    "tone": "neu"
   },
@@ -672,6 +863,25 @@
     "AI 도구가 직접 질문에 답하면서 전통적인 검색을 대체해 광고 매출에 압박을 줄 수 있다고 전망했다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "16fe2a40d89c3044",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Chamath Says Nvidia’s “King of the Kings” Era Won’t Come Back. That’s Good News for AMD",
+   "excerpt": "Key TakeawaysChamath Palihapitiya says Nvidia’s “king of the kings” era won’t come back because the market won’t reward relying on one chip supplier. Nvidia trades at 9.",
+   "url": "https://www.tikr.com/blog/chamath-says-nvidias-king-of-the-kings-era-wont-come-back-thats-good-news-for-amd?ref=yahoofinance&tlnk=yf-261207-frqwf437&.tsrc=rss",
+   "published": "2026-12-07T03:26:02+00:00",
+   "tickers": [
+    "NVDA",
+    "AMD"
+   ],
+   "summary_ko": [
+    "차마스 팔리하피티야가 시장이 단일 칩 공급사에 의존하지 않으려 하기 때문에 엔비디아의 과거 같은 시대는 돌아오지 않을 것이라고 주장했다고 다뤘다.",
+    "이는 AMD에 좋은 소식이라고 언급했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "f108cf307fba46f5",
@@ -79503,127 +79713,6 @@
    "summary_ko": [
     "일론 머스크가 테슬라의 AI5 칩이 옵티머스에 탑재될 것이라고 말했다고 보도했다.",
     "이는 주주들에게 큰 의미가 있을 수 있다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "56748353ab3344c5",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Forget the Nvidia/Jensen Huang Saga: The Bond Market Has Been Sounding a Warning About the AI Trade for Months",
-   "excerpt": "Bond traders are painting a picture worth a thousand words about the artificial intelligence (AI) infrastructure build-out.",
-   "url": "https://www.fool.com/investing/2026/11/30/forget-nvidia-jensen-huang-saga-bond-market-sounding-warning-about-ai-trade-for-months/?.tsrc=rss",
-   "published": "2026-11-30T09:26:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "채권 시장이 인공지능 인프라 구축과 관련해 경고음을 울리고 있다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "ed822afc47379550",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Billionaire Stanley Druckenmiller Sold Nvidia and Palantir Stock Earlier in the AI Boom. He Just Bought 1 of Them Back.",
-   "excerpt": "Nvidia and Palantir are leading players in the AI story.",
-   "url": "https://www.fool.com/investing/2026/11/30/billionaire-stanley-druckenmiller-sold-nvidia-and-palantir-stock-earlier-in-the-ai-boom-he-just-bought-1-of-them-back/?.tsrc=rss",
-   "published": "2026-11-30T09:22:02+00:00",
-   "tickers": [
-    "NVDA",
-    "PLTR"
-   ],
-   "summary_ko": [
-    "억만장자 스탠리 드러켄밀러가 과거에 팔았던 엔비디아와 팔로인어 중 하나를 다시 매수했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "7d0a786fa3e62a3c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "If SpaceX Absorbs Tesla, What Happens to Your Tesla Shares?",
-   "excerpt": "The terms of a possible all-stock deal will determine what Tesla shareholders end up owning.",
-   "url": "https://www.fool.com/investing/2026/11/30/if-spacex-absorbs-tesla-what-happens-to-your-tesla-shares/?.tsrc=rss",
-   "published": "2026-11-30T09:15:02+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "스페이스X와 테슬라의 주식 거래 조건이 주주들의 소유권을 결정할 것이라고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "99537c726ed4cbb3",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Micron Technology (MU) Is Part Of New Long Term DRAM Supply Talks",
-   "excerpt": "Micron Technology (NasdaqGS:MU) and other DRAM producers are in focus after Elon Musk offered Samsung long term chip deals and factory funding. Musk's outreach has prompted responses from top memory suppliers, including Micron and SK Hynix, as they discuss future capacity commitments. The talks highlight ongoing chip shortages and efforts by large tech buyers to secure DRAM and AI memory supply for multiple years. The Musk Samsung chip funding proposal and Micron's reaction matter, but...",
-   "url": "https://finance.yahoo.com/technology/articles/micron-technology-mu-part-long-091044979.html?.tsrc=rss",
-   "published": "2026-11-30T09:10:44+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "마이크론 테크놀로지가 새로운 장기 DRAM 공급 협의에 참여하고 있다고 전했다.",
-    "칩 부족 현상 속에서 대형 기술 기업들의 장기 공급 확보 노력을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "14e89369fcfc8a51",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Market Chatter: SpaceX, Tesla Nearing Potential All-Stock Merger Deal",
-   "excerpt": "SpaceX (SPCX) and Tesla (TSLA) are nearing a potential all-stock merger agreement that could be reac",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-spacex-tesla-nearing-090919481.html?.tsrc=rss",
-   "published": "2026-11-30T09:09:19+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "스페이스X와 테슬라가 전액 주식 교환 방식의 합병 계약에 근접했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "3d6bcc48d4f854a8",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nebius and CoreWeave Soared After Jensen Huang Was Reinstated as Nvidia CEO. Here’s Why.",
-   "excerpt": "The neocloud stocks need an advocate to continue thriving.",
-   "url": "https://www.fool.com/investing/2026/11/30/nebius-and-coreweave-soared-after-jensen-huang-was-reinstated-as-nvidia-ceo-here-s-why/?.tsrc=rss",
-   "published": "2026-11-30T09:05:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "네비우스와 코어위브가 젠슨 황의 엔비디아 CEO 복귀 후 급등했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "912f9529a465440b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Markets extend gains as technology firms build on recovery",
-   "excerpt": "Markets looked set to end November on a positive note after a rollercoaster four weeks that saw Donald Trump's Republicans lose control of Congress, Huang ousted and reinstated as head of Nvidia, and more questions raised over the artificial intelligence trade.View on euronews",
-   "url": "https://www.euronews.com/2026/11/30/markets-extend-gains-as-technology-firms-build-on-recovery?.tsrc=rss",
-   "published": "2026-11-30T09:01:52+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "기술주 회복 속에 시장이 상승세를 확대했다고 다뤘다."
    ],
    "tone": "pos"
   }
