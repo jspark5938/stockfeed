@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:30:30.119116+00:00",
+ "updated": "2026-12-07T02:00:35.022142+00:00",
  "posts": [
   {
    "id": "b35953f8ff223690",
@@ -144,6 +144,24 @@
    "tone": "pos"
   },
   {
+   "id": "9a8f220d93857ce5",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Amazon Could Scrap NYC Warehouse Plans Over Mamdani's Bill. Bill Ackman: 'This Would Be Bad'",
+   "excerpt": "Quick Read Billionaire investor Bill Ackman is warning that Amazon could pull back from New York City if Mayor Zohran Mamdani’s proposed Delivery Protection Act passes without changes. Amazon has paused plans for new warehouses in Queens and the Bronx,...",
+   "url": "https://finance.yahoo.com/economy/policy/articles/amazon-could-scrap-nyc-warehouse-003006714.html?.tsrc=rss",
+   "published": "2026-12-07T00:30:06+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "summary_ko": [
+    "빌 액먼은 뉴욕시의 법안이 통과되면 아마존이 뉴욕에서 물류센터 계획을 철회할 수 있다고 경고했다.",
+    "아마존은 이미 퀸즈와 브롱크스의 신규 물류센터 건립 계획을 중단한 상태라고 언급했다."
+   ],
+   "tone": "neg"
+  },
+  {
    "id": "5eee7c9852aa79df",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -160,6 +178,24 @@
     "이 도구는 NVIDIA Nemotron 3.5 ASR을 활용해 기업 AI 워크플로의 음성 위협을 겨냥한다고 전했다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "76755696f8365265",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "‘90% safety company’: Flying car CEO touts $1B in pre-orders and weighs in on Tesla’s Roadster",
+   "excerpt": "Alef Aeronautics CEO Jim Dukhovny says his startup is a '90% safety company' and warns Tesla still faces years of testing after its hovering Roadster showcase.",
+   "url": "https://www.foxbusiness.com/technology/90-safety-company-flying-car-ceo-touts-1b-pre-orders-weighs-teslas-roadster?.tsrc=rss",
+   "published": "2026-12-06T23:52:53+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "알레프 에어로노틱스의 CEO는 자사를 안전 중심 기업으로 소개하며 10억 달러어치 사전 주문을 받았다고 밝혔다.",
+    "또한 테슬라의 신형 로드스터가 출시되기까지 수년간의 테스트 과정이 남아있다고 경고했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "54c4bbc2117c5609",
@@ -773,6 +809,25 @@
     "마이클 델 CEO가 일론 머스크가 10만 개의 칩을 사용해 AI 슈퍼컴퓨터를 122일 만에 구축한 과정을 밝혔다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "3ccdaff77454e355",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "The Microsoft Outage Just Gave Costco Stock a Major Boost. Here’s Why COST Bulls Are Excited.",
+   "excerpt": "Technology outages and emergency fears are driving shoppers toward Costco, adding another source of demand as holiday sales gather momentum.",
+   "url": "https://www.barchart.com/story/news/9162515/the-microsoft-outage-just-gave-costco-stock-a-major-boost-heres-why-cost-bulls-are-excited?.tsrc=rss",
+   "published": "2026-12-06T19:30:02+00:00",
+   "tickers": [
+    "MSFT",
+    "COST"
+   ],
+   "summary_ko": [
+    "기술적 장애와 비상 상황에 대한 우려로 소비자들이 코스트코로 향하고 있다고 다뤘다.",
+    "이러한 현상이 연말 쇼핑 시즌의 수요를 더하며 코스트코 주가에 상승 호재가 되었다고 언급했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "817e5ac3f1de3920",
@@ -79452,94 +79507,6 @@
     "규제 문제로 중국을 제외한 글로벌 시장에 적용될 예정이라고 설명했다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "a3e28778a6245e1d",
-   "kind": "youtube",
-   "source": "The Wall Street Journal",
-   "author": "The Wall Street Journal",
-   "title": "Elon Musk’s Tesla and SpaceX Near Historic $3 Trillion All-Stock Merger | WSJ",
-   "excerpt": "If the deal goes through, it would consolidate Elon Musk’s business empire and rank as the largest corporate tie-up of all time. WSJ's Becky Peterson explains the motive and the likelihood of the merger. #wsj #wallstreetjournal #tesla #spacex #spaceai #ai #musk #elonmusk",
-   "url": "https://www.youtube.com/watch?v=PFwO7OSDOH8",
-   "published": "2026-11-30T01:55:07+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라와 스페이스X의 합병 가능성과 그 동기를 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "0d9984c5c8d7966f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Palantir's Sales Multiple Has Nearly Halved This Year. Revenue, Not the Stock, Did the Work.",
-   "excerpt": "Palantir's valuation looks much lower than in January. Most of the change came from the business, not the stock price.",
-   "url": "https://www.fool.com/investing/2026/11/29/palantirs-sales-multiple-has-nearly-halved-this-year-revenue-not-the-stock-did-the-work/?.tsrc=rss",
-   "published": "2026-11-30T01:55:02+00:00",
-   "tickers": [
-    "PLTR"
-   ],
-   "summary_ko": [
-    "팔란티어의 밸류에이션이 올해 들어 낮아진 원인을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "957cee6c2a2e7c80",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus",
-   "excerpt": "The Dow and S&P 500 posted their best gains last week in the whole of 2026, while the Nasdaq Composite posted its best weekly gains since April.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-build-on-thanksgiving-rally-as-nvidia-hearing-jobs-report-loom-tsla-spcx-mrk-jnj-abbv-ma-stocks-in-focus/cNREUrOR9n8?.tsrc=rss",
-   "published": "2026-11-30T01:51:13+00:00",
-   "tickers": [
-    "NVDA",
-    "TSLA"
-   ],
-   "summary_ko": [
-    "추추스기 랠리 이후 증시 흐름과 주목받은 종목들을 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "93c02726321a8d87",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "SPCX, AAPL, NVDA, VZ, PLTR: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
-   "excerpt": "Last week's tech headlines highlighted major corporate shake-ups, intensifying AI competition, and telecom expansion plans.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/spcx-aapl-nvda-vz-pltr-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cNREUoaR9nF?.tsrc=rss",
-   "published": "2026-11-30T01:48:02+00:00",
-   "tickers": [
-    "NVDA",
-    "AAPL",
-    "PLTR"
-   ],
-   "summary_ko": [
-    "지난주 기술주 관련 주요 이슈와 투자자들의 관심을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "f6145e56c4f471a3",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "'Apparently the President Owns a Great Deal of Nvidia Stock': Jim Himes Questions Trump's Financial Interest in Jensen Huang's Return",
-   "excerpt": "Rep. Jim Himes (D-Conn.) said Nvidia Corp. (NASDAQ:NVDA) brought back CEO Jensen Huang after a call from President Donald Trump, who owns millions of dollars of its stock, before lawmakers had answers on whether he is a national security risk.Trump’s Nvidia Stake In an interview with CNN’s Jake Tapper on ‘State of the Union’ show on Sunday, Himes said that the board fired Huang over “a relationship with a customer against company policy” and because he “had not been honest with the board.” Then",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/apparently-president-owns-great-deal-014100960.html?.tsrc=rss",
-   "published": "2026-11-30T01:41:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "짐 하임스 의원은 트럼프 대통령의 엔비디아 주식 보유와 CEO 복귀 배경에 대해 의문을 제기했다."
-   ],
-   "tone": "neu"
   }
  ]
 }
