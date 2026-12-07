@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-07T00:30:29.108461+00:00",
+ "updated": "2026-12-07T01:00:34.908386+00:00",
  "posts": [
+  {
+   "id": "c022722a0166b40a",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Dow Jones Futures Fall With Nvidia In Focus. 23-Hour Trading Begins Tonight.",
+   "excerpt": "Futures fell with 23-hour stock market trading about to start. Nvidia remains in focus.",
+   "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-with.html?.tsrc=rss",
+   "published": "2026-12-07T00:54:09+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아에 관심이 집중된 가운데 다우존스 선물 지수가 하락했다고 다뤘다.",
+    "주식 시장의 23시간 거래가 오늘 밤부터 시작된다고 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "a56a80cd51b01189",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus",
+   "excerpt": "Investing.com-- U.S. stock index futures rose slightly on Sunday evening after the U.S. justice department flagged no evidence of criminal activity by Nvidia or CEO Jensen Huang in an ongoing probe over illegal chip shipments to China.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html?.tsrc=rss",
+   "published": "2026-12-07T00:30:06+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "미국 법무부가 엔비디아와 CEO의 중국향 칩 선적 조사에서 범죄 혐의를 찾지 못했다고 다뤘다.",
+    "이 소식의 안도감과 연방준비제도의 금리 인상 주시 속에 미국 주가지수 선물이 소폭 상승했다고 전했다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "5eee7c9852aa79df",
    "kind": "news",
@@ -795,6 +831,24 @@
     "다만 특허 등록과 실제 토큰 매수는 다르며 실제 수요로 이어질지는 따져봐야 한다고 언급했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "898424d5d0b01fa4",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "CRWD Stock Alert: The Cybersecurity Rally Isn’t Over. It’s Just Getting Started.",
+   "excerpt": "CrowdStrike shares surge as U.S. agencies warn of encryption risks, while record earnings and a $43.9 billion Zscaler deal add to its growth story.",
+   "url": "https://www.barchart.com/story/news/9162352/crwd-stock-alert-the-cybersecurity-rally-isnt-over-its-just-getting-started?.tsrc=rss",
+   "published": "2026-12-06T18:30:03+00:00",
+   "tickers": [
+    "CRWD"
+   ],
+   "summary_ko": [
+    "미국 기관들의 암호화 위험 경고와 기록적인 실적 등으로 크라우드스트라이크 주가가 급등했다고 다뤘다.",
+    "사이버 보안 랠리가 이제 시작이라고 주장했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "179212e5af4b5f9f",
@@ -79520,43 +79574,6 @@
    "summary_ko": [
     "S&P글로벌레이팅스는 엔비디아의 AA 신용등급을 잠재적 하향 조정을 위해 관찰 대상에 올렸다고 전했다.",
     "도널드 트럼프 대통령은 의회 증언을 앞둔 엔비디아 CEO 젠슨 황을 강하게 옹호했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "542d6396196d541c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Amazon vs. Walmart: Where Would You Invest $1,000 Today?",
-   "excerpt": "Amazon dominates cloud computing but is spending aggressively on AI, while Walmart's store network and grocery business anchor its retail reach but bring about its own set of challenges.",
-   "url": "https://www.fool.com/coverage/better-buy/2026/11/29/amazon-vs-walmart-where-would-you-invest-usd1-000-today/?.tsrc=rss",
-   "published": "2026-11-30T00:42:23+00:00",
-   "tickers": [
-    "AMZN",
-    "WMT"
-   ],
-   "summary_ko": [
-    "아마존과 월마트의 투자 매력도를 비교하는 내용을 다뤘다.",
-    "아마존은 클라우드와 AI 투자를, 월마트는 오프라인 유통과 식료품 사업을 강조했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "a181c0c520e072f2",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "U.S. Export Controls Create a $70 Billion Opening for Nvidia’s Chinese Competitors",
-   "excerpt": "Chinese companies reportedly sought nearly $70 billion worth of Nvidia AI chips, illustrating the magnitude of the commercial opportunity threatened by U.S. export restrictions. Restrictions on advanced AI chips and overseas computing services are creating a protected domestic market for Chinese semiconductor companies, including Huawei, Cambricon and Biren Technology. The Information Network’s scenario analysis suggests […]",
-   "url": "https://247wallst.com/investing/2026/11/29/u-s-export-controls-create-a-70-billion-opening-for-nvidias-chinese-competitors/?.tsrc=rss",
-   "published": "2026-11-30T00:34:18+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "미국의 수출 통제로 인해 엔비디아의 중국 내 경쟁사들에게 기회가 생겼다고 다뤘다.",
-    "중국 기업들의 엔비디아 칩 수요가 700억 달러 규모에 달한다고 전했다."
    ],
    "tone": "neu"
   }
