@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:30:30.035965+00:00",
+ "updated": "2026-12-07T06:00:38.600877+00:00",
  "trends": [
   {
    "ticker": "COST",
@@ -123,9 +123,9 @@
   {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 63,
+   "mentions_24h": 65,
    "mentions_prev_24h": 56,
-   "ratio": 1.12
+   "ratio": 1.16
   },
   {
    "ticker": "AMZN",
@@ -198,18 +198,25 @@
    "ratio": 0.75
   },
   {
+   "ticker": "MSFT",
+   "name_ko": "마이크로소프트",
+   "mentions_24h": 8,
+   "mentions_prev_24h": 11,
+   "ratio": 0.73
+  },
+  {
+   "ticker": "COIN",
+   "name_ko": "코인베이스",
+   "mentions_24h": 4,
+   "mentions_prev_24h": 6,
+   "ratio": 0.67
+  },
+  {
    "ticker": "ASML",
    "name_ko": "ASML",
    "mentions_24h": 2,
    "mentions_prev_24h": 3,
    "ratio": 0.67
-  },
-  {
-   "ticker": "MSFT",
-   "name_ko": "마이크로소프트",
-   "mentions_24h": 7,
-   "mentions_prev_24h": 11,
-   "ratio": 0.64
   },
   {
    "ticker": "TSM",
@@ -221,23 +228,16 @@
   {
    "ticker": "TSLA",
    "name_ko": "테슬라",
-   "mentions_24h": 16,
+   "mentions_24h": 17,
    "mentions_prev_24h": 32,
-   "ratio": 0.5
-  },
-  {
-   "ticker": "COIN",
-   "name_ko": "코인베이스",
-   "mentions_24h": 3,
-   "mentions_prev_24h": 6,
-   "ratio": 0.5
+   "ratio": 0.53
   },
   {
    "ticker": "PANW",
    "name_ko": "팔로알토",
    "mentions_24h": 2,
-   "mentions_prev_24h": 5,
-   "ratio": 0.4
+   "mentions_prev_24h": 4,
+   "ratio": 0.5
   }
  ]
 }
