@@ -1,6 +1,146 @@
 {
- "updated": "2026-12-07T08:00:37.777160+00:00",
+ "updated": "2026-12-07T08:30:30.312520+00:00",
  "posts": [
+  {
+   "id": "aa17f461422b76d7",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Here Are the 5 Most Popular Stocks on Robinhood. This Is the Best of the Bunch.",
+   "excerpt": "Robinhood has become a popular brokerage for retail investors to trade on.",
+   "url": "https://www.fool.com/investing/2026/12/07/here-are-the-5-most-popular-stocks-on-robinhood-this-is-the-best-of-the-bunch/?.tsrc=rss",
+   "published": "2026-12-07T08:20:02+00:00",
+   "tickers": [
+    "HOOD"
+   ],
+   "summary_ko": [
+    "로빈후드가 개인투자자들 사이에서 거래 플랫폼으로 인기를 끌고 있다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "8a9103b9df1bc08f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Advantest Introduces ACS Edge 4.0 to Power the AI-Driven Test Cell Built on NVIDIA Grace Blackwell",
+   "excerpt": "Next-generation edge AI platform brings autonomous intelligence directly to semiconductor test operationsTOKYO, Dec. 07, 2026 (GLOBE NEWSWIRE) -- Leading semiconductor test equipment supplier Advantest Corporation (TSE Prime: 6857) today announced the next-generation ACS Edge 4.0—AI-Powered Edge, a core component of the Advantest Cloud Solutions Real-Time Data Infrastructure (ACS RTDI). Designed to advance the vision of the AI-driven test cell, ACS Edge 4.0 brings production-ready AI capabilitie",
+   "url": "https://finance.yahoo.com/technology/ai/articles/advantest-introduces-acs-edge-4-081000704.html?.tsrc=rss",
+   "published": "2026-12-07T08:10:00+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "어드밴테스트가 엔비디아 그레이스 블랙웰을 기반으로 한 ACS 에지 4.0을 소개했다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "cac06352d9615f24",
+   "kind": "youtube",
+   "source": "Bloomberg Television",
+   "author": "Bloomberg Television",
+   "title": "AI Trade Under Scrutiny as 23/5 US Trading Kicks Off",
+   "excerpt": "Bloomberg Daybreak Europe is your essential morning viewing to stay ahead. Live from Brussels, we set the agenda for your day, catching you up with overnight markets news from the US and Asia. And we'll tell you what matters for investors in Europe, giving you insight before trading begins. On today's show, tech stocks led global markets lower as scrutiny around Nvidia deepened. The chip giant saying it's looking again at some shipments to Taiwan for compliance with US law. Major US exchanges began 23-hour trading, broadening access to American stocks for investors across Europe and Asia. And Israel's opposition leader Gadi Eisenkot says he has the backing to form a coalition government and end Benjamin Netanyahu's record-long premiership. Today's guest: Arif Husain, T. Rowe Price, CIO & G",
+   "url": "https://www.youtube.com/watch?v=AF3YJHiWmpM",
+   "published": "2026-12-07T08:09:22+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아에 대한 감시가 심화되면서 기술주가 글로벌 증시 하락을 주도했다고 전했다.",
+    "엔비디아는 미국 법 준수를 위해 대만으로의 일부 선적을 재검토하고 있다고 밝혔다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "1dfbf027c254a346",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "SentinelOne (S) Brings Prompt Security Guardrails To Enterprise AI Across AWS",
+   "excerpt": "SentinelOne (NYSE:S) has integrated its Prompt Security AI protection with Amazon Bedrock AgentCore for enterprise users across AWS environments. The tie-up allows organisations to apply existing Prompt Security checks directly to Bedrock-powered AI agents and applications. Customers can use the integration to enforce consistent guardrails against issues such as prompt injection and data leakage in AWS. The Prompt Security and Amazon Bedrock AgentCore link comes alongside wider findings from...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/sentinelone-brings-prompt-security-guardrails-080914439.html?.tsrc=rss",
+   "published": "2026-12-07T08:09:14+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "summary_ko": [
+    "센티넬오네가 아마존 베드락 에이전트코어와 프롬프트 보안 보호 기능을 통합했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "f973bc0b9526eab8",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Jensen Huang Returns To Washington As Nvidia Risks Loom; Adobe And Broadcom Earnings To Keep Investors Clued In",
+   "excerpt": "Nvidia continues to be at the center of tech news, with its CEO under scanner for risks related to China and a delayed quarterly filing.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-returns-to-washington-as-nvidia-risks-loom-adobe-and-broadcom-earnings-to-keep-investors-clued-in/cN5WaRUR9tu?.tsrc=rss",
+   "published": "2026-12-07T08:07:17+00:00",
+   "tickers": [
+    "NVDA",
+    "AVGO",
+    "ADBE"
+   ],
+   "summary_ko": [
+    "엔비디아 CEO가 중국 관련 리스크와 실적 보고 지연 등으로 조사를 받고 있다고 언급했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "988b8df940064320",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Samsung And SK Hynix Reportedly Face Pricier Parts — China’s Micron Rival Tops AI Memory Yield Estimates",
+   "excerpt": "SK Hynix shipped over 40% more DDR5 server memory than in the prior quarter.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/samsung-skhynix-pricier-parts-china-micron-rival-tops-ai-memory-yield-estimates/cN5Wab5R9tM?.tsrc=rss",
+   "published": "2026-12-07T08:06:05+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "SK하이닉스가 전분기 대비 40% 이상 많은 DDR5 서버 메모리를 출하했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "2b86542f1c356f58",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "BE Stock Dips After Outperforming PANW, CRWD, SNDK, MU Last Week — Morningstar Sees 52% Downside But Retail Says ‘Buy’ The Dip",
+   "excerpt": "Bloom Energy stock jumped more than 32% for the week ending Dec. 4, racing ahead of technology names.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/be-stock-dips-after-outperforming-panw-crwd-sndk-mu-last-week-morningstar-sees-52-downside-but-retail-says-buy-the-dip/cN5WBtWR9ts?.tsrc=rss",
+   "published": "2026-12-07T07:59:10+00:00",
+   "tickers": [
+    "CRWD",
+    "PANW"
+   ],
+   "summary_ko": [
+    "블룸에너지 주가가 지난주 32% 이상 급등한 후 소폭 하락했다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "7a63c16dab601e7e",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "SN BioScience Showcases Proprietary Obesity Delivery Platforms at Pfizer APAC Innovation Summit",
+   "excerpt": "SN BioScience announced today that it participated by invitation in the Pfizer APAC Academic Symposium & Innovation Summit, held on December 3, 2026, at the Pfizer China R&D Center in Pudong, Shanghai.",
+   "url": "https://finance.yahoo.com/healthcare/articles/sn-bioscience-showcases-proprietary-obesity-075700984.html?.tsrc=rss",
+   "published": "2026-12-07T07:57:00+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "summary_ko": [
+    "SN 바이오사이언스가 화이자 APAC 혁신 서밋에 초청받아 참여했다고 밝혔다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "d9a16a9ffffad7e5",
    "kind": "news",
@@ -15,6 +155,24 @@
    ],
    "summary_ko": [
     "AMC의 CEO가 로빈후드를 포함한 16개 거래소를 상대로 법적 조치를 예고했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "54cd17da702a8936",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Zacks Industry Outlook Highlights Dell and Apple",
+   "excerpt": "Dell and Apple have been highlighted in this Industry Outlook article.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-dell-072000974.html?.tsrc=rss",
+   "published": "2026-12-07T07:20:00+00:00",
+   "tickers": [
+    "AAPL",
+    "DELL"
+   ],
+   "summary_ko": [
+    "잭스 산업 전망 기사에서 델과 애플이 조명되었다고 전했다."
    ],
    "tone": "neu"
   },
@@ -79436,111 +79594,6 @@
     "브로드컴이 번창하기에 좋은 위치에 있다고 평가했다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "7298b5ef7c655663",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Not Good: CrowdStrike Will Pay $43.9 Billion in Stock for Zscaler, and Its Shares Are Falling",
-   "excerpt": "Key TakeawaysCrowdStrike (CRWD:NASDAQ) shares fell 9% after it agreed to buy Zscaler (ZS:NASDAQ) for $43. 9 billion in stock.",
-   "url": "https://www.tikr.com/blog/crowdstrike-zscaler-acquisition-43-9-billion-stock-deal-shares-fall?ref=yahoofinance&tlnk=yf-261130-q4m2x78h&.tsrc=rss",
-   "published": "2026-11-30T08:27:07+00:00",
-   "tickers": [
-    "CRWD"
-   ],
-   "summary_ko": [
-    "크라우드스트라이크가 439억 달러 규모의 주식으로 지스케러를 인수하기로 했다고 전했다.",
-    "이 소식과 함께 크라우드스트라이크의 주가가 9% 하락했다고 언급했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "7f9ad9b224f17008",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "SpaceX’s Falcon 9 Shift Could Strand Satellites, Deutsche Bank Warns — RKLB And FLY Could Cash In On A 3-Year Gap",
-   "excerpt": "Falcon 9 flies an estimated over 50 missions a year beyond Starlink. The brokerage sees an opening for Rocket Lab, Firefly, Stoke Space and PLD Space.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/spacex-falcon-9-strand-satellites-deutsche-bank-rklb-fly-cash-in-3-year-gap/cNR4eTrR9FI?.tsrc=rss",
-   "published": "2026-11-30T08:16:05+00:00",
-   "tickers": [
-    "RKLB"
-   ],
-   "summary_ko": [
-    "도이체방크는 스페이스X의 팰컨9 변화로 로켓랩 등이 수혜를 볼 수 있다고 전망했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "d048b28a8ca548c7",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Anthropic's IPO Was Supposed to Boost the AI Trade. Nvidia's Rebound Did Instead. Here's What I'm Doing With ANT.",
-   "excerpt": "Anthropic is nearing a buy point.",
-   "url": "https://www.fool.com/investing/2026/11/30/anthropic-s-ipo-was-supposed-to-boost-the-ai-trade-nvidia-s-rebound-did-instead-here-s-what-i-m-doing-with-ant/?.tsrc=rss",
-   "published": "2026-11-30T08:07:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아의 반등이 AI 관련주를 이끌었다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "cae4bf28b6fbbeaf",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "LocalStack Expands LocalStack for AWS Capabilities for Validating Agentic AI Applications Locally",
-   "excerpt": "ZURICH, Nov. 30, 2026 (GLOBE NEWSWIRE) -- Today at AWS re:Invent, LocalStack, the market leader in local cloud development, announced support for local inference for Amazon Bedrock, local testing for AI agents built with Amazon Bedrock AgentCore, local testing for Amazon EventBridge custom event bus and advanced observability into failures with LocalStack App Inspector to simplify debugging. With these new capabilities, LocalStack makes it easier for developers and AI agents to validate applicat",
-   "url": "https://finance.yahoo.com/technology/ai/articles/localstack-expands-localstack-aws-capabilities-080500153.html?.tsrc=rss",
-   "published": "2026-11-30T08:05:00+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "로컬스택이 아마존 베드록 기반 AI 애플리케이션의 로컬 검증 및 테스트 기능을 확대한다고 발표했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "8d7a9319a8f1d8f9",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Sundar Pichai: Gemini Neon Set a “Day-1 Usage Record” on Paid APIs. That’s Great News for Alphabet’s Cloud",
-   "excerpt": "Key TakeawaysAlphabet CEO Sundar Pichai said Gemini Neon set a Day-1 usage record on Google’s paid APIs. Paid developer usage gives Alphabet AI revenue through Google Cloud just as search growth slows.",
-   "url": "https://www.tikr.com/blog/sundar-pichai-gemini-neon-set-a-day-1-usage-record-on-paid-apis-thats-great-news-for-alphabets-cloud?ref=yahoofinance&tlnk=yf-261130-qpg9p657&.tsrc=rss",
-   "published": "2026-11-30T08:01:26+00:00",
-   "tickers": [
-    "GOOGL"
-   ],
-   "summary_ko": [
-    "순다르 피차이는 제미니 네온이 유료 API에서 첫날 사용량 기록을 세웠다고 밝혔다.",
-    "검색 성장세가 둔화되는 가운데 개발자들의 유료 사용이 구글 클라우드를 통해 AI 수익을 창출할 것이라고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "8efee85d8a32deb4",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Amazon Challenges Microsoft With Document, Spreadsheet Apps",
-   "excerpt": "Amazon.com Inc. is taking another swing at workplace applications, with AI-powered word processing and spreadsheet apps that will compete head-to-head with offerings from Seattle-area rival Microsoft Corp.",
-   "url": "https://finance.yahoo.com/technology/articles/amazon-challenges-microsoft-document-spreadsheet-080100181.html?.tsrc=rss",
-   "published": "2026-11-30T08:01:00+00:00",
-   "tickers": [
-    "MSFT",
-    "AMZN"
-   ],
-   "summary_ko": [
-    "아마존이 마이크로소프트와 경쟁하기 위해 AI 기반 문서 및 스프레드시트 앱을 선보인다고 다뤘다."
-   ],
-   "tone": "neu"
   }
  ]
 }
