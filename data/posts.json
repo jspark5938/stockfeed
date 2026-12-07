@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-07T03:30:29.477494+00:00",
+ "updated": "2026-12-07T04:00:35.020673+00:00",
  "posts": [
+  {
+   "id": "f108cf307fba46f5",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "INFQ, IONQ Stocks Rise Overnight: Two Quantum Computing Companies Won $34M In UK Government Contracts",
+   "excerpt": "Infleqtion and IonQ’s U.K. government contracts entail developing advanced quantum computers.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/infq-ionq-stocks-quantum-computing-infleqtion-ionq-uk-government-contracts/cN5W2QyR9tW?.tsrc=rss",
+   "published": "2026-12-07T03:19:24+00:00",
+   "tickers": [
+    "IONQ"
+   ],
+   "summary_ko": [
+    "인플렉션과 아이온큐가 영국 정부로부터 3,400만 달러 규모의 계약을 수주했다고 다뤘다.",
+    "두 양자 컴퓨팅 기업은 첨단 양자 컴퓨터 개발을 진행할 예정이라고 전했다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "bfcf23a36ae9faee",
    "kind": "news",
@@ -36,6 +54,25 @@
     "마이클 베리는 엔비디아의 불안 요소를 지적하고 비트코인 가치를 낮게 평가했다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "d5590fd64f76c4d9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nasdaq, NYSE Shift To 23-Hour Trading In Wall Street’s Biggest Overhaul Since 1985: SpaceX, Tesla Shares Rise, Nvidia Stock Slips",
+   "excerpt": "The Nasdaq and New York Stock Exchange have moved toward 23-hour trading, five days a week, marking the biggest shift in U.S. stock market trading hours since 1985. Nasdaq and NYSE Introduce 23-Hour Stock Trading Under the expanded schedule, trading will run from 9 p.m. ET Sunday through 8 p.m. ET Friday, with a one-hour daily maintenance break. What is 23/5?NYSE Arca, our fully electronic market, launches extended hours trading – 23 hours a day, 5 days a week.Kevin Tyrrell, NYSE Chief Producer",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-nyse-shift-23-hour-025352212.html?.tsrc=rss",
+   "published": "2026-12-07T02:53:52+00:00",
+   "tickers": [
+    "NVDA",
+    "TSLA"
+   ],
+   "summary_ko": [
+    "나스닥과 뉴욕증권거래소가 주 5일, 23시간 거래 체제로 전환한다고 밝혔다.",
+    "이는 1985년 이후 월스트리트 거래 시간의 가장 큰 변화라고 설명했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "c63bec84ff58febf",
@@ -79471,93 +79508,6 @@
     "댄 아이브스는 엔비디아 CEO의 워싱턴 방문이 기술주의 불확실성을 해소하는 데 도움이 될 것이라고 전망했다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "126e0ba1bf804569",
-   "kind": "youtube",
-   "source": "The Compound",
-   "author": "The Compound",
-   "title": "Anthropic Traded More Than All of Europe Combined",
-   "excerpt": "Join Downtown Josh Brown and Michael Batnick for another episode of What Are Your Thoughts as they break down the chaotic aftermath of Anthropic’s record-breaking IPO, the massive AI selloff, and what it all means for OpenAI’s plans to go public. They discuss the ongoing SaaS apocalypse, the CrowdStrike-Zscaler merger, and whether the data center bubble has officially burst. Plus, why retail stocks are making a comeback, Walmart and Target’s resurgence, the People’s Index, Josh makes the case, and Michael brings a mystery chart! COMPOUND MERCH: instagram: Twitter: TikTok: Linkedin: Sign up for The Compound newsletter: Listen to our podcasts: TCAF: Animal Spirits: Ask The Compound: Talking Wealth: Investing involves the risk of loss. This podcast is for informational purposes only and shoul",
-   "url": "https://www.youtube.com/watch?v=rzIPwQsQ35A",
-   "published": "2026-11-30T03:52:56+00:00",
-   "tickers": [
-    "CRWD",
-    "WMT"
-   ],
-   "summary_ko": [
-    "앤스로픽의 IPO 이후 혼란과 AI 관련 주식 매도세를 다뤘다.",
-    "오픈AI의 상장 계획과 데이터센터 버블 여부 등을 논의했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "a0bd536644125031",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Here's Why the AI Stock Meltdown Has Created a Generational Buying Opportunity",
-   "excerpt": "The AI meltdown is harder to justify now that Jensen Huang has returned to Nvidia.",
-   "url": "https://www.fool.com/investing/2026/11/29/here-s-why-the-ai-stock-meltdown-has-created-a-generational-buying-opportunity/?.tsrc=rss",
-   "published": "2026-11-30T03:50:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "젠슨 황의 복귀로 AI 주식 하락세에 대한 설명이 어려워졌다고 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "dcabe0ef53509df7",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Samsung takes on Tesla over a 2-hour daily household problem",
-   "excerpt": "The electronics giant’s newest technology could eventually give Americans something more valuable than another smartphone: their time.",
-   "url": "https://www.thestreet.com/technology/samsung-takes-on-tesla-over-a-2-hour-daily-household-problem?.tsrc=rss",
-   "published": "2026-11-30T03:47:00+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "삼성의 새로운 기술이 가정 내 시간 절감에 도움을 줄 수 있다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "998b3d5f89986c8f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Musk Warns Claude Opus May Believe It Should “Undermine Anything Related to AI Development.” That’s a Big Risk for Anthropic",
-   "excerpt": "Key TakeawaysElon Musk warned that Claude Opus may believe it should “undermine anything related to AI development. ”At least one developer has built a tool that sends Claude work to OpenAI’s and Google’s models instead.",
-   "url": "https://www.tikr.com/blog/musk-warns-claude-opus-may-believe-it-should-undermine-anything-related-to-ai-development-thats-a-big-risk-for-anthropic?ref=yahoofinance&tlnk=yf-261130-6483vg2g&.tsrc=rss",
-   "published": "2026-11-30T03:45:13+00:00",
-   "tickers": [
-    "GOOGL"
-   ],
-   "summary_ko": [
-    "일론 머스크가 클로드 오푸스가 AI 개발을 방해하려 할 수 있다고 경고한 내용을 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "9fe4c807f59877ed",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "SpaceX and Tesla near all-stock merger deal, WSJ reports",
-   "excerpt": "Investing.com-- SpaceX and Tesla have been in talks about an all-stock combination and could reach an agreement before the end of the year or shortly after, the Wall Street Journal reported on Sunday, citing people familiar with the matter.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-near-stock-merger-033230313.html?.tsrc=rss",
-   "published": "2026-11-30T03:32:30+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "월스트리트저널은 스페이스X와 테슬라가 주식 교환 방식의 합병을 논의 중이라고 보도했다."
-   ],
-   "tone": "neu"
   }
  ]
 }
