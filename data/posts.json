@@ -1,6 +1,131 @@
 {
- "updated": "2026-12-07T13:17:02.818893+00:00",
+ "updated": "2026-12-07T13:30:31.123515+00:00",
  "posts": [
+  {
+   "id": "729fdeb51af901ab",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nvidia leads chip stocks lower as Micron gets a downgrade",
+   "excerpt": "Nvidia stock led the chip sector lower on Monday, while Micron also sank on the heels of a downgrade.",
+   "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html?.tsrc=rss",
+   "published": "2026-12-07T13:28:23+00:00",
+   "tickers": [
+    "NVDA",
+    "MU"
+   ],
+   "summary_ko": [
+    "마이크론이 하향 조정을 받으면서 엔비디아가 반도체 주식의 하락세를 주도했다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "a721fcb87cde8f56",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Boeing vs Airbus: quality versus recovery in the aerospace duopoly",
+   "excerpt": "Investing.com -- Boeing Co (BA) offers more revenue recovery potential, but Airbus SE (AIR) currently has the stronger financial engine: consistent profits, positive free cash flow, and much lower leverage.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-vs-airbus-quality-versus-132709612.html?.tsrc=rss",
+   "published": "2026-12-07T13:27:09+00:00",
+   "tickers": [
+    "BA"
+   ],
+   "summary_ko": [
+    "보잉은 매출 회복 잠재력이 크고 에어버스는 더 강한 재무 엔진을 가졌다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "3ed67ae93fa7e8bd",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Joby Aviation vs. Archer Aviation: eVTOL stock comparison",
+   "excerpt": "Joby has the lead Investing.com -- At the December 7, 2026 pre-market, Joby Aviation (JOBY) traded at $3.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/joby-aviation-vs-archer-aviation-132528643.html?.tsrc=rss",
+   "published": "2026-12-07T13:25:28+00:00",
+   "tickers": [
+    "JOBY"
+   ],
+   "summary_ko": [
+    "조비 에비에이션과 아처 에비에이션의 eVTOL 주식을 비교하며 조비가 우위에 있다고 언급했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "3fe450e32050bea1",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Stock Market Today: Dow Flat, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Plunges (Live Coverage)",
+   "excerpt": "Futures for the Dow Jones Industrial Average were flat while the Nasdaq fell early Monday. Tesla (TSLA) plunged after terminating merger talks with sister company SpaceX (SPCX). Nvidia (NVDA) continued to tumble on accounting concerns, weighing on artificial intelligence hardware makers. Meanwhile, CrowdStrike (CRWD), Palo Alto Networks (PANW) and cybersecurity stocks generally extended last week's gains on AI encryption fears,...",
+   "url": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow-flat%2C.html?.tsrc=rss",
+   "published": "2026-12-07T13:25:27+00:00",
+   "tickers": [
+    "NVDA",
+    "TSLA",
+    "CRWD",
+    "PANW"
+   ],
+   "summary_ko": [
+    "테슬라가 스페이스엑스 와의 합병 협상 결렬로 급락했고, 엔비디아는 회계 우려로 하락세를 이어갔다고 보도했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "7715d47e46be1c8e",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "IonQ, QBTS and RGTI: comparing three quantum computing stocks",
+   "excerpt": "Investing.com -- The cleanest fundamental ranking is IONQ first, QBTS second, RGTI third. The market is pricing all three as future technologies, but their commercial evidence differs sharply.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ionq-qbts-rgti-comparing-three-132449741.html?.tsrc=rss",
+   "published": "2026-12-07T13:24:49+00:00",
+   "tickers": [
+    "IONQ",
+    "RGTI",
+    "QBTS"
+   ],
+   "summary_ko": [
+    "양자 컴퓨팅 주식 세 종목의 펀더멘털 순위를 아이온큐, QBTS, RGTI 순으로 평가했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "d1f38cd1649e1d2e",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Best quantum stocks to own: IBM vs. IonQ and the pure-play options",
+   "excerpt": "Investing.com -- The OpenAI–Anthropic announcement accelerates post-quantum encryption migration, but it does not prove near-term demand for quantum hardware. The first economic winners may be cloud platforms, cybersecurity providers, and encryption specialists. Read more (Dec 7, 2026).",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/best-quantum-stocks-own-ibm-132321956.html?.tsrc=rss",
+   "published": "2026-12-07T13:23:21+00:00",
+   "tickers": [
+    "IONQ"
+   ],
+   "summary_ko": [
+    "오픈AI와 앤스로픽의 발표가 양자 암호화 전환을 가속화하지만 하드웨어 근거리 수요를 증명하진 않는다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "9ec8afe168bd7a34",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tesla, SpaceX call off merger discussions, regulatory filing says",
+   "excerpt": "The electric vehicle manufacturer and the space exploration company were unable to agree on valuation, according to a Tesla filing.",
+   "url": "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/?.tsrc=rss",
+   "published": "2026-12-07T13:18:48+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "테슬라와 스페이스엑스가 가치 평가에 대한 이견으로 합병 논의를 중단했다고 규제 서류를 인용해 보도했다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "44b46f77a6bf4e3a",
    "kind": "youtube",
@@ -13,9 +138,10 @@
    "tickers": [
     "NVDA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "미국 증시 선물은 엔비디아 최고경영자의 의회 청문회와 EU의 대중국 관세 조치 준비 속에서 혼조세를 보였다고 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "8aaacb6f69290fdc",
@@ -30,9 +156,45 @@
     "NVDA",
     "TSLA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "테슬라와 스페이스엑스의 합병이 무산되고 엔비디아 주가가 하락했다고 언급했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "eb70051a9501980f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Jim Cramer Says Sell Nvidia Stock and Calls AMD “Such a Buy Here”",
+   "excerpt": "Jim Cramer once told viewers to hold NVIDIA forever, and now he blames the CEO he once praised. A late filing, angry lawmakers, and a rival chipmaker with a cleaner record could decide whether his reversal proves right.",
+   "url": "https://247wallst.com/investing/2026/12/07/jim-cramer-says-sell-nvidia-stock-and-calls-amd-such-a-buy-here/?.tsrc=rss",
+   "published": "2026-12-07T13:13:33+00:00",
+   "tickers": [
+    "NVDA",
+    "AMD"
+   ],
+   "summary_ko": [
+    "짐 크레이머가 엔비디아 매도를 주장하고 AMD를 매수할 만하다고 언급했다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "028481ac36024846",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tesla and SpaceX Could Merge by Christmas. Should You Buy Either Stock Before Then?",
+   "excerpt": "The companies are reportedly working on a potential deal that could be announced before the end of the year.",
+   "url": "https://www.fool.com/investing/2026/12/07/tesla-and-spacex-could-merge-by-christmas-should-you-buy-either-stock-before-then/?.tsrc=rss",
+   "published": "2026-12-07T13:13:02+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "테슬라와 스페이스엑스가 크리스마스 이전에 합병할 수 있다고 보도했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "b6f16b487a54f725",
@@ -46,9 +208,44 @@
    "tickers": [
     "MU"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "번스타인이 메모리 가격 정점과 정상화를 이유로 마이크론의 등급을 하향 조정했다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "c217f79dfc1c5f82",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Eli Lilly (LLY) Retatrutide Beat Its Lead Obesity Drug In Phase 3",
+   "excerpt": "Eli Lilly (NYSE: LLY) reported new Phase 3 TRIUMPH-5 data showing retatrutide produced greater weight loss than Zepbound in adults with obesity. The trial included participants with and without type 2 diabetes and met all primary and key secondary endpoints for sustained weight reduction. Lilly plans to submit a Biologics License Application for retatrutide to the FDA in early 2027 as part of its obesity pipeline plans. The stronger weight loss profile of retatrutide versus Zepbound is an...",
+   "url": "https://finance.yahoo.com/healthcare/articles/eli-lilly-lly-retatrutide-beat-130736446.html?.tsrc=rss",
+   "published": "2026-12-07T13:07:36+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "summary_ko": [
+    "일라이 릴리의 레타트루티드가 임상 3상에서 기존 비만 치료제보다 더 큰 체중 감량 효과를 보였다고 보도했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "f5c3cd2ab69feea4",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "MicroStrategy Buys Bitcoin at Its Lowest Price Since 2024",
+   "excerpt": "MicroStrategy bought 500 Bitcoin at $48,270, its cheapest since 2024, but sent 92% of stock-sale cash to STRC buybacks.",
+   "url": "https://beincrypto.com/microstrategy-bitcoin-lowest-price-since-2024/?.tsrc=rss",
+   "published": "2026-12-07T13:05:53+00:00",
+   "tickers": [
+    "MSTR"
+   ],
+   "summary_ko": [
+    "마이크로스트레티지가 2024년 이후 최저 가격으로 비트코인을 매수했다고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "2ba2230ef4b89d67",
@@ -63,9 +260,11 @@
     "NVDA",
     "TSLA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "AI 규제 강화 우려와 엔비디아를 둘러싼 법적 조사가 기술주에 부담을 주었다고 전했다.",
+    "미 연방준비제도 금리 결정을 앞두고 주가지수 선물이 하락세를 보였다고 보도했다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "a4450932bd2a9c99",
@@ -79,9 +278,29 @@
    "tickers": [
     "ADBE"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "어도비 주가가 올해 큰 폭으로 하락했으나 실적은 계속해서 예상을 상회했다고 다뤘다.",
+    "시장이 AI를 위협으로 보는 가운데 숨겨진 성장 동력이 존재한다고 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "eb1b88b635beea39",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "What Is Driving Broadcom Stock?",
+   "excerpt": "Broadcom stock fell 7.8% on Friday, December 4. The S&P 500 lost a much smaller 1.5% that day. The company itself put out no earnings report or SEC filing around the move. The selling started with one of its customers. OpenAI, the ChatGPT maker, ended November with sales well short of its own target, and the chip makers that sell to it fell hard. For anyone who owns Broadcom, the move shows how closely the stock is now tied to the spending plans of a few AI developers.",
+   "url": "https://www.trefis.com/stock/avgo/articles/631846/what-is-driving-broadcom-stock/2026-12-07?.tsrc=rss",
+   "published": "2026-12-07T13:00:49+00:00",
+   "tickers": [
+    "AVGO"
+   ],
+   "summary_ko": [
+    "오픈AI의 매출 부진 여파로 브로드컴 등 칩 제조업체 주가가 큰 폭으로 하락했다고 전했다.",
+    "이러한 움직임은 주가가 소수 AI 개발사의 지출 계획에 밀접하게 연동되어 있음을 보여준다고 분석했다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "95ea56f55b802f41",
@@ -95,9 +314,10 @@
    "tickers": [
     "NVDA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "레이루스가 엔비디아 플랫폼 기반의 캐나다 소유 AI 연산 인프라를 가동했다고 밝혔다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "d2f81d916cc24ea0",
@@ -111,9 +331,10 @@
    "tickers": [
     "AMD"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "머큐리 시스템즈가 AOC 2026에서 새로운 쿼츠 VRF 제품군을 선보였다고 발표했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "0f8480fdb863383f",
@@ -127,9 +348,10 @@
    "tickers": [
     "ORCL"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "오라클이 2027 회계연도 2분기 실적 발표 일정을 공개했다고 밝혔다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "618b9e810a6f5165",
@@ -143,9 +365,10 @@
    "tickers": [
     "ASML"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "ASML이 현재 진행 중인 자사주 매입 프로그램에 따른 거래 내역을 보고했다고 전했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "ae8e1ad66cd54184",
@@ -159,9 +382,10 @@
    "tickers": [
     "UBER"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "포트 로보틱스가 기업공개를 앞두고 새로운 이사회 멤버를 발표했다고 밝혔다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "705469b60593a557",
@@ -175,9 +399,10 @@
    "tickers": [
     "RGTI"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "안데론과 리게티 컴퓨팅이 양자 프로세서 상용화 가속을 위한 제조 계약을 체결했다고 발표했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "5af4f41013f9a1cc",
@@ -191,9 +416,10 @@
    "tickers": [
     "NVDA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 2
+   "summary_ko": [
+    "엔비디아의 심야 공시 뉴스로 월스트리트의 새로운 야간 거래 세션이 활발했다고 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "af564f0baf3d3c69",
@@ -207,9 +433,10 @@
    "tickers": [
     "NVDA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "손실을 만회하는 데는 하락 폭보다 더 큰 상승이 필요함을 엔비디아의 사례를 통해 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "3bb0c7f055345b17",
@@ -225,9 +452,11 @@
     "SMCI",
     "DELL"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "엔비디아 하락 여파로 슈퍼마이크로와 델 등의 서버 제조사 주가가 동반 하락했다고 전했다.",
+    "AI 칩 공급이 지연될 경우 현금 보유 상황에 따라 기업들이 받는 타격이 다를 수 있다고 분석했다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "3d1a1f72d4cb3b09",
@@ -241,9 +470,10 @@
    "tickers": [
     "IONQ"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "퀀텀 엑스 랩스가 암호화 키 무결성 검증을 위한 새로운 양자 사이버보안 솔루션을 출시했다고 밝혔다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "94021adbfb4179f1",
@@ -257,9 +487,11 @@
    "tickers": [
     "TSLA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "테슬라와 스페이스X의 메가 합병 협상이 결렬되었다고 전했다.",
+    "이 소식으로 테슬라 주가는 큰 폭으로 하락한 반면 스페이스X는 소폭 상승했다고 보도했다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "515e0955ca65f926",
@@ -273,9 +505,11 @@
    "tickers": [
     "TSLA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "테슬라와 스페이스X의 합병 논의가 합의 없이 종료되면서 테슬라 주가가 급락했다고 전했다.",
+    "합병 기대감으로 벌어졌던 두 기업의 주가 차별화가 일부 해소되는 모습을 보였다고 덧붙였다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "405ea811cf44f40f",
@@ -292,7 +526,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 1
+   "summary_tries": 2
   },
   {
    "id": "99d7e65bade00489",
@@ -308,7 +542,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 1
+   "summary_tries": 2
   },
   {
    "id": "9ee61c2d94dd1572",
@@ -324,7 +558,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 1
+   "summary_tries": 2
   },
   {
    "id": "b0b8e9739e6ead74",
@@ -340,7 +574,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 1
+   "summary_tries": 2
   },
   {
    "id": "a57298078a09c99b",
@@ -356,7 +590,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 1
+   "summary_tries": 2
   },
   {
    "id": "0a3b8c7f68884674",
@@ -372,7 +606,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 1
+   "summary_tries": 2
   },
   {
    "id": "064f57e1dafe4bcd",
@@ -388,22 +622,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 1
-  },
-  {
-   "id": "9ec8afe168bd7a34",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Tesla, SpaceX call off merger discussions, regulatory filing says",
-   "excerpt": "The electric vehicle manufacturer and the space exploration company were unable to agree on valuation, according to a Tesla filing.",
-   "url": "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/?.tsrc=rss",
-   "published": "2026-12-07T12:26:33+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": null,
-   "tone": null
+   "summary_tries": 2
   },
   {
    "id": "22399b37811e5aae",
@@ -418,7 +637,8 @@
     "TSLA"
    ],
    "summary_ko": null,
-   "tone": null
+   "tone": null,
+   "summary_tries": 1
   },
   {
    "id": "f99e35c47a1bad36",
@@ -433,7 +653,8 @@
     "NVDA"
    ],
    "summary_ko": null,
-   "tone": null
+   "tone": null,
+   "summary_tries": 1
   },
   {
    "id": "dfa22ebc73d49d18",
@@ -448,7 +669,8 @@
     "TSLA"
    ],
    "summary_ko": null,
-   "tone": null
+   "tone": null,
+   "summary_tries": 1
   },
   {
    "id": "cd55ac7bc031026b",
@@ -463,7 +685,8 @@
     "AVGO"
    ],
    "summary_ko": null,
-   "tone": null
+   "tone": null,
+   "summary_tries": 1
   },
   {
    "id": "a32b4ac3a7e5850b",
@@ -478,7 +701,8 @@
     "TSLA"
    ],
    "summary_ko": null,
-   "tone": null
+   "tone": null,
+   "summary_tries": 1
   },
   {
    "id": "8c3da478b1a529d6",
@@ -494,7 +718,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 1
+   "summary_tries": 2
   },
   {
    "id": "cb3accd6d15aa6e5",
@@ -510,7 +734,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 1
+   "summary_tries": 2
   },
   {
    "id": "b18f3dbba2307daa",
@@ -525,7 +749,8 @@
     "ADBE"
    ],
    "summary_ko": null,
-   "tone": null
+   "tone": null,
+   "summary_tries": 1
   },
   {
    "id": "6ec8436f0c60b76c",
@@ -75648,9 +75873,10 @@
    "tickers": [
     "TSLA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "테슬라와 스페이스엑스의 합병이 진행 중이며 엔비디아 CEO의 증언이 예정되어 있다고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "0133a179cd1f9e33",
@@ -79383,253 +79609,6 @@
    ],
    "summary_ko": [
     "아마존의 AI 칩 시장 진출과 스페이스X와 테슬라 간 합병설 등을 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "6d7a79fcf3fe7168",
-   "kind": "youtube",
-   "source": "Fox Business",
-   "author": "Fox Business",
-   "title": "'NEGLIGENT': Jensen Huang BRACES for congressional GRILLING over China's chip access",
-   "excerpt": "Taylor Riggs hosts former Treasury official Christina Skinner to discuss Nvidia CEO Jensen Huang's upcoming Capitol Hill testimony regarding China chip sales. They also analyze how GLP-1 drugs could add billions to the federal deficit. Subscribe to Fox Business: Watch more Fox Business Video: Watch Fox Business Network Live: FOX Business Network (FBN) is a financial news channel delivering real-time information across all platforms that impact both Main Street and Wall Street. Headquartered in New York — the business capital of the world — FBN launched in October 2007 and is one of the leading business networks on television. In 2025 it opened the year posting double-digit advantages across business day, market hours and total day viewers in January. Additionally, the network continued to ",
-   "url": "https://www.youtube.com/watch?v=KXDO2-Yevh4",
-   "published": "2026-11-30T13:30:20+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 CEO의 중국 칩 판매 관련 의회 청문회 출석 소식을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "94729d288a81faf2",
-   "kind": "youtube",
-   "source": "Stock Moe",
-   "author": "Stock Moe",
-   "title": "This Selloff is a MASSIVE Gift 🚨 I'm Buying These Stocks NOW ‼️",
-   "excerpt": "1️⃣ *🚨 CYBER DEAL Is LIVE: 50% OFF to join the Community!* ➡ 2️⃣ *🚨 Trade $25 Get $50!* ➡ 3️⃣ *🎁 Stock Moe MERCH!* 3️⃣ *🎁 FREE month of Earner Plus + 12 free fractional shares worth up to $3,600 from Webull* ➡ 4️⃣ *🚨Stock Moe's Free Sunday Edition Newsletter* 4️⃣ *🚨 Stock Moe's 4 Step Framework Learning Webinar* ➡ Webull Stock Moe Promotion Terms and Conditions: The Nasdaq 100 is down 14.4% from its October 6 record, and I'm counting down 8 stocks on sale, up to 66% off, saving the best for last. We cover PepsiCo (PEP), Netflix (NFLX), Rocket Lab (RKLB), Constellation Energy (CEG), Broadcom (AVGO), Vertiv (VRT), Meta (META) and Micron (MU), plus the QQQM and SMH funds. I also went back to 1986 and found every time the Nasdaq 100 fell this far: it was higher a year later 15 of 18 times. Odd",
-   "url": "https://www.youtube.com/watch?v=lYFPI7CmsOw",
-   "published": "2026-11-30T13:30:09+00:00",
-   "tickers": [
-    "AVGO",
-    "NFLX",
-    "MU",
-    "RKLB"
-   ],
-   "summary_ko": [
-    "나스닥 100 지수가 고점 대비 하락한 가운데 할인된 가격에 매수할 만한 종목들을 다뤘다.",
-    "펩시코, 넷플릭스, 마이크론 등 여러 종목과 펀드를 언급하며 과거 하락기 이후의 통계를 소개했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "f4d6f51bb3872c49",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Wall Street Bulls Look Optimistic About CrowdStrike (CRWD): Should You Buy?",
-   "excerpt": "The average brokerage recommendation (ABR) for CrowdStrike (CRWD) is equivalent to a Buy. The overly optimistic recommendations of Wall Street analysts make the effectiveness of this highly sought-after metric questionable. So, is it worth buying the stock?",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-bulls-look-optimistic-133003213.html?.tsrc=rss",
-   "published": "2026-11-30T13:30:03+00:00",
-   "tickers": [
-    "CRWD"
-   ],
-   "summary_ko": [
-    "크라우드스트라이크에 대한 월스트리트 분석가들의 긍정적인 의견과 투자 가치에 대해 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "eda3f080caaf17d7",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Is Boeing (BA) a Buy as Wall Street Analysts Look Optimistic?",
-   "excerpt": "The average brokerage recommendation (ABR) for Boeing (BA) is equivalent to a Buy. The overly optimistic recommendations of Wall Street analysts make the effectiveness of this highly sought-after metric questionable. So, is it worth buying the stock?",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-ba-buy-wall-street-133003401.html?.tsrc=rss",
-   "published": "2026-11-30T13:30:03+00:00",
-   "tickers": [
-    "BA"
-   ],
-   "summary_ko": [
-    "월스트리트 애널리스트들의 보잉 평균 중개 추천 의견이 매수에 해당한다고 다뤘다.",
-    "다만 지나치게 낙관적인 추천으로 인해 해당 지표의 효과성에 의문이 제기된다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "9f79e31003279b0f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Commvault Brings Risk-Informed, Agent-Driven Recovery to Customers with Clumio CloudRecover",
-   "excerpt": "Commvault (NASDAQ: CVLT), delivering continuous recovery for the AI era, today announced at AWS re:Invent new capabilities for Clumio CloudRecover, its fully managed, cloud-native recovery solution for Amazon Web Services (AWS) environments. Via these advancements, customers can make informed recovery decisions and enable AI agents to initiate trusted resilience actions in Clumio CloudRecover.",
-   "url": "https://finance.yahoo.com/technology/ai/articles/commvault-brings-risk-informed-agent-133000764.html?.tsrc=rss",
-   "published": "2026-11-30T13:30:00+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "컴볼트가 AWS 환경을 위한 클라우드 네이티브 복구 솔루션의 새로운 기능을 공개했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "daea334f7dd1e608",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "What Does Palantir Stock's Friday Jump Tell Holders?",
-   "excerpt": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
-   "url": "https://www.trefis.com/stock/pltr/articles/629799/what-does-palantir-stock-s-friday-jump-tell-holders/2026-11-30?.tsrc=rss",
-   "published": "2026-11-30T13:29:36+00:00",
-   "tickers": [
-    "PLTR"
-   ],
-   "summary_ko": [
-    "팔란티어 주가의 금요일 상승이 보유자들에게 무엇을 의미하는지 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "3c9410780acd186a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "CLSA Upgrades Tesla to Outperform, Estimates Elon Musk Could Receive Up to $152 Billion from SpaceX Merger",
-   "excerpt": "CLSA has upgraded Tesla (NASDAQ:TSLA) to Outperform from Hold and increased its price target to $520 from $400, implying a potential upside of 30%, as the brokerage assessed the financial implications of a possible merger with SpaceX (NASDAQ:SPCX). In a research note published on Monday, CLSA estimated that Tesla and SpaceX Chief Executive Officer Elon Musk could receive up to $152 billion from a potential combination of the two companies.",
-   "url": "https://investorshub.advfn.com/market-news/article/40868/clsa-upgrades-tesla-to-outperform-estimates-elon-musk-could-receive-up-to-152-billion-from-spacex-merger?.tsrc=rss",
-   "published": "2026-11-30T13:27:09+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "CLSA는 테슬라의 투자의견을 상향하고 스페이스X 합병 가능성에 따른 재무적 영향을 분석했다고 밝혔다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "ced50a5d94e72929",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "4 Oncology Stocks to Watch This World Stomach Cancer Awareness Day",
-   "excerpt": "AZN, MRK, BMY and LLY advance gastric cancer care with marketed drugs and promising pipeline candidates targeting new treatment opportunities.",
-   "url": "https://finance.yahoo.com/healthcare/articles/4-oncology-stocks-watch-world-132600928.html?.tsrc=rss",
-   "published": "2026-11-30T13:26:00+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "summary_ko": [
-    "세계 위암 인식의 날을 맞아 AZN, MRK, BMY, LLY 등 4개 종목을 주목할 항암주로 다뤘다.",
-    "이들 기업이 시판 약물과 유망한 파이프라인 후보를 통해 위암 치료를 진전시키고 있다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "a63e5f7f3897de99",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "CoreWeave Seeks $4.3 Billion Loan to Finance AI Infrastructure Supporting Meta Computing Contract",
-   "excerpt": "CoreWeave (NASDAQ:CRWV) is seeking approximately $4. 3 billion in financing through a six-year term loan to partially fund the acquisition and installation of graphics processing units (GPUs) and related infrastructure supporting its take-or-pay computing agreement with Meta Platforms (NASDAQ:META), according to Bloomberg.",
-   "url": "https://investorshub.advfn.com/market-news/article/40866/coreweave-seeks-4-3-billion-loan-to-finance-ai-infrastructure-supporting-meta-computing-contract?.tsrc=rss",
-   "published": "2026-11-30T13:25:18+00:00",
-   "tickers": [
-    "META"
-   ],
-   "summary_ko": [
-    "코어위브가 메타와의 컴퓨팅 계약을 지원할 인프라 자금을 조달하기 위해 대출을 추진 중이라고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "db44fa854ce998f8",
-   "kind": "youtube",
-   "source": "Schwab Network",
-   "author": "Schwab Network",
-   "title": "Morning Minute: Futures Higher, SPCX/TSLA Merger Ramps, NVDA Lower #shorts",
-   "excerpt": "Futures signal a higher open into the final day of November trading. The Wall Street Journal signals a tentative SpaceX (SPCX) and Tesla (TSLA) merger before the end of the year. Nvidia (NVDA) shares slid as CEO Jensen Huang prepares to face Congress in Washington. Jenny Kovacs turns to the biggest stories ahead of Monday's session. ======== Schwab Network ======== Empowering every investor and trader, every market day. Subscribe to the Market Minute newsletter - Download the iOS app - Download the Amazon Fire Tv App - Watch on Sling - Watch on Vizio - Watch on DistroTV - Follow us on X – Follow us on Facebook – Follow us on LinkedIn - About Schwab Network: #nvidia #spacex #tesla #economy #finance #investing #marketnews #stock #stockmarket #trading #live #schwabnetwork #nvda #spcx #tsla #a",
-   "url": "https://www.youtube.com/watch?v=3-anSHO8S5k",
-   "published": "2026-11-30T13:24:47+00:00",
-   "tickers": [
-    "NVDA",
-    "TSLA",
-    "AMZN"
-   ],
-   "summary_ko": [
-    "스페이스X와 테슬라의 연내 합병 가능성이 제기되었다.",
-    "엔비디아 CEO의 의회 증언을 앞두고 주가가 하락한 소식을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "d28c6e86542366dd",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "CoreWeave seeks $4.3 billion loan to finance GPU infrastructure for Meta contract",
-   "excerpt": "Investing.com -- CoreWeave is seeking to raise approximately $4.3 billion through a six-year term loan to partially finance the acquisition and installation of GPUs and related infrastructure supporting its take-or-pay computing contract with Meta Platforms (NASDAQ:META), according to Bloomberg.",
-   "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-seeks-4-3-billion-132322211.html?.tsrc=rss",
-   "published": "2026-11-30T13:23:22+00:00",
-   "tickers": [
-    "META"
-   ],
-   "summary_ko": [
-    "코어위브가 메타와의 계약을 지원하기 위해 43억 달러 규모의 대출을 추진하고 있다고 보도했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "b6aef13ddc2d7df4",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Stock Market Today: Tech Futures Rally But Nvidia Slides Ahead Of Jensen Huang Testimony (Live Coverage)",
-   "excerpt": "Tech futures rally premarket Monday, but Nvidia stock tumbles ahead of Jensen Huang's congressional testimony.",
-   "url": "https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-tech.html?.tsrc=rss",
-   "published": "2026-11-30T13:21:50+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "기술주 선물은 상승했으나, 엔비디아는 의회 증언을 앞두고 하락했다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "339bbdbb48ae091a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Can Broadcom Sustain Its AI Semiconductor Revenue Momentum Now?",
-   "excerpt": "AVGO's AI semiconductor revenue growth is accelerating, but supply constraints, rising XPU mix and intensifying competition could test its momentum.",
-   "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-sustain-ai-semiconductor-revenue-131900206.html?.tsrc=rss",
-   "published": "2026-11-30T13:19:00+00:00",
-   "tickers": [
-    "AVGO"
-   ],
-   "summary_ko": [
-    "브로드컴의 AI 반도체 매출 성장이 가속화되고 있으나 공급 제약과 경쟁 심화 등이 모멘텀을 시험할 수 있다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "98b4ee187d227b37",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "This is how much Elon Musk could receive in a SpaceX-Tesla merger",
-   "excerpt": "Investing.com -- CLSA upgraded Tesla to Outperform from Hold and raised its price target to $520 from $400 in a note on Monday, implying 30% upside.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/much-elon-musk-could-receive-131727911.html?.tsrc=rss",
-   "published": "2026-11-30T13:17:27+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "CLSA가 테슬라의 등급을 상향 조정하고 목표주가를 높였다고 다뤘다."
    ],
    "tone": "pos"
   }
