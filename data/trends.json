@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T06:00:38.600877+00:00",
+ "updated": "2026-12-07T06:30:38.742585+00:00",
  "trends": [
   {
    "ticker": "COST",
@@ -86,6 +86,13 @@
    "ratio": 1.5
   },
   {
+   "ticker": "ADBE",
+   "name_ko": "어도비",
+   "mentions_24h": 3,
+   "mentions_prev_24h": 2,
+   "ratio": 1.5
+  },
+  {
    "ticker": "BABA",
    "name_ko": "알리바바",
    "mentions_24h": 3,
@@ -98,13 +105,6 @@
    "mentions_24h": 3,
    "mentions_prev_24h": 2,
    "ratio": 1.5
-  },
-  {
-   "ticker": "AAPL",
-   "name_ko": "애플",
-   "mentions_24h": 8,
-   "mentions_prev_24h": 6,
-   "ratio": 1.33
   },
   {
    "ticker": "META",
@@ -123,9 +123,9 @@
   {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 65,
-   "mentions_prev_24h": 56,
-   "ratio": 1.16
+   "mentions_24h": 67,
+   "mentions_prev_24h": 57,
+   "ratio": 1.18
   },
   {
    "ticker": "AMZN",
@@ -135,10 +135,10 @@
    "ratio": 1.11
   },
   {
-   "ticker": "ADBE",
-   "name_ko": "어도비",
-   "mentions_24h": 3,
-   "mentions_prev_24h": 3,
+   "ticker": "AAPL",
+   "name_ko": "애플",
+   "mentions_24h": 7,
+   "mentions_prev_24h": 7,
    "ratio": 1.0
   },
   {
@@ -170,6 +170,13 @@
    "ratio": 1.0
   },
   {
+   "ticker": "MSFT",
+   "name_ko": "마이크로소프트",
+   "mentions_24h": 8,
+   "mentions_prev_24h": 10,
+   "ratio": 0.8
+  },
+  {
    "ticker": "AMD",
    "name_ko": "AMD",
    "mentions_24h": 4,
@@ -198,13 +205,6 @@
    "ratio": 0.75
   },
   {
-   "ticker": "MSFT",
-   "name_ko": "마이크로소프트",
-   "mentions_24h": 8,
-   "mentions_prev_24h": 11,
-   "ratio": 0.73
-  },
-  {
    "ticker": "COIN",
    "name_ko": "코인베이스",
    "mentions_24h": 4,
@@ -229,15 +229,8 @@
    "ticker": "TSLA",
    "name_ko": "테슬라",
    "mentions_24h": 17,
-   "mentions_prev_24h": 32,
-   "ratio": 0.53
-  },
-  {
-   "ticker": "PANW",
-   "name_ko": "팔로알토",
-   "mentions_24h": 2,
-   "mentions_prev_24h": 4,
-   "ratio": 0.5
+   "mentions_prev_24h": 31,
+   "ratio": 0.55
   }
  ]
 }

@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-07T06:00:38.600877+00:00",
+ "updated": "2026-12-07T06:30:38.742585+00:00",
  "posts": [
+  {
+   "id": "8c3e448186103855",
+   "kind": "youtube",
+   "source": "Bloomberg Television",
+   "author": "Bloomberg Television",
+   "title": "Wall Street's 23-Hour Trading Day Gets Underway in Asia",
+   "excerpt": "“Bloomberg: The China Show” is your definitive source for news and analysis on the world's second-biggest economy. From politics and policy to tech and trends, Yvonne Man and David Ingles give global investors unique insight, delivering in-depth discussions with the newsmakers who matter. Chapters: 00:00:00 - Bloomberg: The China Show opens 00:04:03 - DOJ says no evidence Nvidia or Jensen Huang committed crimes 00:07:36 - Breaking: LG Energy halts global production after cyberattack 00:10:30 - What to expect from Wall Street's debut 23-hour trading session 00:16:24 - BCA Research's Jing Sima on China's 2027 outlook 00:27:18 - MiniMax CEO offers blunt assessment of latest AI model 00:31:12 - Moody's Ratings' Lina Choi on China's 2027 tech sector outlook 00:42:06 - NTT Data Group CEO on expa",
+   "url": "https://www.youtube.com/watch?v=VuiE4PlJsoY",
+   "published": "2026-12-07T06:18:34+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "미국 법무부가 엔비디아와 젠슨 황 CEO의 범죄 혐의와 관련해 증거가 없다고 밝혔다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "f6d06e8c7f25951a",
+   "kind": "youtube",
+   "source": "Bloomberg Television",
+   "author": "Bloomberg Television",
+   "title": "Jensen Huang to Face More Questions as Nvidia Scandal Deepens",
+   "excerpt": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Sydney and Singapore with Haidi Stroud-Watts and Avril Hong, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping global markets. Chapters: 00:00:00 - Bloomberg: The Asia Trade begins 00:02:26 - Nvidia delays quarterly SEC filing in wake of Jensen Huang scandal 00:09:23 - Asia stocks may track US peers lower on AI worries 00:16:27 - Oxford Economics' Louise Loo on this week's central bank decisions 00:22:00 - US Senate Democratic leader Chuck Schumer won't seek re-election (7D) Asian markets brace for more volatility 00:26:33 - Asian markets brace for more volatility 00:31:17 - BREAKING: DOJ conducting crimi",
+   "url": "https://www.youtube.com/watch?v=EjgaIZCdoT8",
+   "published": "2026-12-07T06:02:35+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아가 젠슨 황 관련 스캔들 여파로 분기 SEC 보고서 제출을 연기했다고 보도했다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "fd351117a7b7c207",
    "kind": "news",
@@ -361,6 +395,23 @@
     "이는 1985년 이후 월스트리트 거래 시간의 가장 큰 변화라고 설명했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "8672202cb1f89dbe",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nvidia stock falls as 23-hour U.S. trading kicks off ahead of a classified Jensen Huang hearing and the Fed’s last meeting of the year",
+   "excerpt": "Nasdaq and other big U.S. exchanges will keep markets open from Sunday night through Friday evening, with just a one-hour break each day.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-falls-23-hour-025341642.html?.tsrc=rss",
+   "published": "2026-12-07T02:53:41+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "미국의 23시간 거래가 시작되고 젠슨 황 청문회와 연준 회의를 앞두고 엔비디아 주가가 하락했다고 전했다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "c63bec84ff58febf",
@@ -79526,43 +79577,6 @@
    "summary_ko": [
     "엔비디아의 리더십 공백은 해소되었으나, 최근 2주간 이 AI 주식이 한 사람에게 얼마나 의존하는지 드러났다고 다뤘다.",
     "젠슨 황의 복귀가 엔비디아의 가장 큰 강점이자 동시에 가장 큰 리스크임을 증명한다고 주장했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "f335e2bca2c41b44",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Jensen Huang’s Congress Hearings, Reports From Marvell And Salesforce To Keep AI Investors Busy This Week",
-   "excerpt": "Multiple investigations into Nvidia remain ongoing, including probes by the Justice Department and Nvidia’s own board.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-s-congress-hearings-reports-from-marvell-and-salesforce-to-keep-ai-investors-busy-this-week/cNR45u1R9FG?.tsrc=rss",
-   "published": "2026-11-30T06:15:00+00:00",
-   "tickers": [
-    "NVDA",
-    "CRM"
-   ],
-   "summary_ko": [
-    "젠슨 황의 의회 청문회와 마블 및 세일즈포스의 실적 발표가 AI 투자자들의 주목을 끌 것으로 예상했다.",
-    "법무부와 엔비디아 이사회의 조사를 포함해 엔비디아를 둘러싼 여러 조사가 여전히 진행 중이라고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "b97a06b37d3b678e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "3 US Chip Stocks Facing Export Controls Investors Should Watch",
-   "excerpt": "Export controls on Nvidia and high end semiconductors have turned a once niche policy story into a live risk and potential opening for investors who care about where chips are made and who can buy them. Rules are shifting, political pressure is building, and capital is reacting. This article unpacks that backdrop and then walks through three stocks from our US Onshore Semiconductor Manufacturing and Equipment screener that are directly exposed to this news. The three stocks covered below are...",
-   "url": "https://finance.yahoo.com/technology/articles/3-us-chip-stocks-facing-061000107.html?.tsrc=rss",
-   "published": "2026-11-30T06:10:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "수출 통제가 엔비디아와 고성능 반도체에 미치는 위험과 투자 기회 요인을 다뤘다.",
-    "규제 변화와 정치적 압박 속에서 미국 내 반도체 제조 및 장비 관련 종목들을 조명했다."
    ],
    "tone": "neu"
   }
