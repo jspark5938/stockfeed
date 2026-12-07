@@ -1,6 +1,291 @@
 {
- "updated": "2026-12-07T12:30:35.449660+00:00",
+ "updated": "2026-12-07T13:00:41.104985+00:00",
  "posts": [
+  {
+   "id": "5af4f41013f9a1cc",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "23/5 trading's first night: Nvidia's overnight traders won back nearly $80 billion",
+   "excerpt": "Wall Street's new overnight session got a real workout from Nvidia's late-filing news.",
+   "url": "https://finance.yahoo.com/markets/article/235-tradings-first-night-nvidias-overnight-traders-won-back-nearly-80-billion-125448042.html?.tsrc=rss",
+   "published": "2026-12-07T12:54:48+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": null,
+   "tone": null,
+   "summary_tries": 1
+  },
+  {
+   "id": "3bb0c7f055345b17",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "What's Happening With Super Micro's Cash Versus Dell's?",
+   "excerpt": "If you own Super Micro Computer and are wondering whether to sell, Friday gave you a good reason to look past sales and check the cash. Nvidia fell nearly 8% that day, and both Super Micro and Dell Technologies fell more than 5% while the S&P 500 lost about 1.5%. If AI chips ever arrive more slowly, the server maker that carries its business on its own cash feels it first, and on that test Super Micro is far more stretched than Dell.",
+   "url": "https://www.trefis.com/stock/dell/articles/631922/what-s-happening-with-super-micro-s-cash-versus-dell-s/2026-12-07?.tsrc=rss",
+   "published": "2026-12-07T12:47:13+00:00",
+   "tickers": [
+    "NVDA",
+    "SMCI",
+    "DELL"
+   ],
+   "summary_ko": null,
+   "tone": null,
+   "summary_tries": 1
+  },
+  {
+   "id": "3d1a1f72d4cb3b09",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Quantum X Labs Builds on NSA Encryption Guidance with Launch of New Quantum Cybersecurity Solution for Verifying the Integrity of Cryptographic Keys",
+   "excerpt": "Building on the Company’s quantum security research supported by IBM quantum computer experiments and IonQ simulations, QEEP detected vulnerabilities in over 100 million bits of quantum-generated random data that went undetected by conventional NIST health tests TEL AVIV, Israel, Dec. 07, 2026 (GLOBE NEWSWIRE) -- Quantum X Labs Inc. (NASDAQ: QXL) (“Quantum X Labs” or the “Company”), a quantum technology company developing quantum computing, quantum sensing, quantum error correction and quantum c",
+   "url": "https://finance.yahoo.com/technology/ai/articles/quantum-x-labs-builds-nsa-124700249.html?.tsrc=rss",
+   "published": "2026-12-07T12:47:00+00:00",
+   "tickers": [
+    "IONQ"
+   ],
+   "summary_ko": null,
+   "tone": null,
+   "summary_tries": 1
+  },
+  {
+   "id": "94021adbfb4179f1",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tesla, SpaceX Call Off Negotiations For Elon Musk's Mega Merger",
+   "excerpt": "Tesla stock tanked more than 8% on the news, while SpaceX inched up about 1%, according to MarketSurge.",
+   "url": "https://finance.yahoo.com/m/0bb3bc3d-2203-3f1f-bdad-6b63484bcd0f/tesla%2C-spacex-call-off.html?.tsrc=rss",
+   "published": "2026-12-07T12:42:55+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": null,
+   "tone": null,
+   "summary_tries": 1
+  },
+  {
+   "id": "515e0955ca65f926",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tesla tumbles as Musk’s SpaceX merger plan falls apart",
+   "excerpt": "Investing.com -- Tesla (NASDAQ:TSLA) shares fell 8% premarket Monday after the company disclosed that discussions with SpaceX over a potential business combination had ended without an agreement, while SpaceX (NASDAQ:SPCX) shares rose 3%, reversing some of the divergent performance that had accompanied speculation about a deal.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tumbles-musk-spacex-merger-124132201.html?.tsrc=rss",
+   "published": "2026-12-07T12:41:32+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": null,
+   "tone": null,
+   "summary_tries": 1
+  },
+  {
+   "id": "405ea811cf44f40f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Owning Viking Stock Means Owning Its Trial Risk",
+   "excerpt": "If you're weighing Viking Therapeutics at about $34 a share, start with what you would actually own. The stock trades on Viking's own obesity drug and on the mood around biotech stocks, and much less on the two big weight-loss sellers, Eli Lilly and Novo Nordisk. Over the past three years, Lilly's daily moves lined up with only about 3% of Viking's daily swings. So whether Viking is worth buying comes down to how much you trust its own drug, and how big a swing you can live with.",
+   "url": "https://www.trefis.com/stock/vktx/articles/631892/owning-viking-stock-means-owning-its-trial-risk/2026-12-07?.tsrc=rss",
+   "published": "2026-12-07T12:40:55+00:00",
+   "tickers": [
+    "LLY",
+    "NVO"
+   ],
+   "summary_ko": null,
+   "tone": null,
+   "summary_tries": 1
+  },
+  {
+   "id": "99d7e65bade00489",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tesla and SpaceX call off merger talks after failing to agree a price",
+   "excerpt": "Tesla Inc (NASDAQ:TSLA) and SpaceX Corp (NASDAQ:SPCX) have ended talks over a merger, ending hopes of an Elon Musk mega-deal. Special committees set up at the two companies failed to agree a price. In a filing on Monday, Tesla said the companies had \"been unable to reach agreement on the terms,...",
+   "url": "https://www.proactiveinvestors.com/companies/news/1103060/tesla-and-spacex-call-off-merger-talks-after-failing-to-agree-a-price-1103060.html?.tsrc=rss",
+   "published": "2026-12-07T12:38:00+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": null,
+   "tone": null,
+   "summary_tries": 1
+  },
+  {
+   "id": "9ee61c2d94dd1572",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "These were the Nvidia dip buyers",
+   "excerpt": "Doubts about the durability of the AI boom rattled investors last month. Yet many retail investors put their money into heavily sold stocks like Anthropic, SpaceX — and especially Nvidia — November data from Charles Schwab shows.",
+   "url": "https://www.axios.com/2026/12/07/schwab-retail-investors-november#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
+   "published": "2026-12-07T12:31:05+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": null,
+   "tone": null,
+   "summary_tries": 1
+  },
+  {
+   "id": "b0b8e9739e6ead74",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Oklo Signs First Major Isotope Supply Contracts with Zeno Power to Fuel Space Nuclear Batteries",
+   "excerpt": "IDAHO FALLS, Idaho, December 07, 2026--Oklo Inc. (NYSE: OKLO) (\"Oklo\"), an advanced nuclear technology company, announced today that it has signed agreements to supply Zeno Power with americium-241 (Am-241) to fuel Zeno’s space nuclear batteries, also known as radioisotope power systems (RPSs). The multi-million-dollar project represents Oklo Isotopes’ first set of major commercial isotope offtake agreements.",
+   "url": "https://finance.yahoo.com/energy/articles/oklo-signs-first-major-isotope-123000461.html?.tsrc=rss",
+   "published": "2026-12-07T12:30:00+00:00",
+   "tickers": [
+    "OKLO"
+   ],
+   "summary_ko": null,
+   "tone": null,
+   "summary_tries": 1
+  },
+  {
+   "id": "a57298078a09c99b",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "LLY Stock Gets A Wall Street Boost: Why William Blair Sees More Room For Eli Lilly In Obesity And Alzheimer’s",
+   "excerpt": "According to TheFly, William Blair initiated coverage of Eli Lilly with an ‘Outperform’ rating and no price target.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/lly-stock-gets-a-wall-street-boost-why-william-blair-sees-more-room-for-eli-lilly-in-obesity-and-alzheimer-s/cN5WKRcR9MB?.tsrc=rss",
+   "published": "2026-12-07T12:29:48+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "summary_ko": null,
+   "tone": null,
+   "summary_tries": 1
+  },
+  {
+   "id": "0a3b8c7f68884674",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "What Sent AMD Stock Lower On Friday?",
+   "excerpt": "Advanced Micro Devices stock fell 8% on Friday, December 4, closing at about $451, while the S&P 500 fell 1.5%. AMD itself put out no earnings report or SEC filing around the move. Chip stocks sold off after it emerged that OpenAI's annualized revenue had stalled below its own internal target, and OpenAI is one of the AI developers that buy AMD's chips. For anyone who owns AMD, Friday showed how fast the stock reacts to doubts about spending by its AI customers.",
+   "url": "https://www.trefis.com/stock/amd/articles/631845/what-sent-amd-stock-lower-on-friday/2026-12-07?.tsrc=rss",
+   "published": "2026-12-07T12:28:21+00:00",
+   "tickers": [
+    "AMD"
+   ],
+   "summary_ko": null,
+   "tone": null,
+   "summary_tries": 1
+  },
+  {
+   "id": "064f57e1dafe4bcd",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Musk’s plans for SpaceX and Tesla mega-merger collapse",
+   "excerpt": "Tesla and SpaceX have abandoned negotiations about combining Elon Musk’s two trillion-dollar companies in a setback for the world’s richest man.",
+   "url": "https://uk.finance.yahoo.com/news/musk-plans-spacex-tesla-mega-122716887.html?.tsrc=rss",
+   "published": "2026-12-07T12:27:16+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": null,
+   "tone": null,
+   "summary_tries": 1
+  },
+  {
+   "id": "9ec8afe168bd7a34",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tesla, SpaceX call off merger discussions, regulatory filing says",
+   "excerpt": "The electric vehicle manufacturer and the space exploration company were unable to agree on valuation, according to a Tesla filing.",
+   "url": "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/?.tsrc=rss",
+   "published": "2026-12-07T12:26:33+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": null,
+   "tone": null
+  },
+  {
+   "id": "22399b37811e5aae",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "TSLA Stock Falls, SPCX Shares Rise After Elon Musk’s Companies Scrap Merger Plans Over Valuation",
+   "excerpt": "According to Tesla’s filing with the Securities and Exchange Commission, the two companies ended merger talks about a business combination.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-falls-spcx-shares-rise-after-elon-musk-companies-scrap-merger-plans-over-valuation/cN5W0y8R9MJ?.tsrc=rss",
+   "published": "2026-12-07T12:26:13+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": null,
+   "tone": null
+  },
+  {
+   "id": "f99e35c47a1bad36",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nvidia Stock Is Historically Cheap, but It Has a Problem That Neither AI Nor Jensen Huang Can Easily Fix",
+   "excerpt": "Reputations and trust aren’t built overnight.",
+   "url": "https://www.fool.com/investing/2026/12/07/nvidia-stock-is-historically-cheap-has-problem-that-neither-ai-nor-jensen-huang-can-easily-fix/?.tsrc=rss",
+   "published": "2026-12-07T12:26:02+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": null,
+   "tone": null
+  },
+  {
+   "id": "dfa22ebc73d49d18",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tesla and SpaceX Won't Merge After All. The Former is Plummeting, the Latter is Surging.",
+   "excerpt": "Talks were seemingly on course to reaching a deal, with a recent report claiming the companies were aiming to do so before Christmas.",
+   "url": "https://www.ibtimes.com/spacex-tesla-end-merger-talks-valuation-dispute-3810572?.tsrc=rss",
+   "published": "2026-12-07T12:24:50+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": null,
+   "tone": null
+  },
+  {
+   "id": "cd55ac7bc031026b",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Rent Cooled To 2.8%. So Why A Fed Hike?",
+   "excerpt": "Today's big story: Broadcom Stock At $317 Before Its Wednesday Report.",
+   "url": "https://www.trefis.com/stock/invh/articles/630338/rent-cooled-to-2-8-so-why-a-fed-hike/2026-12-07?.tsrc=rss",
+   "published": "2026-12-07T12:24:07+00:00",
+   "tickers": [
+    "AVGO"
+   ],
+   "summary_ko": null,
+   "tone": null
+  },
+  {
+   "id": "a32b4ac3a7e5850b",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Elon Musk’s Tesla, SpaceX scrap merger talks, automaker tells SEC",
+   "excerpt": "Wall Street had been buzzing over reports that the two sides were aiming to announce a historic tie-up by Christmas.",
+   "url": "https://nypost.com/2026/12/07/business/tesla-and-spacex-scrap-merger-talks/?.tsrc=rss",
+   "published": "2026-12-07T12:23:19+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": null,
+   "tone": null
+  },
   {
    "id": "8c3da478b1a529d6",
    "kind": "news",
@@ -34,6 +319,36 @@
    "summary_tries": 1
   },
   {
+   "id": "b18f3dbba2307daa",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Adobe Is Priced To Shrink. Buy Before Earnings?",
+   "excerpt": "If you're weighing whether to buy Adobe before it reports on Wednesday, Dec 9, start with what the share price already expects. At Friday's close of about $219, the stock is priced as if Adobe's free cash flow shrinks about 5% every year for the next ten years. Free cash flow is the cash left after running the business and paying for its equipment. We think that sets a low bar for Wednesday, because the report only needs to show cash holding steady to beat what the price assumes.",
+   "url": "https://www.trefis.com/stock/adbe/articles/631980/adobe-is-priced-to-shrink-buy-before-earnings/2026-12-07?.tsrc=rss",
+   "published": "2026-12-07T12:22:01+00:00",
+   "tickers": [
+    "ADBE"
+   ],
+   "summary_ko": null,
+   "tone": null
+  },
+  {
+   "id": "88919d745bd8dfbd",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Broadcom Stock At $317 Before Its Wednesday Report",
+   "excerpt": "Broadcom stock closed at $317.18 on Friday, Dec 4, after a sharp fall in chip stocks. Broadcom reports its results after the close on Wednesday, Dec 9. In the past, a one-day chip fall of 6% or more was a buying chance 18 times out of 18, from 2008 to April 2025. In our view, those bounces came because the companies buying the chips kept paying. Broadcom's sales on Wednesday will test exactly that.",
+   "url": "https://www.trefis.com/stock/avgo/articles/631626/broadcom-stock-at-317-before-its-wednesday-report/2026-12-07?.tsrc=rss",
+   "published": "2026-12-07T12:19:49+00:00",
+   "tickers": [
+    "AVGO"
+   ],
+   "summary_ko": null,
+   "tone": null
+  },
+  {
    "id": "8d3c7e4abde618ec",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -64,6 +379,21 @@
    "summary_ko": null,
    "tone": null,
    "summary_tries": 1
+  },
+  {
+   "id": "e228d1c56537f855",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "6 Of 8 Fed-Hike Dips Ended Higher. Buy Now?",
+   "excerpt": "Today's big story: Broadcom Stock At $317 Before Its Wednesday Report.",
+   "url": "https://www.trefis.com/stock/spy/articles/629959/6-of-8-fed-hike-dips-ended-higher-buy-now/2026-12-07?.tsrc=rss",
+   "published": "2026-12-07T12:17:44+00:00",
+   "tickers": [
+    "AVGO"
+   ],
+   "summary_ko": null,
+   "tone": null
   },
   {
    "id": "2e2d6a8402ddfa1d",
@@ -130,6 +460,21 @@
    "summary_ko": null,
    "tone": null,
    "summary_tries": 1
+  },
+  {
+   "id": "dffd7076668b7d99",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tesla, SpaceX won't merge after failing to agree to terms",
+   "excerpt": "Tesla and SpaceX will not merge after failing to agree on valuation and other terms for a combination, Tesla said in a regulatory filing Monday.",
+   "url": "https://www.axios.com/2026/12/07/tesla-spacex-musk-merger#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
+   "published": "2026-12-07T12:11:38+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": null,
+   "tone": null
   },
   {
    "id": "302035969c3ed886",
@@ -226,6 +571,23 @@
    "tone": null
   },
   {
+   "id": "13f2fdba05b0ae17",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nvidia’s 75% Margins Are “Not Going to Last in Perpetuity,” Warns Guy Adami. Here’s What the Stock Prices In",
+   "excerpt": "Key TakeawaysOn the RiskReversal Pod, Guy Adami warned that Nvidia’s 75% margins are “not going to last in perpetuity. ”Slowing capex growth and Amazon’s Trainium3 make the warning reasonable, and it reaches Broadcom and Nebius too.",
+   "url": "https://www.tikr.com/blog/nvidias-75-margins-are-not-going-to-last-in-perpetuity-warns-guy-adami-heres-what-the-stock-prices-in?ref=yahoofinance&tlnk=yf-261207-wgc8qxrp&.tsrc=rss",
+   "published": "2026-12-07T12:05:21+00:00",
+   "tickers": [
+    "NVDA",
+    "AMZN",
+    "AVGO"
+   ],
+   "summary_ko": null,
+   "tone": null
+  },
+  {
    "id": "161dc86eb89d2e87",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -284,7 +646,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 1
+   "summary_tries": 2
   },
   {
    "id": "2d4270e1b3c8ccd7",
@@ -392,7 +754,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 2
+   "summary_tries": 3
   },
   {
    "id": "220f30eb5943d3d2",
@@ -457,6 +819,22 @@
    "tone": null
   },
   {
+   "id": "445ab8db724ed0de",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "5 Financial Stocks to Watch as CFTC Finalizes Prediction Market Rules",
+   "excerpt": "Robinhood, Interactive Brokers, CME, Coinbase and ICE may gain as the CFTC sets a clearer framework for event contracts.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/5-financial-stocks-watch-cftc-114800686.html?.tsrc=rss",
+   "published": "2026-12-07T11:48:00+00:00",
+   "tickers": [
+    "COIN",
+    "HOOD"
+   ],
+   "summary_ko": null,
+   "tone": null
+  },
+  {
    "id": "ef4a1f35317166c6",
    "kind": "youtube",
    "source": "Everything Money",
@@ -470,7 +848,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 2
+   "summary_tries": 3
   },
   {
    "id": "0d412f9d3cd38922",
@@ -79219,612 +79597,6 @@
     "월마트의 미국 이커머스 매출 23% 성장은 빠른 배송과 마켓플레이스 확장의 강점을 보여주며 28회계년도 성장 전망을 뒷받침한다고 다뤘다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "1978b063c6f2cd0f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Here is What to Know Beyond Why Meta Platforms, Inc. (META) is a Trending Stock",
-   "excerpt": "Recently, Zacks.com users have been paying close attention to Meta Platforms (META). This makes it worthwhile to examine what the stock has in store.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-meta-platforms-130006562.html?.tsrc=rss",
-   "published": "2026-11-30T13:00:06+00:00",
-   "tickers": [
-    "META"
-   ],
-   "summary_ko": [
-    "메타 플랫폼스가 트렌딩 종목이 된 이유 외에도 주가가 앞으로 어떤 모습을 보일지 살펴볼 가치가 있다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "8a028b5d672d0790",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Here is What to Know Beyond Why Tesla, Inc. (TSLA) is a Trending Stock",
-   "excerpt": "Recently, Zacks.com users have been paying close attention to Tesla (TSLA). This makes it worthwhile to examine what the stock has in store.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-tesla-inc-130005209.html?.tsrc=rss",
-   "published": "2026-11-30T13:00:05+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라가 트렌딩 종목이 된 이유 외에도 주가가 앞으로 어떤 모습을 보일지 살펴볼 가치가 있다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "bb5a9fc0676b7250",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Broadcom Inc. (AVGO) Is a Trending Stock: Facts to Know Before Betting on It",
-   "excerpt": "Broadcom Inc. (AVGO) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-avgo-trending-stock-130005485.html?.tsrc=rss",
-   "published": "2026-11-30T13:00:05+00:00",
-   "tickers": [
-    "AVGO"
-   ],
-   "summary_ko": [
-    "브로드컴이 최근 투자자들의 많은 관심을 받고 있다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "e2ff4b86e2f3a4af",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Dell Technologies Inc. (DELL) Is a Trending Stock: Facts to Know Before Betting on It",
-   "excerpt": "Dell Technologies (DELL) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/dell-technologies-inc-dell-trending-130005799.html?.tsrc=rss",
-   "published": "2026-11-30T13:00:05+00:00",
-   "tickers": [
-    "DELL"
-   ],
-   "summary_ko": [
-    "델 테크놀로지스가 최근 투자자들의 주목을 받고 있다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "61228fd5596e64fd",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "The Boeing Company (BA) is Attracting Investor Attention: Here is What You Should Know",
-   "excerpt": "Zacks.com users have recently been watching Boeing (BA) quite a bit. Thus, it is worth knowing the facts that could determine the stock's prospects.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-company-ba-attracting-investor-130005030.html?.tsrc=rss",
-   "published": "2026-11-30T13:00:05+00:00",
-   "tickers": [
-    "BA"
-   ],
-   "summary_ko": [
-    "보잉이 최근 투자자들의 관심을 끌고 있다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "43d89009c817d3a4",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Ex-Apple veterans hit $2.2B valuation with backing from Arm for AI chip startup",
-   "excerpt": "A group of chip industry veterans who left Apple to form Nuvia, which they sold to Qualcomm, is back with another startup.",
-   "url": "https://www.axios.com/2026/11/30/ex-apple-founders-nuvacore-funding-arm#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
-   "published": "2026-11-30T13:00:04+00:00",
-   "tickers": [
-    "AAPL",
-    "QCOM"
-   ],
-   "summary_ko": [
-    "전직 애플 엔지니어들이 설립한 AI 칩 스타트업이 암의 지원을 받고 있다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "56c947dcdc8ea7f9",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "SoFi Technologies, Inc. (SOFI) Is a Trending Stock: Facts to Know Before Betting on It",
-   "excerpt": "SoFi Technologies (SOFI) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/sofi-technologies-inc-sofi-trending-130004060.html?.tsrc=rss",
-   "published": "2026-11-30T13:00:04+00:00",
-   "tickers": [
-    "SOFI"
-   ],
-   "summary_ko": [
-    "소파이 테크놀로지스가 최근 많은 관심을 받고 있다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "7f7a6e107a6b2114",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Investors Heavily Search Starbucks Corporation (SBUX): Here is What You Need to Know",
-   "excerpt": "Starbucks (SBUX) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-starbucks-corporation-130003103.html?.tsrc=rss",
-   "published": "2026-11-30T13:00:03+00:00",
-   "tickers": [
-    "SBUX"
-   ],
-   "summary_ko": [
-    "스타벅스가 최근 많은 투자자들의 주목을 받고 있다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "325d4b1b5bfa8578",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Is Dell Stock Too Cheap After Its Strong Q3 FCF Results? - Best DELL Plays Now",
-   "excerpt": "Dell Technologies posted strong Q3 free cash flow (FCF) on growing AI server demand. Dell stock could be too cheap using 3 criteria. Short puts and put credit spreads are attractive plays.",
-   "url": "https://www.barchart.com/story/news/9055236/is-dell-stock-too-cheap-after-its-strong-q3-fcf-results-best-dell-plays-now?.tsrc=rss",
-   "published": "2026-11-30T13:00:03+00:00",
-   "tickers": [
-    "DELL"
-   ],
-   "summary_ko": [
-    "델은 AI 서버 수요 증가에 힘입어 3분기에 강력한 잉여현금흐름(FCF)을 기록했다고 밝혔다.",
-    "일각에서는 3가지 기준을 볼 때 델 주식이 저렴할 수 있다는 분석을 제기했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "61cbbbfcb58d1c9c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Apple Inc. (AAPL) is Attracting Investor Attention: Here is What You Should Know",
-   "excerpt": "Recently, Zacks.com users have been paying close attention to Apple (AAPL). This makes it worthwhile to examine what the stock has in store.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-inc-aapl-attracting-investor-130002579.html?.tsrc=rss",
-   "published": "2026-11-30T13:00:02+00:00",
-   "tickers": [
-    "AAPL"
-   ],
-   "summary_ko": [
-    "애플이 최근 투자자들의 큰 관심을 받고 있다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "038af86562041f54",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Serve Robotics Advances Physical AI Services with NVIDIA",
-   "excerpt": "Serve expands connectivity for autonomous vehicles and advances simulation for robotics using NVIDIA technologiesWASHINGTON, Nov. 30, 2026 (GLOBE NEWSWIRE) -- Serve Robotics Inc. (Nasdaq: SERV), a leading physical AI company, today announced expanded work with NVIDIA spanning autonomous vehicle connectivity and closed-loop simulation testing for robotics. Serve is bringing its real-time connectivity technology, Serve Link, to developers building on NVIDIA DRIVE and using NVIDIA simulation techno",
-   "url": "https://finance.yahoo.com/technology/ai/articles/serve-robotics-advances-physical-ai-130000905.html?.tsrc=rss",
-   "published": "2026-11-30T13:00:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "서브 로보틱스가 엔비디아 기술을 활용해 자율주행 및 로보틱스 시뮬레이션 협력을 확대한다고 발표했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "802b041507d82890",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Quanome’s XDT Signs $200 Million AI Computing Services LOI with InferClear",
-   "excerpt": "Customer LOI Covers Five Year Service Agreement for 1,000+ NVIDIA B300 GPUs, Contract Calls for $60 Million Initial Payment NEW YORK, Nov. 30, 2026 (GLOBE NEWSWIRE) -- Quanome Technologies, Inc. (Nasdaq: QNME, “Quanome” or the “Company”) today announced a non-binding letter of intent between its wholly owned subsidiary, XDT, Inc. (“XDT”), and InferClear, Inc., a Delaware-based AI inference services company. The LOI outlines a proposed five-year service agreement, with XDT providing dedicated man",
-   "url": "https://finance.yahoo.com/technology/ai/articles/quanome-xdt-signs-200-million-130000944.html?.tsrc=rss",
-   "published": "2026-11-30T13:00:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "쿼놈의 자회사 XDT가 인퍼클리어와 AI 컴퓨팅 서비스 관련 비구속적 의향서를 체결했다고 밝혔다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "a6ee698ebe398c39",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "20 years in the fight against AIDS: Apple unveils all-new (RED) collection of products",
-   "excerpt": "CUPERTINO, Calif., November 30, 2026--Apple® today announced an all-new (RED) collection — including HomePod mini® 2, Apple Watch® Series 12, AirTag® with AirTag FineWoven Key Ring, AirPods Pro® 3 with Wrist Strap, and AirPods Max® 2 — to mark World AIDS Day and 20 years of partnership with (RED) in the fight to end AIDS. Since 2006, Apple and its customers have been part of this worldwide effort, supporting the Global Fund through (RED). The Global Fund provides lifesaving healthcare services t",
-   "url": "https://finance.yahoo.com/healthcare/articles/20-years-fight-against-aids-130000785.html?.tsrc=rss",
-   "published": "2026-11-30T13:00:00+00:00",
-   "tickers": [
-    "AAPL"
-   ],
-   "summary_ko": [
-    "애플이 세계 에이드의 날을 맞아 새로운 (RED) 제품 컬렉션을 공개했다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "c37cf75665e19836",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Velos Media Announces Patent License Agreement with Google",
-   "excerpt": "Velos Media today announced that Google has entered into a license agreement covering Velos Media's portfolio of fundamental video coding patents.",
-   "url": "https://finance.yahoo.com/technology/articles/velos-media-announces-patent-license-130000688.html?.tsrc=rss",
-   "published": "2026-11-30T13:00:00+00:00",
-   "tickers": [
-    "GOOGL"
-   ],
-   "summary_ko": [
-    "벨로스 미디어가 구글과 비디오 코딩 특허 라이선스 계약을 체결했다고 발표했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "145ccd56e4aa58fb",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "ASML reports transactions under its current share buyback program",
-   "excerpt": "ASML reports transactions under its current share buyback program VELDHOVEN, the Netherlands – ASML Holding N.V. (ASML) reports the following transactions, conducted under ASML's current share buyback program. DateTotal repurchased sharesWeighted average priceTotal repurchased value23-Nov-2680,000€1,231.06€98,485,16024-Nov-26160,000€1,221.73€195,476,75225-Nov-26160,000€1,157.56€185,209,34426-Nov-2680,000€1,170.94€93,675,57627-Nov-2625,000€1,206.83€30,170,798 ASML’s current share buyback program",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/asml-reports-transactions-under-current-130000798.html?.tsrc=rss",
-   "published": "2026-11-30T13:00:00+00:00",
-   "tickers": [
-    "ASML"
-   ],
-   "summary_ko": [
-    "ASML은 현재 진행 중인 자사주 매입 프로그램에 따른 거래 내역을 보고했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "29ebe44d9cb6b6a4",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Holiday Data Shows Shoppers Trust Agentic",
-   "excerpt": "This shift threatens to upend the digital advertising today dominated by Amazon, Google, and Meta Platforms, creating a major opening for challengers like Microsoft, OpenAI, Reddit, and Shopify to capture a larger share of the market.",
-   "url": "https://www.mediapost.com/publications/article/419732/holiday-data-shows-shoppers-trust-agentic.html?.tsrc=rss",
-   "published": "2026-11-30T13:00:00+00:00",
-   "tickers": [
-    "MSFT",
-    "GOOGL",
-    "AMZN",
-    "META",
-    "SHOP"
-   ],
-   "summary_ko": [
-    "쇼핑객들의 에이전틱 AI 이용 증가가 기존 디지털 광고 시장을 뒤흔들 수 있다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "2fbded940381a561",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Why Can't Google, Microsoft And Amazon Slow Down?",
-   "excerpt": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
-   "url": "https://www.trefis.com/stock/googl/articles/629447/why-can-t-google-microsoft-and-amazon-slow-down/2026-11-30?.tsrc=rss",
-   "published": "2026-11-30T12:57:32+00:00",
-   "tickers": [
-    "MSFT",
-    "GOOGL",
-    "AMZN"
-   ],
-   "summary_ko": [
-    "구글, 마이크로소프트, 아마존 등의 기업들이 투자를 늦추지 못하는 이유를 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "58c7528bafc9159a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Uber Expects More Than 2,000 Driverless Vehicles in 2027. Who Keeps the Economics?",
-   "excerpt": "Our published ranking, 10 Best Nancy Pelosi Stocks to Buy for 2027, placed Uber Technologies, Inc. (NYSE:UBER) ninth. The current group is not moving like one portfolio theme because five of the ten stocks were down in 2026 through November 27, and five were up. The returns ranged from a 35% loss to a 56% […]",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/uber-expects-more-2-000-125628749.html?.tsrc=rss",
-   "published": "2026-11-30T12:56:28+00:00",
-   "tickers": [
-    "UBER"
-   ],
-   "summary_ko": [
-    "우버가 2027년에 2,000대 이상의 무인 차량을 도입할 것으로 예상된다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "40367707616625d9",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Apple Revenue Rose 12%, but the Stock Gained 32%. What Has to Go Right Next?",
-   "excerpt": "The new 10 Best Nancy Pelosi Stocks to Buy for 2027 list ranks Apple Inc. (NASDAQ:AAPL) eighth. The current group is not moving like one portfolio theme because five of the ten stocks were down in 2026 through November 27, and five were up. The returns ranged from a 35% loss to a 56% gain. […]",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-revenue-rose-12-stock-125621047.html?.tsrc=rss",
-   "published": "2026-11-30T12:56:21+00:00",
-   "tickers": [
-    "AAPL"
-   ],
-   "summary_ko": [
-    "애플의 매출이 12% 증가한 반면 주가는 32% 상승했다고 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "17b109ce743b3ae1",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Broadcom’s AI Revenue Jumped 221%, but Its Backstop Ceiling Reached $43 Billion",
-   "excerpt": "10 Best Nancy Pelosi Stocks to Buy for 2027 puts Broadcom Inc. (NASDAQ:AVGO) at No. 7. The main fight in this list is over capital intensity as you’ll see. Cloud and semiconductor companies are committing extraordinary sums to data centers, accelerators, networking gear and power. Revenue is rising quickly, but the cash-flow result varies widely. […]",
-   "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-ai-revenue-jumped-221-125610877.html?.tsrc=rss",
-   "published": "2026-11-30T12:56:10+00:00",
-   "tickers": [
-    "AVGO"
-   ],
-   "summary_ko": [
-    "브로드컴의 AI 매출이 221% 급증했으나 백스톱 상한선이 43억 달러에 도달했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "09c4f29105a60d07",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "JPMorgan Shares Trade at a Premium: Is the Valuation Justified?",
-   "excerpt": "JPM's superior profitability, diversified revenues and capital strength support its premium valuation, but rising costs and slowing earnings growth weigh.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-shares-trade-premium-valuation-125600169.html?.tsrc=rss",
-   "published": "2026-11-30T12:56:00+00:00",
-   "tickers": [
-    "JPM"
-   ],
-   "summary_ko": [
-    "JP모간의 우수한 수익성과 자본력이 프리미엄 평가를 뒷받침한다고 다뤘다.",
-    "반면 비용 상승과 이익 성장 둔화가 부담 요인이라고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "e5dc794374febf05",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Netflix Cut Its 2026 Ad Forecast to $2.7 Billion. Is Cash Flow Strong Enough?",
-   "excerpt": "In our newly published 10 Best Nancy Pelosi Stocks to Buy for 2027, Netflix, Inc. (NASDAQ:NFLX) ranked 10th. The current group is not moving like one portfolio theme because five of the ten stocks were down in 2026 through November 27, and five were up. The returns ranged from a 35% loss to a 56% […]",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-cut-2026-ad-forecast-125558959.html?.tsrc=rss",
-   "published": "2026-11-30T12:55:58+00:00",
-   "tickers": [
-    "NFLX"
-   ],
-   "summary_ko": [
-    "넷플릭스가 2026년 광고 전망치를 27억 달러로 하향 조정한 내용을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "d053017ca7eaeb4c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Oracle Stock At $107: Sell For A Tax Loss?",
-   "excerpt": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
-   "url": "https://www.trefis.com/stock/orcl/articles/629446/oracle-stock-at-107-sell-for-a-tax-loss/2026-11-30?.tsrc=rss",
-   "published": "2026-11-30T12:55:26+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "오라클 주가가 107달러를 기록한 가운데 세금 손실을 위한 매도 시점에 대해 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "79cba956259f6305",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia Is Reserving Memory Years Ahead. Here's What That Means for Micron.",
-   "excerpt": "Nvidia's $111 billion jump in memory commitments was mainly for memory.",
-   "url": "https://www.fool.com/investing/2026/11/30/nvidia-is-reserving-memory-years-ahead-here-s-what-that-means-for-micron/?.tsrc=rss",
-   "published": "2026-11-30T12:51:02+00:00",
-   "tickers": [
-    "NVDA",
-    "MU"
-   ],
-   "summary_ko": [
-    "엔비디아가 수년 앞서 메모리를 확보하고 있으며 이것이 마이크론에 미치는 의미를 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "77cf9704029335da",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "BigBear.ai vs. Palantir: Which Defense AI Stock Is the Safer Bet?",
-   "excerpt": "BigBear.ai and Palantir offer contrasting growth, profitability and valuation profiles. Which defense AI stock offers a better balance of risk and reward?",
-   "url": "https://finance.yahoo.com/technology/ai/articles/bigbear-ai-vs-palantir-defense-124700553.html?.tsrc=rss",
-   "published": "2026-11-30T12:47:00+00:00",
-   "tickers": [
-    "PLTR"
-   ],
-   "summary_ko": [
-    "빅베어닷AI와 팔란티어의 성장성과 수익성 프로필을 비교하며 방산 AI 주의 투자 매력을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "c8553dd7a63fdbb6",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "When Should You Buy AMD Stock After Its Drop?",
-   "excerpt": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
-   "url": "https://www.trefis.com/stock/amd/articles/629742/when-should-you-buy-amd-stock-after-its-drop/2026-11-30?.tsrc=rss",
-   "published": "2026-11-30T12:46:37+00:00",
-   "tickers": [
-    "AMD"
-   ],
-   "summary_ko": [
-    "AMD 주가가 하락한 후 언제 매수해야 하는지에 대한 내용을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "2e7e4459111764cd",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "KIDZ AI Joins Compute Express Link (CXL) Consortium as an Adopter Member to Support Its AI and GPU Infrastructure Strategy",
-   "excerpt": "Established in 2019, the CXL Consortium is an industry organization dedicated to advancing the development and adoption of the open CXL standard. Its leadership includes representatives from major technology companies such as NVIDIA, Samsung, and SK hynix, highlighting the participation of leading semiconductor and technology companies in advancing next-generation computing and data center technologies.",
-   "url": "https://finance.yahoo.com/technology/ai/articles/kidz-ai-joins-compute-express-124500522.html?.tsrc=rss",
-   "published": "2026-11-30T12:45:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "KIDZ AI가 AI 및 GPU 인프라 전략을 지원하기 위해 CXL 컨소시엄에 가입했다고 밝혔다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "58bc6c06ac4a2793",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia vs. Broadcom: Which AI Chip Stock Is the Better Buy for 2027?",
-   "excerpt": "The return of Jensen Huang strengthens Nvidia's bull case, but Broadcom has a lot going for it.",
-   "url": "https://www.fool.com/investing/2026/11/30/nvidia-vs-broadcom-which-ai-chip-stock-is-the-better-buy-for-2027/?.tsrc=rss",
-   "published": "2026-11-30T12:43:02+00:00",
-   "tickers": [
-    "NVDA",
-    "AVGO"
-   ],
-   "summary_ko": [
-    "엔비디아와 브로드컴의 2027년 AI 칩 주식 투자 매력을 비교했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "0436524b2a8766d2",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022",
-   "excerpt": "Bitcoin is hovering near $60,000 after a 23% monthly drop, as analysts see stabilization rather than a confirmed reversal.",
-   "url": "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022?.tsrc=rss",
-   "published": "2026-11-30T12:42:26+00:00",
-   "tickers": [
-    "COIN"
-   ],
-   "summary_ko": [
-    "코인베이스 CEO는 비트코인이 2022년 이후 최악의 월간 하락세를 겪으며 바닥을 쳤을 가능성이 있다고 주장했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "d2db6e28ef63d63e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "The Zacks Analyst Blog Highlights Uber, Lyft and Grab",
-   "excerpt": "UBER's gross bookings surged 20% as trip volumes and engagement climbed, while LYFT and GRAB also posted solid growth across their platforms.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-uber-124200140.html?.tsrc=rss",
-   "published": "2026-11-30T12:42:00+00:00",
-   "tickers": [
-    "UBER"
-   ],
-   "summary_ko": [
-    "우버의 총 예약 건수가 20% 급증했으며 리프트와 그랩도 견조한 성장세를 보였다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "e8743525880907bc",
-   "kind": "youtube",
-   "source": "Amit Kukreja",
-   "author": "Amit Kukreja",
-   "title": "TESLA SPACEX MERGER IS ON, LEOPOLD PUTS OUT A LETTER, JENSEN TESTIFIES THIS WEEK | MARKET OPEN",
-   "excerpt": "twitter: deepdives: free news terminal -",
-   "url": "https://www.youtube.com/watch?v=ZeufdEv8Qec",
-   "published": "2026-11-30T12:41:59+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라와 스페이스X의 합병 가능성 및 주요 인물의 서한 등을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "7db417ae202d40d5",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Trump Says Losing Jensen Huang Would Be Like Taking Babe Ruth Off the Yankees",
-   "excerpt": "With Jensen Huang back as CEO and three congressional appearances looming, the White House has picked a side. Whether that backing helps NVIDIA or hands critics ammunition may hinge on one public Senate hearing and a single price line.",
-   "url": "https://247wallst.com/investing/2026/11/30/trump-says-losing-jensen-huang-would-be-like-taking-babe-ruth-off-the-yankees/?.tsrc=rss",
-   "published": "2026-11-30T12:38:16+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "트럼프는 젠슨 황을 잃는 것이 양키스에서 베이브 루스를 빼는 것과 같다고 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "827a5d2024935100",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Will RKLB's Neutron Manufacturing Improvements Support Its 2027 Debut?",
-   "excerpt": "Rocket Lab refines Neutron's manufacturing process after a composite tank issue delays its launch to 2027, with key production and testing milestones ahead.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/rklbs-neutron-manufacturing-improvements-support-123500430.html?.tsrc=rss",
-   "published": "2026-11-30T12:35:00+00:00",
-   "tickers": [
-    "RKLB"
-   ],
-   "summary_ko": [
-    "로켓랩은 복합탱크 문제로 발사가 2027년으로 연기된 후 뉴트론 제조 공정을 개선하고 있다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "a23d0b22d7cdfb77",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Prediction: This Is What Will Happen to AMD Stock in December",
-   "excerpt": "The past two months have been difficult for AMD investors, and December could bring more pain.",
-   "url": "https://www.fool.com/investing/2026/11/30/prediction-this-is-what-will-happen-to-amd-stock-in-december/?.tsrc=rss",
-   "published": "2026-11-30T12:34:02+00:00",
-   "tickers": [
-    "AMD"
-   ],
-   "summary_ko": [
-    "지난 두 달간 AMD 투자자들이 어려움을 겪었으며 12월에도 부진이 이어질 수 있다고 전망했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "4d50516c7d41fc1f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Could Investing $10,000 in Rocket Lab Make You a Millionaire?",
-   "excerpt": "Turning $10,000 into $1 million would take a 100-fold gain. The math shows why a smaller but still life-changing win is the more realistic goal.",
-   "url": "https://www.fool.com/investing/2026/11/30/could-investing-usd10-000-in-rocket-lab-make-you-a-millionaire/?.tsrc=rss",
-   "published": "2026-11-30T12:31:02+00:00",
-   "tickers": [
-    "RKLB"
-   ],
-   "summary_ko": [
-    "로켓랩에 1만 달러를 투자해 100배 수익을 내는 것보다 현실적인 목표가 더 타당하다고 분석했다."
-   ],
-   "tone": "neu"
   }
  ]
 }
