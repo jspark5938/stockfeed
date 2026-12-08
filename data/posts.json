@@ -1,6 +1,79 @@
 {
- "updated": "2026-12-08T05:00:38.087574+00:00",
+ "updated": "2026-12-08T05:30:32.198542+00:00",
  "posts": [
+  {
+   "id": "7dd9e1ee5dfc9390",
+   "kind": "youtube",
+   "source": "Bloomberg Television",
+   "author": "Bloomberg Television",
+   "title": "China Tech Stocks Extend Gains After Beijing Support Pledge",
+   "excerpt": "\"Bloomberg: The China Show is your definitive source for news and analysis on the world's second-biggest economy. From politics and policy to tech and trends, Yvonne Man and David Ingles give global investors unique insight, delivering in-depth discussions with the newsmakers who matter.\" Chapters: 00:00:00 - The China Show opens 00:02:10 - Bernstein downgrades Micron, citing peak in memory boom 00:03:27 - China vows support for stocks and property sector 00:08:33 - Templeton Global Investments' Yi Ping Liao on market strategy 00:16:59 - Nvidia's Teter leaves US Congress with doubts 00:23:34 - Bloomberg Intelligence: China property pledge signals 2027 support 00:26:52 - Bloomberg Intelligence's 50 companies to watch in 2027 00:33:58 - China export growth likely slowed in November 00:38:01 ",
+   "url": "https://www.youtube.com/watch?v=gtcMscf5OWs",
+   "published": "2026-12-08T05:22:39+00:00",
+   "tickers": [
+    "NVDA",
+    "MU"
+   ],
+   "summary_ko": [
+    "중국 정부의 지원 약속 이후 중국 기술주가 상승세를 이어갔다고 다뤘다.",
+    "번스타인이 메모리 호황 정점을 근거로 마이크론의 등급을 하향 조정했다고 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "d6b37c91eec6e5b2",
+   "kind": "youtube",
+   "source": "Bloomberg Television",
+   "author": "Bloomberg Television",
+   "title": "Australia's Economy Weakens as RBA Battles Inflation",
+   "excerpt": "Australia's central bank is grappling with stubborn inflation and signs of a weakening economy. The latest core inflation readings surged in November, while unemployment has hit a five-year high. Household spending has also nearly stalled, raising recession concerns. JPMorgan Australia's Chief Economist Ben Jarman joins \"Bloomberg: The Asia Trade\" to discuss the RBA's policy dilemma and Australia's economic outlook. -------- More on Bloomberg Television and Markets Like this video? Subscribe and turn on notifications so you don't miss any videos from Bloomberg Markets & Finance: Visit for business news & analysis, up-to-the-minute market data, features, profiles and more. Connect with Bloomberg Television on: X: Facebook: Instagram: Connect with Bloomberg Business on: X: Facebook: Instagra",
+   "url": "https://www.youtube.com/watch?v=Q2iNCZ4LuXY",
+   "published": "2026-12-08T05:16:00+00:00",
+   "tickers": [
+    "JPM"
+   ],
+   "summary_ko": [
+    "호주 중앙은행이 완고한 인플레이션과 경기 둔화 신호 속에서 정책적 딜레마를 겪고 있다고 다뤘다.",
+    "핵심 인플레이션 상승과 실업률 악화로 인해 경기 침체 우려가 제기되고 있다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "dde3ea5bae0bfe06",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower",
+   "excerpt": "HONG KONG (AP) — Asian shares were mostly higher Tuesday after stocks fell on Wall Street as Nvidia and other artificial intelligence stocks dragged benchmarks lower. futures climbed and oil prices fell.",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-nvidia-other-051009080.html?.tsrc=rss",
+   "published": "2026-12-08T05:10:09+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "월스트리트에서 엔비디아 등 AI 관련 주식이 하락한 여파로 증시가 약세를 보였다고 전했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "34cc4c7dd9650a39",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Silicon Labs launches Find Ecosystem solutions with certification for Apple Find My and planned support for Google's Find Hub",
+   "excerpt": "Silicon Labs (NASDAQ: SLAB), the leading innovator in low-power wireless connectivity, today launched their Find Ecosystem solutions, a comprehensive development platform and suite of products that enable device makers to build secure, low-power products for today's leading location services ecosystems. The first Find Ecosystem solutions are BG24 and BG27 Bluetooth® LE SoCs and modules, certified for the Apple Find My network using a Find Ecosystems codebase. Support is also planned for Google's",
+   "url": "https://finance.yahoo.com/technology/articles/silicon-labs-launches-ecosystem-solutions-050100794.html?.tsrc=rss",
+   "published": "2026-12-08T05:01:00+00:00",
+   "tickers": [
+    "AAPL",
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "실리콘랩스가 애플 파인 마이 인증을 받은 Find Ecosystem 솔루션을 출시했다고 밝혔다.",
+    "구글의 Find Hub에 대한 지원도 계획되어 있다고 덧붙였다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "92a5df8f2d591d8f",
    "kind": "news",
@@ -80772,78 +80845,6 @@
     "모건스탠리가 반도체 주식 중 새로운 최고 선호 종목을 선정했다고 밝혔다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "35c73b05dc49e934",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Supermicro's DCBBS Architecture Unifies Data Center Infrastructure and Operations with AI-Driven Software and Service Solutions",
-   "excerpt": "Super Micro Computer, Inc. (NASDAQ: SMCI), an AI, Enterprise, Storage, and 5G/Edge Total IT Solution Provider featuring Data Center Building Block Solutions® (DCBBS), today announced high-volume production and delivery of its expanded DCBBS portfolio. The integrated offering combines validated hardware, the SuperCloud software suite, and expanded Proactive Services to shorten Time-to-Delivery (TTD) and Time-to-Online (TTO) and other benefits for a global customer base. This end-to-end approach e",
-   "url": "https://finance.yahoo.com/technology/ai/articles/supermicros-dcbbs-architecture-unifies-data-052000506.html?.tsrc=rss",
-   "published": "2026-12-01T05:20:00+00:00",
-   "tickers": [
-    "SMCI"
-   ],
-   "summary_ko": [
-    "슈퍼마이크로컴퓨터는 DCBBS 포트폴리오의 대량 생산 및 배송을 발표했다.",
-    "하드웨어와 소프트웨어, 프로액티브 서비스를 결합한 통합 솔루션을 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "0c7f696c19096492",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "NIO November deliveries fall 5.4% as ONVO and main brand weaken",
-   "excerpt": "Investing.com -- NIO reported a second consecutive year-on-year decline in monthly vehicle deliveries in November, as lower volumes at its namesake brand and family-oriented ONVO marque offset continued growth at its smaller FIREFLY brand.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nio-november-deliveries-fall-5-051408505.html?.tsrc=rss",
-   "published": "2026-12-01T05:14:08+00:00",
-   "tickers": [
-    "NIO"
-   ],
-   "summary_ko": [
-    "니오는 11월 차량 인도량이 전년 동기 대비 5.4% 감소했다고 밝혔다.",
-    "주력 브랜드와 온보 브랜드의 부진이 주요 원인으로 작용했다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "7f13c9d272b59579",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "What Walt Disney Holders Bought Into",
-   "excerpt": "If you had bought Walt Disney on 30 November 2025 and simply sat tight, the outcome looks clean on paper. Holding Walt Disney over the past year would have returned 22.2%, including dividends. That result now sits alongside headlines about record Experiences earnings, streaming reinvention and fresh cost cuts. The real question is what early buyers were weighing at the time, given the mix of park expansion plans, rising production costs and intensifying streaming competition. On Simply Wall...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-holders-bought-051002327.html?.tsrc=rss",
-   "published": "2026-12-01T05:10:02+00:00",
-   "tickers": [
-    "DIS"
-   ],
-   "summary_ko": [
-    "월트 디즈니 주식을 보유했을 때의 수익률과 관련 배경을 다뤘다.",
-    "테마파크 확장과 스트리밍 경쟁 등 초기 투자자들이 고려했던 요소들을 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "6efeb6916920e2fd",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "NVDA Stock Faces A $150 Test, Analyst Warns — Here Are The Key Levels To Watch As Jensen Huang Heads To Congress",
-   "excerpt": "Strategist Jay Woods sees $150 as the test for the rally and $125 as the recent floor.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-test-analyst-key-levels-to-watch-jensen-huang-congress/cNPC6QDR98r?.tsrc=rss",
-   "published": "2026-12-01T05:06:57+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "전략가 제이 우즈는 엔비디아 주가의 주요 테스트 가격으로 150달러를 언급했다.",
-    "최근 바닥 가격으로는 125달러를 지켜봐야 할 수준으로 꼽았다."
-   ],
-   "tone": "neu"
   }
  ]
 }
