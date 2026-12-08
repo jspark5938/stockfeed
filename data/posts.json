@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-08T07:30:31.961422+00:00",
+ "updated": "2026-12-08T08:00:38.841461+00:00",
  "posts": [
+  {
+   "id": "34d3faedf3a71eea",
+   "kind": "youtube",
+   "source": "Bloomberg Television",
+   "author": "Bloomberg Television",
+   "title": "Three Tankers Hit Near Fujairah as Attacks Threaten Gulf Oil Recovery",
+   "excerpt": "Markets steady as the AI trade takes a breather, with Asian stocks and US futures higher. Investors are also looking ahead to the Fed decision, with traders divided over the rate path into 2027. At the US-Africa Business Summit in Mauritius, Boeing Africa Managing Director Henok Teferra Shawl discusses the company’s strategy for the continent and opportunities in Africa’s growing aviation industry. Ron O’Hanley, State Street Chairman and CEO, discusses the firm’s global investment strategy and its expanding presence in the Middle East during Abu Dhabi Finance Week. Nvidia faces fresh scrutiny in Washington after lawmakers released testimony from company lawyer Tim Teter, raising further questions about the handling of advanced AI-chip exports to China. Majid Al Suwaidi, CEO of ALTÉRRA, dis",
+   "url": "https://www.youtube.com/watch?v=rgR8t6FKjEo",
+   "published": "2026-12-08T07:50:01+00:00",
+   "tickers": [
+    "NVDA",
+    "BA"
+   ],
+   "summary_ko": [
+    "미국 의회가 엔비디아의 대중국 AI 칩 수출 처리 과정에 대해 조사하며 추가적인 의문을 제기했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "27f6f4e98ab28ed1",
+   "kind": "youtube",
+   "source": "Bloomberg Television",
+   "author": "Bloomberg Television",
+   "title": "AI Trade Steadies After Nvidia Turmoil",
+   "excerpt": "Bloomberg Daybreak Europe is your essential morning viewing to stay ahead. Live from London, we set the agenda for your day, catching you up with overnight markets news from the US and Asia. And we'll tell you what matters for investors in Europe, giving you insight before trading begins. On today's show, Nasdaq futures pointed to a higher open on Wall Street as the AI trade steadied following two-days of selling sparked by turmoil at Nvidia. Tesla shares slumped after plans for a mega-merger with SpaceX were grounded, with valuations a key sticking point. And Marine Le Pen has signalled that her National Rally won't topple the French government, as budget talks hit a critical moment. Today's guests: Parks Tau, South African Minister of Trade & Industry; Cailin Birch, Economist Intelligenc",
+   "url": "https://www.youtube.com/watch?v=MiqxUNbRGBw",
+   "published": "2026-12-08T07:47:32+00:00",
+   "tickers": [
+    "NVDA",
+    "TSLA"
+   ],
+   "summary_ko": [
+    "엔비디아 관련 혼란 이후 AI 관련 거래가 진정세를 보이며 나스닥 선물은 상승세로 출발했다고 전했다.",
+    "테슬라는 스페이스X와의 메가 합병 계획이 밸류에이션 문제로 무산되면서 주가가 하락했다고 보도했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "2cf58fa4af80a778",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "IONQ Stock Rises Overnight After Winning Notch Compute’s Utah Quantum Investment: Retail Says ‘Powerhouse In Making’",
+   "excerpt": "The deal includes a 100-qubit computer and cybersecurity lab.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/ionq-stock-notch-compute-utah-quantum-investment/cN500dBR9uH?.tsrc=rss",
+   "published": "2026-12-08T07:28:00+00:00",
+   "tickers": [
+    "IONQ"
+   ],
+   "summary_ko": [
+    "아이온큐가 노치 컴퓨트의 유타주 양자 투자 계약을 따내며 시간외 거래에서 주가가 상승했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "154ca54ed467a78d",
    "kind": "news",
@@ -80699,94 +80753,6 @@
     "UBS가 일라이 릴리의 목표주가를 상향 조정하고 비만 치료제 외의 가능성을 주목했다고 전했다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "4184fab4c7acffe1",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "RQ Bio Appoints Dr Elaine Thomas as Head of R&D to Advance Lead Programme RQB01 into Clinical Development for Flu Prevention",
-   "excerpt": "Dr Elaine Thomas Dr Elaine Thomas, Head of R&D Appointment brings extensive experience in respiratory virology and antiviral drug development, gained through senior roles at Pfizer and ReViral Further strengthens RQ Bio’s scientific and clinical leadership team, following the recent appointment of Dr Gavin Koh as Chief Medical Officer LONDON, United Kingdom, December 1, 2026 – RQ Bio, a private biotechnology company developing long-acting antibody therapeutics for the prevention of influenza in",
-   "url": "https://finance.yahoo.com/healthcare/articles/rq-bio-appoints-dr-elaine-080000234.html?.tsrc=rss",
-   "published": "2026-12-01T08:00:00+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "summary_ko": [
-    "RQ 바이오가 인플루엔자 예방을 위한 임상 개발을 위해 일레인 토마스를 R&D 총괄로 임명했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "aae9c8bb8c538268",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "AppLovin Is Still Down 45% From Its December High. Is It Time to Sell, or Load Up?",
-   "excerpt": "Key TakeawaysAppLovin stock is still down 45% from its December high, even after a November rebound that made it the S&P 500’s best stock of the month. A summer slowdown scare and Roblox’s drop in users drove the fall.",
-   "url": "https://www.tikr.com/blog/applovin-is-still-down-45-from-its-december-high-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261201-6pcgggm7&.tsrc=rss",
-   "published": "2026-12-01T07:52:58+00:00",
-   "tickers": [
-    "APP"
-   ],
-   "summary_ko": [
-    "앱러빈 주가가 작년 12월 고점 대비 45% 하락한 상태라고 전했다.",
-    "여름철 성장 둔화와 로블록스 이용자 감소가 하락을 이끌었다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "a1df5ed52c1a2494",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "The Zacks Analyst Blog Highlights Themes Humanoid Robotics ETF, Global X Robotics and Artificial Intelligence ETF and NVIDIA",
-   "excerpt": "Robotics ETFs rebound as NVIDIA leadership, Samsung's humanoid ambitions and China's policy push revive optimism, despite year-to-date losses.",
-   "url": "https://finance.yahoo.com/technology/ai/articles/zacks-analyst-blog-highlights-themes-075000158.html?.tsrc=rss",
-   "published": "2026-12-01T07:50:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아의 리더십과 로봇 관련 이슈 등에 힘입어 로보틱스 ETF가 반등했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "46503673775117c3",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "IonQ Soars 13% in a Week as D-Wave and Rigetti Rebound Too. Is the Quantum Selloff Over?",
-   "excerpt": "Key TakeawaysIonQ shares rose 13% in the past week as quantum stocks bounced with beaten-down tech, on no IonQ news. D-Wave Quantum and Rigetti Computing rose about as much on a sliver of IonQ’s revenue.",
-   "url": "https://www.tikr.com/blog/ionq-soars-13-in-a-week-as-d-wave-and-rigetti-rebound-too-is-the-quantum-selloff-over?ref=yahoofinance&tlnk=yf-261201-q9vg85fr&.tsrc=rss",
-   "published": "2026-12-01T07:48:55+00:00",
-   "tickers": [
-    "IONQ",
-    "RGTI",
-    "QBTS"
-   ],
-   "summary_ko": [
-    "특별한 자체 소식 없이 기술주 반등과 함께 1주일간 IonQ 주가가 13% 상승했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "cc8c9558c969e17d",
-   "kind": "youtube",
-   "source": "Bloomberg Television",
-   "author": "Bloomberg Television",
-   "title": "Dangote Refinery’s Record IPO Offers Blueprint for African Listings",
-   "excerpt": "Anthropic and OpenAI’s CEOs call for tighter controls on advanced AI systems as debate grows over how quickly frontier models should be developed. Anthropic gains after delaying pretraining of a new model by six weeks and says recent cryptography findings do not threaten its systems, while OpenAI is reported to be restricting research into breaking encryption. Nvidia strengthens its national-security and export-control compliance as it considers major changes to its board. US officials also warn that new Chinese rules could increase risks across global supply chains, while China steps up its crackdown on cross-border betting to curb capital flight. Global stocks rise as the AI trade regains momentum. Treasuries fall ahead of US jobs data and the Fed meeting, while the dollar strengthens. M",
-   "url": "https://www.youtube.com/watch?v=LTbMdkTLPJI",
-   "published": "2026-12-01T07:48:09+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "AI 거래가 다시 모멘텀을 얻으면서 글로벌 주가가 상승했다고 다뤘다."
-   ],
-   "tone": "neu"
   }
  ]
 }
