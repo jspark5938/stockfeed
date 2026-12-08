@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-08T09:30:31.673785+00:00",
+ "updated": "2026-12-08T10:00:39.803312+00:00",
  "posts": [
+  {
+   "id": "3e4b70475443e85a",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Update: Amazon.com, Microsoft Cloud Services Placed Under European Commission 'Big Tech' Rules",
+   "excerpt": "(Updates with AWS's response in the sixth paragraph.) Amazon.com (AMZN) and Microsoft (MSFT) have",
+   "url": "https://finance.yahoo.com/technology/articles/amazon-com-microsoft-cloud-services-095111090.html?.tsrc=rss",
+   "published": "2026-12-08T09:51:11+00:00",
+   "tickers": [
+    "MSFT",
+    "AMZN"
+   ],
+   "summary_ko": [
+    "아마존과 마이크로소프트의 클라우드 서비스가 유럽집행위원회의 빅테크 규제 대상에 올랐다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "83274fc08543f574",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Prediction: This Will Be Nvidia's Stock Price by Year-End 2027 (Hint: It Implies a Big Move)",
+   "excerpt": "Nvidia stock is down 45%, but shares could nearly double in the next year.",
+   "url": "https://www.fool.com/investing/2026/12/08/this-will-be-nvidias-stock-price-2027-big-move/?.tsrc=rss",
+   "published": "2026-12-08T09:46:01+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아 주가가 하락한 상태이나 향후 주가가 크게 움직일 수 있다는 전망을 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "4c6dc645bf2fed54",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nvidia filing uncertainty, Fed decision and oil prices - What’s moving markets",
+   "excerpt": "Investing.com - U.S. stock futures edged higher on Tuesday, although gains remained limited ahead of a closely watched Federal Reserve policy decision on Wednesday.",
+   "url": "https://finance.yahoo.com/markets/articles/nvidia-filing-uncertainty-fed-decision-093218912.html?.tsrc=rss",
+   "published": "2026-12-08T09:32:18+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아 관련 불확실성과 연방준비제도 결정을 앞두고 미국 주가지수 선물 움직임을 전했다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "8096120c77719b4e",
    "kind": "news",
@@ -1748,6 +1800,24 @@
     "민주당이 의회 위원회를 장악하면 백악관을 겨냥할 것이라는 전망이 나왔다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "ecc7ae3e786bfbcf",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Oracle Has Lost 62% Since Its June High. Bank of America Still Sees $240",
+   "excerpt": "Key TakeawaysBank of America reiterated its Buy rating and $240 price target on Oracle on Dec. 7.",
+   "url": "https://www.tikr.com/blog/oracle-has-lost-62-since-its-june-high-bank-of-america-still-sees-240?ref=yahoofinance&tlnk=yf-261208-882c4995&.tsrc=rss",
+   "published": "2026-12-07T23:49:49+00:00",
+   "tickers": [
+    "ORCL",
+    "BAC"
+   ],
+   "summary_ko": [
+    "뱅크오브아메리카가 오라클에 대해 매수 의견과 목표주가를 유지했다고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "b2cbf96e12643a0b",
@@ -80260,235 +80330,6 @@
     "웨카가 엔비디아의 새로운 레퍼런스 아키텍처 초기 스토리지 파트너로 참여한다고 밝혔다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "a23969c211de865f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia debuts space-based AI server for orbital data centers at GTC DC event",
-   "excerpt": "Nvidia says it will begin launching orbital data center racks next year.",
-   "url": "https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html?.tsrc=rss",
-   "published": "2026-12-01T10:00:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아가 GTC DC 행사에서 우주 기반 AI 서버를 공개했다고 밝혔다.",
-    "내년에 궤도 데이터 센터 랙을 발사하기 시작할 계획이라고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "7bed4760f763a0ab",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Serve Robotics, NVIDIA, T-Mobile, and Nokia Demonstrate Real-Time Conversational AI in 5G AI-RAN Field Trial",
-   "excerpt": "Serve robots engaged fans in real-time conversation at Dignity Health Sports Park, demonstrating the potential of NVIDIA Cosmos 3 and AI-RAN network delivering a nearly 2X faster response latency than the cloudSAN FRANCISCO, Dec. 01, 2026 (GLOBE NEWSWIRE) -- Serve Robotics Inc. (Nasdaq: SERV), a leading physical AI company, today announced a recent conversational AI deployment with NVIDIA and T-Mobile, in which Serve robots engaged guests in real time using NVIDIA Cosmos 3 running on AI-RAN infr",
-   "url": "https://finance.yahoo.com/technology/ai/articles/serve-robotics-nvidia-t-mobile-100000391.html?.tsrc=rss",
-   "published": "2026-12-01T10:00:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "서브 로보틱스가 엔비디아 및 T-모바일과 함께 실시간 대화형 AI 기술을 시연했다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "afa54f77d4df3b5c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Verily Health Introduces AI Research Assistant in its Trusted Agentic Environment for Biomedical Research",
-   "excerpt": "DALLAS, December 01, 2026--Verily Health Inc. (\"Verily Health\"), a healthcare data intelligence company, announced at NVIDIA GTC Washington, D.C., that it is developing the AI Research Assistant with the NVIDIA Agent Toolkit to help scientists investigate the causes of disease. The assistant brings the OpenShell secure runtime and NVIDIA Nemotron models to Verily Pre Workbench, Verily’s Trusted Agentic Environment for biomedical research.",
-   "url": "https://finance.yahoo.com/healthcare/articles/verily-health-introduces-ai-research-100000132.html?.tsrc=rss",
-   "published": "2026-12-01T10:00:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "베릴리 헬스가 엔비디아 에이전트 툴킷을 활용한 AI 연구 어시스턴트를 개발 중이라고 밝혔다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "f3291cc615d908d9",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "NVIDIA Accelerates US Leadership With Infrastructure Across Energy, Robotics, Healthcare and Quantum Research",
-   "excerpt": "NVIDIA Infrastructure Expands US Productivity and Research NVIDIA today announced its platforms and software are expanding U.S. productivity and research, driving advances in energy management, robotics, wireless sensing, fusion research, healthcare and quantum computing. News Summary: NVIDIA and energy leaders advance grid flexibility with the NVIDIA DSX AI Factory Platform, helping AI factories adjust power demand to grid conditions, while new NVIDIA software simulates the extreme conditions n",
-   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-accelerates-us-leadership-infrastructure-100000178.html?.tsrc=rss",
-   "published": "2026-12-01T10:00:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아가 에너지, 로보틱스, 헬스케어 등 다양한 분야에서 미국 내 인프라 확장을 발표했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "1b08020b49b36da8",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Inflection AI Post-Training of NVIDIA Nemotron 3 Super Matches and Exceeds Safety Scores of Industry-Leading Closed Models",
-   "excerpt": "Inflection AI Also Supports NVIDIA, Microsoft and Open Secure AI Alliance Model Risk Framework to Advance AI Safety Inflection AI and NVIDIA Inflection AI Post-Training of NVIDIA Nemotron 3 Super Matches and Exceeds Safety Scores of Industry-Leading Closed Models PALO ALTO, Calif., Dec. 01, 2026 (GLOBE NEWSWIRE) -- Open models have often trailed closed models on safety features. Inflection AI’s post-training of NVIDIA Nemotron 3 Super shows that gap can now be closed. Inflection AI post-trained",
-   "url": "https://finance.yahoo.com/technology/ai/articles/inflection-ai-post-training-nvidia-100000175.html?.tsrc=rss",
-   "published": "2026-12-01T10:00:00+00:00",
-   "tickers": [
-    "NVDA",
-    "MSFT"
-   ],
-   "summary_ko": [
-    "인플렉션 AI가 후훈련한 엔비디아 네모트론 3 슈퍼의 안전성 점수를 공개했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "fa4dd3101fc65650",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference",
-   "excerpt": "Collaboration brings NVIDIA accelerated computing together with Cerebras Wafer Scale Engines to deliver differentiated services for diverse computing workloadsNews Summary Joint engineering spans inference software and rack-scale systems.Initial deployment pairs NVIDIA GB300 NVL72 racks for prompt processing with Cerebras CS-3 systems for ultrafast token generation. NVIDIA Dynamo coordinates both stages.The 2027 roadmap includes NVIDIA Vera Rubin NVL72 and Cerebras CS-4 and CS-5. The companies a",
-   "url": "https://finance.yahoo.com/technology/ai/articles/cerebras-nvidia-collaborate-accelerate-agentic-100000594.html?.tsrc=rss",
-   "published": "2026-12-01T10:00:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "세레브라스와 엔비디아가 에이전틱 추론 가속화를 위해 협력한다고 밝혔다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "193b2a00a669052e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "NVIDIA and Partners Expand US Manufacturing, Create Jobs and Invest in American Workers",
-   "excerpt": "Collaborations Contribute to a Computing Infrastructure Buildout That Could Support More Than 300,000 American Manufacturing Jobs, With Courses and Programs to Prepare More Americans for That Work NVIDIA and Partners Expand US Manufacturing and Create Jobs NVIDIA today announced it is working with supply chain partners to expand U.S. production of computing systems and components, creating new manufacturing jobs. News Summary: NVIDIA and supply chain partners including Amkor, Corning Incorporate",
-   "url": "https://finance.yahoo.com/technology/articles/nvidia-partners-expand-us-manufacturing-100000378.html?.tsrc=rss",
-   "published": "2026-12-01T10:00:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아가 파트너들과 함께 미국 내 컴퓨팅 시스템 제조 및 일자리 창출을 확대한다고 밝혔다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "6fc008c45201558e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Synopsys Showcases Engineering and Design Achievements on Anniversary of Strategic Partnership with NVIDIA",
-   "excerpt": "Synopsys, Inc. (NASDAQ: SNPS) showcased advancements with NVIDIA during GTC D.C. across agentic AI, digital twins, and accelerated computing as part of the strategic, multi-year partnership. Together, the companies are enabling R&D teams to address increasing workflow complexity, escalating development costs, and time-to-market pressure while delivering AI-powered intelligent products.",
-   "url": "https://finance.yahoo.com/technology/ai/articles/synopsys-showcases-engineering-design-achievements-100000856.html?.tsrc=rss",
-   "published": "2026-12-01T10:00:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "시놉시스가 엔비디아와의 전략적 파트너십 기념 행사에서 AI 및 가속 컴퓨팅 성과를 선보였다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "d389b0fa4879d549",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "CrowdStrike Brings the AI Kill Switch to OpenShell with NVIDIA",
-   "excerpt": "AUSTIN, Texas & WASHINGTON, December 01, 2026--NVIDIA GTC 2026--CrowdStrike (NASDAQ: CRWD) today announced an expanded collaboration with NVIDIA to bring Falcon Guardian's AI Kill Switch to OpenShell, enabling governance over autonomous AI agents directly into the environments where they execute.",
-   "url": "https://finance.yahoo.com/technology/ai/articles/crowdstrike-brings-ai-kill-switch-100000425.html?.tsrc=rss",
-   "published": "2026-12-01T10:00:00+00:00",
-   "tickers": [
-    "NVDA",
-    "CRWD"
-   ],
-   "summary_ko": [
-    "크라우드스트라이크는 엔비디아와의 협력을 확대했다고 밝혔다.",
-    "팔콘 가디언의 AI 킬 스위치를 오픈쉘에 도입해 자율 AI 에이전트 거버넌스를 지원한다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "60f4d3fefce6914b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
-   "excerpt": "New NVIDIA Kyber Galaxy Infrastructure Expands Computing Beyond Earth and Enables Agentic Geospatial Intelligence NVIDIA Space Computing Platform The NVIDIA Space Computing platform, featuring NVIDIA Kyber Galaxy infrastructure designed in partnership with SpaceX, will bring NVIDIA Vera Rubin accelerated computing to orbital data centers in a compact, space-qualified design. WASHINGTON, Dec. 01, 2026 (GLOBE NEWSWIRE) -- GTC Washington, D.C. -- NVIDIA today announced NVIDIA Space Computing, a ful",
-   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-launches-vera-rubin-nvl72-100000046.html?.tsrc=rss",
-   "published": "2026-12-01T10:00:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아는 스페이스X와 파트너십을 맺고 베라 루빈 NVL72 우주 컴퓨팅 플랫폼을 출시했다고 밝혔다.",
-    "궤도 데이터 센터를 위한 키버 갤럭시 인프라를 공개했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "c7e9a071c7185e69",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "NVIDIA and US Technology Leaders Make Agents Faster and Safer",
-   "excerpt": "NVIDIA Infrastructure and Software Accelerate the Tools Agents Use and Broaden Governance and Control Over Agent Operations for Industries, Public Sector and End Users NVIDIA and US Technology Leaders Make Agents Faster and Safer NVIDIA infrastructure and software accelerate the tools agents use to get work done and give organizations greater control and stronger governance over how AI agents operate. News Summary: NVIDIA-verified agent skills teach agents how to use specialized tools like NVIDI",
-   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-us-technology-leaders-agents-100000484.html?.tsrc=rss",
-   "published": "2026-12-01T10:00:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아는 미국 기술 리더들과 함께 AI 에이전트를 더 빠르고 안전하게 만든다고 다뤘다.",
-    "인프라와 소프트웨어를 통해 에이전트 도구를 가속하고 거버넌스를 강화한다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "2762bc7c96256c1a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "NVIDIA Open Models Advance Frontier for Enterprises and Industries",
-   "excerpt": "NVIDIA Nemotron 4 Family to Debut With Nemotron 4 Super for Enterprise Agents, Alongside Open Models for Financial Services, Self-Driving and Healthcare and a New Model Risk Bench Built With Technology Leaders NVIDIA Open Models for Enterprises and Industries NVIDIA open models and tools advance U.S. technology leadership across domains, including enterprise platforms, financial services, robotics, autonomous vehicles and healthcare. News Summary: NVIDIA Nemotron 4 Super delivers the highest eff",
-   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-open-models-advance-frontier-100000731.html?.tsrc=rss",
-   "published": "2026-12-01T10:00:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아는 기업과 산업을 위한 오픈 모델과 도구를 공개했다고 밝혔다.",
-    "네모트론 4 패밀리 등을 통해 금융, 자율주행, 헬스케어 등을 지원한다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "44caf811fb894a11",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Warren Buffett's Berkshire Hathaway Holds These 2 Tech Stocks. Should You Buy Them?",
-   "excerpt": "Apple and Alphabet have become two of Berkshire Hathaway's largest holdings.",
-   "url": "https://www.fool.com/investing/2026/12/01/warren-buffett-berkshire-hathaway-hold-tech-stocks-should-you-buy-apple-alphabet/?.tsrc=rss",
-   "published": "2026-12-01T09:35:02+00:00",
-   "tickers": [
-    "AAPL",
-    "GOOGL"
-   ],
-   "summary_ko": [
-    "애플과 알파벳이 버크셔 해서웨이의 주요 보유 종목이 되었다고 다뤘다."
-   ],
-   "tone": "neu"
   }
  ]
 }
