@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T08:30:30.453329+00:00",
+ "updated": "2026-12-08T09:00:38.720525+00:00",
  "trends": [
   {
    "ticker": "LLY",
@@ -39,13 +39,6 @@
   {
    "ticker": "NVO",
    "name_ko": "노보노디스크",
-   "mentions_24h": 9,
-   "mentions_prev_24h": 1,
-   "ratio": 9.0
-  },
-  {
-   "ticker": "PLTR",
-   "name_ko": "팔란티어",
    "mentions_24h": 9,
    "mentions_prev_24h": 1,
    "ratio": 9.0
@@ -107,6 +100,13 @@
    "ratio": 4.46
   },
   {
+   "ticker": "MSFT",
+   "name_ko": "마이크로소프트",
+   "mentions_24h": 39,
+   "mentions_prev_24h": 9,
+   "ratio": 4.33
+  },
+  {
    "ticker": "JPM",
    "name_ko": "JP모건",
    "mentions_24h": 17,
@@ -135,25 +135,11 @@
    "ratio": 4.0
   },
   {
-   "ticker": "MSFT",
-   "name_ko": "마이크로소프트",
-   "mentions_24h": 39,
-   "mentions_prev_24h": 10,
-   "ratio": 3.9
-  },
-  {
    "ticker": "AMD",
    "name_ko": "AMD",
    "mentions_24h": 19,
    "mentions_prev_24h": 5,
    "ratio": 3.8
-  },
-  {
-   "ticker": "MU",
-   "name_ko": "마이크론",
-   "mentions_24h": 38,
-   "mentions_prev_24h": 11,
-   "ratio": 3.45
   },
   {
    "ticker": "AAPL",
@@ -165,9 +151,16 @@
   {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 237,
-   "mentions_prev_24h": 75,
-   "ratio": 3.16
+   "mentions_24h": 235,
+   "mentions_prev_24h": 76,
+   "ratio": 3.09
+  },
+  {
+   "ticker": "MU",
+   "name_ko": "마이크론",
+   "mentions_24h": 37,
+   "mentions_prev_24h": 12,
+   "ratio": 3.08
   },
   {
    "ticker": "DIS",
@@ -210,6 +203,13 @@
    "mentions_24h": 34,
    "mentions_prev_24h": 13,
    "ratio": 2.62
+  },
+  {
+   "ticker": "PLTR",
+   "name_ko": "팔란티어",
+   "mentions_24h": 7,
+   "mentions_prev_24h": 3,
+   "ratio": 2.33
   },
   {
    "ticker": "BAC",
