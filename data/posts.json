@@ -1,6 +1,304 @@
 {
- "updated": "2026-12-08T11:00:42.308398+00:00",
+ "updated": "2026-12-08T11:30:34.110072+00:00",
  "posts": [
+  {
+   "id": "9cdcb43ab2b1be61",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Micron Stock Plunged After Bernstein Downgrade. But AI Memory Demand Could Change the Outlook, AI Expert Says.",
+   "excerpt": "Bernstein analyst Mark Li lowered his rating on Micron from Outperform to Market Perform, slashing his price target by approximately 42%.",
+   "url": "https://www.ibtimes.com/micron-shares-fall-bernstein-ai-memory-boom-3810612?.tsrc=rss",
+   "published": "2026-12-08T11:24:03+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "번스틴 애널리스트가 마이크론의 등급을 하향 조정하고 목표주가를 낮췄다고 다뤘다.",
+    "반면 AI 메모리 수요가 전망을 바꿀 수 있다는 AI 전문가의 의견도 함께 언급됐다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "726f5c55663b49f9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "HSBC Sees Year-End Stock Market Rally After Nvidia, Broadcom and Micron Sell-Off",
+   "excerpt": "A Trio of Chip Stocks Drove Most of the Market Slide and HSBC Sees a Rebound Ahead",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/hsbc-sees-end-stock-market-111902177.html?.tsrc=rss",
+   "published": "2026-12-08T11:19:02+00:00",
+   "tickers": [
+    "NVDA",
+    "AVGO",
+    "MU"
+   ],
+   "summary_ko": [
+    "HSBC는 주요 반도체 종목의 매도세 이후 연말 주식 시장의 반등을 전망했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "b3568259c35e77c4",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Microsoft Has Fallen 18% in a Month, but One Analyst Says Its Customers Aren’t Going Anywhere",
+   "excerpt": "Wall Street is dumping Microsoft while AI upstarts from Amazon, OpenAI, and Anthropic crowd into the office. One analyst says a quiet advantage keeps customers locked in, but a new kind of AI agent could start to pick that lock.",
+   "url": "https://247wallst.com/investing/2026/12/08/microsoft-has-fallen-18-in-a-month-but-one-analyst-says-its-customers-arent-going-anywhere/?.tsrc=rss",
+   "published": "2026-12-08T11:17:43+00:00",
+   "tickers": [
+    "MSFT",
+    "AMZN"
+   ],
+   "summary_ko": [
+    "마이크로소프트의 주가가 한 달간 하락한 가운데 월가는 이를 매도하고 있다고 다뤘다.",
+    "한 애널리스트는 고객을 붙잡아두는 장점이 있다고 주장했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "363c9f9cf7fd7741",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Netflix CEO Has a Bullish Message for Stock Investors",
+   "excerpt": "Netflix Opens the Door to Becoming a Streaming Aggregator for Other Media Companies",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-ceo-bullish-message-stock-111615167.html?.tsrc=rss",
+   "published": "2026-12-08T11:16:15+00:00",
+   "tickers": [
+    "NFLX"
+   ],
+   "summary_ko": [
+    "넷플릭스 CEO가 주식 투자자들에게 긍정적인 메시지를 전했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "7714320c6e06cefb",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "BlackRock, Coinbase and Seven Other Firms Back Bitcoin Developers’ Post-Quantum Signature Plan",
+   "excerpt": "The Bitcoin Security Consortium said its members will help fund, review and test the proposals, as a group of contributors shared a proposed design for the upgrade.",
+   "url": "https://unchainedcrypto.com/blackrock-coinbase-and-seven-other-firms-back-bitcoin-developers-post-quantum-signature-plan/?.tsrc=rss",
+   "published": "2026-12-08T11:15:54+00:00",
+   "tickers": [
+    "COIN"
+   ],
+   "summary_ko": [
+    "블랙록과 코인베이스를 포함한 여러 기업이 비트코인 개발자의 보안 업그레이드 계획을 지원하기로 했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "a20a19631b0a75d0",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "NVDA: Nvidia Faces Claim of a Secret Deal With Beijing",
+   "excerpt": "Lawmaker Calls It a Secret Agreement as Nvidia Faces Fresh Scrutiny Over Its China Ties",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-nvidia-faces-claim-secret-111552677.html?.tsrc=rss",
+   "published": "2026-12-08T11:15:52+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아가 베이징과의 비밀 거래 주장에 직면했으며 중국과의 관계가 다시 조명을 받고 있다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "91577b065d4effb3",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "How Juniper Integration At HPE Has Changed Its Investment Story",
+   "excerpt": "Hewlett Packard Enterprise recently rolled out new sovereign cloud, cyber resiliency and AI focused infrastructure offerings, alongside expanded financial services and a deeper collaboration with AMD to support high performance, regulated and AI centric workloads. The blend of Juniper integration progress, sovereign cloud tooling and AI oriented financing options points to Hewlett Packard Enterprise pushing more of its portfolio toward sticky, service like infrastructure relationships with...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/juniper-integration-hpe-changed-investment-111227832.html?.tsrc=rss",
+   "published": "2026-12-08T11:12:27+00:00",
+   "tickers": [
+    "AMD"
+   ],
+   "summary_ko": [
+    "휴렛팩커드 엔터프라이즈가 새로운 인프라와 서비스 제공을 통해 포트폴리오 변화를 추진하고 있다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "04d211bf5624c034",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Super Micro Stock Is Falling. Nvidia Blocked Its Deals Over China Fears",
+   "excerpt": "Nvidia's China Chip Probe Takes a New Turn. Super Micro Deals Face Fresh Scrutiny",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-stock-falling-nvidia-111004153.html?.tsrc=rss",
+   "published": "2026-12-08T11:10:04+00:00",
+   "tickers": [
+    "NVDA",
+    "SMCI"
+   ],
+   "summary_ko": [
+    "엔비디아가 중국 관련 우려로 슈퍼마이크로의 거래를 차단하면서 슈퍼마이크로 주가가 하락하고 있다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "2d4342825a2698b0",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Update: Market Chatter: Nvidia, Microsoft, OpenAI Form Consortium to Boost Data Sharing Across AI Agents",
+   "excerpt": "(Updates with response from OpenAI in the fifth paragraph.) Nvidia (NVDA), Microsoft (MSFT), and",
+   "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-nvidia-microsoft-openai-110905623.html?.tsrc=rss",
+   "published": "2026-12-08T11:09:05+00:00",
+   "tickers": [
+    "NVDA",
+    "MSFT"
+   ],
+   "summary_ko": [
+    "엔비디아, 마이크로소프트, 오픈아이가 AI 에이전트 간 데이터 공유를 촉진하기 위한 컨소시엄을 형성했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "8a5e06e333916c2e",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Adobe Stock Is Headed for Its First 3-Year Losing Streak Since Its 1986 IPO. History Says What Followed Its 2-Year Slumps.",
+   "excerpt": "Both the software giant's past slumps ended with a strong year, but just one of the rebounds was its own doing.",
+   "url": "https://www.fool.com/investing/2026/12/08/adobe-stock-is-headed-for-its-first-3-year-losing-streak-since-its-1986-ipo-history-says-what-followed-its-2-year-slumps/?.tsrc=rss",
+   "published": "2026-12-08T11:07:01+00:00",
+   "tickers": [
+    "ADBE"
+   ],
+   "summary_ko": [
+    "어도비 주식이 3년 연속 하락세를 향해 가고 있으며 과거의 침체기 이후 흐름을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "80f1d6578f7f2177",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nvidia Stock Has a New Problem. Its Delayed Filing Could Raise Bigger Questions",
+   "excerpt": "Nvidia's $150 Billion Buyback Faces a New Hurdle",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-problem-delayed-filing-110604896.html?.tsrc=rss",
+   "published": "2026-12-08T11:06:04+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아의 지연된 서류 제출이 자사주 매입에 새로운 걸림돌이 되며 의문을 제기하고 있다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "a0861bc83b95d4ba",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "How Much Further Could Oracle Stock Fall?",
+   "excerpt": "If you own Oracle stock, you have already sat through a deep fall. The shares closed at about $95 on Monday, December 7, roughly 62% below their highest close of the past year. That slide is Oracle's own, because the S&P 500 barely moved over the same months. So the question is how much further the stock could drop if the whole market turned, since a market-wide fall would come on top of the one you have already taken.",
+   "url": "https://www.trefis.com/stock/orcl/articles/632047/how-much-further-could-oracle-stock-fall/2026-12-08?.tsrc=rss",
+   "published": "2026-12-08T11:04:16+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "summary_ko": [
+    "오라클 주가가 이미 큰 폭으로 하락한 가운데 전체 시장이 하락할 경우 주가가 더 떨어질 수 있는지에 대해 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "0fa05ed830772dcc",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "One of Micron's biggest bulls just slashed his price target by 33%. Wall Street is losing faith in the AI chip star",
+   "excerpt": "Micron is losing Wall Street support.",
+   "url": "https://finance.yahoo.com/markets/stocks/article/one-of-microns-biggest-bulls-just-slashed-his-price-target-by-33-wall-street-is-losing-faith-in-the-ai-chip-star-110329281.html?.tsrc=rss",
+   "published": "2026-12-08T11:03:29+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "마이크론의 주요 지지자 중 한 명이 목표주가를 대폭 낮추며 월가가 AI 반도체 주식에 대한 신뢰를 잃고 있다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "82f2b8fc15f668e5",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Is AMD Stock's Slide A Bargain Or A Warning?",
+   "excerpt": "For questions about this article or underlying research, email help@trefis.com.",
+   "url": "https://www.trefis.com/stock/amd/articles/632050/is-amd-stocks-slide-a-bargain-or-a-warning/2026-12-08?.tsrc=rss",
+   "published": "2026-12-08T11:01:00+00:00",
+   "tickers": [
+    "AMD"
+   ],
+   "summary_ko": [
+    "AMD 주가의 하락세가 저가 매수 기회인지 경고 신호인지에 대한 내용을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "6dea406e0a915f07",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Amazon Same-Day Fresh Grocery Delivery Now Reaches 3,000+ Cities and Towns, Adds New Shopping and Delivery Features",
+   "excerpt": "SEATTLE, December 08, 2026--Amazon Same-Day fresh grocery delivery now reaches 3,000+ U.S. cities and towns, with free delivery for Prime members on orders over $25.",
+   "url": "https://finance.yahoo.com/media-advertising/articles/amazon-same-day-fresh-grocery-110000003.html?.tsrc=rss",
+   "published": "2026-12-08T11:00:00+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "summary_ko": [
+    "아마존의 당일 신선식품 배송 서비스가 3,000개 이상의 도시로 확장되고 새로운 쇼핑 및 배송 기능을 추가했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "4d8b10108c0520a6",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "MI woman accused of using a fake, likely AI-built Walmart app to leave an Oklahoma store with $1,100 in gaming consoles",
+   "excerpt": "Police say Walmart staff were fooled by a counterfeit delivery app, and experts warn that AI is making convincing fakes easier for criminals to build.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/mi-woman-accused-using-fake-110000376.html?.tsrc=rss",
+   "published": "2026-12-08T11:00:00+00:00",
+   "tickers": [
+    "WMT"
+   ],
+   "summary_ko": [
+    "미시간주의 한 여성이 AI로 제작된 가짜 월마트 앱을 이용해 1,100달러 상당의 게임기를 가져간 혐의로 기소되었다고 경찰이 밝혔다.",
+    "전문가들은 AI 기술 덕분에 범죄자들이 더욱 정교한 위조 앱을 만들기 쉬워졌다고 경고했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "dd3f7b3a18b55d9a",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nike at $35 or UPS at $119: Which Beaten-Down Dividend Stock Could Make You Richer by 2031?",
+   "excerpt": "Nike and UPS have fallen out of favor with investors, pushing their dividend yields to enticing levels. One of these turnaround stocks has the potential to grow a $1,000 investment into more money over the next five years.",
+   "url": "https://www.fool.com/investing/2026/12/08/nike-at-usd35-or-ups-at-usd119-which-beaten-down-dividend-stock-could-make-you-richer-by-2031/?.tsrc=rss",
+   "published": "2026-12-08T10:53:02+00:00",
+   "tickers": [
+    "NKE"
+   ],
+   "summary_ko": [
+    "나이키와 UPS 같은 하락세를 겪은 배당주들이 투자자들의 관심을 끌고 있는지 다뤘다.",
+    "이러한 턴어라운드 종목 중 하나가 향후 투자금을 더 불려줄 잠재력이 있다고 언급했다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "7332e0478feb9ea7",
    "kind": "news",
@@ -13,9 +311,10 @@
    "tickers": [
     "AMZN"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "아마존이 2027년에 주요 AI 제품을 새로운 방식으로 판매할 계획이라고 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "9bc4518152e422de",
@@ -29,9 +328,11 @@
    "tickers": [
     "JPM"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "JP모건 체이스가 장기적인 주가 상승을 기록한 가운데 법적 합의와 AI 대출 노출 등의 이슈를 다뤘다.",
+    "현재 주가가 은행의 자본 수익률을 뒷받침할 수 있는지에 대한 의문이 제기되고 있다고 전했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "1c0e50e442ba30d9",
@@ -45,9 +346,11 @@
    "tickers": [
     "NVDA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "기술주와 반도체주의 회복에 힘입어 미국 주가지수 선물이 상승했다고 전했다.",
+    "투자자들은 연방준비제도의 금리 결정을 앞두고 신중한 태도를 유지하고 있다고 언급했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "99bd2a047632e1cb",
@@ -61,9 +364,10 @@
    "tickers": [
     "LLY"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "일루미나의 암 검사 제품이 FDA 승인을 받으며 일라이 릴리의 치료제와 관련된 진단법으로 지정되었다고 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "775a0cb911dfcf5c",
@@ -111,9 +415,10 @@
    "tickers": [
     "NVDA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "투자자들이 엔비디아 주식을 거래하기 위해 새로운 7시간 거래 창구를 활용하고 있다고 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "858bf25b1bf0c144",
@@ -13221,9 +13526,10 @@
    "tickers": [
     "SOFI"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "일부 파트너 은행들이 제공하는 고수익 예금 금리 현황을 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "6736e930455ba59c",
@@ -79590,458 +79896,6 @@
     "레딧의 월스트리트베츠에서 언급된 종목들이 프리마켓에서 대부분 상승했다고 전했다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "8dcd99e97ffff3b5",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Jefferies Doubles Down on Google Stock After Major AI Win",
-   "excerpt": "The search giant's biggest growth bet is gaining momentum.",
-   "url": "https://finance.yahoo.com/technology/ai/articles/jefferies-doubles-down-google-stock-113016609.html?.tsrc=rss",
-   "published": "2026-12-01T11:30:16+00:00",
-   "tickers": [
-    "GOOGL"
-   ],
-   "summary_ko": [
-    "제프리스가 주요 AI 성과를 거둔 구글 주식에 대해 낙관적인 시각을 두 배로 강화했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "a3ea10a58e2bc37a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Surf Air Mobility Signs OperatorOS Contract with QuikCharter",
-   "excerpt": "LOS ANGELES, December 01, 2026--Surf Air Mobility Inc. (NYSE: SRFM) (\"Surf Air Mobility\" or the \"Company\") today announced that the Company has signed a definitive agreement with QuikCharter for OperatorOS, Surf Air Mobility's SurfOS flight operations software for Part 135 operators powered by Palantir Technologies (NASDAQ: PLTR) (\"Palantir\"). This contract is the Company’s sixth commercial OperatorOS agreement. Surf Air Mobility will earn a percentage of revenue for all QuikCharter trips manage",
-   "url": "https://finance.yahoo.com/technology/articles/surf-air-mobility-signs-operatoros-113000887.html?.tsrc=rss",
-   "published": "2026-12-01T11:30:00+00:00",
-   "tickers": [
-    "PLTR"
-   ],
-   "summary_ko": [
-    "서프 에어 모빌리티가 퀵차터와 오퍼레이터OS 계약을 체결했다고 발표했다.",
-    "이번 계약은 팰런티어 기술을 기반으로 하는 파트 135 운영자용 소프트웨어와 관련이 있다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "a823720fbd5b4c8b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Apple Stock Faces Fresh Scrutiny After Major Insider Sale",
-   "excerpt": "The technology giant's impressive rally raises an uncomfortable question.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-faces-fresh-scrutiny-112901720.html?.tsrc=rss",
-   "published": "2026-12-01T11:29:01+00:00",
-   "tickers": [
-    "AAPL"
-   ],
-   "summary_ko": [
-    "애플 주식이 대규모 내부자 매도 이후 새로운 감시와 의문에 직면했다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "9a7a7ee59b2e13ac",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Sell Adobe Stock For The Tax Loss Now?",
-   "excerpt": "Adobe stock closed at $226.43 on Monday, down 29.3% over the past year. On 96.0% of trading days in the past three years it closed above that price. Almost anyone who bought in that time now holds a loss. Adobe reports its quarter after the market closes on Wednesday, December 9. A holder who sells now to book the loss for taxes has to stay out of the stock through that report.",
-   "url": "https://www.trefis.com/stock/adbe/articles/630009/sell-adobe-stock-for-the-tax-loss-now/2026-12-01?.tsrc=rss",
-   "published": "2026-12-01T11:28:20+00:00",
-   "tickers": [
-    "ADBE"
-   ],
-   "summary_ko": [
-    "어도비 주가는 지난 1년간 하락세를 보였다고 전했다.",
-    "오는 12월 9일 장 마감 후 분기 실적을 발표할 예정이라고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "bd286798eba85bb7",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Own Marvell Or Broadcom? Watch Cash, Not AI Sales",
-   "excerpt": "Marvell Technology reports its quarterly results after the close on Tuesday, Dec 1. Its stock closed at $144.93 on Monday, up 3.1% for the day but still 54.2% below its 52-week closing high. Broadcom, the larger maker of custom AI chips, closed at $324.30, 32.7% below its own high.",
-   "url": "https://www.trefis.com/stock/avgo/articles/630006/own-marvell-or-broadcom-watch-cash-not-ai-sales/2026-12-01?.tsrc=rss",
-   "published": "2026-12-01T11:26:03+00:00",
-   "tickers": [
-    "AVGO"
-   ],
-   "summary_ko": [
-    "마블 테크놀로지와 브로드컴의 실적 발표를 앞두고 현금 흐름에 주목할 필요가 있다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "8fdaba42c58dd1f1",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Who Signed Google's $561 Billion Of Cloud Contracts?",
-   "excerpt": "Today's big story: Nvidia Stock At $153: Can Congress Sink It.",
-   "url": "https://www.trefis.com/stock/googl/articles/629444/who-signed-google-s-561-billion-of-cloud-contracts/2026-12-01?.tsrc=rss",
-   "published": "2026-12-01T11:21:45+00:00",
-   "tickers": [
-    "NVDA",
-    "GOOGL"
-   ],
-   "summary_ko": [
-    "구글의 클라우드 계약과 엔비디아 주가에 대한 내용을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "7bdef2d15ecee97a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia Stock: Is It a No-Brainer Buy at $150?",
-   "excerpt": "The top tech stock is trading at an incredibly low valuation with respect to earnings.",
-   "url": "https://www.fool.com/investing/2026/12/01/nvidia-stock-is-it-a-no-brainer-buy-at-150/?.tsrc=rss",
-   "published": "2026-12-01T11:20:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "최고 기술주의 주가가 수익 대비 매우 낮은 수준이라고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "6160e508453599fd",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "CrowdStrike Expands Nvidia Partnership To Bring High-Performance AI Inference To Falcon Guardian",
-   "excerpt": "CrowdStrike is evaluating Nvidia's Groq 3 LPX to accelerate its SafeMind models, which identify threats targeting AI systems such as prompt injection attacks.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/crowdstrike-expands-nvidia-partnership-to-bring-high-performance-ai-inference-to-falcon-guardian/cNP6JanR9oQ?.tsrc=rss",
-   "published": "2026-12-01T11:19:59+00:00",
-   "tickers": [
-    "NVDA",
-    "CRWD"
-   ],
-   "summary_ko": [
-    "크라우드스트라이크가 고성능 AI 추론을 제공하기 위해 엔비디아와의 파트너십을 확장했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "57dc6be1ffdb1ab5",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Can Tesla's Robots Save The AI Trade In 2027?",
-   "excerpt": "Today's big story: Nvidia Stock At $153: Can Congress Sink It.",
-   "url": "https://www.trefis.com/stock/tsla/articles/629578/can-tesla-s-robots-save-the-ai-trade-in-2027/2026-12-01?.tsrc=rss",
-   "published": "2026-12-01T11:19:41+00:00",
-   "tickers": [
-    "NVDA",
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라의 로봇이 2027년 AI 거래를 구할 수 있을지에 대한 내용을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "d6c6544c4a7e644c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Larry Ellison Has Pledged Hundreds of Millions of Oracle Shares as Collateral. The IRS Can’t Tax a Loan",
-   "excerpt": "Oracle's chairman keeps borrowing against his stock instead of selling it, and the tax code looks the other way. But four traps can turn that quiet loan into a surprise seven-figure bill, and one of them can strike without warning.",
-   "url": "https://247wallst.com/personal-finance/2026/12/01/larry-ellison-has-pledged-hundreds-of-millions-of-oracle-shares-as-collateral-the-irs-cant-tax-a-loan/?.tsrc=rss",
-   "published": "2026-12-01T11:18:52+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "오라클 회장이 주식을 매각하는 대신 담보로 대출을 받고 있다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "4a084551aca1b4a7",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Bank of America Turns Bullish on Major Airline Stock",
-   "excerpt": "A remarkable business turnaround is catching Wall Street's attention.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-turns-bullish-major-111615560.html?.tsrc=rss",
-   "published": "2026-12-01T11:16:15+00:00",
-   "tickers": [
-    "BAC"
-   ],
-   "summary_ko": [
-    "뱅크오브아메리카가 주요 항공사 주식에 대해 긍정적인 시각으로 돌아섰다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "b14a06b4727b84ba",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Bought QQQ At The 2000 Top: How Long Underwater?",
-   "excerpt": "If a good part of your savings sits in Invesco QQQ, the fund that tracks the Nasdaq 100, the past two months have been a test. It fell 19.9% from its Oct 6 close to its Nov 20 close. At Monday's close of $658.15, it was still 13.4% below its October level.",
-   "url": "https://www.trefis.com/stock/qqq/articles/629977/bought-qqq-at-the-2000-top-how-long-underwater/2026-12-01?.tsrc=rss",
-   "published": "2026-12-01T11:13:23+00:00",
-   "tickers": [
-    "QQQ"
-   ],
-   "summary_ko": [
-    "나스닥 100을 추종하는 펀드인 인베스코 QQQ가 최근 고점 대비 하락세를 겪었다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "796dbaaf79e0253e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "NIO Reports November Deliveries of 34,323 Vehicles as Year-to-Date Volumes Increase 32.7%",
-   "excerpt": "NIO Inc. (NYSE:NIO) delivered 34,323 vehicles in November 2026, bringing its total deliveries for the first eleven months of the year to 368,870 units, representing a 32.",
-   "url": "https://investorshub.advfn.com/market-news/article/40959/nio-reports-november-deliveries-of-34323-vehicles-as-year-to-date-volumes-increase-32-7?.tsrc=rss",
-   "published": "2026-12-01T11:12:49+00:00",
-   "tickers": [
-    "NIO"
-   ],
-   "summary_ko": [
-    "니오는 11월에 3만 4,323대를 인도했다고 발표했다.",
-    "연초 이후 누적 인도량이 전년 동기 대비 증가했다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "6037d98382ad4d70",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Supermicro Begins High-Volume Production and Delivery of Expanded AI Data Centre Infrastructure Portfolio",
-   "excerpt": "Super Micro Computer, Inc. (NASDAQ:SMCI) has announced the high-volume production and delivery of its expanded Data Center Building Block Solutions (DCBBS) portfolio, integrating validated hardware, its SuperCloud software suite and enhanced Proactive Services.",
-   "url": "https://investorshub.advfn.com/market-news/article/40957/supermicro-begins-high-volume-production-and-delivery-of-expanded-ai-data-centre-infrastructure-portfolio?.tsrc=rss",
-   "published": "2026-12-01T11:11:40+00:00",
-   "tickers": [
-    "SMCI"
-   ],
-   "summary_ko": [
-    "슈퍼마이크로는 확장된 AI 데이터 센터 인프라 포트폴리오의 대량 생산과 인도를 시작했다고 밝혔다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "d49de65ffb7456f2",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "JEPI Lagged 17 Rebounds; Income Didn't Close The Gap",
-   "excerpt": "The JPMorgan Equity Premium Income ETF (JEPI) paid its monthly check again in November, and many retirees hold it for exactly that. Then the market bounced hard in the five sessions from the Friday, Nov 20 close to the Monday, Nov 30 close. Over that stretch the SPDR S&P 500 ETF (SPY) rose 6.2%. JEPI rose 4.7% over the same five sessions.",
-   "url": "https://www.trefis.com/stock/spy/articles/629979/jepi-lagged-17-rebounds-income-didn-t-close-the-gap/2026-12-01?.tsrc=rss",
-   "published": "2026-12-01T11:07:04+00:00",
-   "tickers": [
-    "JPM"
-   ],
-   "summary_ko": [
-    "시장 반등 기간 동안 JEPI의 상승률이 SPY의 상승률에 못 미쳤다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "39b6135d3476f604",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Amazon drones take off in Mt. Juliet, Hermitage and Lebanon",
-   "excerpt": "Waiting for an Amazon package? Look up. Drone delivery has officially launched in the Nashville area. Here are the details you need to know.",
-   "url": "https://www.tennessean.com/story/money/tech/2026/12/01/amazon-prime-drones-delivering-nashville-mt-juliet-hermitage-lebanon/93019564007/?.tsrc=rss",
-   "published": "2026-12-01T11:06:52+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "내슈빌 지역에서 아마존의 드론 배송이 공식적으로 시작되었다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "76c7aa8c63727401",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Trump serious about U.S. taking potential stake in Nvidia - Semafor",
-   "excerpt": "Investing.com - U.S. President Donald Trump’s recent comments about potentially taking a stake in chip giant Nvidia should be taken seriously, Semafor reported on Tuesday.",
-   "url": "https://finance.yahoo.com/technology/articles/trump-serious-u-taking-potential-110648957.html?.tsrc=rss",
-   "published": "2026-12-01T11:06:48+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "트럼프 대통령의 엔비디아 지분 인수 가능성 언급을 진지하게 받아들여야 한다고 보도했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "3a53b24225ecc4cc",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Amazon Takes On Microsoft Office With AI Document and Spreadsheet Apps. That’s a Risk for Microsoft’s Premium Multiple",
-   "excerpt": "Key TakeawaysAmazon unveiled AI office apps priced from $3 to $40 per user a month. A fast hit to Microsoft’s revenue is unlikely, but a cheap rival gives customers leverage on price.",
-   "url": "https://www.tikr.com/blog/amazon-takes-on-microsoft-office-with-ai-document-and-spreadsheet-apps-thats-a-risk-for-microsofts-premium-multiple?ref=yahoofinance&tlnk=yf-261201-hx7ppj54&.tsrc=rss",
-   "published": "2026-12-01T11:05:58+00:00",
-   "tickers": [
-    "MSFT",
-    "AMZN"
-   ],
-   "summary_ko": [
-    "아마존이 AI 문서 및 스프레드시트 앱을 공개하며 마이크로소프트에 경쟁 구도를 형성했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "b3da6d65b6b73b04",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Rich In Nvidia? The Tax Is The Cheap Part",
-   "excerpt": "Nvidia chief executive Jensen Huang faces Congress twice this week. He is scheduled to sit for a closed-door interview with House committees on Tuesday, Dec 1, and to testify at a public Senate Banking Committee hearing on Thursday, Dec 3. The Senate hearing centres on whether advanced Nvidia AI chips reached China despite export restrictions. On Monday, Nvidia announced expanded export-control compliance programs.",
-   "url": "https://www.trefis.com/stock/nvda/articles/629980/rich-in-nvidia-the-tax-is-the-cheap-part/2026-12-01?.tsrc=rss",
-   "published": "2026-12-01T11:04:58+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 CEO 젠슨 황이 의회 청문회에 출석할 예정이라고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "a5bbf12939682a2c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Tesla’s November Registrations Rise 478.9% in France as Denmark and Sweden Record Gains but Norway Declines",
-   "excerpt": "Tesla (NASDAQ:TSLA) recorded mixed vehicle registration figures across several European markets in November, with substantial year-on-year increases in France, Denmark and Sweden contrasting with a decline in Norway. The latest figures follow a recovery in Tesla’s European sales earlier this year, although performance continues to vary across individual markets as competition among electric vehicle manufacturers intensifies.",
-   "url": "https://investorshub.advfn.com/market-news/article/40950/teslas-november-registrations-rise-478-9-in-france-as-denmark-and-sweden-record-gains-but-norway-declines?.tsrc=rss",
-   "published": "2026-12-01T11:04:47+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라의 11월 차량 등록 건수가 유럽 시장별로 엇갈린 흐름을 보였다고 전했다.",
-    "프랑스, 덴마크, 스웨덴에서는 큰 폭의 증가를 기록했으나 노르웨이에서는 감소했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "75fb6f089e252787",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia Stock At $153: Can Congress Sink It?",
-   "excerpt": "Nvidia CEO Jensen Huang goes before two House committees behind closed doors today, Tuesday, Dec 1. Nvidia stock closed at $152.55 on Monday, Nov 30. It is down 28.6% in a month. Can Congress sink it? Not on its own, going by past CEO hearings.",
-   "url": "https://www.trefis.com/stock/nvda/articles/629384/nvidia-stock-at-153-can-congress-sink-it/2026-12-01?.tsrc=rss",
-   "published": "2026-12-01T11:02:53+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 CEO의 의회 비공개 청문회 출석과 관련된 주가 움직임을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "70bed7c1e8f0af91",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Belgian authorities seek €1.5bn in customs duties and VAT from Nike – report",
-   "excerpt": "The case centres on allegations that the US sportswear manufacturer systematically underpaid import duties on goods entering the European Union during 2017 and 2018.",
-   "url": "https://www.retail-insight-network.com/news/belgian-authorities-e1-5bn-customs-duties-vat-nike/?.tsrc=rss",
-   "published": "2026-12-01T11:02:00+00:00",
-   "tickers": [
-    "NKE"
-   ],
-   "summary_ko": [
-    "벨기에 당국이 나이키에 15억 유로의 관세 및 부가가치세를 요구하고 있다고 보도했다.",
-    "2017년과 2018년 유럽연합 수입품 관세를 과소 납부했다는 의혹이 중심에 있다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "94c20ecd04da7054",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "JPMorgan Tops FSB's G-SIB List: What Does It Mean for Investors?",
-   "excerpt": "JPM retains its top spot on the FSB's G-SIB list, highlighting its global reach as rising capital requirements could weigh on growth and shareholder returns.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-tops-fsbs-g-sib-110100454.html?.tsrc=rss",
-   "published": "2026-12-01T11:01:00+00:00",
-   "tickers": [
-    "JPM"
-   ],
-   "summary_ko": [
-    "JPMorgan이 FSB G-SIB 목록에서 최고 자리를 유지했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "d6440fbb979348c2",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Why Did Alphabet Stock Jump 7% On Monday?",
-   "excerpt": "Today's big story: Nvidia Stock At $153: Can Congress Sink It.",
-   "url": "https://www.trefis.com/stock/googl/articles/629956/why-did-alphabet-stock-jump-7-on-monday/2026-12-01?.tsrc=rss",
-   "published": "2026-12-01T11:00:46+00:00",
-   "tickers": [
-    "NVDA",
-    "GOOGL"
-   ],
-   "summary_ko": [
-    "엔비디아 관련 소식을 주요 내용으로 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "f5d45abf3740fd76",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Why Did Bloom Energy Stock Jump 18% On Monday?",
-   "excerpt": "Today's big story: Nvidia Stock At $153: Can Congress Sink It.",
-   "url": "https://www.trefis.com/stock/be/articles/629958/why-did-bloom-energy-stock-jump-18-on-monday/2026-12-01?.tsrc=rss",
-   "published": "2026-12-01T11:00:46+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 관련 소식을 주요 내용으로 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "a9f579546c60fbe5",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Why Did Palo Alto Stock Jump 10% On Monday?",
-   "excerpt": "Today's big story: Nvidia Stock At $153: Can Congress Sink It.",
-   "url": "https://www.trefis.com/stock/panw/articles/629957/why-did-palo-alto-stock-jump-10-on-monday/2026-12-01?.tsrc=rss",
-   "published": "2026-12-01T11:00:46+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 관련 소식을 주요 내용으로 다뤘다."
-   ],
-   "tone": "neu"
   }
  ]
 }
