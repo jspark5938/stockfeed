@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08T00:00:40.155636+00:00",
+ "updated": "2026-12-08T00:30:29.867763+00:00",
  "trends": [
   {
    "ticker": "LLY",
    "name_ko": "일라이릴리",
-   "mentions_24h": 26,
+   "mentions_24h": 28,
    "mentions_prev_24h": 1,
-   "ratio": 26.0
+   "ratio": 28.0
   },
   {
    "ticker": "CRM",
@@ -53,9 +53,16 @@
   {
    "ticker": "ORCL",
    "name_ko": "오라클",
-   "mentions_24h": 27,
+   "mentions_24h": 28,
    "mentions_prev_24h": 4,
-   "ratio": 6.75
+   "ratio": 7.0
+  },
+  {
+   "ticker": "TSLA",
+   "name_ko": "테슬라",
+   "mentions_24h": 142,
+   "mentions_prev_24h": 21,
+   "ratio": 6.76
   },
   {
    "ticker": "IONQ",
@@ -72,25 +79,18 @@
    "ratio": 6.0
   },
   {
-   "ticker": "TSLA",
-   "name_ko": "테슬라",
-   "mentions_24h": 139,
-   "mentions_prev_24h": 24,
-   "ratio": 5.79
-  },
-  {
-   "ticker": "AMZN",
-   "name_ko": "아마존",
-   "mentions_24h": 56,
-   "mentions_prev_24h": 11,
-   "ratio": 5.09
-  },
-  {
    "ticker": "SNOW",
    "name_ko": "스노우플레이크",
    "mentions_24h": 5,
    "mentions_prev_24h": 1,
    "ratio": 5.0
+  },
+  {
+   "ticker": "AMZN",
+   "name_ko": "아마존",
+   "mentions_24h": 57,
+   "mentions_prev_24h": 12,
+   "ratio": 4.75
   },
   {
    "ticker": "MSFT",
@@ -107,18 +107,25 @@
    "ratio": 4.75
   },
   {
-   "ticker": "NVDA",
-   "name_ko": "엔비디아",
-   "mentions_24h": 229,
-   "mentions_prev_24h": 53,
-   "ratio": 4.32
-  },
-  {
    "ticker": "JPM",
    "name_ko": "JP모건",
    "mentions_24h": 17,
    "mentions_prev_24h": 4,
    "ratio": 4.25
+  },
+  {
+   "ticker": "NVDA",
+   "name_ko": "엔비디아",
+   "mentions_24h": 233,
+   "mentions_prev_24h": 55,
+   "ratio": 4.24
+  },
+  {
+   "ticker": "MU",
+   "name_ko": "마이크론",
+   "mentions_24h": 36,
+   "mentions_prev_24h": 9,
+   "ratio": 4.0
   },
   {
    "ticker": "OKLO",
@@ -133,13 +140,6 @@
    "mentions_24h": 4,
    "mentions_prev_24h": 1,
    "ratio": 4.0
-  },
-  {
-   "ticker": "MU",
-   "name_ko": "마이크론",
-   "mentions_24h": 35,
-   "mentions_prev_24h": 9,
-   "ratio": 3.89
   },
   {
    "ticker": "AVGO",
@@ -247,6 +247,13 @@
    "ratio": 2.0
   },
   {
+   "ticker": "COST",
+   "name_ko": "코스트코",
+   "mentions_24h": 12,
+   "mentions_prev_24h": 6,
+   "ratio": 2.0
+  },
+  {
    "ticker": "ASML",
    "name_ko": "ASML",
    "mentions_24h": 4,
@@ -287,13 +294,6 @@
    "mentions_24h": 2,
    "mentions_prev_24h": 0,
    "ratio": 2.0
-  },
-  {
-   "ticker": "COST",
-   "name_ko": "코스트코",
-   "mentions_24h": 11,
-   "mentions_prev_24h": 6,
-   "ratio": 1.83
   },
   {
    "ticker": "NET",
