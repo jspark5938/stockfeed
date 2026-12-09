@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:58:18.144264+00:00",
+ "updated": "2026-12-09T01:00:37.078259+00:00",
  "trends": [
   {
    "ticker": "APP",
@@ -65,13 +65,6 @@
    "ratio": 2.33
   },
   {
-   "ticker": "META",
-   "name_ko": "메타",
-   "mentions_24h": 9,
-   "mentions_prev_24h": 4,
-   "ratio": 2.25
-  },
-  {
    "ticker": "MSFT",
    "name_ko": "마이크로소프트",
    "mentions_24h": 79,
@@ -119,6 +112,13 @@
    "mentions_24h": 33,
    "mentions_prev_24h": 20,
    "ratio": 1.65
+  },
+  {
+   "ticker": "META",
+   "name_ko": "메타",
+   "mentions_24h": 8,
+   "mentions_prev_24h": 5,
+   "ratio": 1.6
   },
   {
    "ticker": "CRWD",
@@ -180,8 +180,8 @@
    "ticker": "AMZN",
    "name_ko": "아마존",
    "mentions_24h": 72,
-   "mentions_prev_24h": 58,
-   "ratio": 1.24
+   "mentions_prev_24h": 59,
+   "ratio": 1.22
   },
   {
    "ticker": "ORCL",
