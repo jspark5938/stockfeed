@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-09T05:00:39.955409+00:00",
+ "updated": "2026-12-09T05:30:34.084255+00:00",
  "posts": [
+  {
+   "id": "1207243c5dba9557",
+   "kind": "youtube",
+   "source": "Bloomberg Television",
+   "author": "Bloomberg Television",
+   "title": "US Accuses Chinese Exec of Smuggling Nvidia Chips",
+   "excerpt": "\"Bloomberg: The China Show is your definitive source for news and analysis on the world's second-biggest economy. From politics and policy to tech and trends, Yvonne Man and David Ingles give global investors unique insight, delivering in-depth discussions with the newsmakers who matter.\" Chapters: 00:00:00 - The China Show opens 00:01:05 - BREAK: RBNZ rate decision 00:04:18 - US accuses Chinese CEO of smuggling Nvidia chips 00:08:28 - Anthropic bans Claude use for breaking cryptography 00:14:44 - BREAK: China releases Nov. CPI, PPI data 00:15:17 - CR Land seeks up to $3B in rights issue 00:27:43 - Standard Chartered Bank's Becky Liu on China's fiscal and economic outlook 00:36:35 - Bloomberg Intelligence: China home slump may run until 2029 00:46:30 - BREAK: SGX aims to launch Asia's firs",
+   "url": "https://www.youtube.com/watch?v=rQgJH_Ystm0",
+   "published": "2026-12-09T05:21:27+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "미국이 엔비디아 칩을 밀반입한 혐의로 중국인 최고경영자를 기소했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "47c23c659db8b7de",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Not IonQ. Not D-Wave. If I Could Buy and Hold Only 1 Quantum Computing Stock Through 2030, It Would Be This One",
+   "excerpt": "This company is set to deliver a fault-tolerant quantum computer by 2029.",
+   "url": "https://www.fool.com/investing/2026/12/09/not-ionq-not-d-wave-if-i-could-buy-and-hold-only-1-quantum-computing-stock-through-2030-it-would-be-this-one/?.tsrc=rss",
+   "published": "2026-12-09T05:20:02+00:00",
+   "tickers": [
+    "IONQ",
+    "QBTS"
+   ],
+   "summary_ko": [
+    "2030년까지 보유할 단 하나의 양자컴퓨팅 주식에 대한 내용을 다뤘다.",
+    "해당 기업이 2029년까지 결함 허용 양자컴퓨터를 출시할 것이라고 언급했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "b2d3fda77882a9b3",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "AppLovin Corp. (APP) Gets Double Boost From Investors, Analyst",
+   "excerpt": "AppLovin Corp. (NASDAQ:APP) is one of the 10 Stocks Racking Up Massive Gains Despite Market Jitters. AppLovin extended gains for a second day on Tuesday, surging 11.40 percent to finish at $433.38 apiece, after being named a top pick by Stifel, alongside Meta Platforms. In a market note during the day, Stifel issued a buy […]",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-corp-app-gets-double-051618216.html?.tsrc=rss",
+   "published": "2026-12-09T05:16:18+00:00",
+   "tickers": [
+    "META",
+    "APP"
+   ],
+   "summary_ko": [
+    "앱러빈이 스티펠과 메타 플랫폼 사이에서 주목받으며 주가가 상승했다고 다뤘다.",
+    "스티펠이 해당 종목을 최고 추천 종목으로 선정했다고 전했다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "45d35e38297e2b4b",
    "kind": "news",
@@ -78969,131 +79024,6 @@
     "워런 버핏의 별세 소식과 관련 행사를 다뤘다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "359384547480dfdb",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia reportedly subpoenaed by DOJ as lawmakers flag ’robust’ investigation",
-   "excerpt": "Investing.com-- The U.S. Department of Justice sent subpoenas to Nvidia in recent weeks over smuggling chips to China, Bloomberg reported on Wednesday.",
-   "url": "https://finance.yahoo.com/news/nvidia-reportedly-subpoenaed-doj-lawmakers-052818037.html?.tsrc=rss",
-   "published": "2026-12-02T05:28:18+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "미국 법무부가 엔비디아에 소환장을 발부했다고 보도했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "56e2c7f1846ea31e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Cathie Wood’s Ark Invest Snaps Up $6.1M In Robinhood After HOOD Stock Rebounds, Trims Tech Names",
-   "excerpt": "Ark still added some tech names, with Alphabet its largest buy by fund weight, and SpaceX shares.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-snaps-up-6-1-m-in-robinhood-after-hood-stock-rebounds-trims-tech-names/cN5T46kR9YN?.tsrc=rss",
-   "published": "2026-12-02T05:25:55+00:00",
-   "tickers": [
-    "GOOGL",
-    "HOOD"
-   ],
-   "summary_ko": [
-    "아크 인베스트가 로빈후드 주식을 매수하고 일부 기술주를 축소했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "7d2aaca751108607",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Tencent, Alibaba, ByteDance shift Nvidia budgets to Chinese chips, Reuters report",
-   "excerpt": "Investing.com -- Tencent, Alibaba and ByteDance are redirecting part of their planned spending on Nvidia chips and computing capacity towards domestic suppliers, as tighter U.S. export restrictions threaten Chinese companies' access to advanced artificial intelligence processors, Reuters reported on Wednesday.",
-   "url": "https://finance.yahoo.com/technology/ai/articles/tencent-alibaba-bytedance-shift-nvidia-052402523.html?.tsrc=rss",
-   "published": "2026-12-02T05:24:02+00:00",
-   "tickers": [
-    "NVDA",
-    "BABA"
-   ],
-   "summary_ko": [
-    "로이터 통신은 텐센트, 알리바바, 바이트댄스가 엔비디아 예산을 중국산 칩으로 돌리고 있다고 보도했다.",
-    "미국의 강화된 수출 제한으로 첨단 AI 프로세서 접근이 위협받기 때문이라고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "3cd21ea623200b7d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "StoneX Stock And FX Trading Platforms Worth Watching As Currency Volatility Returns",
-   "excerpt": "FX markets are back in the spotlight as Asian equities rebound, AI stocks swing around names like Nvidia and investors reassess what rising U.S. yields and a weaker yen mean for currency trading activity. Sharp moves in rates and foreign exchange can create more trading and hedging, which often pulls capital toward platforms that sit between clients and the market. This article unpacks how the latest macro cross-currents could matter for three listed brokers and exchange operators in the...",
-   "url": "https://finance.yahoo.com/markets/currencies/articles/stonex-stock-fx-trading-platforms-051705341.html?.tsrc=rss",
-   "published": "2026-12-02T05:17:05+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "환율 변동성 반등에 따른 외환 및 주식 트레이딩 플랫폼의 영향을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "cfcb85bdc306dd9c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Intel’s Custom Chip Run Rate Tops $5B Under CEO Lip-Bu Tan — Now It’s Coming For Arm’s Server Chip Designs",
-   "excerpt": "Intel hopes to win an Arm-to-x86 server chip design in 2027. But it has yet to name a customer.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/intel-custom-chip-run-rate-5b-ceo-lip-bu-tan-arm-server-chip-designs/cN5T4nHR9YZ?.tsrc=rss",
-   "published": "2026-12-02T05:12:10+00:00",
-   "tickers": [
-    "INTC"
-   ],
-   "summary_ko": [
-    "인텔은 림부 탄 CEO 체제에서 맞춤형 칩 런레이트가 50억 달러를 넘어섰다고 밝혔다.",
-    "2027년 Arm 기반 서버 칩 디자인 수주를 희망하고 있으나 아직 고객사는 공개하지 않았다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "1603bd66d7b3b5ee",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Is Nvidia Stock a Buy as the White House Reportedly Eyes a Stake in the Company?",
-   "excerpt": "The Intel deal is the closest template, but the chip giant doesn't need Washington's money.",
-   "url": "https://www.fool.com/investing/2026/12/01/is-nvidia-stock-a-buy-as-the-white-house-reportedly-eyes-a-stake-in-the-company/?.tsrc=rss",
-   "published": "2026-12-02T05:07:01+00:00",
-   "tickers": [
-    "NVDA",
-    "INTC"
-   ],
-   "summary_ko": [
-    "백악관이 엔비디아 지분 인수를 검토 중이라는 보도가 나온 가운데 엔비디아 주식 매수 여부를 다뤘다.",
-    "인텔 딜이 가장 유사한 선례지만, 칩 거인이 워싱턴의 자금을 필요로 하지는 않는다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "f84e6a56f8ff18cb",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Huang Testifies to Congress While Share Rise, Says He Never Knowingly Compromised US Security",
-   "excerpt": "Huang testifies to Congress and denies compromising security as Nvidia shares rise 2.7%. Jeffries says answers fell short.",
-   "url": "https://beincrypto.com/huang-testifies-congress-nvidia-stock-reaction/?.tsrc=rss",
-   "published": "2026-12-02T05:02:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 CEO가 의회에서 미국 안보를 침해하지 않았다고 증언했다고 다뤘다."
-   ],
-   "tone": "pos"
   }
  ]
 }
