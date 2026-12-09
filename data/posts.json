@@ -1,6 +1,145 @@
 {
- "updated": "2026-12-09T00:00:40.479914+00:00",
+ "updated": "2026-12-09T00:30:29.543269+00:00",
  "posts": [
+  {
+   "id": "f44135271b3e14ad",
+   "kind": "youtube",
+   "source": "Bloomberg Television",
+   "author": "Bloomberg Television",
+   "title": "Chinese CEO diverted AI chips on Megaspeed's behalf, US says",
+   "excerpt": "The Justice Department accused a Chinese executive of working on behalf of Megaspeed in efforts to divert computer servers with Nvidia’s high-powered chips to China – the latest step by US prosecutors to crack down on alleged smuggling of artificial intelligence technology. Bloomberg's Michael Shepard has more -------- More on Bloomberg Television and Markets Like this video? Subscribe and turn on notifications so you don't miss any videos from Bloomberg Markets & Finance: Visit for business news & analysis, up-to-the-minute market data, features, profiles and more. Connect with Bloomberg Television on: X: Facebook: Instagram: Connect with Bloomberg Business on: X: Facebook: Instagram: TikTok: Reddit: LinkedIn: More from Bloomberg: Bloomberg Radio: Bloomberg Surveillance: Bloomberg Politic",
+   "url": "https://www.youtube.com/watch?v=yhYtXX0uMzc",
+   "published": "2026-12-09T00:26:25+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "미 법무부가 고성능 AI 칩의 대중국 우회 유출 혐의로 중국계 임원을 기소했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "d459787bee7e6baf",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Amazon Tried to Stop SpaceX's 1 Million AI Satellites. The FCC Said Yes Anyway.",
+   "excerpt": "SpaceX promised 1 million AI satellites. Amazon said it would take \"centuries.\" Elon Musk said he'll do it in 14 years.",
+   "url": "https://www.fool.com/investing/2026/12/08/amazon-tried-to-stop-spacexs-1-million-ai-satellites-the-fcc-said-yes-anyway/?.tsrc=rss",
+   "published": "2026-12-09T00:25:02+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "summary_ko": [
+    "아마존의 반대에도 불구하고 FCC가 스페이스X의 인공지능 위성 계획을 승인했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "88e040e04f83fd4e",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Here’s Why You Should Buy Tesla (TSLA) Heading into 2027",
+   "excerpt": "We just published the list of the 10 Most Popular Robotics and Automation Stocks Among Hedge Funds Heading into 2027 and Tesla, Inc. (NASDAQ:TSLA) ranked 7th on this list. Leopold Aschenbrenner, founder of artificial intelligence-focused investment firm Situational Awareness LP, believes robotics could be approaching a major technological breakthrough in 2027. In his firm’s third-quarter […]",
+   "url": "https://finance.yahoo.com/technology/ai/articles/why-buy-tesla-tsla-heading-002054328.html?.tsrc=rss",
+   "published": "2026-12-09T00:20:54+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "테슬라가 헤지펀드의 로보틱스 및 자동화 종목 순위에서 상위권에 올랐다고 다뤘다.",
+    "AI 전문가가 2027년 로보틱스 기술의 주요 도약을 전망했다고 언급했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "94992b5cdc4a42d1",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Rivian's Biggest Software Customer Is Coming Back for More",
+   "excerpt": "Rivian investors know just how crucial the partnership with Volkswagen has been for additional capital and shared development costs, but now Volkswagen is ordering something new from Rivian's menu.",
+   "url": "https://www.fool.com/investing/2026/12/08/rivian-s-biggest-software-customer-is-coming-back-for-more/?.tsrc=rss",
+   "published": "2026-12-09T00:09:02+00:00",
+   "tickers": [
+    "RIVN"
+   ],
+   "summary_ko": [
+    "폭스바겐이 리비안의 소프트웨어와 관련해 추가 주문에 나섰다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "960f83d99711c6dd",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Anthony Pompliano Challenges Nvidia and Microsoft Investors Who See No Value in Bitcoin",
+   "excerpt": "Pompliano says anyone who dismisses Bitcoin should dump their AI stocks too, because both bets run on the same scarce resource. The comparison sounds airtight until you follow the money, and one side of it has a gap he never mentions.",
+   "url": "https://247wallst.com/investing/2026/12/08/anthony-pompliano-challenges-nvidia-and-microsoft-investors-who-see-no-value-in-bitcoin/?.tsrc=rss",
+   "published": "2026-12-09T00:07:38+00:00",
+   "tickers": [
+    "NVDA",
+    "MSFT"
+   ],
+   "summary_ko": [
+    "앤서니 폼플리아노는 비트코인을 무시하려면 AI 주식도 처분해야 한다고 주장했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "7d3361f123f9c9df",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "A Historically Bad Month For Nvidia. It Was The Most Bought Stock.",
+   "excerpt": "Investors dumped the largest technology stocks in November, Schwab data showed. But they \"bought the dip\" in one big loser.",
+   "url": "https://finance.yahoo.com/m/2e0bb157-3334-3194-9163-8a306820527a/a-historically-bad-month-for.html?.tsrc=rss",
+   "published": "2026-12-09T00:06:08+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": null,
+   "tone": null,
+   "summary_tries": 3
+  },
+  {
+   "id": "34c3161de7522d3a",
+   "kind": "youtube",
+   "source": "Bloomberg Television",
+   "author": "Bloomberg Television",
+   "title": "Toomey Says Nvidia Probe Has ‘A Long Way to Go’",
+   "excerpt": "Former Republican Senator Pat Toomey of Pennsylvania says more thorough investigation is needed before determining responsibility in Nvidia’s export-control controversy. He also discusses the possibility of a brief government shutdown and his opposition to proposed restrictions on defense contractors’ stock buybacks. He speaks with Kailey Leinz and Joe Mathieu on Bloomberg’s Balance of Power. -------- More on Bloomberg Television and Markets Like this video? Subscribe and turn on notifications so you don't miss any videos from Bloomberg Markets & Finance: Visit for business news & analysis, up-to-the-minute market data, features, profiles and more. Connect with Bloomberg Television on: X: Facebook: Instagram: Connect with Bloomberg Business on: X: Facebook: Instagram: TikTok: Reddit: Linke",
+   "url": "https://www.youtube.com/watch?v=3nxKYk_sy-g",
+   "published": "2026-12-09T00:02:28+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "패트릭 투미 전 의원은 엔비디아 수출 통제 논란에 대한 책임 규명에 시간이 더 필요하다고 주장했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "d88da659eeaa23a9",
+   "kind": "youtube",
+   "source": "Schwab Network",
+   "author": "Schwab Network",
+   "title": "Stock Market Today: SPCX Soars, CMCSA Rallies, UBER & LYFT Sell-Off #shorts",
+   "excerpt": "SpaceX (SPCX) rallied on Tuesday after an analyst says the merger failing between it and Tesla (TSLA) is a positive for the company. Comcast (CMCSA) closed as an S&P 500 (SPX) top performer when it received an upgrade, while Uber Technologies (UBER) and Lyft (LYFT) received downgrades. Marley Kayden takes investors through a packed trading session on Wall Street. ======== Schwab Network ======== Empowering every investor and trader, every market day. Subscribe to the Market Minute newsletter - Download the iOS app - Download the Amazon Fire Tv App - Watch on Sling - Watch on Vizio - Watch on DistroTV - Follow us on X – Follow us on Facebook – Follow us on LinkedIn - About Schwab Network: #spacex #comcast #uber #economy #finance #investing #marketnews #stock #stockmarket #trading #live #sch",
+   "url": "https://www.youtube.com/watch?v=I7WT5agAW5E",
+   "published": "2026-12-09T00:00:33+00:00",
+   "tickers": [
+    "TSLA",
+    "AMZN",
+    "UBER"
+   ],
+   "summary_ko": [
+    "분석가는 테슬라와의 합병 무산이 스페이스X에 긍정적이라고 언급했다고 전했다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "f0c6d8c1d034978e",
    "kind": "youtube",
@@ -16,6 +155,23 @@
    "summary_ko": [
     "미 상무부 전 고위 관리가 중국 CEO의 엔비디아 칩 우회 유출 연루 의혹을 언급했다.",
     "기술 기업들이 미국과의 충성과 세계적 판매 사이에서 균형을 찾아야 한다고 주장했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "a45436a3ce5e9775",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+   "excerpt": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-tesla-spacex-mega-235444239.html?.tsrc=rss",
+   "published": "2026-12-08T23:54:44+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "테슬라와 스페이스X의 메가 합병이 무산된 이유와 향후 관계에 대해 다뤘다."
    ],
    "tone": "neu"
   },
@@ -155,6 +311,23 @@
     "그는 인플레이션 완화로 금리 인하가 예상보다 빨리 올 것이라고 전망했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "f0ecfcd8cbd24db9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "'It's Literally War': Senator Kevin Cramer Says Jensen Huang Is 'Too Cozy' With China, Questions Nvidia CEO's Chip Export Stance",
+   "excerpt": "Quick Read Sen. Kevin Cramer (R-N.D.) criticized Nvidia CEO Jensen Huang over the company’s business with China, saying Huang is \"too cozy and comfortable with China\" and is underestimating the national security risks of exporting advanced AI chips. Huang defended...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/literally-war-senator-kevin-cramer-230006333.html?.tsrc=rss",
+   "published": "2026-12-08T23:00:06+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "케빈 크레이머 상원의원은 젠슨 황 CEO가 중국에 지나치게 우호적이라고 비판했다고 전했다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "4cf07d09515cd627",
@@ -1445,22 +1618,6 @@
     "스페이스X의 자금 수요와 테슬라와의 합병 협상 종료를 다뤘다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "7d3361f123f9c9df",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "A Historically Bad Month For Nvidia. It Was The Most Bought Stock.",
-   "excerpt": "Investors dumped the largest technology stocks in November, Schwab data showed. But they \"bought the dip\" in one big loser.",
-   "url": "https://finance.yahoo.com/m/2e0bb157-3334-3194-9163-8a306820527a/a-historically-bad-month-for.html?.tsrc=rss",
-   "published": "2026-12-08T20:54:24+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 3
   },
   {
    "id": "1e8f52e2f08d4e21",
@@ -79047,299 +79204,6 @@
     "아마존웹서비스는 리인벤트 행사에서 Trainium3SR 칩 패키지와 에르고 모델을 공개했다고 밝혔다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "96c1ad6b1b7d95cd",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Why Jensen Huang's Return to Nvidia Matters for Anthropic Stock Investors",
-   "excerpt": "Huang’s return removes a question mark hanging over one of Anthropic’s backers.",
-   "url": "https://www.fool.com/investing/2026/12/01/why-jensen-huangs-return-to-nvidia-matters-for-anthropic-stock-investors/?.tsrc=rss",
-   "published": "2026-12-02T00:30:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "젠슨 황의 엔비디아 복귀가 앤스로픽 주주들에게 갖는 의미를 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "dce0670e7cab9f66",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Warren Buffett, World’s Greatest Investor, Dies at Age 96",
-   "excerpt": "The “Oracle of Omaha” turned an ailing New England textile maker into one of the world’s leading corporations.",
-   "url": "https://finance.yahoo.com/m/df4803c7-29aa-32ad-b158-915574deb6ba/warren-buffett%2C-world%E2%80%99s.html?.tsrc=rss",
-   "published": "2026-12-02T00:29:00+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "투자자 워런 버핏이 96세를 일기로 별세했다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "3af21592ab7fb3a2",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Micron Has Deals for Most of Its 2027 HBM Supply. Now It Has to Ramp Up Production",
-   "excerpt": "Our article, Morgan Stanley’s 13 Best Data Center and Memory Stocks To Buy for 2027 placed Micron Technology, Inc. (NASDAQ:MU) sixth. Data center developers continue to commit money, but access to electricity increasingly determines when they can put it to work. In its October report, Powering Artificial Intelligence, the International Energy Agency said the largest […]",
-   "url": "https://finance.yahoo.com/technology/ai/articles/micron-deals-most-2027-hbm-002834906.html?.tsrc=rss",
-   "published": "2026-12-02T00:28:34+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "마이크론은 2027년 HBM 공급 물량 대부분에 대한 계약을 확보했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "353066bab042cad7",
-   "kind": "youtube",
-   "source": "CNBC Television",
-   "author": "CNBC Television",
-   "title": "Bank of America CEO Brian Moynihan reacts to Warren Buffett's death",
-   "excerpt": "Brian Moynihan, Bank of America CEO, joins CNBC's Becky Quick with reaction to billionaire investor Warren Buffett's death.",
-   "url": "https://www.youtube.com/watch?v=_my0pjrWS-Y",
-   "published": "2026-12-02T00:24:24+00:00",
-   "tickers": [
-    "BAC"
-   ],
-   "summary_ko": [
-    "뱅크오브아메리카의 CEO 브라이언 모이니핸이 워런 버핏의 사망에 대한 반응을 전했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "e4c1a4e995f5bb40",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "What Does Cerebras Systems (CBRS) Partnership Mean For Its AI Infrastructure Push?",
-   "excerpt": "Cerebras Systems (NasdaqGS: CBRS) and Nvidia announced a multiyear partnership to integrate their AI hardware and software platforms. The agreement focuses on combining Cerebras wafer scale systems with Nvidia GPUs to support advanced AI agentic inference workloads. Both companies plan to align key software stacks so customers can run agent based AI applications across joint Cerebras and Nvidia infrastructure. The Cerebras and Nvidia AI agentic inference partnership is only one piece of the...",
-   "url": "https://finance.yahoo.com/technology/ai/articles/does-cerebras-systems-cbrs-partnership-001918705.html?.tsrc=rss",
-   "published": "2026-12-02T00:19:18+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "세레브라스 시스템즈와 엔비디아가 AI 하드웨어 및 소프트웨어 통합을 위한 다년 파트너십을 발표했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "d8ceb9380976a2e6",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Cerebras Shares Jump 17% as Nvidia Turns AI Chip Rival Into Partner",
-   "excerpt": "Cerebras Systems (NASDAQ: $CBRS) shares closed 17.3% higher Tuesday after the AI chipmaker announced a multiyear pa...",
-   "url": "https://www.cryptoprowl.com/releases/cerebras-shares-jump-17-as-nvidia-turns-ai-chip-rival-into-partner-8171?.tsrc=rss",
-   "published": "2026-12-02T00:19:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아가 AI 칩 라이벌을 파트너로 전환하면서 세레브라스 주가가 상승했다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "a58b5a550b5d3f50",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Broadcom Sees $21.7 Billion in Quarterly AI Chip Sales. What About Margins?",
-   "excerpt": "Our latest list, J.P. Morgan’s AI Playbook for 2027: 10 Stocks to Watch and Why, placed Broadcom Inc. (NASDAQ:AVGO) eighth. J.P. Morgan presents a distinct approach to AI investing in its 2027 outlook. While the bank expects AI adoption to grow, it favors companies that can make money from the technology over those supplying the […]",
-   "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-sees-21-7-billion-001721827.html?.tsrc=rss",
-   "published": "2026-12-02T00:17:21+00:00",
-   "tickers": [
-    "AVGO"
-   ],
-   "summary_ko": [
-    "브로드컴의 분기 AI 칩 매출이 217억 달러에 달했다고 다뤘다.",
-    "JP모건의 2027년 AI 플레이북에서 브로드컴이 8위에 올랐다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "9f9370d4163c7ab2",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "NIO (NYSE:NIO) Stock Falls After Q3 Results Expose Lingering Losses",
-   "excerpt": "NIO came into this Q3 2026 earnings release as the electric vehicle hopeful that many investors still frame as a future growth story rather than a current profit machine. The stock had already retreated over the past three months, and the latest session added more pressure with a 7.3% slide to US$2.68. The headline is not about revenue this time. It is the strain between ongoing net losses and a balance sheet that still carries more cash than debt, while a rising debt to equity ratio over...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nio-nyse-nio-stock-falls-001701810.html?.tsrc=rss",
-   "published": "2026-12-02T00:17:01+00:00",
-   "tickers": [
-    "NIO"
-   ],
-   "summary_ko": [
-    "니오는 3분기 실적에서 지속적인 순손실이 드러나며 주가가 하락했다고 밝혔다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "b0ae5af2dc04c1e9",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "AMD’s Data Center Sales Nearly Doubled. Now Helios Has to Scale",
-   "excerpt": "We recently published J.P. Morgan’s AI Playbook for 2027: 10 Stocks to Watch and Why. Advanced Micro Devices, Inc. (NASDAQ:AMD) ranked ninth on the list. J.P. Morgan presents a distinct approach to AI investing in its 2027 outlook. While the bank expects AI adoption to grow, it favors companies that can make money from the […]",
-   "url": "https://finance.yahoo.com/technology/ai/articles/amd-data-center-sales-nearly-001647927.html?.tsrc=rss",
-   "published": "2026-12-02T00:16:47+00:00",
-   "tickers": [
-    "AMD"
-   ],
-   "summary_ko": [
-    "AMD의 데이터센터 매출이 거의 두 배로 증가했다고 다뤘다.",
-    "JP모건의 2027년 AI 플레이북에서 AMD가 9위에 올랐다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "713bbe5afdb3c26e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Apple (AAPL) Stock Sees Modest Fair Value Lift As Analysts Split On Margins",
-   "excerpt": "Apple’s updated fair value price target has shifted from US$339.04 to US$347.36 in the latest analyst model. This change reflects how recent Street research is weighing resilient iPhone demand, softer Services growth and higher memory costs, which has led to a wide spread of bullish and bearish targets across the stock. Read on to see how to interpret these moving targets and what to watch as Apple’s story continues to evolve. Stay updated as the Fair Value for Apple shifts by adding it to...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-sees-modest-001554726.html?.tsrc=rss",
-   "published": "2026-12-02T00:15:54+00:00",
-   "tickers": [
-    "AAPL"
-   ],
-   "summary_ko": [
-    "애널리스트들의 마진 전망이 엇갈리는 가운데 애플의 적정 주가 목표치가 소폭 상향 조정되었다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "e7a9f7483f6dcb59",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "AWS Sales Jumped 39%. Can Amazon’s AI Spending Pay Off?",
-   "excerpt": "Amazon.com, Inc. (NASDAQ:AMZN) came in tenth in J.P. Morgan’s AI Playbook for 2027: 10 Stocks to Watch and Why. J.P. Morgan presents a distinct approach to AI investing in its 2027 outlook. While the bank expects AI adoption to grow, it favors companies that can make money from the technology over those supplying the infrastructure. […]",
-   "url": "https://finance.yahoo.com/technology/ai/articles/aws-sales-jumped-39-amazon-001534650.html?.tsrc=rss",
-   "published": "2026-12-02T00:15:34+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "아마존 웹서비스(AWS) 매출이 39% 급증했다고 다뤘다.",
-    "JP모건의 2027년 AI 플레이북에서 아마존이 10위에 올랐다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "4c147129f3cb9bf7",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Oklo (OKLO) Reaches Criticality At First DOE Authorized Private Greenfield Reactor",
-   "excerpt": "Oklo (NYSE:OKLO) reported that its Groves Isotope Test Reactor achieved initial criticality on privately owned greenfield land. The reactor is the first to reach criticality under a U.S. Department of Energy authorization on a privately held site. Management framed the Groves reactor as a key step toward commercial advanced nuclear deployment across future Oklo projects in the U.S. The Groves Isotope Test Reactor milestone sits alongside a wider set of findings from ongoing research into...",
-   "url": "https://finance.yahoo.com/energy/articles/oklo-oklo-reaches-criticality-first-001518087.html?.tsrc=rss",
-   "published": "2026-12-02T00:15:18+00:00",
-   "tickers": [
-    "OKLO"
-   ],
-   "summary_ko": [
-    "오클로는 민간 부지에서 미 에너지부 승인을 받은 원자로가 최초로 임계에 도달했다고 밝혔다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "33d9de65dd071375",
-   "kind": "youtube",
-   "source": "CNBC Television",
-   "author": "CNBC Television",
-   "title": "Remembering the life of Warren Buffett as the Oracle of Omaha dies at 96",
-   "excerpt": "Remembering the life of Warren Buffett, one of the world’s richest and most respected investors, who died at the age of 96 on Tuesday.",
-   "url": "https://www.youtube.com/watch?v=v8Nh_TD9SUw",
-   "published": "2026-12-02T00:15:02+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "세계적인 투자자 워런 버핏이 96세의 나이로 별세한 것을 추모하는 내용을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "8ea20789973550df",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Intel Sees Data Center Chip Shortage Lasting Into 2027 Despite Capacity Push",
-   "excerpt": "Intel (NASDAQ:INTC) expects data center supply constraints to persist through the first half of 2027, even as it plans to more than double capacity for its Granite Rapids server processors, Chief Financial Officer Dave Zinsner said at a UBS event. Zinsner said Intel had increased output in 2026 by",
-   "url": "https://www.marketbeat.com/instant-alerts/event-intel-sees-data-center-chip-shortage-lasting-into-2027-despite-capacity-push-2026-12-01/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-   "published": "2026-12-02T00:14:06+00:00",
-   "tickers": [
-    "INTC"
-   ],
-   "summary_ko": [
-    "인텔은 2027년 상반기까지 데이터센터 공급 제약이 지속될 것으로 예상한다고 밝혔다.",
-    "그라니트 래피즈 서버 프로세서 용량을 두 배 이상 늘릴 계획이라고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "feba18848f78749d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "SK hynix Soars 20% in a Week as Memory Stocks Rebound and It Doubles Its Buyback",
-   "excerpt": "Key TakeawaysSK hynix shares rose 20% in the week to Dec. 1 as memory stocks rebounded, with Sandisk up 20% and Micron also higher.",
-   "url": "https://www.tikr.com/blog/sk-hynix-soars-20-in-a-week-as-memory-stocks-rebound-and-it-doubles-its-buyback?ref=yahoofinance&tlnk=yf-261202-hp29hh2c&.tsrc=rss",
-   "published": "2026-12-02T00:07:12+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "메모리 반도체 주식들의 반등 속에서 SK하이닉스 주가가 일주일 동안 20% 급등했다고 보도했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "9a75d909e0c9d1bb",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Soprano Expands Microsoft Entra MFA Support with Launch of Bring Your Own Telephony",
-   "excerpt": "Australian automated communications technology company Soprano Design has become the first provider to launch Bring Your Own Telephony (BYOT) for Microsoft Entra, enabling organisations to deliver SMS and Voice multi-factor authentication (MFA) through their own telephony provider arrangements while providing access to a comprehensive enterprise communications platform.",
-   "url": "https://finance.yahoo.com/technology/articles/soprano-expands-microsoft-entra-mfa-000700650.html?.tsrc=rss",
-   "published": "2026-12-02T00:07:00+00:00",
-   "tickers": [
-    "MSFT"
-   ],
-   "summary_ko": [
-    "소프라노 디자인이 마이크로소프트 앤트라를 위한 자체 음성 연동 지원을 출시했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "99bf5e5c3b3695cb",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Apple chair and former CEO Tim Cook says Buffett was 'one of a kind'",
-   "excerpt": "Apple chair Tim Cook offers honors Warren Buffett.",
-   "url": "https://finance.yahoo.com/technology/article/apple-chair-and-former-ceo-tim-cook-says-buffett-was-one-of-a-kind-000542396.html?.tsrc=rss",
-   "published": "2026-12-02T00:05:42+00:00",
-   "tickers": [
-    "AAPL"
-   ],
-   "summary_ko": [
-    "애플 회장 겸 전 CEO 팀 쿡이 워런 버핏을 극찬하며 추모의 뜻을 전했다고 다뤘다."
-   ],
-   "tone": "neu"
   }
  ]
 }
