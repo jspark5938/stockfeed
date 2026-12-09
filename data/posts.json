@@ -1,6 +1,150 @@
 {
- "updated": "2026-12-09T10:00:39.729190+00:00",
+ "updated": "2026-12-09T10:30:32.554381+00:00",
  "posts": [
+  {
+   "id": "6a8d397bb6f5df1f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Sandisk’s CEO: DRAM Is “20 to 40x More Expensive Than NAND.” Good News for Sandisk, Less So for Micron",
+   "excerpt": "Key TakeawaysSandisk CEO David Goeckeler said DRAM costs 20x to 40x as much as NAND flash, so system designers have good reason to use flash wherever it can do the job. That trade favors Sandisk, which sells only NAND, over Micron, which got 76% of its fiscal 2026 revenue from DRAM.",
+   "url": "https://www.tikr.com/blog/sandisks-ceo-dram-is-20-to-40x-more-expensive-than-nand-good-news-for-sandisk-less-so-for-micron?ref=yahoofinance&tlnk=yf-261209-w8qwfvq5&.tsrc=rss",
+   "published": "2026-12-09T10:24:06+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "샌디스크 CEO는 DRAM이 NAND보다 20~40배 비싸다고 언급했다.",
+    "이러한 비용 차이가 NAND 전용 샌디스크에 유리하다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "3e08212c1f311683",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nvidia's Enron problem: Why JPMorgan says the comparison goes too far",
+   "excerpt": "Nvidia continues to be compared to Enron.",
+   "url": "https://finance.yahoo.com/markets/stocks/article/nvidias-enron-problem-why-jpmorgan-says-the-comparison-goes-too-far-101624681.html?.tsrc=rss",
+   "published": "2026-12-09T10:16:24+00:00",
+   "tickers": [
+    "NVDA",
+    "JPM"
+   ],
+   "summary_ko": [
+    "엔비디아가 엔론에 계속해서 비교되고 있는 상황을 다뤘다.",
+    "JP모건은 이러한 엔론과의 비교가 너무 나갔다고 진단했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "0a3edefdaef43f1b",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Ranking the \"Magnificent Seven\" for 2027: Here's My No. 1 Pick (Hint: It's Not Nvidia)",
+   "excerpt": "This stock is so much more than AI.",
+   "url": "https://www.fool.com/investing/2026/12/09/ranking-magnificent-seven-2027-no-1-pick-hint-not-nvidia-alphabet/?.tsrc=rss",
+   "published": "2026-12-09T10:15:01+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "2027년 매그니피센트 세븐 종목 중 엔비디아가 아닌 다른 종목을 1위로 꼽았다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "03ce4f0a009dc693",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Apple Stock And AI Infrastructure Leaders Worth A Closer Look",
+   "excerpt": "Wild swings in Asian tech shares, pressure on Nvidia and fresh questions around Tesla have pulled big U.S. technology leaders like Microsoft and Apple into sharper focus. Some investors see risk, while others see a reset that could reshape where the next leg of returns comes from. This article unpacks three large cap tech stocks exposed to that news flow and explains why each one may deserve a closer look right now. The three stocks covered below are only a small sample, and the full screen...",
+   "url": "https://finance.yahoo.com/technology/articles/apple-stock-ai-infrastructure-leaders-100802924.html?.tsrc=rss",
+   "published": "2026-12-09T10:08:02+00:00",
+   "tickers": [
+    "NVDA",
+    "TSLA",
+    "AAPL",
+    "MSFT"
+   ],
+   "summary_ko": [
+    "아시아 기술주 변동과 엔비디아 압박 등으로 대형 기술주가 주목받고 있음을 다뤘다.",
+    "일부 투자자는 이를 위험으로 보거나 향후 수익을 재정립할 기회로 본다고 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "125e98feb595408e",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Pfizer (PFE) Uses AI Gateway Backed By $24.7 Million Funding Round",
+   "excerpt": "Pfizer (NYSE:PFE) is using LiteLLM's open-source AI gateway as part of its enterprise-wide artificial intelligence program. LiteLLM disclosed a US$24.7m funding round to expand its infrastructure and team to serve large customers such as Pfizer. The platform lets Pfizer manage AI usage, model access and spending across multiple providers through a single governance layer. Pfizer's adoption of LiteLLM for centralized AI governance and cost control is an important data point to weigh against...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/pfizer-pfe-uses-ai-gateway-100544542.html?.tsrc=rss",
+   "published": "2026-12-09T10:05:44+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "summary_ko": [
+    "화이자가 전사적 AI 프로그램의 일환으로 오픈소스 AI 게이트웨이를 사용하고 있다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "ce947fe2a8c73a70",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Warren Buffett Admitted He Missed Out on Investing in Google Early. Alphabet Is Now Berkshire Hathaway's Fourth-Biggest Stock Holding.",
+   "excerpt": "Alphabet stock is down now, but there are reasons to suspect it will rebound.",
+   "url": "https://www.fool.com/investing/2026/12/09/warren-buffett-admitted-he-missed-google-alphabet-is-now-berkshire-hathaway-s-4th-biggest-stock-holding/?.tsrc=rss",
+   "published": "2026-12-09T10:05:02+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "워런 버핏이 초기 알파벳 투자 기회를 놓쳤다고 시인한 사실을 언급했다.",
+    "현재 알파벳은 버크셔 해서웨이의 4번째로 큰 주식 보유 종목이라고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "d23938eed9c1e998",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Broadcom Is Down Around 30% From Its High. Is It a Buy for 2027?",
+   "excerpt": "Broadcom’s business kept growing while its stock lost nearly a third of its value, and I think 2027 will decide whether that gap was a gift or a warning.",
+   "url": "https://www.fool.com/investing/2026/12/09/broadcom-is-down-around-30-from-its-high-is-it-a-buy-for-2027/?.tsrc=rss",
+   "published": "2026-12-09T10:05:02+00:00",
+   "tickers": [
+    "AVGO"
+   ],
+   "summary_ko": [
+    "브로드컴의 주가가 고점 대비 약 30% 하락한 상태임을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "ca69cd01bfa13d89",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Micron Promises “Strong Shareholder Return Starting December 9.” Can a $250 Billion Builder Afford It?",
+   "excerpt": "Key TakeawaysMicron CEO Sanjay Mehrotra promised “strong shareholder return starting December 9,” the day its CHIPS Act limits expire, even as it invests more than $250 billion in U. S.",
+   "url": "https://www.tikr.com/blog/micron-promises-strong-shareholder-return-starting-december-9-can-a-250-billion-builder-afford-it?ref=yahoofinance&tlnk=yf-261209-x2cjj837&.tsrc=rss",
+   "published": "2026-12-09T10:01:54+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "마이크론 CEO는 CHIPS법 한도가 만료되는 12월 9일부터 강력한 주주 환원을 약속했다고 전했다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "5d1533ac5b06f51d",
    "kind": "news",
@@ -13,9 +157,10 @@
    "tickers": [
     "BA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "보잉의 7,450억 달러 규모 수주 잔고에 대해 설명했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "fafa0257d16c8aec",
@@ -30,9 +175,10 @@
     "NVDA",
     "AVGO"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "엔비디아의 10-Q 보고서 제출 기한과 연준의 결정을 앞두고 시장 움직임을 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "fd811ab74848d64b",
@@ -46,9 +192,27 @@
    "tickers": [
     "GOOGL"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "구글이 기업용 크리에이티브 워크플로를 위한 나노 바나나 3를 출시했다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "e94de19a9acd9412",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nscale Axes $1.65 Billion Anyscale Deal in Deepening Cash Crunch",
+   "excerpt": "Nscale Plc is dropping a $1.65 billion deal for software startup Anyscale to help alleviate a cash crunch after the British data center startup hit delays in a crucial credit backstop with Nvidia Corp. and put off its initial public offering.",
+   "url": "https://finance.yahoo.com/technology/articles/nscale-axes-1-65-billion-092442824.html?.tsrc=rss",
+   "published": "2026-12-09T09:24:42+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔스케일이 현금 경색을 완화하기 위해 애니스케일과의 16억 5천만 달러 규모 거래를 중단했다고 다뤘다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "d27ba13fbc51ad95",
@@ -62,9 +226,10 @@
    "tickers": [
     "NVDA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "고릴라 테크놀로지가 인도 내 엔비디아 AI 인프라 자금 조달을 위해 대출을 모색 중이라고 전했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "ef10155dee5eeb7c",
@@ -78,9 +243,10 @@
    "tickers": [
     "BABA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "알리바바가 기업 중심의 AI 부서를 신설하기 위해 사업 구조조정에 나섰다는 보도를 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "62716d8d794d4c36",
@@ -94,9 +260,10 @@
    "tickers": [
     "NVDA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "노키아가 SK텔레콤, 엔비디아와 함께 AI-RAN 기능을 테스트하기 위해 협력한다고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "36695e9dc00bcbcf",
@@ -905,6 +1072,23 @@
     "인텔은 엔비디아가 AI 서버 CPU 점유율을 가져간다고 보았으나 AI 에이전트가 기회를 배가할 것으로 기대했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "0b1c33233538709a",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Could Meta Actually Climb 16%? Or Is Stifel Totally Wrong?",
+   "excerpt": "Key TakeawaysStifel initiated coverage of Meta Platforms on Dec. 7 with a Buy rating and a $765 price target, 16% above the Dec.",
+   "url": "https://www.tikr.com/blog/could-meta-actually-climb-16-or-is-stifel-totally-wrong?ref=yahoofinance&tlnk=yf-261209-42pvc3rw&.tsrc=rss",
+   "published": "2026-12-09T04:16:12+00:00",
+   "tickers": [
+    "META"
+   ],
+   "summary_ko": [
+    "Stifel은 메타 플랫폼스에 대해 매수 의견과 765달러의 목표주가를 제시하며 커버를 시작했다고 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "a6a3e9a941c88108",
@@ -78495,163 +78679,6 @@
    ],
    "summary_ko": [
     "12월 2일자 기업 뉴스를 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "473014f9b18cfa25",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia (NVDA) Stock Fell Again — and It's Fallen by 34% Over the Past 3 Months. Is It Finally a Bargain?",
-   "excerpt": "The chipmaker's business is still growing at breakneck speed, but it's facing some troubling questions.",
-   "url": "https://www.fool.com/investing/2026/12/02/nvidia-nvda-stock-fell-again-and-it-s-fallen-by-34-over-the-past-3-months-is-it-finally-a-bargain/?.tsrc=rss",
-   "published": "2026-12-02T10:29:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 주가가 하락세를 보인 가운데 사업은 여전히 성장을 지속하고 있다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "8fc45d7cc8a62504",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia, Alphabet, Oracle, and Meta Platforms Are Rattling Wall Street With This $20 Billion Warning",
-   "excerpt": "The people who know Nvidia, Alphabet, Oracle, and Meta Platforms best are sending all the wrong signals.",
-   "url": "https://www.fool.com/investing/2026/12/02/nvidia-alphabet-oracle-and-meta-platforms-rattle-wall-street-with-20-billion-warning/?.tsrc=rss",
-   "published": "2026-12-02T10:26:02+00:00",
-   "tickers": [
-    "NVDA",
-    "GOOGL",
-    "META",
-    "ORCL"
-   ],
-   "summary_ko": [
-    "주요 기술 기업들이 월가에 200억 달러 규모의 경고 신호를 보내고 있다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "88067a2087400625",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Donald Trump Jr.'s 1789 Capital backed 5 of the same AI companies as Nvidia, drawing Democratic concerns",
-   "excerpt": "Trump’s intervention to help reinstate Nvidia’s CEO has drawn attention to the overlap between the chipmaker’s investments and his family’s.",
-   "url": "https://finance.yahoo.com/technology/ai/articles/donald-trump-jr-1789-capital-101500849.html?.tsrc=rss",
-   "published": "2026-12-02T10:15:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "트럼프 주니어의 1789 캐피털이 엔비디아와 같은 AI 기업 5곳에 투자한 사실이 민주당의 우려를 낳았다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "26ecec3fe6f4e31b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Pfizer (PFE) Holds Its Infant Pneumonia Vaccine Edge After Rival Setback",
-   "excerpt": "Pfizer (NYSE:PFE) maintained an edge in pediatric pneumonia vaccines after Vaxcyte’s infant shot missed key immune-response targets against Pfizer’s product. Vaxcyte reported that its experimental candidate did not show superior immune responses in head-to-head measures with Pfizer’s established infant pneumonia vaccine. The setback follows recent attention on Pfizer’s in vivo CAR-T deals, which shifted focus back to the resilience of its pediatric vaccine franchise. Vaxcyte’s failure to top...",
-   "url": "https://finance.yahoo.com/healthcare/articles/pfizer-pfe-holds-infant-pneumonia-101022247.html?.tsrc=rss",
-   "published": "2026-12-02T10:10:22+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "summary_ko": [
-    "화이자는 백신 경쟁사의 유아용 폐렴구균 백신 후보가 주요 면역 반응 목표를 달성하지 못하면서 우위를 유지했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "8c59d29dca422108",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "US Futures Fall as Markets Assess Buffett’s Reported Death, Nvidia Scrutiny and Rising AI Spending: Dow Jones, S&P, Nasdaq, Wall Street",
-   "excerpt": "US equity futures traded mostly lower on Wednesday as the recent recovery in artificial intelligence-related stocks showed signs of slowing. Investors were also assessing reports of Warren Buffett’s death, congressional scrutiny of Nvidia (NASDAQ:NVDA) Chief Executive Jensen Huang and regulatory concerns surrounding Marvell Technology’s (NASDAQ:MRVL) proposed acquisition of Lumentum Holdings (NASDAQ:LITE).",
-   "url": "https://investorshub.advfn.com/market-news/article/41047/us-futures-fall-as-markets-assess-buffetts-reported-death-nvidia-scrutiny-and-rising-ai-spending-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
-   "published": "2026-12-02T10:10:18+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "미국 선물 주가가 하락세를 보인 가운데 AI 관련주 회복세가 둔화 조름을 보였다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "b9ddd90e74da2e3e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Infleqtion (INFQ) Stock Looks Overvalued Despite Its 53% Slump",
-   "excerpt": "Infleqtion has seen its stock rebound recently after a difficult stretch this year. This puts fresh attention on a simple question for you as an investor: given where the share price now sits, is the current market value of the business supported by its sales base? The stock is down about 53.0% year to date, which makes the link between today’s market value and the company’s sales profile particularly important. News around the Nvidia and memQ collaborations points to potential new use cases...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/infleqtion-infq-stock-looks-overvalued-100851772.html?.tsrc=rss",
-   "published": "2026-12-02T10:08:51+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "인플렉션 주가가 연초 대비 크게 하락했음에도 현재 시장 가치가 매출에 비해 고평가되었다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "3c34c2c1943ddad0",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "HPE and Nvidia expand AI agent management and cost visibility tools",
-   "excerpt": "New capabilities add governance, cost monitoring, and recovery controls as enterprises scale autonomous AI agents across critical workflows.",
-   "url": "https://www.verdict.co.uk/hpe-nvidia-ai-agent-management/?.tsrc=rss",
-   "published": "2026-12-02T10:05:37+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "HPE와 엔비디아가 기업들의 자율형 AI 에이전트 확장을 위해 관리 및 비용 가시성 도구를 확장했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "7386bda88beac0f0",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia’s CFO Says It Has to “Be Selective” With Neoclouds. That’s Bad News for CoreWeave",
-   "excerpt": "Key TakeawaysNvidia CFO Colette Kress said on Dec. 1 that Nvidia has to be selective with neoclouds, as a higher cost of capital has everyone rethinking their plans.",
-   "url": "https://www.tikr.com/blog/nvidias-cfo-says-it-has-to-be-selective-with-neoclouds-thats-bad-news-for-coreweave?ref=yahoofinance&tlnk=yf-261202-wffhhrx4&.tsrc=rss",
-   "published": "2026-12-02T10:05:26+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 CFO가 네오클라우드에 대해 신중해야 한다고 언급했다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "88a52eff22a37e49",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Stock Futures Turn Mixed As AI Stocks Retreat — MU, MRVL, NVDA, AMD In Focus",
-   "excerpt": "Brent and WTI futures climbed as attacks on shipping in the Strait of Hormuz fuelled concerns about potential supply disruptions.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-turn-mixed-as-ai-stocks-retreat-mu-mrvl-nvda-amd-in-focus/cN5TWXmR9p3?.tsrc=rss",
-   "published": "2026-12-02T10:01:11+00:00",
-   "tickers": [
-    "NVDA",
-    "AMD"
-   ],
-   "summary_ko": [
-    "AI 관련 주식이 주춤한 가운데 주식 선물 시장이 혼조세를 보였으며 마이크론, 마블, 엔비디아 등이 주목받았다고 다뤘다."
    ],
    "tone": "neu"
   }
