@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-09T01:00:37.078259+00:00",
+ "updated": "2026-12-09T01:30:29.034477+00:00",
  "posts": [
+  {
+   "id": "244c6c58186e1685",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "U.S. stock futures dip with Fed rate hike, Nvidia filing in focus",
+   "excerpt": "Investing.com-- U.S. stock futures fell on Tuesday evening as a recovery in technology shares lost steam before the conclusion of a Federal Reserve meeting where the central bank is widely expected to hike interest rates.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-dip-fed-010859861.html?.tsrc=rss",
+   "published": "2026-12-09T01:08:59+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "연방준비제도 회의를 앞두고 기술주 반등세가 주춤해지며 미국 주식 선물은 하락했다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "123e0315c2e40155",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia",
+   "excerpt": "A 320-stock fund sounds like a safe way to own all of tech, and its fee is only 0.09%. But the real price of VGT never shows up on a fee table, and retirees drawing income may feel it first.",
+   "url": "https://247wallst.com/investing/etf/2026/12/08/your-300000-in-vgt-holds-140505-in-apple-microsoft-and-nvidia/?.tsrc=rss",
+   "published": "2026-12-09T01:03:13+00:00",
+   "tickers": [
+    "NVDA",
+    "AAPL",
+    "MSFT"
+   ],
+   "summary_ko": [
+    "VGT 펀드의 자산 상당 부분이 애플, 마이크로소프트, 엔비디아에 집중되어 있음을 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "0518a869a9a7efe9",
    "kind": "youtube",
@@ -35,6 +71,23 @@
     "에어비앤비가 새로운 것을 발명하지 않았다는 점을 다뤘다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "3998121dfe542794",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "DOJ Case Increases Focus on What Nvidia Knew About ‘Beautiful Boss’",
+   "excerpt": "A freshly unsealed indictment by the US Justice Department is amplifying lawmakers’ concerns that Nvidia Corp.’s chips were being smuggled into China right under the noses of its senior leaders.",
+   "url": "https://finance.yahoo.com/technology/articles/doj-case-increases-focus-nvidia-003900093.html?.tsrc=rss",
+   "published": "2026-12-09T00:39:00+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "미국 법무부의 기소로 엔비디아 칩의 대중국 밀반입 의혹과 관련된 우려가 커졌다고 보도했다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "4293ad3c91448ffc",
@@ -2869,6 +2922,23 @@
    "tone": "neu"
   },
   {
+   "id": "71bb2ee551be7551",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "You Might Not Get Rich Buying Disney Stock Here, But It’s Still a Good Long-Term Buy",
+   "excerpt": "Disney (DIS) has strong price momentum and shares are trading at a new 3-year high. The stock is up nearly 25% over the past year. DIS maintains a 100% technical “Buy” from Barchart. Although its valuation is high, investors who enter the stock now should do fine over the long...",
+   "url": "https://www.barchart.com/story/news/9193062/you-might-not-get-rich-buying-disney-stock-here-but-its-still-a-good-long-term-buy?.tsrc=rss",
+   "published": "2026-12-08T19:20:03+00:00",
+   "tickers": [
+    "DIS"
+   ],
+   "summary_ko": [
+    "디즈니 주가가 3년 최고가에 근접하며 강한 모멘텀을 보이고 있다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
    "id": "7a7587c01c80f5b3",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -3057,6 +3127,23 @@
     "클라우드플레어가 네비우스의 AI 클라우드 내에 보안 서비스를 제공하게 되었다고 다뤘다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "93654da129d13b0f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "How to Play the Selloff in Arm Stock as OpenAI Sends Tech Names Into a Spiral",
+   "excerpt": "OpenAI’s revenue numbers have sent tech stocks, including Arm Holdings, down.",
+   "url": "https://www.barchart.com/story/news/9192913/how-to-play-the-selloff-in-arm-stock-as-openai-sends-tech-names-into-a-spiral?.tsrc=rss",
+   "published": "2026-12-08T19:06:20+00:00",
+   "tickers": [
+    "ARM"
+   ],
+   "summary_ko": [
+    "오픈AI의 실적 발표 여파로 암 홀딩스를 포함한 기술주들이 하락세를 보였다고 다뤘다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "21e34640d4fc245f",
@@ -79134,77 +79221,6 @@
     "경기 침체 시 신용카드 프로세서와 발행사의 사업 모델을 비교했다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "8f90a4ed130b457a",
-   "kind": "youtube",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Who should track Nvidia’s chips after the sale?",
-   "excerpt": "Mary Kissel, CEO of The Kissel Group and a former senior adviser to Secretary of State Mike Pompeo, tells veteran business journalist Deirdre Bosa that Nvidia cannot plead ignorance of where its chips end up, and that Washington has to say who decided not to enforce its own rules. Bosa pushes back: selling chips to Southeast Asia was not illegal, and the US government licensed chip sales to China. The debate took place the day Jensen Huang faced lawmakers behind closed doors. Huang has said no one told him. Bosa says plainly that it is not known whether Nvidia was smuggling. Presented by Factory. Featuring Mary Kissel, Chief Executive Officer, The Kissel Group Deirdre Bosa, Yahoo Finance Watch the full episode: Timestamps 0:00 American open-source AI is playing catch-up 1:04 Huang on Capit",
-   "url": "https://www.youtube.com/watch?v=sJJ2dme_ePw",
-   "published": "2026-12-02T01:30:14+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 칩의 판매처와 규정 집행 책임을 두고 토론을 다뤘다.",
-    "밀수 여부는 알려지지 않았으며 젠슨 황은 사전 통지를 받지 못했다고 주장했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "3eeada3e336790ff",
-   "kind": "youtube",
-   "source": "CNBC Television",
-   "author": "CNBC Television",
-   "title": "Brian Moynihan on Warren Buffett's 'thoughtfulness' and charitable giving",
-   "excerpt": "Bank of America CEO Brian Moynihan on Tuesday remembered Warren Buffett's \"thoughtfulness\" after the Oracle of Omaha died at 96. Moynihan said Buffett taught others to \"understand it's about opportunity, but you also have a duty — if you benefit by the opportunity, to make sure that you take care of those who can't benefit by it.\"",
-   "url": "https://www.youtube.com/watch?v=6y8xo3fuAcQ",
-   "published": "2026-12-02T01:15:32+00:00",
-   "tickers": [
-    "ORCL",
-    "BAC"
-   ],
-   "summary_ko": [
-    "뱅크오브아메리카 CEO 브라이언 모이니핸은 워런 버핏의 사려 깊음과 기부 활동을 회상했다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "1c7a3d0b14a547af",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Micron (MU) Stock Gets Fair Value Trim As Analysts Split On AI Memory Demand",
-   "excerpt": "Micron Technology is back in focus after analysts trimmed their fair value estimate from US$1,560.57 to US$1,503.02, signaling a modest reset in what they see as the stock's intrinsic worth. Behind this shift is a wide split in opinion, with price targets stretching from around US$775 on the cautious side to US$3,000 at the high end as analysts weigh AI driven memory demand against supply and margin risks. Read on to see how to track these changing views and what they might mean for your own...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-stock-gets-fair-011143214.html?.tsrc=rss",
-   "published": "2026-12-02T01:11:43+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "분석가들이 마이크론 테크놀로지의 적정 가치 추정치를 하향 조정했다고 전했다.",
-    "이는 AI 메모리 수요를 두고 공급 및 마진 위험과 엇갈리는 전망을 반영한 결과라고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "46e548d0e1d8058c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Eli Lilly: 3 Key Takeaways for Long-Term Investors",
-   "excerpt": "Lilly is betting big on next-generation therapies and oncology to diversify beyond its obesity franchise.",
-   "url": "https://www.fool.com/earnings/takeaways/2026/12/01/eli-lilly-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-   "published": "2026-12-02T01:08:32+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "summary_ko": [
-    "릴리는 비만 치료제 사업을 넘어 차세대 치료제와 종양학 분야에 크게 투자하고 있다고 다뤘다."
-   ],
-   "tone": "pos"
   }
  ]
 }
