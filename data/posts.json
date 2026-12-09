@@ -1,6 +1,43 @@
 {
- "updated": "2026-12-09T12:30:31.928657+00:00",
+ "updated": "2026-12-09T12:44:49.866742+00:00",
  "posts": [
+  {
+   "id": "7319e144735d2487",
+   "kind": "youtube",
+   "source": "Bloomberg Television",
+   "author": "Bloomberg Television",
+   "title": "Trump Reportedly Demands Rate Cut Ahead of Fed Decision",
+   "excerpt": "President Donald Trump wrote directly to members of the Federal Reserve’s Board of Governors urging them to lower rates, CNBC and the New York Times reported, escalating his ongoing pressure campaign to get the US central bank to abandon what’s widely expected to be a rate hike Wednesday. Technology stocks dragged equity markets lower ahead of Wednesday’s US interest rate decision as traders waited for Nvidia's quarterly filing and Broadcom earnings to clear key hurdles for the sector. And Bloomberg's third annual Women, Money & Power event in London convenes some of the world's most influential female leaders to set the agenda for finance, markets and investing in 2027 and beyond. Today's guests: Jumana Saleheen, Vanguard, Chief European Economist. -- \"The Pulse With Francine Lacqua\" is a",
+   "url": "https://www.youtube.com/watch?v=VI4DDI3e9Yg",
+   "published": "2026-12-09T12:32:04+00:00",
+   "tickers": [
+    "NVDA",
+    "AVGO"
+   ],
+   "summary_ko": [
+    "트럼프 대통령이 연준 이사들에게 금리 인하를 촉구했다고 언론들이 보도했다.",
+    "금리 결정을 앞두고 엔비디아와 브로드컴 실적 발표를 기다리며 기술주가 하락했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "0c9c9fe80abd270b",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "JPMorgan lists best European building materials stocks for 2027",
+   "excerpt": "Investin.com -- The European Building Materials sector had a difficult 2026, falling 9% and underperforming the broader market by roughly 20 percentage points. The Heavyside sub-sector dropped around 16%, while Lightside fell approximately 3%.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-lists-best-european-building-123114859.html?.tsrc=rss",
+   "published": "2026-12-09T12:31:14+00:00",
+   "tickers": [
+    "JPM"
+   ],
+   "summary_ko": [
+    "JP모건이 2027년 유럽 건축 자재 종목들을 다뤘다.",
+    "유럽 건축 자재 섹터는 2026년에 부진한 실적을 기록했다고 전했다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "a4e9bd6428bcb949",
    "kind": "news",
@@ -15,6 +52,23 @@
    ],
    "summary_ko": [
     "미 의회가 엔비디아를 향한 검증이 강화되는 가운데 AI 칩 수출 규제를 강화하는 법안들을 추진했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "53a79512f840f045",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Apple opens first European developer centre in Berlin",
+   "excerpt": "The facility joins similar developer hubs in Bengaluru, Cupertino, Shanghai and Singapore, with an additional centre scheduled to open in Türkiye next year.",
+   "url": "https://www.investmentmonitor.ai/news/apple-first-european-developer-centre-berlin/?.tsrc=rss",
+   "published": "2026-12-09T12:23:59+00:00",
+   "tickers": [
+    "AAPL"
+   ],
+   "summary_ko": [
+    "애플이 베를린에 첫 유럽 개발자 센터를 열었다고 전했다."
    ],
    "tone": "neu"
   },
@@ -138,6 +192,41 @@
     "마블과 인텔 모두 AI 데이터 센터 붐의 수혜를 노리고 있으나 서로 다른 접근 방식을 취하고 있다고 다뤘다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "9fb56fcf596c5760",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Cloudflare (NET) On Nebius AI Deal Has Valuation Back In Focus",
+   "excerpt": "Cloudflare (NET) just signed a partnership with Nebius that plugs its global edge security network directly into Nebius AI cloud, giving enterprise customers integrated tools for deploying and protecting AI applications at scale. Cloudflare’s recent partnership headlines build on strong momentum, with a 1 month share price return of 39.91% and a year to date share price gain of 91.82%. This performance reflects strong enthusiasm for its AI and security story. Scan other AI-focused...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-net-nebius-ai-deal-121359907.html?.tsrc=rss",
+   "published": "2026-12-09T12:13:59+00:00",
+   "tickers": [
+    "NET"
+   ],
+   "summary_ko": [
+    "클라우드플레어가 네비우스와 파트너십을 체결해 AI 애플리케이션 보안을 지원한다고 밝혔다.",
+    "최근 주가 상승은 AI와 보안에 대한 기대감을 반영한다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "c458fbde31282686",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "What's Going To Happen With Palantir Stock Soon?",
+   "excerpt": "Palantir Technologies stock closed at about $184 on Tuesday, December 8, about 12% below its highest close of the past year. In November, management raised its forecast for 2026 revenue to about $8.53 billion, from $8.15 billion in August. Below are the events most likely to move Palantir stock over the next six months.",
+   "url": "https://www.trefis.com/stock/pltr/articles/632413/what-s-going-to-happen-with-palantir-stock-soon/2026-12-09?.tsrc=rss",
+   "published": "2026-12-09T12:13:07+00:00",
+   "tickers": [
+    "PLTR"
+   ],
+   "summary_ko": [
+    "팔란티어 경영진이 2026년 매출 전망치를 상향 조정했다고 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "9a838b5d43f2dfed",
@@ -470,6 +559,24 @@
    "tone": "neu"
   },
   {
+   "id": "d25b9db01c542ebe",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Micron Stock Joins AI Rivals Trapped In the Nvidia Danger Zone",
+   "excerpt": "Nvidia’s 10-Q seems to be hanging over the entire tech space, and it could be a lose-lose scenario.",
+   "url": "https://finance.yahoo.com/m/0aaed7c4-365d-3c6b-bb25-679954acd633/micron-stock-joins-ai-rivals.html?.tsrc=rss",
+   "published": "2026-12-09T11:42:00+00:00",
+   "tickers": [
+    "NVDA",
+    "MU"
+   ],
+   "summary_ko": [
+    "마이크론 주식이 엔비디아와 관련된 기술주 분위기 속에 언급되었다."
+   ],
+   "tone": "neu"
+  },
+  {
    "id": "382bfd775852cffc",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -504,6 +611,23 @@
    "tone": "neg"
   },
   {
+   "id": "219ef0db8dd88cf7",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Can NASA's GDC Contract Expand Rocket Lab's Spacecraft Business?",
+   "excerpt": "RKLB's NASA GDC award puts Photon's science capabilities in focus and is likely to support further government spacecraft contracts.",
+   "url": "https://finance.yahoo.com/technology/articles/nasas-gdc-contract-expand-rocket-113600213.html?.tsrc=rss",
+   "published": "2026-12-09T11:36:00+00:00",
+   "tickers": [
+    "RKLB"
+   ],
+   "summary_ko": [
+    "로켓랩의 NASA 계약이 추가적인 정부 계약을 지원할 것이라고 전망했다."
+   ],
+   "tone": "pos"
+  },
+  {
    "id": "57bede84a823ffaa",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -517,6 +641,26 @@
    ],
    "summary_ko": [
     "스페이스X와의 합병 협상 종료 후 두 곳의 회사가 테슬라 투자의견을 하향 조정했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "fd421ff5dbf5975c",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nvidia, Broadcom, ASML, AeroVironment, GameStop, and More Stocks That Explain Today’s Market",
+   "excerpt": "Nvidia slides ahead of the deadline for its 10-Q filing, and Broadcom falls ahead of its fourth-quarter earnings scheduled for after the close of trading Wednesday.",
+   "url": "https://finance.yahoo.com/m/f94f232b-66ef-3d10-96f5-61c2492c1c29/nvidia%2C-broadcom%2C-asml%2C.html?.tsrc=rss",
+   "published": "2026-12-09T11:35:00+00:00",
+   "tickers": [
+    "NVDA",
+    "AVGO",
+    "ASML"
+   ],
+   "summary_ko": [
+    "엔비디아는 10-Q 보고서 제출을 앞두고 하락했다고 전했다.",
+    "브로드컴은 4분기 실적 발표를 앞두고 주가가 하락했다고 다뤘다."
    ],
    "tone": "neg"
   },
@@ -690,6 +834,24 @@
    ],
    "summary_ko": [
     "일라이 릴리가 뛰어난 성장성과 비만 치료제 리더십을 바탕으로 더 나은 성장주로 평가받았다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "69d69b7e707c79b8",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Broadcom Earnings Are Wednesday. How It Could Win From Nvidia’s Turmoil.",
+   "excerpt": "Wall Street analysts project adjusted earnings per share of $3.83, nearly doubling from $1.95 last year.",
+   "url": "https://finance.yahoo.com/m/04658eda-d738-36b0-8727-41d5b77cc32d/broadcom-earnings-are.html?.tsrc=rss",
+   "published": "2026-12-09T11:16:00+00:00",
+   "tickers": [
+    "NVDA",
+    "AVGO"
+   ],
+   "summary_ko": [
+    "월스트리트 애널리스트들은 브로드컴의 조정 주당순이익이 크게 증가할 것으로 전망했다."
    ],
    "tone": "pos"
   },
@@ -2038,6 +2200,23 @@
    "tone": "neu"
   },
   {
+   "id": "1b1bf6c1f229f32e",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Trump Says Nvidia “Is (Was!) Perhaps the Most Important Company in the World.” Here’s What Its Multiple Says",
+   "excerpt": "Key TakeawaysPresident Trump praised Sen. Ted Cruz for defending Nvidia, but put it in the past tense as perhaps the world’s most important company.",
+   "url": "https://www.tikr.com/blog/trump-says-nvidia-is-was-perhaps-the-most-important-company-in-the-world-heres-what-its-multiple-says?ref=yahoofinance&tlnk=yf-261209-6ph3pr7m&.tsrc=rss",
+   "published": "2026-12-09T06:02:27+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "트럼프가 엔비디아를 언급하며 과거의 중요성에 대해 발언했다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
    "id": "55c56ea4c9311776",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -2127,6 +2306,23 @@
     "윙이 드론 기단을 운영하고 도어대시는 앱을 통해 주문과 결제를 통합하는 방안을 다뤘다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "70c8c821347f4fda",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tesla “Should Be Down 60 to 80 Percent,” Warns Scott Galloway. Without SpaceX, Here’s What the Car Business Is Worth",
+   "excerpt": "Key TakeawaysTesla lost about $168 billion of market value on Monday after it and SpaceX called off their merger talks. Tesla traded at 173x forward earnings on Dec.",
+   "url": "https://www.tikr.com/blog/tesla-should-be-down-60-to-80-percent-warns-scott-galloway-without-spacex-heres-what-the-car-business-is-worth?ref=yahoofinance&tlnk=yf-261209-878c4g85&.tsrc=rss",
+   "published": "2026-12-09T05:41:45+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "테슬라와 스페이스X의 합병 무산 이후 테슬라 시가총액이 크게 감소했다고 전했다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "2839eb6e146dadfa",
@@ -78768,142 +78964,6 @@
    ],
    "summary_ko": [
     "최근 옵션 시장의 움직임을 바탕으로 ASML 주가에 주목할 필요가 있다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "14d20d9ebfda041e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Trump Floats a Government Stake in Nvidia. What It Could Mean for Your Shares.",
-   "excerpt": "If you own Nvidia, the question is what a government stake in the company would mean for your shares.",
-   "url": "https://www.fool.com/investing/2026/12/02/trump-floats-a-government-stake-in-nvidia-what-it-could-mean-for-your-shares/?.tsrc=rss",
-   "published": "2026-12-02T12:41:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "트럼프가 엔비디아의 정부 지분 보유 가능성을 제기했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "8ac31fa3efbed23a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia stock could rebound as Jensen survives congressional scrutiny, Lynx says",
-   "excerpt": "Investing.com -- Nvidia (NASDAQ: NVDA) may be approaching a turning point as CEO Jensen Huang emerges relatively unscathed from an 11-hour congressional hearing, potentially easing concerns that the company’s leadership could become collateral damage in Washington’s escalating scrutiny of AI chip exports to China.",
-   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-stock-could-rebound-jensen-124056091.html?.tsrc=rss",
-   "published": "2026-12-02T12:40:56+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "링크스는 젠슨 황이 의회 청문회를 무사히 넘기면서 엔비디아 주가가 반등할 수 있다고 전망했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "ff7412fba19ba66f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Apple scores major victory in $502 million legal battle",
-   "excerpt": "The UK Supreme Court overturned a licensing payment order involving Optis Cellular Technology, sending the case back to the High Court.",
-   "url": "https://finance.yahoo.com/technology/articles/apple-scores-major-victory-502-123745355.html?.tsrc=rss",
-   "published": "2026-12-02T12:37:45+00:00",
-   "tickers": [
-    "AAPL"
-   ],
-   "summary_ko": [
-    "영국 대법원이 옵티스 셀룰러와의 라이선스 소송에서 애플의 손을 들어주었다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "5fbbbe68514edc77",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "My first Tesla Cybercab ride was nearly flawless —even when an accident blocked the road",
-   "excerpt": "I took my first ride in Tesla's (TSLA) Cybercab in Austin, Texas, and for 20 minutes I didn't have to care about the road at all. Honestly, it was close to flawless.",
-   "url": "https://finance.yahoo.com/markets/stocks/article/my-first-tesla-cybercab-ride-was-nearly-flawless-even-when-an-accident-blocked-the-road-123640723.html?.tsrc=rss",
-   "published": "2026-12-02T12:36:40+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라의 사이버캐브를 처음 탑승한 결과 거의 완벽했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "b953d09bf8046def",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "My first Tesla Cybercab ride was nearly flawless — even when an accident blocked the road",
-   "excerpt": "I took my first ride in Tesla's (TSLA) Cybercab in Austin, Texas, and for 20 minutes I didn't have to care about the road at all. Honestly, it was close to flawless.",
-   "url": "https://finance.yahoo.com/markets/stocks/article/my-first-tesla-cybercab-ride-was-nearly-flawless--even-when-an-accident-blocked-the-road-131308828.html?.tsrc=rss",
-   "published": "2026-12-02T12:36:40+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라의 사이버캐브를 직접 탑승해 본 소감과 함께 전반적으로 훌륭했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "7ed067a7864aa4f8",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Infinity Makes NVIDIA Nemotron 3.5 Super VL up to 3.9X Faster on NVIDIA DGX Station for Windows",
-   "excerpt": "SAN FRANCISCO, December 02, 2026--Infinity Makes NVIDIA Nemotron 3.5 Super VL up to 3.9X Faster on NVIDIA DGX Station for Windows",
-   "url": "https://finance.yahoo.com/technology/ai/articles/infinity-makes-nvidia-nemotron-3-123500533.html?.tsrc=rss",
-   "published": "2026-12-02T12:35:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "인피니티는 윈도우용 엔비디아 DGX 스테이션에서 Nemotron 3.5 Super VL의 속도를 최대 3.9배 높였다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "a1b2d7b20e35d0d1",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "ServiceNow expands AWS partnership for AI agent governance",
-   "excerpt": "The integration is part of an expanded partnership between ServiceNow and AWS, linking the Super Intelligence Control Tower with Amazon Bedrock AgentCore.",
-   "url": "https://www.verdict.co.uk/servicenow-expands-aws-partnership/?.tsrc=rss",
-   "published": "2026-12-02T12:34:56+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "서비스나우가 AI 에이전트 거버넌스를 위해 AWS와의 파트너십을 확대했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "b5147453d8ed093f",
-   "kind": "youtube",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "LIVE: Takeaways from Jensen Huang on Capitol Hill",
-   "excerpt": "Takeaways from Jensen Huang on Capitol Hill Yahoo Finance's team breaks down Jensen Huang's week on Capitol Hill, including his public testimony before the Senate Banking Committee. Julie Hyman, Pras Subramanian, Jake Conley, Brian Sozzi and Brooke DiPalma go through the takeaways: what the Nvidia chief executive was asked, what he said, and what it could mean for Nvidia, its customers and investors. Featuring Julie Hyman, Host, Yahoo Finance Pras Subramanian, Senior Reporter, Yahoo Finance Jake Conley, Breaking Business News Reporter, Yahoo Finance Brian Sozzi, Executive Editor, Yahoo Finance Brooke DiPalma, Senior Reporter, Yahoo Finance #JensenHuang #Nvidia #Senate #ExportControls #YahooFinance == AlphaSpace by Yahoo Finance: A Professional-Grade Investment Platform Built for Everyday I",
-   "url": "https://www.youtube.com/watch?v=RkIIFFaeoKg",
-   "published": "2026-12-02T12:31:20+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "야후 파이낸스 팀이 엔비디아 CEO의 상원 청문회 증언 내용과 그 의미를 분석했다고 전했다."
    ],
    "tone": "neu"
   }
