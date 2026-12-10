@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:30:33.787395+00:00",
+ "updated": "2026-12-10T03:43:03.746409+00:00",
  "trends": [
   {
    "ticker": "NVO",
@@ -117,8 +117,8 @@
    "ticker": "MU",
    "name_ko": "마이크론",
    "mentions_24h": 55,
-   "mentions_prev_24h": 37,
-   "ratio": 1.49
+   "mentions_prev_24h": 36,
+   "ratio": 1.53
   },
   {
    "ticker": "JPM",
@@ -165,15 +165,15 @@
   {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 203,
+   "mentions_24h": 204,
    "mentions_prev_24h": 202,
-   "ratio": 1.0
+   "ratio": 1.01
   },
   {
-   "ticker": "AAPL",
-   "name_ko": "애플",
-   "mentions_24h": 27,
-   "mentions_prev_24h": 27,
+   "ticker": "INTC",
+   "name_ko": "인텔",
+   "mentions_24h": 12,
+   "mentions_prev_24h": 12,
    "ratio": 1.0
   },
   {
@@ -212,11 +212,11 @@
    "ratio": 0.97
   },
   {
-   "ticker": "INTC",
-   "name_ko": "인텔",
-   "mentions_24h": 11,
-   "mentions_prev_24h": 12,
-   "ratio": 0.92
+   "ticker": "AAPL",
+   "name_ko": "애플",
+   "mentions_24h": 26,
+   "mentions_prev_24h": 27,
+   "ratio": 0.96
   },
   {
    "ticker": "RKLB",
@@ -247,18 +247,32 @@
    "ratio": 0.85
   },
   {
-   "ticker": "AMZN",
-   "name_ko": "아마존",
-   "mentions_24h": 59,
-   "mentions_prev_24h": 71,
-   "ratio": 0.83
-  },
-  {
    "ticker": "PFE",
    "name_ko": "화이자",
    "mentions_24h": 5,
    "mentions_prev_24h": 6,
    "ratio": 0.83
+  },
+  {
+   "ticker": "AMZN",
+   "name_ko": "아마존",
+   "mentions_24h": 58,
+   "mentions_prev_24h": 72,
+   "ratio": 0.81
+  },
+  {
+   "ticker": "DELL",
+   "name_ko": "델",
+   "mentions_24h": 8,
+   "mentions_prev_24h": 10,
+   "ratio": 0.8
+  },
+  {
+   "ticker": "WMT",
+   "name_ko": "월마트",
+   "mentions_24h": 7,
+   "mentions_prev_24h": 9,
+   "ratio": 0.78
   },
   {
    "ticker": "PLTR",
@@ -282,22 +296,8 @@
    "ratio": 0.71
   },
   {
-   "ticker": "DELL",
-   "name_ko": "델",
-   "mentions_24h": 7,
-   "mentions_prev_24h": 10,
-   "ratio": 0.7
-  },
-  {
    "ticker": "IONQ",
    "name_ko": "아이온큐",
-   "mentions_24h": 6,
-   "mentions_prev_24h": 9,
-   "ratio": 0.67
-  },
-  {
-   "ticker": "WMT",
-   "name_ko": "월마트",
    "mentions_24h": 6,
    "mentions_prev_24h": 9,
    "ratio": 0.67
@@ -326,7 +326,7 @@
   {
    "ticker": "TSLA",
    "name_ko": "테슬라",
-   "mentions_24h": 56,
+   "mentions_24h": 55,
    "mentions_prev_24h": 111,
    "ratio": 0.5
   },
