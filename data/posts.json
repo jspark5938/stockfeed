@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-10T09:30:32.692833+00:00",
+ "updated": "2026-12-10T10:00:41.273577+00:00",
  "posts": [
+  {
+   "id": "9f3a5434a6c13e08",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Amazon widens same-day grocery delivery to 3,000-plus US cities and towns",
+   "excerpt": "Prime members receive free same-day delivery on grocery orders above $25, and non-Prime customers can use the service for an additional fee.",
+   "url": "https://www.retail-insight-network.com/news/amazon-widens-same-day-grocery-delivery/?.tsrc=rss",
+   "published": "2026-12-10T09:29:56+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "summary_ko": [
+    "아마존이 미국 내 3천 개 이상의 도시에서 당일 식료품 배송 서비스를 확대했다고 다뤘다.",
+    "프라임 회원은 일정 금액 이상 주문 시 무료로 당일 배송을 받을 수 있다고 전했다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "3080ec870e4b80ea",
    "kind": "news",
@@ -5818,6 +5836,24 @@
    ],
    "summary_ko": [
     "브로드컴이 긍정적인 전망을 제시하며 매출과 순이익 예상치를 상회했다고 밝혔다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "c5e06c82092c42b0",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Broadcom stock climbs on strong outlook, revenue and earnings beats",
+   "excerpt": "Broadcom's results are a positive note for the AI trade.",
+   "url": "https://finance.yahoo.com/markets/article/broadcom-stock-climbs-on-strong-outlook-revenue-and-earnings-beats-094354142.html?.tsrc=rss",
+   "published": "2026-12-09T18:34:59+00:00",
+   "tickers": [
+    "AVGO"
+   ],
+   "summary_ko": [
+    "브로드컴이 양호한 전망과 실적 호조에 힘입어 주가가 상승했다고 보도했다.",
+    "이번 실적이 인공지능(AI) 관련 거래에 긍정적인 신호가 된다고 언급했다."
    ],
    "tone": "pos"
   },
@@ -79890,183 +79926,6 @@
    ],
    "summary_ko": [
     "엔비디아가 중국의 멜라녹스 인수 승인을 위해 핵심 기술을 미국으로 이전하지 않기로 합의했다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "77f41e5513040bd7",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Dow’s Winning Streak Is in Danger as Tech Triple Threat Spooks the Market",
-   "excerpt": "Blue-chip stocks’ recent rally looked set to grind to a halt on Thursday as Salesforce’s disappointing guidance, Big Tech companies’ joint warning about encryption, and Nvidia CEO Jensen Huang’s looming Senate hearing put investors on edge.",
-   "url": "https://finance.yahoo.com/m/c3fa3eb5-7ee8-371f-b97c-110b46113945/dow%E2%80%99s-winning-streak-is-in.html?.tsrc=rss",
-   "published": "2026-12-03T09:59:00+00:00",
-   "tickers": [
-    "NVDA",
-    "CRM"
-   ],
-   "summary_ko": [
-    "세일즈포스의 실망스러운 실적 전망과 엔비디아 CEO의 청문회 등으로 인해 증시 랠리가 위협받고 있다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "417294b0c7f65a1b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Amazon, Microsoft Among Tech Companies Backing US Push for Post-Quantum Cybersecurity",
-   "excerpt": "Amazon.com (AMZN), Microsoft (MSFT), Apple (AAPL) and other major tech companies have backed a US go",
-   "url": "https://finance.yahoo.com/technology/ai/articles/amazon-microsoft-among-tech-companies-095754958.html?.tsrc=rss",
-   "published": "2026-12-03T09:57:54+00:00",
-   "tickers": [
-    "AAPL",
-    "MSFT",
-    "AMZN"
-   ],
-   "summary_ko": [
-    "아마존과 마이크로소프트 등 주요 기술 기업들이 미국의 양자 후 사이버보안 추진을 지지하고 나섰다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "a162ffb9bc536e46",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Update: Salesforce Shares Drop Pre-Bell After Fiscal Q4 Outlook Misses Forecasts; Q3 Adjusted Earnings, Revenue Rise",
-   "excerpt": "(Updates with the stock move in the headline and the first paragraph.) Salesforce (CRM) shares we",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-shares-drop-pre-bell-095603485.html?.tsrc=rss",
-   "published": "2026-12-03T09:56:03+00:00",
-   "tickers": [
-    "CRM"
-   ],
-   "summary_ko": [
-    "세일즈포스의 4분기 실적 전망치가 예상치에 미치지 못하면서 주가가 하락했다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "4cad3f22db27aa30",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Palantir Soars 12% in a Week on a $300 Million Poland Deal. Stifel Calls It a “Clear Sovereign AI Beneficiary”",
-   "excerpt": "Key TakeawaysPalantir rose 12% in the past week on a $300 million Polish defense deal and two new Buy-rated initiations. The Poland deal is small next to Palantir’s revenue, but it supports Stifel’s sovereign AI case.",
-   "url": "https://www.tikr.com/blog/palantir-soars-12-in-a-week-on-a-300-million-poland-deal-stifel-calls-it-a-clear-sovereign-ai-beneficiary?ref=yahoofinance&tlnk=yf-261203-32x9jm76&.tsrc=rss",
-   "published": "2026-12-03T09:52:13+00:00",
-   "tickers": [
-    "PLTR"
-   ],
-   "summary_ko": [
-    "폴란드와의 방산 계약 등에 힘입어 팔란티어 주가가 최근 일주일간 상승했다고 다뤘다.",
-    "증권가에서는 이를 주권 AI의 수혜 사례로 평가했다고 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "1edb580fe62d90c1",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Tesla Soars 12% in a Week as CLSA Says It and SpaceX Are “Speeding Towards a Merger”",
-   "excerpt": "Key TakeawaysTesla stock rose 12% in a week, more than twice the Nasdaq 100’s gain, after reports that Tesla and SpaceX are close to an all-stock merger. CLSA upgraded Tesla to Outperform and raised its target to $520 from $400.",
-   "url": "https://www.tikr.com/blog/tesla-soars-12-in-a-week-as-clsa-says-it-and-spacex-are-speeding-towards-a-merger?ref=yahoofinance&tlnk=yf-261203-5pp4fr9f&.tsrc=rss",
-   "published": "2026-12-03T09:50:35+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라와 스페이스X의 주식 합병설이 제기되면서 테슬라 주가가 일주일간 상승했다고 전했다.",
-    "CLSA는 테슬라의 투자의견을 상향 조정하고 목표가를 높였다고 밝혔다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "380240b945e519a5",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Rocket Lab Just Gained 24% in a Week: Take Profits, or Buy More?",
-   "excerpt": "Key TakeawaysRocket Lab shares jumped 24% in a week as space stocks rallied, AST SpaceMobile among them. Deutsche Bank summit notes warned that if SpaceX keeps Starship for itself, rocket launches could run short by 2030.",
-   "url": "https://www.tikr.com/blog/rocket-lab-just-gained-24-in-a-week-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261203-7wmcp6h7&.tsrc=rss",
-   "published": "2026-12-03T09:50:35+00:00",
-   "tickers": [
-    "RKLB"
-   ],
-   "summary_ko": [
-    "우주 관련 주가 강세를 보이면서 로켓랩 주가가 최근 일주일간 급등했다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "e59c0b2842ee8812",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Super Micro Is Still Down 13% This Year. Is It Time to Sell, or Load Up?",
-   "excerpt": "Key TakeawaysSuper Micro Computer stock is down 13% in 2026, even though its September-quarter revenue nearly quadrupled to $19. 9 billion and management raised its fiscal 2027 revenue guide to $72 billion to $82 billion.",
-   "url": "https://www.tikr.com/blog/super-micro-is-still-down-13-this-year-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261203-36vfm26p&.tsrc=rss",
-   "published": "2026-12-03T09:47:23+00:00",
-   "tickers": [
-    "SMCI"
-   ],
-   "summary_ko": [
-    "슈퍼마이크로컴퓨터의 주가 하락과 함께 매출 증가 및 가이드라인 상향 조정을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "a85c15ea753b1f93",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Market Chatter: Uber's South African EV Partner Raises $42 Million for Fleet Expansion",
-   "excerpt": "Uber Technologies' (UBER) South African electric-vehicle partner, Valternative, raised 737 million r",
-   "url": "https://finance.yahoo.com/energy/articles/market-chatter-uber-apos-south-094258657.html?.tsrc=rss",
-   "published": "2026-12-03T09:42:58+00:00",
-   "tickers": [
-    "UBER"
-   ],
-   "summary_ko": [
-    "우버의 남아프리카공화국 전기차 파트너사가 차량 함대 확장을 위해 자금을 조달했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "86fc2bf20ce189b6",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Huang to make public testimony; Salesforce shares slide - what’s moving markets",
-   "excerpt": "Investing.com - U.S. stock futures are lower ahead of Nvidia CEO Jensen Huang’s public testimony before a Senate committee, while investors were also gearing up for the release of an all-important U.S. employment report later this week. Elsewhere, Salesforce shares slump as the software group’s underwhelming outlook raises worries about growing AI competition.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/huang-public-testimony-salesforce-shares-093519233.html?.tsrc=rss",
-   "published": "2026-12-03T09:35:19+00:00",
-   "tickers": [
-    "NVDA",
-    "CRM"
-   ],
-   "summary_ko": [
-    "엔비디아 CEO의 상원 청문회 증언과 고용 보고서 발표를 앞두고 주가지수 선물이 하락했다고 다뤘다.",
-    "세일즈포스는 부진한 전망으로 AI 경쟁 우려가 커지며 주가가 하락했다고 언급했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "362c8481bc1a3625",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Why Nvidia's Employee Ratings Matter After the CEO's Return",
-   "excerpt": "Nvidia's workers rated its leadership among the best in the country before the recent scandal.",
-   "url": "https://www.fool.com/investing/2026/12/03/why-nvidia-s-employee-ratings-matter-after-the-ceo-s-return/?.tsrc=rss",
-   "published": "2026-12-03T09:35:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "최근 스캔들 이전에 엔비디아 직원들이 리더십을 높게 평가했다고 다뤘다."
    ],
    "tone": "neu"
   }
