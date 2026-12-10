@@ -1,6 +1,98 @@
 {
- "updated": "2026-12-10T04:30:30.752189+00:00",
+ "updated": "2026-12-10T05:00:40.977621+00:00",
  "posts": [
+  {
+   "id": "6449bb56a15c0261",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Michael Burry Says Adobe’s Weak Revenue Outlook Is ‘Feeding The Doom Loop’ – But Sees A ‘Competitive Advantage In All That Complexity’",
+   "excerpt": "Michael Burry defended Adobe’s results despite weak guidance, saying its business could remain resilient against AI competition.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-adobe-weak-outlook-competitive-advantage-ai/cN5ZpyiR9Dl?.tsrc=rss",
+   "published": "2026-12-10T04:40:39+00:00",
+   "tickers": [
+    "ADBE"
+   ],
+   "summary_ko": [
+    "마이클 베리는 어도비의 약한 실적 전망이 악순환을 부추긴다고 언급했다.",
+    "그럼에도 어도비의 복잡성 속에서 경쟁 우위를 찾을 수 있다고 주장했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "853cbf730b44da7c",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Synopsys: 3 Key Takeaways for Long-Term Investors",
+   "excerpt": "Synopsys added $3.1 billion to its backlog in one quarter, led by an Amazon deal worth more than $1 billion. So why didn't management raise its 2027 forecast?",
+   "url": "https://www.fool.com/earnings/takeaways/2026/12/09/synopsys-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+   "published": "2026-12-10T04:39:15+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "summary_ko": [
+    "시놉시스는 아마존과의 계약 등을 통해 한 분기 만에 수주 잔고를 크게 늘렸다.",
+    "그럼에도 경영진이 왜 2027년 전망치를 상향 조정하지 않았는지 의문을 제기했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "cdc5193a9c6e0d18",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Rivian (RIVN) Unveils Driverless Rideshare Vehicle And New In Car AI Features",
+   "excerpt": "Rivian Automotive (NasdaqGS:RIVN) used its recent Autonomy & AI Day to showcase new self driving and software initiatives. The company introduced supervised Point to Point driving features for Autonomy+ subscribers, expanding its subscription based autonomy offering. Management previewed D2, a purpose built driverless rideshare vehicle planned with Uber, alongside in vehicle Starbucks and GPT Live integrations. Rivian's D2 robotaxi plans and new AI partnerships matter, but investors need a...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/rivian-rivn-unveils-driverless-rideshare-042952530.html?.tsrc=rss",
+   "published": "2026-12-10T04:29:52+00:00",
+   "tickers": [
+    "UBER",
+    "RIVN",
+    "SBUX"
+   ],
+   "summary_ko": [
+    "리비안은 최근 행사에서 자율주행 및 소프트웨어 신규 이니셔티브를 공개했다.",
+    "우버와 협력하는 무인 차량 D2와 차량 내 AI 통합 계획 등을 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "4ab4308b918eddc3",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus",
+   "excerpt": "The Federal Open Market Committee (FOMC) unanimously voted 12–0 to hike benchmark interest rates by 25 basis points, citing elevated inflation and a strong job market.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-dow-s-and-p-500-futures-slip-as-fed-delivers-rate-hike-cpi-looms/cN5ZpjUR9Dj?.tsrc=rss",
+   "published": "2026-12-10T04:24:57+00:00",
+   "tickers": [
+    "AVGO",
+    "ADBE",
+    "RIVN"
+   ],
+   "summary_ko": [
+    "연방준비제도가 기준금리를 인상하고 인플레이션 등을 언급하면서 관련 지수 선물은 하락했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "aa8711c551e62a53",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "CRWV, IREN, NBIS Dip As Nvidia Warns Neocloud Funding Risks, Says ‘Adverse Market Conditions’ Could Further Constrain Financing",
+   "excerpt": "Nvidia listed a number of new risks in its delayed 10-Q report filed on Wednesday.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/crwv-iren-nbis-dip-as-nvidia-warns-of-neocloud-funding-risks-says-adverse-market-conditions-could-further-constrain-financing/cN5ZpWwR9DS?.tsrc=rss",
+   "published": "2026-12-10T04:19:58+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아가 네오클라우드 자금 조달 리스크와 불리한 시장 상황을 경고한 내용을 다뤘다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "8340f27ea22a594e",
    "kind": "youtube",
@@ -80135,160 +80227,6 @@
    "summary_ko": [
     "짐 크레이머는 엔비디아 투자자들에게 매우 어려운 결정이라고 언급했다.",
     "워싱턴이 칩 제조업체 지분을 저울질하면서 새로운 불확실성이 생겼다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "d759fbda69a3a8a4",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "AP Top Financial News at 1:52 a.m. EST",
-   "excerpt": "Asian stocks are mixed as the Nvidia inquiry widens in the US",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/ap-top-financial-news-12-050000520.html?.tsrc=rss",
-   "published": "2026-12-03T05:00:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "미국에서 엔비디아 조사가 확대되는 가운데 아시아 증시가 혼조세를 보이고 있다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "e4a0246ad6b47db7",
-   "kind": "youtube",
-   "source": "Solving The Money Problem",
-   "author": "Solving The Money Problem",
-   "title": "Is Tesla & SpaceX Merger Being Announced At Tesla Annual Meeting (tomorrow)",
-   "excerpt": "► AG1 (FREE Welcome Kit: Vitamin D3+K2 & Travel Packs) ► My 20-year Tesla & SpaceX Valuation: ► Browse NEW Merch! ► Join Patreon: ► Subscribe on X (early access): ► UNLOCK 350+ Exclusive Videos: Want More Content? Early Access? My 20-year Tesla & SpaceX Valuation Model? Check the pinned comment! AFFILIATE DISCLOSURE: I earn a commission on every purchase made through my links. 🚀 SUPPORT THE CHANNEL ON PATREON ◆ Patreon BECOME A MEMBER OF THE CHANNEL ◆ Join CHANNEL MERCH ◆ Merch Store ◆ Don’t Bet Against Elon Mug ◆ Don’t Bet Against Elon Hat ◆ Don’t Bet Against Elon Tee ◆ Don’t Bet Against Elon Premium Hoodie AFFILIATES - Health/Wellness/Peak Performance ◆ AG1 (Comprehensive and Convenient Daily Nutrition) FREE Welcome Kit including Vitamin D3+K2 and AG1 Travel Packs AFFILIATE DISCLOSURE: I",
-   "url": "https://www.youtube.com/watch?v=8psapGt74kU",
-   "published": "2026-12-03T04:45:16+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라와 스페이스X의 합병이 연례 주주총회에서 발표될지에 대한 내용을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "0bcd5646c9e24a81",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Jensen Huang Wants China Hooked on Nvidia Chips, but Tom Cotton Says It's 'Not a Credible Argument'",
-   "excerpt": "Sen. Tom Cotton (R-Ark.) has challenged Nvidia Corp. (NASDAQ:NVDA) CEO Jensen Huang’s argument for allowing limited AI chip sales to China. Tom Cotton Dismisses Nvidia’s China Chip Strategy In a post on X Wednesday, Cotton said the argument that selling American chips would make China dependent on U.S. technology was unconvincing. \"Getting China hooked on our chips so they don’t develop their own isn’t a credible argument,\" he wrote, adding, \"They will use our best technology to get ahead while",
-   "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-wants-china-hooked-043427519.html?.tsrc=rss",
-   "published": "2026-12-03T04:34:27+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "톰 코튼 상원의원은 중국에 AI 칩을 판매해야 한다는 엔비디아 CEO의 주장을 비판했다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "e16ccd117e9ae196",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Is Intel Stock a Buy After It Said Its Data Center Chip Shortage Will Last Into 2027?",
-   "excerpt": "The chipmaker expects to start next year with hardly any data center chip inventory.",
-   "url": "https://www.fool.com/investing/2026/12/02/is-intel-stock-a-buy-after-it-said-its-data-center-chip-shortage-will-last-into-2027/?.tsrc=rss",
-   "published": "2026-12-03T04:33:02+00:00",
-   "tickers": [
-    "INTC"
-   ],
-   "summary_ko": [
-    "인텔이 데이터 센터 칩 부족 현상이 2027년까지 이어질 것이라고 밝힌 내용을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "1f3b225984219be2",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Asian stocks rise as Korea, Taiwan rally; Nvidia probe clouds AI trade",
-   "excerpt": "Investing.com -- Most Asian stocks advanced on Thursday as investors returned to technology shares, although fresh questions over Nvidia's compliance with U.S. chip-export controls and mounting scrutiny of its management kept sentiment around the artificial-intelligence trade fragile.",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rise-korea-taiwan-043244348.html?.tsrc=rss",
-   "published": "2026-12-03T04:32:44+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "아시아 증시가 상승한 가운데, 엔비디아를 둘러싼 조사로 인해 AI 투자 심리가 위축되었다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "a5bb89d98497c3e7",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Alphabet (GOOGL) Stock Looks Reasonable Given Its Cash Flow Outlook",
-   "excerpt": "Alphabet has had a strong multi year share price run alongside heavy spending on AI infrastructure. This puts the spotlight squarely on whether the cash it can generate over time is enough to support today’s US$291.63 price. Over the past 3 years the stock has returned 126.4%, so a lot of future cash generation is already being referenced in the current valuation debate. Fresh commitments to large scale data center expansion and AI projects, including multi billion dollar buildouts and new...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-stock-looks-reasonable-043158678.html?.tsrc=rss",
-   "published": "2026-12-03T04:31:58+00:00",
-   "tickers": [
-    "GOOGL"
-   ],
-   "summary_ko": [
-    "알파벳의 현금 흐름 전망을 바탕으로 주가 수준에 대해 다뤘다.",
-    "지속적인 AI 인프라 투자 속에서 향후 창출될 현금이 현재 밸류에이션을 뒷받침할 수 있는지 주목했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "1c9ecfb2b4ce053a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Microsoft AI Partnership Might Change The Case For Investing In V2X (VVX)",
-   "excerpt": "In November 2026, V2X announced an expanded collaboration with Microsoft that links its engineering teams with Microsoft Foundry and Fabric to build AI-powered mission operations, digital twins and logistics solutions for complex, globally dispersed defense environments. The focus on digital twins, contested logistics and multi cloud AI deployment gives V2X a way to harden mission readiness offerings without rebuilding underlying data systems from scratch. We will now look at how V2X's...",
-   "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ai-partnership-might-change-043140095.html?.tsrc=rss",
-   "published": "2026-12-03T04:31:40+00:00",
-   "tickers": [
-    "MSFT"
-   ],
-   "summary_ko": [
-    "마이크로소프트와의 파트너십이 V2X의 투자 관점에 미칠 영향을 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "6dba6e4fa1e5ef2f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "South Korea’s Chip Exports Jumped 265% in November. That’s Bad News for Memory Bears on SK Hynix and Micron",
-   "excerpt": "Key TakeawaysSouth Korea’s chip exports rose 264. 9% to a record $63.",
-   "url": "https://www.tikr.com/blog/south-koreas-chip-exports-jumped-265-in-november-thats-bad-news-for-memory-bears-on-sk-hynix-and-micron?ref=yahoofinance&tlnk=yf-261203-vc6rm8c9&.tsrc=rss",
-   "published": "2026-12-03T04:31:00+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "한국의 11월 반도체 수출이 급증했다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "5b87988c96862275",
-   "kind": "youtube",
-   "source": "Bloomberg Television",
-   "author": "Bloomberg Television",
-   "title": "US Lawmakers Say Nvidia’s Top Lawyer Contradicted Jensen Huang",
-   "excerpt": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Sydney and Singapore with Haidi Stroud-Watts and Paul Allen, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping global markets. Chapters: 00:00:00 - Bloomberg: The Asia Trade begins 00:02:11 - Nvidia's Huang makes surprise cameo at GTC Expo 00:11:06 - Wall Street rotates out of chipmakers 00:15:15 - Katayama, Bessent to discuss yen: TV Asahi 00:27:25 - BLOOMBERG INVEST TOKYO: Nuveen’s Saira Malik on the AI trade 00:39:22 - BREAKING: US Representative Mast says Nvidia chip safeguards were lax 00:40:22 - Investors look beyond semiconductor stocks 00:43:42 - Anthropic expands AWS partnership with new AI tools",
-   "url": "https://www.youtube.com/watch?v=4TSARoAqef8",
-   "published": "2026-12-03T04:30:50+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "미국 의원들이 엔비디아 수석 변호사의 발언이 최고경영자(CEO)와 엇갈린다고 지적한 사실을 다뤘다."
    ],
    "tone": "neu"
   }
