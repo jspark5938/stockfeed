@@ -1,6 +1,246 @@
 {
- "updated": "2026-12-10T19:00:44.840025+00:00",
+ "updated": "2026-12-10T19:30:32.944884+00:00",
  "posts": [
+  {
+   "id": "3d4c5b67a302310c",
+   "kind": "youtube",
+   "source": "CNBC Television",
+   "author": "CNBC Television",
+   "title": "Jensen Huang arrived for third congressional appearance in 10 days",
+   "excerpt": "Nvidia CEO Jensen Huang arrived on Capitol Hill for questioning from the House Intelligence Committee. He did not respond to shouted questions from reporters.",
+   "url": "https://www.youtube.com/watch?v=RyGFWm2xNGo",
+   "published": "2026-12-10T19:15:37+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아 CEO 젠슨 황이 10일 만에 세 번째로 의회 청문회에 출석했다.",
+    "하원 정보위원회의 질문을 받기 위해 의회 의사당에 도착했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "662609014757d957",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nvidia’s 'Kabuki Theater’ Threatens Jensen Huang: What Prediction Markets Say?",
+   "excerpt": "Semafor business reporter Rohan Goswami has dismissed Nvidia‘s (NASDAQ:NVDA) plan to address its corporate governance failures as “total kabuki theater.” Speaking Thursday on Prof G Markets, Goswami argued that Nvidia cannot fix its problems because it still doesn’t know their...",
+   "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64054041/nvidia-governance-reforms-rohan-goswami?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+   "published": "2026-12-10T19:15:21+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아의 기업 거버넌스 개선 계획에 대해 비판적인 시각이 제기됐다.",
+    "일각에서는 문제의 본질을 해결하기 어렵다고 주장했다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "daeb2707835dce0e",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "131-year-old investment bank sees 48% upside for Robinhood",
+   "excerpt": "Piper Sandler lowers its price target on Robinhood but keeps its bullish rating.",
+   "url": "https://www.thestreet.com/crypto/investing/131-year-old-investment-bank-sees-48-upside-for-robinhood?.tsrc=rss",
+   "published": "2026-12-10T19:15:00+00:00",
+   "tickers": [
+    "HOOD"
+   ],
+   "summary_ko": [
+    "오래된 투자은행인 파이퍼 샌들러가 로빈후드에 대한 매수 의견을 유지했다.",
+    "다만 목표 주가는 하향 조정했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "e10b856239d7f283",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nvidia Stock Falls Anew After Disclosure Of Risks",
+   "excerpt": "Nvidia stock remains in the doghouse despite the filing of a delayed financial report that made no changes to its Q3 numbers.",
+   "url": "https://finance.yahoo.com/m/1f3f78c1-bbcf-3b99-ae32-5090e5dbe508/nvidia-stock-falls-anew-after.html?.tsrc=rss",
+   "published": "2026-12-10T19:14:27+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아 지연된 재무 보고서 제출 이후에도 주가가 하락세를 보였다.",
+    "3분기 실적 수치 자체에는 변경이 없었다고 언급했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "119191a7b59fa8d9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Is Alphabet (GOOGL) Fully Valued After Its MIT Quantum Deal And Gemini Push?",
+   "excerpt": "Alphabet (GOOGL) has moved its quantum ambitions into paying-customer territory by signing a multiyear deal to install and run an on-site quantum computer for MIT that is scheduled to start operating in 2028. The quantum deal lands at a tricky moment for Alphabet shareholders. The share price has slipped over the past quarter, with a 90 day share price return of 15.05% and a year to date decline of 10.35%. At the same time, the 3 year total shareholder return of 115.32% and 5 year total...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-fully-valued-mit-191008279.html?.tsrc=rss",
+   "published": "2026-12-10T19:10:08+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "알파벳이 MIT에 양자 컴퓨터를 설치하고 운영하는 다년 계약을 체결했다.",
+    "양자 사업이 실제 유료 고객 확보 단계로 진입했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "a1c9a946a9681ae2",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "NVIDIA Falls 5% and Is Down 30% in a Month as Bloomberg Says Nscale’s Cash Crunch Is Hitting Market Sentiment",
+   "excerpt": "A stalled West Virginia data center and a credit backstop that never closed have put a spotlight on NVIDIA's customers. Why are Micron and Applied Materials holding up better, and what hidden exposure sets the chip giant apart?",
+   "url": "https://247wallst.com/investing/2026/12/10/nvidia-falls-5-and-is-down-30-in-a-month-as-bloomberg-says-nscales-cash-crunch-is-hitting-market-sentiment/?.tsrc=rss",
+   "published": "2026-12-10T19:06:48+00:00",
+   "tickers": [
+    "NVDA",
+    "MU"
+   ],
+   "summary_ko": [
+    "엔비디아 주가가 한 달 동안 큰 폭으로 하락했다.",
+    "데이터 센터 관련 자금난 우려가 시장 심리에 영향을 미치고 있다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "ecccbc97d33fc69c",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "AI Server Forecast Cut “by 21%” per Bloomberg. Cue the AI Cliff.",
+   "excerpt": "Key TakeawaysBloomberg Intelligence cut its 2030 sales forecast for AI and data center servers by 21%. I think the AI cliff is here for Nvidia, AMD and Broadcom, since Bloomberg Intelligence sees their customers’ capex growth slowing sharply in 2028.",
+   "url": "https://www.tikr.com/blog/ai-server-forecast-cut-by-21-per-bloomberg-cue-the-ai-cliff?ref=yahoofinance&tlnk=yf-261210-6f7863cg&.tsrc=rss",
+   "published": "2026-12-10T19:06:26+00:00",
+   "tickers": [
+    "NVDA",
+    "AMD",
+    "AVGO"
+   ],
+   "summary_ko": [
+    "블룸버그 인텔리전스가 2030년 AI 및 데이터 센터 서버 매출 전망치를 낮췄다.",
+    "고객들의 자본 지출 성장세가 둔화될 수 있다고 전망했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "68517015c348e3f1",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "AI Hardware “Trades at a Discount for a Good Reason”, per Paul Kedrosky. Micron’s Low Multiple Isn’t a Gift",
+   "excerpt": "Key TakeawaysMicron trades at 3. 8x forward earnings, which bulls call proof that the AI memory boom is mispriced.",
+   "url": "https://www.tikr.com/blog/ai-hardware-trades-at-a-discount-for-a-good-reason-per-paul-kedrosky-microns-low-multiple-isnt-a-gift?ref=yahoofinance&tlnk=yf-261210-3v54rxmc&.tsrc=rss",
+   "published": "2026-12-10T19:06:21+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "마이크론의 낮은 주가수익비율을 두고 시장에서 서로 다른 해석이 나온다.",
+    "AI 메모리 호황이 저평가된 것인지에 대한 논쟁을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "5c7af42485e991f8",
+   "kind": "youtube",
+   "source": "CNBC Television",
+   "author": "CNBC Television",
+   "title": "Amazon taps Relativity Space to launch next-gen internet satellites",
+   "excerpt": "Amazon said it has secured more than 70 satellite launches with Eric Schmidt’s rocket company Relativity Space.",
+   "url": "https://www.youtube.com/watch?v=cylHiT9Df1Q",
+   "published": "2026-12-10T19:06:06+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "summary_ko": [
+    "아마존이 차세대 인터넷 위성 발사를 위해 렐러티비티 스페이스와 협력한다.",
+    "70회 이상의 위성 발사 계약을 체결했다고 언급했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "edfb8f698bca87e0",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Intel Stocks Fall 4.3% in Chip Sell-Off While Trading 62% Above GuruFocus Fair Value",
+   "excerpt": "The company still posts a negative net margin, yet it carries the widest premium to GF Value among large US chipmakers.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-fall-4-3-190536509.html?.tsrc=rss",
+   "published": "2026-12-10T19:05:36+00:00",
+   "tickers": [
+    "INTC"
+   ],
+   "summary_ko": [
+    "칩 관련 매도세 속에서 인텔 주가가 하락했다.",
+    "순이익률이 마이너스임에도 주요 대형 칩 제조업체 중 공정 가치 대비 가장 높은 프리미엄을 보이고 있다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "59779a1deb079731",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Coinbase Stocks Fall 4.23% as Bitcoin Slides Back Below $48,000",
+   "excerpt": "The decline reverses a 9% jump the previous session, when a Google research report eased fears that quantum computing threatens crypto.",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-stocks-fall-4-23-190209946.html?.tsrc=rss",
+   "published": "2026-12-10T19:02:09+00:00",
+   "tickers": [
+    "GOOGL",
+    "COIN"
+   ],
+   "summary_ko": [
+    "비트코인 가격 하락과 함께 코인베이스 주가도 내림세를 보였다.",
+    "이전 세션의 상승분을 일부 반납했다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "f81c2775fcb8317c",
+   "kind": "youtube",
+   "source": "Schwab Network",
+   "author": "Schwab Network",
+   "title": "AVGO Growth Stock at Value Price? Wall Street Bulls Discuss Earnings",
+   "excerpt": "Jay Hatfield is bullish on Broadcom (AVGO), calling it a growth stock trading at a value-stock valuation despite Thursday's sell-off in Big Tech and AI. Andrew Wang is even more optimistic, highlighting Broadcom's ability to turn custom designs into hardware and diversify its revenue streams. Hatfield believes sustained growth could follow once the \"horrible\" market conditions subside, while Wang emphasizes the importance of equipment guarantees and Broadcom's ability to navigate headwinds and unlock further growth. ======== Schwab Network ======== Empowering every investor and trader, every market day. Subscribe to the Market Minute newsletter - Download the iOS app - Download the Amazon Fire Tv App - Watch on Sling - Watch on Vizio - Watch on DistroTV - Follow us on X – Follow us on Face",
+   "url": "https://www.youtube.com/watch?v=mF4QarqpwG0",
+   "published": "2026-12-10T19:00:16+00:00",
+   "tickers": [
+    "AMZN",
+    "AVGO"
+   ],
+   "summary_ko": [
+    "월스트리트 전문가들이 브로드컴의 실적과 성장성에 대해 긍정적인 의견을 논의했다.",
+    "맞춤형 설계 능력과 매출 다변화가 주목받았다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "abe29f6cb3a50083",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "From Gridlock to Growth: How AI Data Centers and Utilities Will Unlock Hidden Grid Capacity to Lower Bills in 2027",
+   "excerpt": "Leadership Team of Former Google and Amazon Infrastructure Leaders Predict Flexible Power Will Turn Community Backlash into Ratepayer SavingsSAN FRANCISCO, Dec. 10, 2026 (GLOBE NEWSWIRE) -- Camus Energy, unlocking the fastest grid connection for data centers, is looking ahead to 2027 as the energy industry moves toward flexible power and increased utilization of existing grid resources. The capacity to power new growth already exists – the question is whether utilities and data centers will seiz",
+   "url": "https://finance.yahoo.com/energy/articles/gridlock-growth-ai-data-centers-185600390.html?.tsrc=rss",
+   "published": "2026-12-10T18:56:00+00:00",
+   "tickers": [
+    "GOOGL",
+    "AMZN"
+   ],
+   "summary_ko": [
+    "AI 데이터 센터와 유틸리티 업계가 전력망 용량 활용을 높이는 방안을 전망했다.",
+    "2027년을 목표로 유연한 전력 공급 체계를 모색하고 있다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "307c34518549f382",
    "kind": "news",
@@ -15,6 +255,24 @@
    ],
    "summary_ko": [
     "엔비디아 CEO가 칩 밀반송을 막기 위한 새로운 사업 모델을 설명했다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "db4f27e01e4a62f3",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nvidia CEO Huang lays out sweeping export controls in statement to House Intelligence Committee",
+   "excerpt": "Jensen Huang has laid out new business model for Nvidia to prevent chip smuggling.",
+   "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-huang-lays-out-sweeping-export-controls-in-statement-to-house-intelligence-committee-191504873.html?.tsrc=rss",
+   "published": "2026-12-10T18:55:06+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아 CEO 젠슨 황이 하원 정보위원회에 출석해 수출 통제에 관한 성명을 발표했다.",
+    "칩 밀반입을 방지하기 위한 새로운 비즈니스 모델을 설명했다고 다뤘다."
    ],
    "tone": "neu"
   },
@@ -87,6 +345,24 @@
    "tone": "neu"
   },
   {
+   "id": "4fa5d410c0509080",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Musk Says Tesla Plans a Driverless Model Y for Six or Seven, With No Steering Wheel. Cybercab Seats Two",
+   "excerpt": "Key TakeawaysElon Musk said on Nov. 18 that Tesla plans a driverless Model Y for six or seven people with no steering wheel or pedals.",
+   "url": "https://www.tikr.com/blog/musk-says-tesla-plans-a-driverless-model-y-for-six-or-seven-with-no-steering-wheel-cybercab-seats-two?ref=yahoofinance&tlnk=yf-261210-hj86pr7c&.tsrc=rss",
+   "published": "2026-12-10T18:50:05+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "테슬라가 운전대와 페달이 없는 6~7인승 무인 모델 Y를 계획 중이라고 일론 머스크가 밝혔다.",
+    "2인승인 사이버캐브와는 다른 구상이라고 언급했다."
+   ],
+   "tone": "pos"
+  },
+  {
    "id": "c8f8d75684c69dbb",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -120,6 +396,22 @@
     "휴대폰 판매 감소에도 퀄컴이 다른 분야에서 기록적인 수치를 보이고 있다고 다뤘다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "d31d8512a950cd3e",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "FedEx faces fourth-quarter cost pressure but sees margin growth in 2027, BofA says",
+   "excerpt": "FedEx Corp (NYSE:FDX, XETRA:FDX) faces higher costs in the fourth quarter but has room to expand operating margins in 2027, Bank of America (BofA) analysts said Thursday. The fourth quarter will absorb higher purchased transportation costs, a pilot wage increase and plane maintenance. The...",
+   "url": "https://www.proactiveinvestors.com/companies/news/1103354/fedex-faces-fourth-quarter-cost-pressure-but-sees-margin-growth-in-2027-bofa-says-1103354.html?.tsrc=rss",
+   "published": "2026-12-10T18:45:00+00:00",
+   "tickers": [
+    "BAC"
+   ],
+   "summary_ko": null,
+   "tone": null,
+   "summary_tries": 1
   },
   {
    "id": "33d2833361bec913",
@@ -4290,7 +4582,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 2
+   "summary_tries": 3
   },
   {
    "id": "9754e96c6fff5ef9",
@@ -4308,7 +4600,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 2
+   "summary_tries": 3
   },
   {
    "id": "e791fca88e36861d",
@@ -4325,7 +4617,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 2
+   "summary_tries": 3
   },
   {
    "id": "3158ab994ec91354",
@@ -4341,7 +4633,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 1
+   "summary_tries": 2
   },
   {
    "id": "e2b4fcbac536d822",
@@ -4359,7 +4651,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 1
+   "summary_tries": 2
   },
   {
    "id": "128f9897dca21ba1",
@@ -4375,7 +4667,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 1
+   "summary_tries": 2
   },
   {
    "id": "a02d5632c2556303",
@@ -4391,7 +4683,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 1
+   "summary_tries": 2
   },
   {
    "id": "c325db63b0b18a11",
@@ -4407,7 +4699,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 1
+   "summary_tries": 2
   },
   {
    "id": "0b6f52cda9751f13",
@@ -4440,7 +4732,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 1
+   "summary_tries": 2
   },
   {
    "id": "292c0cdbe502bbc4",
@@ -4456,7 +4748,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 1
+   "summary_tries": 2
   },
   {
    "id": "4b4677613a805aec",
@@ -4472,7 +4764,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 1
+   "summary_tries": 2
   },
   {
    "id": "270feaf5b2bf745a",
@@ -4488,7 +4780,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 1
+   "summary_tries": 2
   },
   {
    "id": "e99ac62cdead3a10",
@@ -4504,7 +4796,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 1
+   "summary_tries": 2
   },
   {
    "id": "53e97aa8a9a36f14",
@@ -4520,7 +4812,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 1
+   "summary_tries": 2
   },
   {
    "id": "942b53d42cca6303",
@@ -6501,7 +6793,7 @@
    "kind": "news",
    "source": "Yahoo Finance",
    "author": "Yahoo Finance",
-   "title": "Stock market today: CPI report weighs on Dow, S&P 500 and Nasdaq sink with Jensen Huang hearing in focus",
+   "title": "Stock market today: Dow falls 1,400 points, S&P 500 and Nasdaq tank as Fed, AI angst returns",
    "excerpt": "Markets weighed Nvidia CEO Jensen Huang's closed-door hearing, the latest Fed outlook, and inflation data.",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html?.tsrc=rss",
    "published": "2026-12-10T12:45:34+00:00",
@@ -76729,582 +77021,6 @@
    ],
    "summary_ko": [
     "상원 청문회에서 엔비디아 CEO가 보안 인가 보유 여부에 대해 확실히 답변하지 못했다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "5ae505f9d9b2d80f",
-   "kind": "youtube",
-   "source": "Schwab Network",
-   "author": "Schwab Network",
-   "title": "NVDA, AI Trade Risks in Jensen Huang's Testimony #shorts",
-   "excerpt": "While Joe Mazzola (@CharlesSchwab) sees some \"theater\" in Nvidia (NVDA) CEO Jensen Huang's testimony to the Senate Banking Committee, he notes very real risks to the greater AI trade. ======== Schwab Network ======== Empowering every investor and trader, every market day. Subscribe to the Market Minute newsletter - Download the iOS app - Download the Amazon Fire Tv App - Watch on Sling - Watch on Vizio - Watch on DistroTV - Follow us on X – Follow us on Facebook – Follow us on LinkedIn - About Schwab Network: #nvidia #jensenhuang #ai #economy #finance #investing #marketnews #stock #stock #stockmarket #trading #live #schwabnetwork #artificialintelligence #nvda #ceo #chips #datacenter #congress #senate #china #spy #volatility",
-   "url": "https://www.youtube.com/watch?v=qkN4v4XSm2w",
-   "published": "2026-12-03T19:30:14+00:00",
-   "tickers": [
-    "NVDA",
-    "AMZN"
-   ],
-   "summary_ko": [
-    "엔비디아 CEO 청문회에 대해 정치적 쇼라는 시각과 AI 거래의 실제 위험이 공존한다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "41bda2f2b842ed07",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Mark Cuban Once Picked Up Warren Buffett’s Dairy Queen Tab: ‘Nothing Was Better Than Eating Ice Cream and Talking About Everything’",
-   "excerpt": "Quick Read Warren Buffett’s daily routine reportedly includes Diet Coke and breakfast at McDonald’s, reflecting his famously consistent eating habits. His investment portfolio looks different: Berkshire Hathaway holds major stakes in companies including Apple, American Express, Coca-Cola and Alphabet. Have...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/mark-cuban-once-picked-warren-193005843.html?.tsrc=rss",
-   "published": "2026-12-03T19:30:05+00:00",
-   "tickers": [
-    "AAPL",
-    "GOOGL"
-   ],
-   "summary_ko": [
-    "마크 큐반이 과거 워런 버핏과의 일화를 회상한 내용을 다뤘다.",
-    "버크셔 해서웨이가 애플, 아메리칸 익스프레스, 코카콜라, 알파벳 등의 지분을 보유하고 있음을 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "10d04dcdb658783c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Huang Says He Has No Idea Whether Trump Benefits Financially from His Return",
-   "excerpt": "Asked about why President Trump advocated for Jensen Huang’s reinstatement, the Nvidia CEO said he thinks Trump believes he is good for the company.",
-   "url": "https://finance.yahoo.com/video/huang-says-no-idea-whether-192900790.html?.tsrc=rss",
-   "published": "2026-12-03T19:29:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 CEO 젠슨 황은 트럼프 대통령의 복귀가 재정적으로 도움이 되는지 모른다고 밝혔다.",
-    "트럼프가 자신을 지지하는 이유는 그가 회사에 도움이 된다고 믿기 때문일 것이라고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "a564dce592d50b1a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Watch: Sen. Warren Questions Huang’s Candor in Fiery Exchange",
-   "excerpt": "Several senators, including Elizabeth Warren, said they could not believe Nvidia's Jensen Huang was unaware of the extent of chip smuggling into China.",
-   "url": "https://finance.yahoo.com/video/watch-sen-warren-questions-huang-192800986.html?.tsrc=rss",
-   "published": "2026-12-03T19:28:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엘리자베스 워런 등 여러 상원의원이 젠슨 황의 진술 태도에 의문을 제기했다.",
-    "의원들은 엔비디아 칩의 대중국 밀반출 규모를 그가 몰랐다는 사실을 믿기 어렵다고 주장했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "a5722a1ae3cc65bb",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Salesforce shares fall 6% as weaker guidance overshadows AI momentum",
-   "excerpt": "Salesforce Inc (NYSE:CRM, XETRA:FOO), the United States-based software company, fell 6% to $181.63 on Thursday after weaker-than-expected fourth-quarter guidance overshadowed strong quarterly results. The shares dropped despite third-quarter adjusted earnings of $4.14 per share, beating Wall...",
-   "url": "https://www.proactiveinvestors.com/companies/news/1102937/salesforce-shares-fall-6-as-weaker-guidance-overshadows-ai-momentum-1102937.html?.tsrc=rss",
-   "published": "2026-12-03T19:28:00+00:00",
-   "tickers": [
-    "CRM"
-   ],
-   "summary_ko": [
-    "세일즈포스의 주가가 4분기 실적 전망 약세의 영향으로 6% 하락했다고 다뤘다.",
-    "3분기 주당 순이익은 예상치를 웃돌았으나 부진한 가이던스가 주가 하락을 이끌었다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "b2605f94cf8ab2cd",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "12-3-2026: Buffett's Passing, Huang in D.C. + Quantum's Encryption Rally",
-   "excerpt": "Eric Criscuolo, Market Strategist at the NYSE, reviews a week in which the S&P 500 reclaimed its 200-day moving average, up roughly 1.5% as the VIX fell below 20 and tech rebounded. Markets also mourned the passing of Warren Buffett, while Nvidia CEO Jensen Huang faced a grilling from Congress. An NSA encryption warning sent Bitcoin down 10% and rattled banks, yet lifted quantum computing and cybersecurity stocks. Brent crude rebounded above $90 amid Middle East hostilities, as yields rose and gold and silver rallied despite a stronger dollar. Looking ahead, Friday's payroll report precedes next week's Fed decision, where a 25bp hike is over 90% priced in.",
-   "url": "https://finance.yahoo.com/video/12-3-2026-buffetts-passing-192557063.html?.tsrc=rss",
-   "published": "2026-12-03T19:25:57+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "뉴욕증권거래소의 전략가가 S&P 500의 반등과 증시 동향을 리뷰했다고 다뤘다.",
-    "엔비디아 CEO의 청문회 참석과 양자 컴퓨팅 및 보안주의 상승 등을 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "1a7a8e5abe98301d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "IonQ Is Up 46% in a Week. Can IONQ Stock Get Back to $50?",
-   "excerpt": "Encryption panic just sent quantum stocks soaring, and Wall Street's average target already sits well above a famous round number. But a messy earnings quarter and a looming Fed decision could decide whether IonQ's rally holds or fades.",
-   "url": "https://247wallst.com/investing/2026/12/03/ionq-is-up-46-in-a-week-can-ionq-stock-get-back-to-50/?.tsrc=rss",
-   "published": "2026-12-03T19:25:55+00:00",
-   "tickers": [
-    "IONQ"
-   ],
-   "summary_ko": [
-    "암호화 패닉으로 양자 관련 주가가 급등하면서 아이온큐가 일주일간 46% 상승했다고 전했다.",
-    "실적 부진과 연준의 결정을 앞두고 이번 상승세가 유지될지 주목된다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "1a7f4e8bb3adc384",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Tesla and SpaceX Reportedly Aim to Announce Historic Merger Before Christmas. The Stocks Are Behaving Differently.",
-   "excerpt": "The potential stock deal would unite Elon Musk's electric-vehicle, space, satellite-internet, robotics and artificial-intelligence businesses under one corporate structure.",
-   "url": "https://www.ibtimes.com/tesla-spacex-historic-merger-negotiations-3810493?.tsrc=rss",
-   "published": "2026-12-03T19:25:15+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라와 스페이스X가 크리스마스 이전에 역사적인 합병을 발표할 목표라는 보도가 나왔다.",
-    "이번 잠재적 거래로 일론 머스크의 여러 사업이 하나의 기업 구조로 통합될 수 있다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "269ff93dd77a0e17",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Snowflake: 3 Key Takeaways for Long-Term Investors",
-   "excerpt": "Non-technical employees now make up 21% of new user growth, a shift that could widen Snowflake's customer base beyond data teams.",
-   "url": "https://www.fool.com/earnings/takeaways/2026/12/03/snowflake-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-   "published": "2026-12-03T19:24:51+00:00",
-   "tickers": [
-    "SNOW"
-   ],
-   "summary_ko": [
-    "스노우플레이크의 신규 사용자 중 비기술 직원이 차지하는 비중이 늘었다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "6c553f7f5fa351a9",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Why Jensen Huang's 2 main defenses don't really add up",
-   "excerpt": "Nvidia (NVDA) CEO Jensen Huang testified before the Senate Banking Committee on Thursday, defending the chipmaker's export compliance. Yahoo Finance Breaking Business News Reporter Jake Conley outlines two key disconnects he noticed in Huang's testimony.",
-   "url": "https://finance.yahoo.com/video/why-jensen-huangs-2-main-defenses-dont-really-add-up-192432991.html?.tsrc=rss",
-   "published": "2026-12-03T19:24:32+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "야후 파이낸스는 젠슨 황의 상원 청문회 방어 논리에 모순이 있다고 보도했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "0142bab70f387562",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "A $1,500,000 Portfolio in Agree Realty, Nike and Clorox Pays $67,974 a Year in Dividends. Here’s What Happens if One Cuts",
-   "excerpt": "Key TakeawaysA hypothetical $1. 5 million portfolio split evenly across Agree Realty, Nike and Clorox pays about $68,000 a year in dividends, a 4.",
-   "url": "https://www.tikr.com/blog/a-1500000-portfolio-in-agree-realty-nike-and-clorox-pays-67686-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261203-48f5f465&.tsrc=rss",
-   "published": "2026-12-03T19:20:31+00:00",
-   "tickers": [
-    "NKE"
-   ],
-   "summary_ko": [
-    "어그리 리티, 나이키, 클로락스로 구성된 가상 포트폴리오의 연간 배당금 규모를 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "7e20ce2dc0e6824f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Update: Nvidia CEO Jensen Huang Tells Senate Committee Alice Huang Affair Continued Despite US Megaspeed Probe, No-Sell Designation",
-   "excerpt": "(Updates with additional details in the last two paragraphs.) Nvidia (NVDA) Chief Executive Jense",
-   "url": "https://finance.yahoo.com/technology/articles/nvidia-ceo-jensen-huang-tells-192005387.html?.tsrc=rss",
-   "published": "2026-12-03T19:20:05+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "젠슨 황이 상원 위원회에 출석해 관련 의혹 등에 대해 증언했다고 업데이트했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "a9881d005e0a7345",
-   "kind": "youtube",
-   "source": "Bloomberg Television",
-   "author": "Bloomberg Television",
-   "title": "Sen. Gallego Accuses Huang Of \"Selling Out\" His Country",
-   "excerpt": "Sen. Gallego questions Jensen Huang about his relationship with Alice Huang. “You sold us out just to keep that stock market high,” and warned Huang about potential prosecution and that Democrats will have subpoena power next year. -------- Watch Bloomberg Radio LIVE on YouTube Weekdays 7am-6pm ET Saturday & Sunday 7am-10am ET WATCH HERE: Follow us on X: Subscribe to our Podcasts: Bloomberg Daybreak: Bloomberg Surveillance: Bloomberg Intelligence: Balance of Power: Bloomberg Businessweek: Listen on Apple CarPlay and Android Auto with the Bloomberg Business app: Apple CarPlay: Android Auto: Visit our YouTube channels: Bloomberg Podcasts: Bloomberg Television: Bloomberg Originals: Quicktake:",
-   "url": "https://www.youtube.com/watch?v=wnxeoyxkEs4",
-   "published": "2026-12-03T19:19:58+00:00",
-   "tickers": [
-    "AAPL"
-   ],
-   "summary_ko": [
-    "갈레고 의원이 젠슨 황 최고경영자에게 국가를 팔아넘겼다고 비판하며 추궁했다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "9fa45118275c9758",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia CEO Jensen Huang faces bruising questions in chip smuggling testimony",
-   "excerpt": "Nvidia CEO Jensen Huang faced sharp questions from members of the Senate Banking Committee Thursday.",
-   "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-faces-bruising-questions-in-chip-smuggling-testimony-191900277.html?.tsrc=rss",
-   "published": "2026-12-03T19:19:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 CEO가 칩 밀반출 관련 청문회에서 의원들의 거센 질문을 받았다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "aae5d4f8464469c1",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Jensen Huang Says He \"Did Not See Clearly Enough.\" Is Nvidia Stock Still a Buy?",
-   "excerpt": "One lawmaker accused Jensen Huang of \"willful blindness\" on national security, even as Nvidia's sales keep climbing.",
-   "url": "https://www.fool.com/investing/2026/12/03/jensen-huang-says-he-did-not-see-clearly-enough-is-nvidia-stock-still-a-buy/?.tsrc=rss",
-   "published": "2026-12-03T19:18:48+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "젠슨 황이 충분히 명확히 보지 못했다고 말한 가운데, 일각에서는 국가 안보와 관련해 고의적 무시라는 비판이 제기되었다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "6638a2bf746953cb",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "How Many SpaceX Shares Could Tesla Investors Get in a Merger?",
-   "excerpt": "An all-stock deal pays you in shares whose price changes every day. A closer look at the ratio shows why that matters before you buy.",
-   "url": "https://www.fool.com/investing/2026/12/03/how-many-spacex-shares-could-tesla-investors-get-in-a-merger/?.tsrc=rss",
-   "published": "2026-12-03T19:17:58+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라와 스페이스X의 합병 시 주식 교환 비율이 가지는 의미를 분석했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "fd2dfebfe73cdf28",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia CEO Huang Faced a Grilling Over His Affair With a Suspected Chinese Spy. The Stock Dropped.",
-   "excerpt": "Huang denied sharing sensitive information with Alice Huang during Senate testimony, acknowledged possible chip smuggling, and said Nvidia would investigate Megaspeed's alleged diversion links to China.",
-   "url": "https://www.ibtimes.com/jensen-huang-senate-hearing-megaspeed-chip-diversion-3810488?.tsrc=rss",
-   "published": "2026-12-03T19:15:26+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "젠슨 황이 청문회에서 스파이 연루 의혹을 부인하고 칩 밀반출 가능성을 인정하자 주가가 하락했다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "d52e09a32f987fb2",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia’s Huang: ‘Computers Are Being Smuggled With Our Chips in It’",
-   "excerpt": "The Nvidia CEO told lawmakers under oath that chips were smuggled into China, a notable departure from his past denials of the practice.",
-   "url": "https://finance.yahoo.com/video/nvidia-huang-computers-being-smuggled-191500724.html?.tsrc=rss",
-   "published": "2026-12-03T19:15:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아의 젠슨 황 CEO는 의회 선서 증언에서 컴퓨터에 자사 칩이 탑재되어 밀반출되고 있다고 밝혔다.",
-    "이는 과거 밀반출 의혹을 부인했던 것에서 입장을 바꾼 것이라고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "b0f17601f1b3b5b6",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street’s $590 Target by 2028?",
-   "excerpt": "While NVIDIA slides and Broadcom stalls, TSMC keeps collecting checks from every AI chip race. Yet China tensions, rate-hike fears, and margin pressure could still block the road to Wall Street's lofty target.",
-   "url": "https://247wallst.com/investing/2026/12/03/taiwan-semiconductor-is-up-24-this-year-can-tsm-stock-hit-wall-streets-590-target-by-2028/?.tsrc=rss",
-   "published": "2026-12-03T19:12:44+00:00",
-   "tickers": [
-    "NVDA",
-    "AVGO",
-    "TSM"
-   ],
-   "summary_ko": [
-    "대만 반도체가 AI 칩 경쟁 수혜를 입고 있는 가운데, 중국 긴장감 등이 목표가 달성을 막을 수 있다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "4e2d0686debd1492",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Is Qualcomm's Next Big Thing Already Shipping?",
-   "excerpt": "Qualcomm stock closed at $165.68 on Wednesday, about a third below its May 29 high. If you own it or are weighing it, the question is what could carry it meaningfully higher from here. We think the best candidate is a business that only started shipping in October. It could matter a lot, but only if the rest of Qualcomm holds up while it grows. So what is that business, and is it working yet.",
-   "url": "https://www.trefis.com/stock/qcom/articles/630947/is-qualcomm-s-next-big-thing-already-shipping/2026-12-03?.tsrc=rss",
-   "published": "2026-12-03T19:12:12+00:00",
-   "tickers": [
-    "QCOM"
-   ],
-   "summary_ko": [
-    "퀄컴 주가는 최고점보다 낮은 상태이며, 주가 상승을 이끌 요인으로 10월부터 출하를 시작한 신사업을 꼽았다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "b23aea7037035f17",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Jensen Huang Sheds Usual Bravado in Senate Hearing",
-   "excerpt": "Nvidia CEO Jensen Huang appeared deferential and halting at times in front of the Senate Banking Committee, occasionally biting his lip as senators cut him off, accused him of dishonesty and at times mocked his responses.",
-   "url": "https://finance.yahoo.com/video/jensen-huang-sheds-usual-bravado-191200896.html?.tsrc=rss",
-   "published": "2026-12-03T19:12:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아의 최고경영자 젠슨 황이 상원 은행위원회 청문회에 출석해 다소 위축된 모습을 보였다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "cf1dc314f9446ee8",
-   "kind": "youtube",
-   "source": "CNBC Television",
-   "author": "CNBC Television",
-   "title": "Nvidia CEO Jensen Huang on whether President Trump promised to protect him from SEC investigation",
-   "excerpt": "Nvidia CEO Jensen Huang testifies before the Senate Banking Committee that the president and vice president did not promise to protect him from an SEC investigation during phone calls with him.",
-   "url": "https://www.youtube.com/watch?v=iECrwgwTOOY",
-   "published": "2026-12-03T19:11:30+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "젠슨 황 엔비디아 CEO는 상원 은행위원회 청문회에서 대통령 측으로부터 SEC 조사 보호 약속을 받은 적이 없다고 증언했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "7c312635acbfad49",
-   "kind": "youtube",
-   "source": "CNBC Television",
-   "author": "CNBC Television",
-   "title": "Sen. Warner presses Huang on contact with Trump administration before Nvidia CEO reinstatement",
-   "excerpt": "Nvidia CEO Jensen Huang testifies before the Senate Banking Committee.",
-   "url": "https://www.youtube.com/watch?v=lYeXYY0px08",
-   "published": "2026-12-03T19:11:04+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "워너 의원이 엔비디아 복귀 전 트럼프 행정부와의 접촉에 대해 젠슨 황을 압박했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "96aef4037adb9191",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Why Should Starbucks Stock Holders Watch One Number Closely?",
-   "excerpt": "If you own Starbucks, the number to watch is how much operating profit it keeps from each dollar of sales. Over the twelve months to September 2026, that came to about 11 cents, down from about 14 cents two years earlier. It matters now because the stock closed on Wednesday, December 2, at its highest level of the past year. You are paying a top-of-the-range price for a business whose profit on each sale has only partly come back.",
-   "url": "https://www.trefis.com/stock/sbux/articles/630985/why-should-starbucks-stock-holders-watch-one-number-closely/2026-12-03?.tsrc=rss",
-   "published": "2026-12-03T19:10:36+00:00",
-   "tickers": [
-    "SBUX"
-   ],
-   "summary_ko": [
-    "스타벅스의 영업이익률이 과거보다 하락한 가운데, 주가가 최근 고점 부근에서 거래되고 있다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "8e79e72369d9a586",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Crypto billionaire presses Cloudflare CEO over mysterious government briefing",
-   "excerpt": "Cloudflare’s CEO says he was briefed on something big, but won’t say what.",
-   "url": "https://www.thestreet.com/crypto/markets/crypto-billionaire-presses-cloudflare-ceo-over-mysterious-government-briefing?.tsrc=rss",
-   "published": "2026-12-03T19:10:00+00:00",
-   "tickers": [
-    "NET"
-   ],
-   "summary_ko": [
-    "클라우드플레어의 CEO가 정부로부터 중요한 브리핑을 받았으나 구체적인 내용은 밝히지 않았다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "52aff91227301c2c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues",
-   "excerpt": "Advanced Micro Devices has been on a powerful multi year run in the market, and the question now is whether the cash the business can produce really lines up with where the stock trades today. Over the past 3 years, AMD has delivered a share price gain of about 292%, which puts a lot of faith in the company’s future cash generation under the microscope. Fresh partnerships around AI hardware and infrastructure, from collaborations with OpenAI and HPE to design wins in areas like autonomous...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/amd-amd-stock-could-trade-190825157.html?.tsrc=rss",
-   "published": "2026-12-03T19:08:25+00:00",
-   "tickers": [
-    "AMD"
-   ],
-   "summary_ko": [
-    "AMD 주가가 수년간 큰 폭으로 상승한 가운데 향후 현금 창출력이 주목받고 있다고 다뤘다.",
-    "인공지능 하드웨어 분야의 새로운 파트너십이 다수 체결되었다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "dc7ff93413c8cad4",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "JPMorgan Chase (JPM) Hit By Cyber Incident That Delayed Payments And Disrupted Banking",
-   "excerpt": "JPMorgan Chase (NYSE:JPM) reported a cybersecurity related technical incident that caused transaction delays and service disruptions for some customers. The disruption affected online and mobile banking access, with clients reporting payment errors and delayed account updates during the incident window. The bank said it had contained the issue and restored normal service, while reviewing systems linked to the affected infrastructure. This cybersecurity disruption at JPMorgan Chase sits...",
-   "url": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-chase-jpm-hit-cyber-190819677.html?.tsrc=rss",
-   "published": "2026-12-03T19:08:19+00:00",
-   "tickers": [
-    "JPM"
-   ],
-   "summary_ko": [
-    "JP모건 체이스가 사이버 보안 관련 기술적 사고로 인해 결제 지연과 서비스 장애를 겪었다고 밝혔다.",
-    "은행 측은 문제를 해결하고 정상 서비스를 복원했으며 관련 시스템을 검토 중이라고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "41963cac98ff2839",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Meta Platforms (META) Nears Multibillion Dollar AI Chip Leasing Deals",
-   "excerpt": "Meta Platforms (NasdaqGS:META) is close to signing multi billion dollar agreements to lease AI chip capacity from Crux AI and Google Cloud. The proposed deals would secure hundreds of megawatts of compute power dedicated to Meta's next generation AI workloads. Crux AI, a venture backed by Alphabet and Blackstone, would become a key infrastructure supplier alongside Google Cloud in these arrangements. The planned multi billion dollar AI chip leasing deals through Crux AI and Google Cloud only...",
-   "url": "https://finance.yahoo.com/technology/ai/articles/meta-platforms-meta-nears-multibillion-190756776.html?.tsrc=rss",
-   "published": "2026-12-03T19:07:56+00:00",
-   "tickers": [
-    "GOOGL",
-    "META"
-   ],
-   "summary_ko": [
-    "메타 플랫폼스가 크룩스 AI 및 구글 클라우드와 수십억 달러 규모의 AI 칩 임대 계약 체결을 앞두고 있다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "e041b325ee2f0afa",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "3 Non U.S. AI Chip Stocks Investors May Watch As Nvidia Pressure Spreads",
-   "excerpt": "Nvidia’s rough year in Washington, from export control hearings to public talk of antitrust breakups, has reminded investors that AI hardware is not just about chips and charts, it is about politics. When regulators breathe down on a giant like Nvidia, attention often shifts to overseas suppliers that sit in the same supply chain crosshairs. This article walks through three non U.S. AI linked semiconductor stocks exposed to that news, and outlines where some investors currently see both risk...",
-   "url": "https://finance.yahoo.com/technology/ai/articles/3-non-u-ai-chip-190753399.html?.tsrc=rss",
-   "published": "2026-12-03T19:07:53+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아가 워싱턴에서 규제 압박을 받는 가운데, 투자자들이 공급망 내 해외 대체 수혜주에 주목하고 있다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "d4a17744e540e5f3",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Senate committee votes to subpoena Commerce Sec. Howard Lutnick if he skips hearing",
-   "excerpt": "Nvidia (NVDA) CEO Jensen Huang testified before the Senate Banking Committee on Thursday, defending the chipmaker's export compliance. Additionally, the committee voted to authorize a subpoena of US Secretary of Commerce Howard Lutnick if he does not appear for his scheduled hearing on Dec. 17.",
-   "url": "https://finance.yahoo.com/video/senate-committee-votes-to-subpoena-commerce-sec-howard-lutnick-if-he-skips-hearing-190330597.html?.tsrc=rss",
-   "published": "2026-12-03T19:03:30+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 CEO가 상원 위원회에 출석해 수출 규정 준수를 방어했으며, 상원은 상무부 장관 소환장을 의결했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "fae1cc8756bb03c0",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Hunterbrook and Bear Cave allege SoftBank props up Arm amid AI debt strain",
-   "excerpt": "Investing.com -- SoftBank Group Corp. (TYO:9984) and its majority-owned chip designer Arm Holdings ADR (NASDAQ:ARM) drew market scrutiny following cautious reports published by Hunterbrook Media and its affiliate publication The Bear Cave. The short-biased investigations allege that SoftBank has bolstered Arm’s financial profile through related-party agreements while obscuring the full extent of its own debt load amid a multi-billion-dollar artificial intelligence investment push.",
-   "url": "https://finance.yahoo.com/technology/ai/articles/hunterbrook-bear-cave-allege-softbank-190246951.html?.tsrc=rss",
-   "published": "2026-12-03T19:02:46+00:00",
-   "tickers": [
-    "ARM"
-   ],
-   "summary_ko": [
-    "일부 매체는 소프트뱅크가 AI 투자 부채 속에서 내부 거래를 통해 암의 재무 상태를 떠받치고 있다고 주장했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "71499a569c3f631a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
-   "excerpt": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
-   "url": "https://finance.yahoo.com/technology/articles/tesla-revamping-centers-cybercab-existing-190241174.html?.tsrc=rss",
-   "published": "2026-12-03T19:02:41+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라가 사이버캡 성장을 위해 서비스 센터를 개편하고 있으며, 이 과정에서 기존 고객이 불편을 겪을 수 있다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "18562012d5dc4e1e",
-   "kind": "youtube",
-   "source": "Bloomberg Television",
-   "author": "Bloomberg Television",
-   "title": "Nvidia CEO Faces Bipartisan Senate Fury",
-   "excerpt": "Get a jump start on the US trading day with Dani Burger on \"Bloomberg Open Interest.\" Nvidia CEO Jensen Huang faces a bipartisan grilling on Capitol Hill, as senators accuse the chipmaker of jeopardizing national security. Sen. Elizabeth Warren raises the threat of prosecution, while President Trump publicly defends the embattled CEO. Chapters: 00:00:00 - Open Interest Begins 00:01:44 - Bloomberg's Mandeep Singh and Ed Ludlow Discuss Nvidia's Top Lawyer Contradicting Jensen Huang 00:08:14 - Kim Wallace, 22V Research Head: Washington Policy Research 00:14:56 - Bloomberg's Michael Shepard on AI Breakthrough Putting Encryption at Risk 00:18:48 - Sarah Hunt, Alpine Saxon Woods Chief Market Strategist 00:32:19 - David Westin and BofA CEO Brian Moynihan on Warren Buffet and His Legacy 00:43:37 -",
-   "url": "https://www.youtube.com/watch?v=b9TTiEJo7qc",
-   "published": "2026-12-03T19:01:11+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 CEO가 상원에서 국가 안보 위협 등 초당적인 질의를 받았다고 전했다."
    ],
    "tone": "neg"
   }
