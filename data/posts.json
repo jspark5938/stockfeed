@@ -1,6 +1,92 @@
 {
- "updated": "2026-12-10T08:30:31.020357+00:00",
+ "updated": "2026-12-10T09:00:39.251550+00:00",
  "posts": [
+  {
+   "id": "3b4b7d9be0695ea2",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "European shares slip as hawkish Fed and Nvidia risk sour mood",
+   "excerpt": "Investing.com - European equities retreated on Thursday, swiftly surrendering the prior session’s hard-won rebound as a hawkish interest rate roadmap from the U.S. Federal Reserve and fresh governance disclosures from artificial intelligence bellwether Nvidia dampened risk appetite ahead of a pivotal U.S. inflation reading.",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slip-hawkish-fed-084944151.html?.tsrc=rss",
+   "published": "2026-12-10T08:49:44+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "연준의 매파적 금리 전망과 엔비디아의 지배구조 공시가 위험 선호 심리를 위축시켰다고 보도했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "6c9579dd1a15c954",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Is Buying Amazon Stock Now a Brilliant Move or a Disaster Waiting to Happen?",
+   "excerpt": "Investors should weigh Amazon's strength in e-commerce and the cloud against its massive capital expenditures.",
+   "url": "https://www.fool.com/investing/2026/12/10/is-buying-amazon-stock-now-a-brilliant-move-or-a-disaster-waiting-to-happen/?.tsrc=rss",
+   "published": "2026-12-10T08:35:02+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "summary_ko": [
+    "아마존의 전자상거래 및 클라우드 강점과 막대한 자본 지출을 저울질해 봐야 한다고 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "5789fc21a4cd5155",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Apple And GTA 6 Maker Take-Two Are Among This Analyst’s December Stocks To Sell — Here’s Why",
+   "excerpt": "Apple's stock price has risen faster than its earnings, while investors may have already factored GTA 6's expected success into Take-Two's share price.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/apple-and-gta-6-maker-take-two-analyst-december-stocks-to-sell/cN5ZD4YR9xb?.tsrc=rss",
+   "published": "2026-12-10T08:34:25+00:00",
+   "tickers": [
+    "AAPL"
+   ],
+   "summary_ko": [
+    "애플 주가가 실적보다 빠르게 상승했고, 테이크투는 GTA 6 기대감이 이미 주가에 반영되었을 수 있다고 분석했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "f95d5b846c3b090c",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "LTM Named a Leader Across All Three Quadrants in ISG Provider Lens® NVIDIA Ecosystem 2026 U.S. Report",
+   "excerpt": "MUMBAI, India, December 10, 2026--LTM today announced that it has been named a Leader across all three quadrants in the ISG Provider Lens® NVIDIA Ecosystem 2026 U.S. report.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/ltm-named-leader-across-three-083000104.html?.tsrc=rss",
+   "published": "2026-12-10T08:30:00+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "LTM이 ISG 프로바이더 렌즈 엔비디아 생태계 보고서에서 3개 사분면 모두 리더로 선정되었다고 발표했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "4389685c4c6d67b0",
+   "kind": "youtube",
+   "source": "Bloomberg Television",
+   "author": "Bloomberg Television",
+   "title": "Eisenkot Faces Knesset Confidence Vote Thursday in Bid to Replace Netanyahu",
+   "excerpt": "Gadi Eisenkot moves closer to replacing Benjamin Netanyahu as his proposed government prepares for a Knesset confidence vote on Thursday. The coalition breakthrough puts Israel on the verge of a possible change in government, while political tensions remain high over security, Iran and the future direction of the country. Nvidia faces fresh scrutiny after filing its delayed 10-Q. The company warns of potentially material fines tied to Taiwan chip deliveries, while Jensen Huang’s salary is cut to $1 with no stock awards through 2028. Markets digest the Fed’s latest rate hike after policymakers raise rates by 25 basis points and signal that more tightening could follow. Commercial Bank of Dubai Chief Economist Deepak Mehra says the Fed risks pushing the US economy toward recession. Trump cri",
+   "url": "https://www.youtube.com/watch?v=SX2eOffj2mg",
+   "published": "2026-12-10T08:29:38+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아가 지연된 10-Q 보고서를 제출한 후 새로운 조사를 받고 있다고 다뤘다.",
+    "대만 칩 배송과 관련해 중대한 벌금이 부과될 수 있다고 경고했다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "9b71e891d44005f8",
    "kind": "news",
@@ -105,6 +191,24 @@
    "summary_ko": [
     "모건스탠리는 테슬라와 스페이스X 합병 가능성을 언급했다.",
     "개리 블랙은 머스크가 주식을 포기할 확률은 없다고 보았다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "41b2ada290207925",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Broadcom CEO Hock Tan Is Only Counting on 60% of AI Data Centers Coming Online in 2028: Here's Why AI Demand Will Get a 'Haircut'",
+   "excerpt": "View more earnings on AVGO Broadcom Inc. (NASDAQ:AVGO) raised its artificial intelligence revenue guidance for the year ahead, but it applies a haircut to its 2028 outlook, expecting only about 60% of the data center sites it tracks to come online. A More Cautious View of 2028 On Wednesday’s fourth-quarter earnings call, CEO Hock Tan was asked about what gives Broadcom confidence in 2028, given political, financing, land, power and shell risks. He said Broadcom tracks about 40 data center sites",
+   "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-ceo-hock-tan-only-074134865.html?.tsrc=rss",
+   "published": "2026-12-10T07:41:34+00:00",
+   "tickers": [
+    "AVGO"
+   ],
+   "summary_ko": [
+    "브로드컴은 향후 AI 매출 전망을 상향했으나 2028년 전망에는 보수적인 시각을 적용했다고 전했다.",
+    "추적 중인 데이터 센터 중 약 60%만 가동될 것으로 예상했다고 다뤘다."
    ],
    "tone": "neu"
   },
@@ -80099,144 +80203,6 @@
     "테슬라와 스페이스X의 합작사인 테라팹의 칩 제조 사업 시작에 차질이 발생했다고 보도했다."
    ],
    "tone": "neg"
-  },
-  {
-   "id": "f0f12d38c7f0bac8",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Emergent and Google Bring AI-Run Ad Campaigns to the Businesses Built on Emergent",
-   "excerpt": "SAN FRANCISCO, December 03, 2026--Emergent, the fast-growing AI software creation platform, launches Emergent Ads Agent, a tool that can automatically create, launch and optimize Google Ads for websites and web apps built on Emergent. Launched as part of Emergent's partnership with Google, the Ads Agent takes an owner from a live site to a running Google Ads campaign without leaving Emergent. Millions of small businesses use Emergent to build their websites and apps on Emergent and now can use A",
-   "url": "https://finance.yahoo.com/small-business/articles/emergent-google-bring-ai-run-090000599.html?.tsrc=rss",
-   "published": "2026-12-03T09:00:00+00:00",
-   "tickers": [
-    "GOOGL"
-   ],
-   "summary_ko": [
-    "에머전트가 구글과의 파트너십을 통해 AI 기반 구글 광고 캠페인 자동 생성 도구를 출시했다고 밝혔다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "53ef5b4c9b20291d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Google Just Said It Expects More Partners to Sell Its AI Chips. Here's What I Think of Alphabet Stock Now.",
-   "excerpt": "One of the search giant's chip partners has up to $10 billion in backing from Alphabet itself.",
-   "url": "https://www.fool.com/investing/2026/12/03/google-just-said-it-expects-more-partners-to-sell-its-ai-chips-here-s-what-i-think-of-alphabet-stock-now/?.tsrc=rss",
-   "published": "2026-12-03T08:57:01+00:00",
-   "tickers": [
-    "GOOGL"
-   ],
-   "summary_ko": [
-    "구글이 더 많은 파트너사가 AI 칩을 판매할 것으로 예상한다고 언급한 내용을 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "b0931058c6064434",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Infleqtion (INFQ) Just Delivered Something Investors Were Waiting For",
-   "excerpt": "Infleqtion Inc. (NYSE:INFQ) is one of the 10 Stocks Making Big Moves Amid a Dull Market. Shares of Infleqtion rallied for a 4th consecutive session on Wednesday, ending 13.9 percent higher at $9.18 each, following the official installation of its first quantum computer at the NVIDIA Accelerated Quantum Research Center (NVAQC) to support the development […]",
-   "url": "https://finance.yahoo.com/technology/ai/articles/infleqtion-infq-just-delivered-something-085143614.html?.tsrc=rss",
-   "published": "2026-12-03T08:51:43+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "인플렉션이 엔비디아 가속 양자 연구 센터에 양자 컴퓨터를 설치하면서 주가가 상승했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "34cf2557e88a3b7c",
-   "kind": "youtube",
-   "source": "Bloomberg Television",
-   "author": "Bloomberg Television",
-   "title": "Oil Extends Rally as Fresh Hormuz Attacks Raise Supply Risks",
-   "excerpt": "Oil rises for a third day as fresh attacks around the Strait of Hormuz keep supply risks elevated. Iraq’s Khor Mor gas field also remains offline after a drone strike, adding to concerns over regional energy infrastructure. Nvidia faces renewed scrutiny in Washington as lawmakers say comments from General Counsel Tim Teter contradict parts of Jensen Huang’s testimony. Huang makes a surprise appearance at Nvidia’s GTC event, while Commerce Secretary Howard Lutnick is expected to face a Senate interview on Nvidia later this month. Markets are mixed, with Asian stocks posting modest gains while investors rotate away from technology and toward value shares. The dollar edges higher ahead of US services data, while the yen remains under pressure amid reports that Treasury Secretary Scott Bessent",
-   "url": "https://www.youtube.com/watch?v=lp11t5cZifk",
-   "published": "2026-12-03T08:48:43+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "호르무즈 해협의 공격과 가스전 가동 중단으로 공급 우려가 커지며 유가가 상승했다고 다뤘다.",
-    "미국 의원들이 엔비디아 법률 고문의 발언이 젠슨 황의 증언과 모순된다고 지적했다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "dc679a7fd0ab8182",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Dell Has Slumped Since September: Why Citi Sees 54% Upside Even After Cutting Its Target",
-   "excerpt": "Key TakeawaysDell Technologies (DELL) has fallen 39% from its September closing high despite reporting record third-quarter results and raising its full-year guidance. Citi maintained its Buy rating and $550 price target on Nov.",
-   "url": "https://www.tikr.com/blog/dell-has-slumped-since-september-why-citi-sees-54-upside-even-after-cutting-its-target?ref=yahoofinance&tlnk=yf-261203-9w5q3wm9&.tsrc=rss",
-   "published": "2026-12-03T08:39:05+00:00",
-   "tickers": [
-    "DELL"
-   ],
-   "summary_ko": [
-    "델은 호실적과 가이드 상향에도 불구하고 9월 고점 대비 하락했다고 전했다.",
-    "씨티는 목표주가를 낮추면서도 상승 여력이 있다고 전망했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "117a6180013e7bc9",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Why Is Wall Street Suddenly Watching Fermi (FRMI)?",
-   "excerpt": "Fermi Inc. (NASDAQ:FRMI) is one of the 10 Stocks Making Big Moves Amid a Dull Market. Fermi grew its share price by 9.57 percent on Wednesday to finish at $2.52 apiece, as speculation mounted that Amazon could be the undisclosed hyperscaler behind its plan to develop a new 600 MW power capacity at its Project […]",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/why-wall-street-suddenly-watching-083555727.html?.tsrc=rss",
-   "published": "2026-12-03T08:35:55+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "아마존이 전력 용량 개발 프로젝트의 배후라는 추측이 나오며 페르미의 주가가 상승했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "c966695360939c78",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Tech Majors Commit To New Encryption Standard After Govt Push — Musk Calls It ‘Very Important’, Cloudflare CEO Says ‘Do Not Ignore’",
-   "excerpt": "Earlier this week, Anthropic said it had discovered a new algorithm affecting encryption standards designed to withstand attacks from quantum computers.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/tech-majors-commit-to-new-encryption-standard-after-govt-push-musk-calls-it-very-important-cloudflare-ceo-says-do-not-ignore/cN55j5PR9q8?.tsrc=rss",
-   "published": "2026-12-03T08:32:16+00:00",
-   "tickers": [
-    "NET"
-   ],
-   "summary_ko": [
-    "앤스로픽이 양자 컴퓨터 공격에 대응하는 새로운 암호화 알고리즘을 발견했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "b33429c72f12ae46",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Micron Stock Gained More Than 20% in 3 Trading Days. History Says What Usually Comes Next.",
-   "excerpt": "Past jumps this big in the memory maker's shares looked very different after three months than after a year.",
-   "url": "https://www.fool.com/investing/2026/12/03/micron-stock-gained-more-than-20-in-3-trading-days-history-says-what-usually-comes-next/?.tsrc=rss",
-   "published": "2026-12-03T08:31:02+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "마이크론 주가가 3거래일 동안 20% 이상 급등했다고 전했다."
-   ],
-   "tone": "pos"
   }
  ]
 }

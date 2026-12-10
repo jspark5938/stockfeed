@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:30:31.020357+00:00",
+ "updated": "2026-12-10T09:00:39.251550+00:00",
  "trends": [
   {
    "ticker": "NVO",
@@ -32,9 +32,9 @@
   {
    "ticker": "AVGO",
    "name_ko": "브로드컴",
-   "mentions_24h": 71,
+   "mentions_24h": 72,
    "mentions_prev_24h": 21,
-   "ratio": 3.38
+   "ratio": 3.43
   },
   {
    "ticker": "ASML",
@@ -100,13 +100,6 @@
    "ratio": 1.62
   },
   {
-   "ticker": "NKE",
-   "name_ko": "나이키",
-   "mentions_24h": 12,
-   "mentions_prev_24h": 8,
-   "ratio": 1.5
-  },
-  {
    "ticker": "LCID",
    "name_ko": "루시드",
    "mentions_24h": 3,
@@ -142,6 +135,13 @@
    "ratio": 1.24
   },
   {
+   "ticker": "NKE",
+   "name_ko": "나이키",
+   "mentions_24h": 11,
+   "mentions_prev_24h": 9,
+   "ratio": 1.22
+  },
+  {
    "ticker": "META",
    "name_ko": "메타",
    "mentions_24h": 11,
@@ -153,6 +153,13 @@
    "name_ko": "슈퍼마이크로",
    "mentions_24h": 11,
    "mentions_prev_24h": 11,
+   "ratio": 1.0
+  },
+  {
+   "ticker": "DELL",
+   "name_ko": "델",
+   "mentions_24h": 9,
+   "mentions_prev_24h": 9,
    "ratio": 1.0
   },
   {
@@ -172,9 +179,9 @@
   {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 201,
-   "mentions_prev_24h": 209,
-   "ratio": 0.96
+   "mentions_24h": 203,
+   "mentions_prev_24h": 210,
+   "ratio": 0.97
   },
   {
    "ticker": "ORCL",
@@ -198,13 +205,6 @@
    "ratio": 0.92
   },
   {
-   "ticker": "DELL",
-   "name_ko": "델",
-   "mentions_24h": 9,
-   "mentions_prev_24h": 10,
-   "ratio": 0.9
-  },
-  {
    "ticker": "HOOD",
    "name_ko": "로빈후드",
    "mentions_24h": 8,
@@ -219,25 +219,25 @@
    "ratio": 0.89
   },
   {
+   "ticker": "AMZN",
+   "name_ko": "아마존",
+   "mentions_24h": 60,
+   "mentions_prev_24h": 70,
+   "ratio": 0.86
+  },
+  {
+   "ticker": "AAPL",
+   "name_ko": "애플",
+   "mentions_24h": 24,
+   "mentions_prev_24h": 28,
+   "ratio": 0.86
+  },
+  {
    "ticker": "INTC",
    "name_ko": "인텔",
    "mentions_24h": 11,
    "mentions_prev_24h": 13,
    "ratio": 0.85
-  },
-  {
-   "ticker": "AMZN",
-   "name_ko": "아마존",
-   "mentions_24h": 59,
-   "mentions_prev_24h": 70,
-   "ratio": 0.84
-  },
-  {
-   "ticker": "AAPL",
-   "name_ko": "애플",
-   "mentions_24h": 23,
-   "mentions_prev_24h": 28,
-   "ratio": 0.82
   },
   {
    "ticker": "COST",
