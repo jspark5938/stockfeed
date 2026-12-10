@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-10T02:30:50.250531+00:00",
+ "updated": "2026-12-10T03:00:40.720974+00:00",
  "posts": [
+  {
+   "id": "39ce298357c802e9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tech giant that warned about your passwords now sells the fix",
+   "excerpt": "IBM’s CEO said companies have about two years to act. Now IBM and Amazon Web Services are putting engineers inside firms to do the work.",
+   "url": "https://www.thestreet.com/technology/ibm-aws-quantum-encryption-fix?.tsrc=rss",
+   "published": "2026-12-10T02:47:00+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "summary_ko": [
+    "IBM 최고경영자가 기업들이 비밀번호 문제에 대응할 시간이 약 2년 남았다고 경고했다고 전했다.",
+    "이에 따라 IBM과 아마존웹서비스가 엔지니어를 기업에 파견해 해결 작업을 지원하고 있다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "4eb9434c34b44621",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "‘Absolutely Crushes It’: Analysts Laud Broadcom’s Beat And Raise Quarter, $50B Compute Lease Guarantees Draw Attention",
+   "excerpt": "Major AI developers and cloud companies are increasingly turning to Broadcom for custom AI chips.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/absolutely-crushes-it-analysts-laud-broadcom-s-beat-and-raise-quarter-50-b-compute-lease-guarantees-draw-attention/cN5ZnoeR9DL?.tsrc=rss",
+   "published": "2026-12-10T02:38:13+00:00",
+   "tickers": [
+    "AVGO"
+   ],
+   "summary_ko": [
+    "애널리스트들이 브로드컴의 실적 호조와 가이드라인 상향을 크게 호평했다고 보도했다.",
+    "주요 AI 개발사와 클라우드 기업들이 맞춤형 AI 칩을 위해 브로드컴을 점점 더 찾고 있다고 전했다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "563e4e861ba4bea5",
    "kind": "news",
@@ -38,6 +74,24 @@
     "최근 주가 하락과 상승이 교차하는 복잡한 시점에 신제품을 선보였다고 전했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "c38b29ba470f89a9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Costco (COST) Stock Sees Modest Fair Value Lift After Strong Q3 Sales Update",
+   "excerpt": "The updated valuation work on Costco Wholesale lifts the fair value estimate from about US$1,080.76 to roughly US$1,104.19, which matters if you are tracking the stock against fresh price targets. This shift comes alongside Q3 FY2026 commentary that notes 11.6% net sales growth, a 37% rise in e commerce sales and membership renewal rates above 92% in the U.S. and Canada. At the same time, debate continues around valuation and membership trends. Read on to see how to interpret these inputs and...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/costco-cost-stock-sees-modest-021016083.html?.tsrc=rss",
+   "published": "2026-12-10T02:10:16+00:00",
+   "tickers": [
+    "COST"
+   ],
+   "summary_ko": [
+    "코스트코의 3분기 강력한 매출 실적 발표 이후 적정 가치 추정치가 상향 조정되었다고 다뤘다.",
+    "순매출 성장에 더해 전자상거래 매출 증가와 높은 회원권 갱신율이 언급되었다고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "f5289da6b4de004e",
@@ -80134,75 +80188,6 @@
     "투자자들이 재무 성과 개선과 새로운 수익 기회에 주목했다고 다뤘다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "c69816276821546b",
-   "kind": "youtube",
-   "source": "Fox Business",
-   "author": "Fox Business",
-   "title": "'WILLFUL BLINDNESS': Nvidia CEO faces mounting scrutiny over China #shorts",
-   "excerpt": "Stuart Varney examines Nvidia CEO Jensen Huang's testimony. #foxbusiness #shorts Subscribe to Fox Business: Watch more Fox Business Video: Watch Fox Business Network Live: FOX Business Network (FBN) is a financial news channel delivering real-time information across all platforms that impact both Main Street and Wall Street. Headquartered in New York — the business capital of the world — FBN launched in October 2007 and is one of the leading business networks on television. In 2025 it opened the year posting double-digit advantages across business day, market hours and total day viewers in January. Additionally, the network continued to lead business news programming, with each business day program placing among the top 15 shows, while FBN delivered its highest-rated month since April 2023",
-   "url": "https://www.youtube.com/watch?v=fBH-EnknrEU",
-   "published": "2026-12-03T03:00:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "스튜어트 바니가 엔비디아 CEO 젠슨 황의 중국 관련 증언과 감시 상황을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "04477999c3ef42f8",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Disney Nets Character.AI License for $20M, Company Says Deal Is ‘Not a Sale of User Data’",
-   "excerpt": "Character Technologies Inc., also known as Character.AI, said Wednesday that a bankruptcy auction ended with a sale of its chatbot platform and a separate deal to license some of its content and technology to a subsidiary of The Walt Disney Co. (NYSE:DIS). Two Deals Await Court Approval Smirks and Pangs Acquisition LLC was selected as the successful bidder for the platform, including the brand, website, mobile apps, and AI models, with a bid of more than $32 million in cash and valuable consider",
-   "url": "https://finance.yahoo.com/technology/ai/articles/disney-nets-character-ai-license-025428764.html?.tsrc=rss",
-   "published": "2026-12-03T02:54:28+00:00",
-   "tickers": [
-    "DIS"
-   ],
-   "summary_ko": [
-    "디즈니가 Character.AI와 2,000만 달러 규모의 라이선스 계약을 체결했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "4f1808a0492a3444",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Dow, S&P 500 Futures Slip, Nasdaq Futures Gain Amid Focus On Huang’s Congress Testimony And Fed Policy Decision: BB, CRM, SNOW, MDB Garner Attention",
-   "excerpt": "Nvidia CEO and President Jensen Huang reportedly admitted that some of the company’s chips had been diverted to China, according to a statement from lawmakers who questioned him.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-futures-slip-nasdaq-futures-gain-amid-focus-on-huang-s-congress-testimony-and-fed-policy-decision-bb-crm-snow-mdb-garner-attention/cN55BDNR9qe?.tsrc=rss",
-   "published": "2026-12-03T02:47:19+00:00",
-   "tickers": [
-    "NVDA",
-    "CRM"
-   ],
-   "summary_ko": [
-    "엔비디아 CEO 젠슨 황이 일부 칩이 중국으로 우회되었다고 인정했다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "799d8465105299ca",
-   "kind": "youtube",
-   "source": "Fox Business",
-   "author": "Fox Business",
-   "title": "2027 will be a year of BIG SWINGS: Robinhood Markets CIO",
-   "excerpt": "Robinhood Markets CIO Stephanie Guild discusses what to expect in 2027 and shares her outlook for the artificial intelligence market on 'Making Money.' #2027 #stockmarket #foxbusiness Subscribe to Fox Business: Watch more Fox Business Video: Watch Fox Business Network Live: FOX Business Network (FBN) is a financial news channel delivering real-time information across all platforms that impact both Main Street and Wall Street. Headquartered in New York — the business capital of the world — FBN launched in October 2007 and is one of the leading business networks on television. In 2025 it opened the year posting double-digit advantages across business day, market hours and total day viewers in January. Additionally, the network continued to lead business news programming, with each business d",
-   "url": "https://www.youtube.com/watch?v=IlZElagEGew",
-   "published": "2026-12-03T02:45:22+00:00",
-   "tickers": [
-    "HOOD"
-   ],
-   "summary_ko": [
-    "로빈후드 마켓의 최고투자책임자가 2027년 시장 전망과 인공지능 시장에 대해 논의했다고 다뤘다."
-   ],
-   "tone": "neu"
   }
  ]
 }
