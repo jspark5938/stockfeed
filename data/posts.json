@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-10T06:30:30.080573+00:00",
+ "updated": "2026-12-10T07:00:38.474170+00:00",
  "posts": [
+  {
+   "id": "d93b39aa17d9fd24",
+   "kind": "youtube",
+   "source": "Bloomberg Television",
+   "author": "Bloomberg Television",
+   "title": "Nvidia Warns of 'Material' Fines Over Taiwan Deliveries",
+   "excerpt": "\"Bloomberg: The China Show is your definitive source for news and analysis on the world's second-biggest economy. From politics and policy to tech and trends, Yvonne Man and David Ingles give global investors unique insight, delivering in-depth discussions with the newsmakers who matter.\" Chapters: 00:00:00 - The China Show opens 00:06:00 - Nvidia files delayed 10-Q report 00:08:41 - Broadcom touts gains against Nvidia chips in upbeat AI outlook 00:14:04 - Brandywine Global's Tracy Chen on Fed decision, economic outlook 00:27:36 - Katam Hill's Adam Gold reacts to Nvidia's delayed 10-Q report 00:38:05 - ASML warns US export curbs risk triggering Chinese retaliation 00:40:22 - EU targets China, US with new trade powers 00:50:45 - Nvidia warns of 'material' fines 00:54:19 - Mirae Asset Global",
+   "url": "https://www.youtube.com/watch?v=Rt87ty-O174",
+   "published": "2026-12-10T06:36:53+00:00",
+   "tickers": [
+    "NVDA",
+    "AVGO",
+    "ASML"
+   ],
+   "summary_ko": [
+    "엔비디아가 대만 출하와 관련해 중대한 벌금이 부과될 수 있다고 경고했다는 내용을 다뤘다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "e30f7f8f8d38638e",
    "kind": "news",
@@ -16,6 +35,40 @@
    "summary_ko": [
     "연방준비제도의 금리 인하와 매파적 전망 등을 소화하며 미국 주가지수 선물이 하락했다고 전했다.",
     "소비자물가지수 발표와 엔비디아 최고경영자의 일정을 앞두고 있는 상황을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "3a0817ad75f53100",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Joby Aviation (JOBY) Nears Pilotless Flights With FAA Cleared AI And Test Routes",
+   "excerpt": "Joby Aviation (NYSE:JOBY) reported new progress on autonomous eVTOL integration into national airspace, targeting future pilotless operations. The company highlighted advances in its Superpilot autonomous flight system, including FAA approved AI software for flight control. Joby also completed point to point test flights using Superpilot, aiming to prove reliable routing for future commercial use. There is more to Joby Aviation than the recent Superpilot autonomous flight and airspace...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/joby-aviation-joby-nears-pilotless-061709243.html?.tsrc=rss",
+   "published": "2026-12-10T06:17:09+00:00",
+   "tickers": [
+    "JOBY"
+   ],
+   "summary_ko": [
+    "조비 에비에이션이 FAA 승인 AI를 활용한 무인 비행 및 자율주행 통합 진척 상황을 보고했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "1919189ba116850b",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Coinbase Global (COIN) Drawn Into Industry Push For Post Quantum Crypto Security",
+   "excerpt": "Coinbase Global (NasdaqGS:COIN) has been named in industry calls from OKX to co fund and adopt post quantum cryptography in 2026. Major exchanges such as Binance are helping lead a sector wide move toward quantum resistant security standards for digital assets. Coinbase has already discussed integrating agent based AI across its operations, which links directly to decisions on new cryptographic tools. The push for post quantum cryptography, and Coinbase's potential role in it, sits alongside...",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-global-coin-drawn-industry-061520130.html?.tsrc=rss",
+   "published": "2026-12-10T06:15:20+00:00",
+   "tickers": [
+    "COIN"
+   ],
+   "summary_ko": [
+    "코인베이스 글로벌이 업계의 양자 후 암호화 보안 도입 움직임과 관련해 언급되었다고 전했다."
    ],
    "tone": "neu"
   },
@@ -51,6 +104,25 @@
    "summary_ko": [
     "빌 애크먼이 넷플릭스 주식을 매수한 사실을 다뤘다.",
     "과거 높은 성장세와 최근 몇 년간의 변동성을 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "664edffec2d02188",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Zacks Earnings Trends Highlights: Nvidia Micron and Alphabet",
+   "excerpt": "Nvidia Micron and Alphabet have been highlighted in this Earnings Trends article.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-earnings-trends-highlights-nvidia-052500450.html?.tsrc=rss",
+   "published": "2026-12-10T05:25:00+00:00",
+   "tickers": [
+    "NVDA",
+    "GOOGL",
+    "MU"
+   ],
+   "summary_ko": [
+    "엔비디아, 마이크론, 알파벳이 실적 트렌드 기사에서 다뤄졌다고 언급했다."
    ],
    "tone": "neu"
   },
@@ -1032,6 +1104,23 @@
     "우버 공동 창업자 트래비스 칼라닉이 엔비디아의 중국 관련 거래 의혹에 대해 반박했다고 다뤘다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "1c0d4ad1901a44d9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "This Dividend Stock Yielding Nearly 5% Is a ‘Buy’ After Crashing 12% in a Month",
+   "excerpt": "Nike stock has lost 12% over the last month. With a dividend yield approaching 5%, the stock now looks like a good buy.",
+   "url": "https://www.barchart.com/story/news/9216004/this-dividend-stock-yielding-nearly-5-is-a-buy-after-crashing-12-in-a-month?.tsrc=rss",
+   "published": "2026-12-10T00:30:02+00:00",
+   "tickers": [
+    "NKE"
+   ],
+   "summary_ko": [
+    "나이키 주가가 한 달간 12% 하락했으며 배당수익률이 5%에 육박한다고 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "ecb2f381cf732179",
@@ -80014,96 +80103,6 @@
    "summary_ko": [
     "인공지능 붐의 흐름이 초기 인프라와 반도체 수혜주를 넘어 어떻게 진화하고 있는지 다뤘다.",
     "블룸버그 인베스트 도쿄 2026에서 전문가들이 관련 포지셔닝 변화에 대해 논의했다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "663db9b548816c2d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Salesforce Beat Earnings. Wall Street Still Isn't Buying It.",
-   "excerpt": "Salesforce topped Wall Street's numbers again. The stock cratered anyway, and the reason says more about the next decade than the next quarter.",
-   "url": "https://www.fool.com/investing/2026/12/03/salesforce-beat-earnings-wall-street-still-isn-t-buying-it/?.tsrc=rss",
-   "published": "2026-12-03T06:50:02+00:00",
-   "tickers": [
-    "CRM"
-   ],
-   "summary_ko": [
-    "세일즈포스가 실적 호조를 기록했음에도 주가는 오히려 급락했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "0e4443232064b5d3",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "AI Capex Needs “$3 Trillion” of New Annual Spending From the Economy, Warns Bob Elliott. A Big Risk for Microsoft",
-   "excerpt": "Key TakeawaysBob Elliott says AI capex needs about $3 trillion a year of new spending from the real economy to pay off. Microsoft’s capex hit $115.",
-   "url": "https://www.tikr.com/blog/ai-capex-needs-3-trillion-of-new-annual-spending-from-the-economy-warns-bob-elliott-a-big-risk-for-microsoft?ref=yahoofinance&tlnk=yf-261203-rjq7h5q4&.tsrc=rss",
-   "published": "2026-12-03T06:44:48+00:00",
-   "tickers": [
-    "MSFT"
-   ],
-   "summary_ko": [
-    "AI 설비투자가 비용을 회수하려면 경제 전반에서 연간 막대한 신규 지출이 필요하다고 경고했다.",
-    "이는 마이크로소프트에게 큰 위험 요인이 될 수 있다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "2f40c00a756554da",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "40% Upside for Broadcom? Mizuho Thinks So, and Here’s How",
-   "excerpt": "Key TakeawaysMizuho cut its Broadcom price target to $475 from $530 because chip-industry multiples are falling, and kept its Outperform rating, leaving 40% upside. $475 needs only earnings growth: it’s about 16x analysts’ fiscal 2028 EPS estimate, below the stock’s current 20x and its 24x five-year average.",
-   "url": "https://www.tikr.com/blog/40-upside-for-broadcom-mizuho-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261203-4jxpxf9m&.tsrc=rss",
-   "published": "2026-12-03T06:43:59+00:00",
-   "tickers": [
-    "AVGO"
-   ],
-   "summary_ko": [
-    "미즈호는 브로드컴의 목표가를 하향 조정하면서도 투자의견은 유지했다고 전했다.",
-    "향후 실적 성장을 바탕으로 40%의 상승 여력이 있다고 전망했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "2b7f02c10d1485a5",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Tencent May Move Up to Half Its Nvidia Budget to Chinese Chips. That’s a Lasting Problem for Nvidia",
-   "excerpt": "Key TakeawaysReuters reports that Tencent may move up to half of the at least $4. 2 billion it planned to spend on Nvidia chips in 2027 to Chinese suppliers, and that Alibaba is moving part of its budget too.",
-   "url": "https://www.tikr.com/blog/tencent-may-move-up-to-half-its-nvidia-budget-to-chinese-chips-thats-a-lasting-problem-for-nvidia?ref=yahoofinance&tlnk=yf-261203-r9j88c5g&.tsrc=rss",
-   "published": "2026-12-03T06:38:55+00:00",
-   "tickers": [
-    "NVDA",
-    "BABA"
-   ],
-   "summary_ko": [
-    "텐센트가 엔비디아 칩 구매 예산의 절반을 중국산 칩으로 전환할 가능성이 있다고 보도했다.",
-    "이는 엔비디아에게 지속적인 문제가 될 수 있다고 지적했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "29bdd009616a59dc",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "NIO Is Down 51% in 2026. Citi Still Sees 75% Upside From Here",
-   "excerpt": "Key TakeawaysNIO stock is down 51% in 2026, and its Dec. 1 report guided to 101,000 to 104,000 fourth-quarter deliveries, well short of its goal of more than 40,000 a month.",
-   "url": "https://www.tikr.com/blog/nio-is-down-51-in-2026-citi-still-sees-75-upside-from-here?ref=yahoofinance&tlnk=yf-261203-jxgvcm5q&.tsrc=rss",
-   "published": "2026-12-03T06:35:31+00:00",
-   "tickers": [
-    "NIO"
-   ],
-   "summary_ko": [
-    "니오의 주가가 하락세를 보인 가운데, 4분기 인도량 전망치가 목표치에 미치지 못했다고 다뤘다.",
-    "시티는 여전히 상승 여력이 있다고 전망했다."
    ],
    "tone": "neu"
   }
