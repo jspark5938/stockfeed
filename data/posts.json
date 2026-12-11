@@ -1,6 +1,59 @@
 {
- "updated": "2026-12-11T00:30:32.558250+00:00",
+ "updated": "2026-12-11T01:00:37.124337+00:00",
  "posts": [
+  {
+   "id": "30ecc89c3436b6cb",
+   "kind": "youtube",
+   "source": "CNBC Television",
+   "author": "CNBC Television",
+   "title": "Mad Money: Cramer’s Exclusives with Lowe’s, Costco & Helen of Troy 12/10/26 - Audio Only",
+   "excerpt": "Jim Cramer sits down with the CEO of Lowe’s to discuss how a challenging housing market is impacting the business. Then, the CEO of Costco shares his thoughts on the company's latest quarter. Plus, Cramer gets the latest from Helen of Troy’s CEO on Empower Brands’ acquisition proposal. For access to live and exclusive video from CNBC subscribe to CNBC PRO: » Subscribe to CNBC TV: » Subscribe to CNBC: » Watch CNBC on the go with CNBC+: Turn to CNBC TV for the latest stock market news and analysis. From market futures to live price updates CNBC is the leader in business news worldwide. Connect with CNBC News Online Get the latest news: Follow CNBC on LinkedIn: Follow CNBC News on Instagram: Follow CNBC News on Facebook: Follow CNBC on Threads: Follow CNBC News on X: Follow CNBC on WhatsApp: ",
+   "url": "https://www.youtube.com/watch?v=jHv9LpdK0-s",
+   "published": "2026-12-11T00:42:40+00:00",
+   "tickers": [
+    "COST"
+   ],
+   "summary_ko": [
+    "짐 크레이머가 진행하는 프로그램에서 로우스, 코스트코, 헬렌오브트로이 CEO들과의 인터뷰를 다뤘다.",
+    "코스트코 CEO는 최근 분기에 대한 생각을 공유했다고 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "88fcc8f947fc6b51",
+   "kind": "youtube",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Is the AI data center boom running out of money?",
+   "excerpt": "A data center builder has paused work on a West Virginia project meant to support Anthropic. Our hosts explain what that says about money for AI data centers: a credit backstop the company is waiting on from Nvidia, an asset manager's data center sale that did not get the price it wanted, and why lower-rated borrowers may find it harder to raise cash. They also touch on a senator's call for a nationwide pause on data center building. Figures and claims are the hosts' own and were not checked here. Watch the full episode: Featuring Julie Hyman, Host, Yahoo Finance Pras Subramanian, Senior Autos Reporter, Yahoo Finance Jake Conley, Breaking Business News Reporter, Yahoo Finance Timestamps 0:00 A data center builder pauses work on an Anthropic project 1:15 The wait for Nvidia's credit backsto",
+   "url": "https://www.youtube.com/watch?v=DKls9V7zM1Q",
+   "published": "2026-12-11T00:30:39+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "AI 데이터센터 건설업체가 프로젝트를 중단한 배경과 자금 조달 우려를 다뤘다.",
+    "진행자들은 엔비디아의 신용 보강 대기 상황과 자금 조달의 어려움 등을 언급했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "561021b077b94071",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "D-Wave Quantum Is Down 71% From Its High. Rosenblatt Still Sees $30",
+   "excerpt": "Key TakeawaysRosenblatt kept its Buy rating and $30 target on D-Wave Quantum on Dec. 10, 225% above a stock that sits 71% below its 52-week high.",
+   "url": "https://www.tikr.com/blog/d-wave-quantum-is-down-71-from-its-high-rosenblatt-still-sees-30?ref=yahoofinance&tlnk=yf-261210-4gm2pq9j&.tsrc=rss",
+   "published": "2026-12-11T00:28:57+00:00",
+   "tickers": [
+    "QBTS"
+   ],
+   "summary_ko": [
+    "로젠블랫은 디웨이브 퀀텀에 대한 매수 의견과 30달러 목표주가를 유지했다고 전했다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "2f20ae5169eb9d4a",
    "kind": "youtube",
@@ -15,6 +68,23 @@
    ],
    "summary_ko": [
     "엔비디아의 IPO 서류와 AI 붐, 경기 침체 가능성을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "e9df852ab53179c0",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Warren Buffett's Favorite Tech Stock Was Apple. Here's What Berkshire's $76 Billion Stake Says Heading Into 2027.",
+   "excerpt": "Apple's stock has gotten pricey in 2026.",
+   "url": "https://www.fool.com/investing/2026/12/10/warren-buffett-s-favorite-tech-stock-was-apple-here-s-what-berkshire-s-usd76-billion-stake-says-heading-into-2027/?.tsrc=rss",
+   "published": "2026-12-11T00:20:02+00:00",
+   "tickers": [
+    "AAPL"
+   ],
+   "summary_ko": [
+    "애플 주식이 2026년에 비싸졌다는 점을 다뤘다."
    ],
    "tone": "neu"
   },
@@ -125,6 +195,24 @@
    "tone": "neu"
   },
   {
+   "id": "3bbb9e7cf2ae6207",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Gary Black Cites Warren Buffett Advice to Explain Tesla-SpaceX Merger Failure, Rejects Musk ‘Hater’ Label: ‘I Can’t Make the Math Work’",
+   "excerpt": "Quick Read Investor Gary Black says the Tesla-SpaceX merger fell apart because Tesla’s special committee sought a higher premium than SpaceX was willing to pay, arguing that Tesla remains overpriced relative to its intrinsic value. Black cited Warren Buffett’s philosophy...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/gary-black-cites-warren-buffett-233013028.html?.tsrc=rss",
+   "published": "2026-12-10T23:30:13+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "투자자 개리 블랙은 테슬라와 스페이스X 합병 무산 이유를 설명했다.",
+    "테슬라의 특수위원회가 스페이스X가 지불하려는 것보다 더 높은 프리미엄을 요구했다고 주장했다."
+   ],
+   "tone": "neu"
+  },
+  {
    "id": "6017118cc87aee69",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -139,6 +227,24 @@
    "summary_ko": [
     "테슬라와 스페이스엑스의 합병 협상 결렬로 일론 머스크의 1조 달러 보상금 획득 과정이 더 어려워졌다고 다뤘다.",
     "예측 시장이 머스크의 보상금 수령 가능성을 어떻게 보는지 다루었다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "a9be38b3cbbdf418",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nvidia Lost $1 Trillion Without Jensen Huang. Dave Ramsey Says Having No Succession Plan Is 'Doing Damage'",
+   "excerpt": "Quick Read Dave Ramsey began planning his own succession 16 years ago and says his show’s ratings now increase when he’s not hosting. Nvidia lost more than $1 trillion in market value during Jensen Huang’s absence, yet its CEO maintains...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-lost-1-trillion-without-233006938.html?.tsrc=rss",
+   "published": "2026-12-10T23:30:06+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "데이브 램지는 엔비디아가 젠슨 황의 부재 속에서 시가총액 1조 달러 이상을 잃었다고 언급했다.",
+    "후계자 계획이 없는 것이 피해를 주고 있다고 주장했다."
    ],
    "tone": "neg"
   },
@@ -4111,6 +4217,24 @@
     "휴대폰 판매 감소에도 퀄컴이 다른 분야에서 기록적인 수치를 보이고 있다고 다뤘다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "9d0c74ee7f3e2b19",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Why This Analyst Just Slashed His Micron Stock Price Target by More Than 30%",
+   "excerpt": "RBC Capital sharply reduced its price target on Micron stock. But the downward revision still represents significant upside in MU shares.",
+   "url": "https://www.barchart.com/story/news/9232002/why-this-analyst-just-slashed-his-micron-stock-price-target-by-more-than-30?.tsrc=rss",
+   "published": "2026-12-10T18:46:09+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "RBC 캐피털이 마이크론 주식의 목표주가를 크게 낮췄다고 다뤘다.",
+    "하향 조정에도 불구하고 여전히 상승 여력이 존재한다고 전했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "d31d8512a950cd3e",
@@ -77637,142 +77761,6 @@
     "JP모건 역시 목표주가를 낮추며 실행력과 수익 추세에 주목할 필요가 있음을 다뤘다."
    ],
    "tone": "neg"
-  },
-  {
-   "id": "e11bc5da026c8474",
-   "kind": "youtube",
-   "source": "Schwab Network",
-   "author": "Schwab Network",
-   "title": "Bitcoin Taps August 2024 Lows: Charles Schwab's Digital Asset Approach",
-   "excerpt": "@CharlesSchwab's Joe Vietri examines the crypto outlook amid Thursday's sell-off driven by a call from Big Tech to upgrade encryption technology as AI accelerates. He discusses Schwab's approach to digital assets, highlighting portfolio management, and efforts to bridge the education gap for retail investors. ======== Schwab Network ======== Empowering every investor and trader, every market day. Subscribe to the Market Minute newsletter - Download the iOS app - Download the Amazon Fire Tv App - Watch on Sling - Watch on Vizio - Watch on DistroTV - Follow us on X – Follow us on Facebook – Follow us on LinkedIn - About Schwab Network: #bitcoin #crypto #volatility #economy #finance #investing #marketnews #stock #stockmarket #trading #live #schwabnetwork #btc #ethereum #eth #solana #sol #cryp",
-   "url": "https://www.youtube.com/watch?v=4sjmwIk8LZU",
-   "published": "2026-12-04T01:00:21+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "찰스 슈왑의 조 비트리가 암호화폐 시장 전망과 포트폴리오 관리 방안을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "9c9c022da5755eca",
-   "kind": "youtube",
-   "source": "Fox Business",
-   "author": "Fox Business",
-   "title": "Trump believes I’m the right CEO for Nvidia: Jensen Huang",
-   "excerpt": "Sen. Raphael Warnock, D-Ga., questions Nvidia CEO Jensen Huang about President Donald Trump's support during a congressional hearing. #foxbusiness #jensenhuang #nvidia Subscribe to Fox Business: Watch more Fox Business Video: Watch Fox Business Network Live: FOX Business Network (FBN) is a financial news channel delivering real-time information across all platforms that impact both Main Street and Wall Street. Headquartered in New York — the business capital of the world — FBN launched in October 2007 and is one of the leading business networks on television. In 2025 it opened the year posting double-digit advantages across business day, market hours and total day viewers in January. Additionally, the network continued to lead business news programming, with each business day program placi",
-   "url": "https://www.youtube.com/watch?v=ds9X_AGLE5I",
-   "published": "2026-12-04T01:00:12+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "트럼프 전 대통령이 엔비디아 젠슨 황 CEO를 지지한다는 발언을 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "d01d8d0b954af489",
-   "kind": "youtube",
-   "source": "Fox Business",
-   "author": "Fox Business",
-   "title": "Trump believes I’m the right CEO for Nvidia: Jensen Huang",
-   "excerpt": "Sen. Raphael Warnock, D-Ga., questions Nvidia CEO Jensen Huang about President Donald Trump's support during a congressional hearing. #foxbusiness #jensenhuang #nvidia Subscribe to Fox Business: Watch more Fox Business Video: Watch Fox Business Network Live: FOX Business Network (FBN) is a financial news channel delivering real-time information across all platforms that impact both Main Street and Wall Street. Headquartered in New York — the business capital of the world — FBN launched in October 2007 and is one of the leading business networks on television. In 2025 it opened the year posting double-digit advantages across business day, market hours and total day viewers in January. Additionally, the network continued to lead business news programming, with each business day program placi",
-   "url": "https://www.youtube.com/shorts/ds9X_AGLE5I",
-   "published": "2026-12-04T01:00:12+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "청문회에서 트럼프 대통령의 지지와 관련된 질의가 오갔다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "57abb6beabff26e2",
-   "kind": "youtube",
-   "source": "Fox Business",
-   "author": "Fox Business",
-   "title": "Huang gets GRILLED at hearing: Here's how it went for the Nvidia CEO",
-   "excerpt": "Nvidia CEO Jensen Huang testifies before the Senate Banking committee about his alleged AI chip diversion to China through Megaspeed and his relationship with suspected Chinese spy Alice Huang. #foxbusiness #jensenhuang #nvidia Subscribe to Fox Business: Watch more Fox Business Video: Watch Fox Business Network Live: FOX Business Network (FBN) is a financial news channel delivering real-time information across all platforms that impact both Main Street and Wall Street. Headquartered in New York — the business capital of the world — FBN launched in October 2007 and is one of the leading business networks on television. In 2025 it opened the year posting double-digit advantages across business day, market hours and total day viewers in January. Additionally, the network continued to lead bus",
-   "url": "https://www.youtube.com/watch?v=qhS2qRCAvRA",
-   "published": "2026-12-04T01:00:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 CEO 젠슨 황이 상원 은행위원회 청문회에 출석했다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "d34becd2626a42c6",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "LUMIQ Launches ClaimsCone 360, Built on AWS, to Bring Agentic AI to the Full Insurance Claims Lifecycle across P&C, Motor, Life and General Insurance",
-   "excerpt": "LUMIQ, the AI-native company focused exclusively on financial services and insurance, today launched ClaimsCone 360, a solution built on Amazon Web Services (AWS) that applies agentic AI to the full insurance claims lifecycle, from first notice of loss (FNOL) to settlement and closure. The solution was presented at a theatre session at the Singapore FinTech Festival.",
-   "url": "https://finance.yahoo.com/technology/ai/articles/lumiq-launches-claimscone-360-built-010000539.html?.tsrc=rss",
-   "published": "2026-12-04T01:00:00+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "LUMIQ가 AWS 기반의 보험 청구 전 과정 AI 솔루션을 출시했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "fe6a60307cf44d1b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "What prediction markets can teach us about Jensen Huang’s future as Nvidia CEO",
-   "excerpt": "The tide is turning with regards to the Nvidia boss staying on.",
-   "url": "https://nypost.com/2026/12/03/business/what-prediction-markets-can-teach-us-about-jensen-huangs-future-as-nvidia-ceo/?.tsrc=rss",
-   "published": "2026-12-04T00:57:09+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "예측 시장을 통해 엔비디아 CEO의 거취 변화 흐름을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "4247f787fc641655",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Review & Preview: Jensen’s Jarring Day",
-   "excerpt": "Nvidia’s stock fell as its CEO faced tough questioning from the Senate Banking Committee. Plus, quantum computing is shaking up cryptocurrencies.",
-   "url": "https://finance.yahoo.com/m/6eaf4a4f-f6cf-3ec4-9f21-c3d7b6f12e42/review-%26-preview%3A-jensen%E2%80%99s.html?.tsrc=rss",
-   "published": "2026-12-04T00:55:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 CEO가 상원 위원회에서 질문을 받은 후 주가가 하락했다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "4f244017ab05b46e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Prediction: Amazon Will Be 1 of the Dow's Best Stocks of 2027. Here's Why It's a Buy in December.",
-   "excerpt": "Much of Amazon’s business -- and growth -- isn’t as AI-dependent as you might expect.",
-   "url": "https://www.fool.com/investing/2026/12/03/prediction-amazon-will-be-1-of-the-dow-s-best-stocks-of-2027-here-s-why-it-s-a-buy-in-december/?.tsrc=rss",
-   "published": "2026-12-04T00:50:02+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "아마존의 사업과 성장이 AI에만 의존하지 않는다고 전망했다."
-   ],
-   "tone": "pos"
   }
  ]
 }
