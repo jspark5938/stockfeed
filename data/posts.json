@@ -1,6 +1,80 @@
 {
- "updated": "2026-12-11T01:30:29.967854+00:00",
+ "updated": "2026-12-11T02:00:36.813757+00:00",
  "posts": [
+  {
+   "id": "dc8f992c9cff60b9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Dow Jones Futures Fall After Market Sell-Off; Nvidia Nears Lows As Recent Buys Buckle",
+   "excerpt": "The stock market dived, flashing bearish signals in a day two Fed reaction. Nvidia neared lows while recent buys faltered.",
+   "url": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures-fall-after.html?.tsrc=rss",
+   "published": "2026-12-11T01:38:58+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "증시 하락과 연준 관련 반응 속에 다우존스 선물도 하락했다고 다루었다.",
+    "엔비디아가 저점 부근에 다다랐고 최근 매수세가 흔들렸다고 언급했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "bc421730bfd17e86",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Bank of America warns a 5-year S&P 500 buying wave is running out of steam",
+   "excerpt": "Index investors face a tougher road next year.",
+   "url": "https://www.thestreet.com/investing/stocks/bank-of-america-sp-500-buying-wave-warning?.tsrc=rss",
+   "published": "2026-12-11T01:37:00+00:00",
+   "tickers": [
+    "BAC"
+   ],
+   "summary_ko": [
+    "뱅크오브아메리카는 S&P 500의 5년간 매수 열기가 힘을 잃고 있다고 경고했다.",
+    "지수 투자자들이 내년에 더 험난한 길을 마주할 것이라고 전했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "c4d9eed7489c638b",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "If You'd Invested $10,000 in QQQ 10 Years Ago, Here's How Much You'd Have Today",
+   "excerpt": "A decade of tech-fueled gains crushed the broader market, but a repeat performance is unlikely.",
+   "url": "https://www.fool.com/investing/2026/12/10/if-you-d-invested-10000-in-qqq-10-years-ago-heres-how-much-you-d-have-today/?.tsrc=rss",
+   "published": "2026-12-11T01:35:16+00:00",
+   "tickers": [
+    "QQQ"
+   ],
+   "summary_ko": [
+    "지난 10년간 기술주 중심의 상승이 전체 시장을 압도했다고 다루었다.",
+    "다만 향후 유사한 수익률을 다시 기록하기는 어려울 것이라고 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "dde7d8cae56884ef",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Dario Amodei Would Back “a Truly Global, Verifiable Pause That Included China.” Don’t Hold Your Breath",
+   "excerpt": "Key TakeawaysAnthropic (ANT) CEO Dario Amodei would support a coordinated global AI pause that includes China but believes the chances of one happening are very low. Analysts expect Nvidia (NVDA) to nearly double its annual revenue, while Amazon (AMZN) reported 39% AWS revenue growth.",
+   "url": "https://www.tikr.com/blog/dario-amodei-would-back-a-truly-global-verifiable-pause-that-included-china-dont-hold-your-breath?ref=yahoofinance&tlnk=yf-261210-c4mhfjqp&.tsrc=rss",
+   "published": "2026-12-11T01:27:27+00:00",
+   "tickers": [
+    "NVDA",
+    "AMZN"
+   ],
+   "summary_ko": [
+    "앤스로픽 CEO는 중국을 포함한 글로벌 AI 일시 중지를 지지하지만 가능성은 매우 낮다고 보았다.",
+    "애널리스트들은 엔비디아의 연간 매출이 거의 두 배로 증가할 것으로 전망했다.",
+    "아마존은 AWS 부문에서 39%의 매출 성장을 기록했다고 전했다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "2ed706f389654265",
    "kind": "news",
@@ -19,6 +93,43 @@
    "tone": "neu"
   },
   {
+   "id": "aa88fc28f3a5a641",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "How Investors May Respond To Silicon Labs (SLAB) Virtual Device Testing",
+   "excerpt": "Silicon Labs recently expanded its Renode based Virtual Hardware simulation for EFR32xG24, EFR32xG26, and SiXG301 devices and launched BG24 and BG27 Find Ecosystem solutions certified for Apple Find My, with support for Google's Find Hub planned. The combination of virtual device testing and Find Ecosystem location products gives Silicon Labs a broader toolkit to reduce development friction and help OEMs plug into large consumer networks without building their own backends. We will now look...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-silicon-labs-012350733.html?.tsrc=rss",
+   "published": "2026-12-11T01:23:50+00:00",
+   "tickers": [
+    "AAPL",
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "실리콘랩스가 가상 하드웨어 시뮬레이션을 확장하고 생태계 솔루션을 출시했다고 다루었다.",
+    "이러한 도구들이 개발 마찰을 줄이고 소비자와의 연계를 도울 것이라고 언급했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "c55b9b7f1fe79d49",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Boeing (BA) Sets Up China Used Parts Partnership As Aftermarket Demand Builds",
+   "excerpt": "Boeing (NYSE:BA) signed a Memorandum of Understanding with GA Telesis to expand Used Serviceable Material solutions in China. The partnership focuses on supplying used aircraft and engine parts to Chinese airlines and maintenance, repair and overhaul providers. GA Telesis contributes teardown, repair and distribution capabilities, while Boeing brings OEM support and global parts sourcing to the collaboration. The Boeing and GA Telesis Used Serviceable Material agreement in China is only one...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-ba-sets-china-used-012341051.html?.tsrc=rss",
+   "published": "2026-12-11T01:23:41+00:00",
+   "tickers": [
+    "BA"
+   ],
+   "summary_ko": [
+    "보잉이 중국 내 중고 부품 솔루션 확대를 위해 GA 텔레시스와 업무협약을 체결했다고 다루었다.",
+    "중국 항공사와 정비 업체를 대상으로 중고 항공기 및 엔진 부품 공급에 집중할 것이라고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
    "id": "52efedf9969c63e5",
    "kind": "youtube",
    "source": "CNBC Television",
@@ -34,6 +145,24 @@
     "코스트코 CEO 론 바크리스가 '매드 머니'에 출연해 분기 실적과 소비자 동향 등을 다뤘다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "01050e5477a022b3",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Is Intel (INTC) Expensive On Its AI Data Collaboration News?",
+   "excerpt": "Intel (INTC) is back in focus after Duality Technologies announced a three way collaboration with Intel and Red Hat to support stricter control of sensitive AI data, models, and workloads across different computing environments. Intel's share price has been under pressure despite the AI headlines, with the stock falling 7.42% over the last day and 15.51% across the past week. This has contributed to a 48.24% decline in the 90-day share price return, even as the year-to-date share price return...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-expensive-ai-data-011837342.html?.tsrc=rss",
+   "published": "2026-12-11T01:18:37+00:00",
+   "tickers": [
+    "INTC"
+   ],
+   "summary_ko": [
+    "인텔은 AI 데이터 협력 소식에도 불구하고 주가가 압박을 받았다고 다루었다.",
+    "최근 주가가 단기 및 중기적으로 하락세를 보였다고 언급했다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "544035ecbbd67ea8",
@@ -77652,144 +77781,6 @@
    ],
    "summary_ko": [
     "SSL의 창시자인 타헤르 엘가말과 세일즈포스 보안 CTO 등이 출연해 최근 인터넷 암호화 관련 우려와 포스트 양자 암호화 전환의 필요성을 설명했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "1894c33f7117f176",
-   "kind": "youtube",
-   "source": "Fox Business",
-   "author": "Fox Business",
-   "title": "GOP lawmaker on Huang hearing: 'We have A LOT of work to do'",
-   "excerpt": "Sen. Katie Britt, R-Ala., discusses the questioning of Nvidia CEO Jensen Huang and what comes next on 'The Evening Edit.' #jensenhuang #ai #shorts Subscribe to Fox Business: Watch more Fox Business Video: Watch Fox Business Network Live: FOX Business Network (FBN) is a financial news channel delivering real-time information across all platforms that impact both Main Street and Wall Street. Headquartered in New York — the business capital of the world — FBN launched in October 2007 and is one of the leading business networks on television. In 2025 it opened the year posting double-digit advantages across business day, market hours and total day viewers in January. Additionally, the network continued to lead business news programming, with each business day program placing among the top 15 s",
-   "url": "https://www.youtube.com/watch?v=nRx_7k0tmjs",
-   "published": "2026-12-04T02:00:31+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "케이티 브릿 상원의원이 '더 이브닝 에디트'에 출연해 엔비디아 젠슨 황 CEO에 대한 질의와 향후 과제를 논의했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "13a0ff3e1db0bf2f",
-   "kind": "youtube",
-   "source": "Fox Business",
-   "author": "Fox Business",
-   "title": "GOP lawmaker on Huang hearing: 'We have A LOT of work to do'",
-   "excerpt": "Sen. Katie Britt, R-Ala., discusses the questioning of Nvidia CEO Jensen Huang and what comes next on 'The Evening Edit.' #jensenhuang #ai #shorts Subscribe to Fox Business: Watch more Fox Business Video: Watch Fox Business Network Live: FOX Business Network (FBN) is a financial news channel delivering real-time information across all platforms that impact both Main Street and Wall Street. Headquartered in New York — the business capital of the world — FBN launched in October 2007 and is one of the leading business networks on television. In 2025 it opened the year posting double-digit advantages across business day, market hours and total day viewers in January. Additionally, the network continued to lead business news programming, with each business day program placing among the top 15 s",
-   "url": "https://www.youtube.com/shorts/nRx_7k0tmjs",
-   "published": "2026-12-04T02:00:31+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "공화당 의원이 엔비디아 CEO 젠슨 황에 대한 청문회 이후 앞으로 해야 할 일이 많다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "5362f63be39c0ac7",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Jensen Huang Told Lawmakers He Did Not Love Alleged Chinese Spy Alice Huang: ‘I’ve Told My Wife Everything’",
-   "excerpt": "On Thursday, Nvidia Corp. (NASDAQ:NVDA) CEO Jensen Huang acknowledged his sexual relationship with former Megaspeed executive Alice Huang during a Senate hearing, defending his decision not to disclose it on a government form by citing legal advice. Jensen Huang Details Affair With Alice Huang Huang told lawmakers that he met Alice Huang in 2023 and began the relationship in the second half of 2024. The affair ended earlier this year, he said, adding that the two were not in love, Reuters report",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-told-lawmakers-did-015845588.html?.tsrc=rss",
-   "published": "2026-12-04T01:58:45+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 CEO 젠슨 황이 상원 청문회에 출석해 과거 사생활과 관련된 관계를 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "b1d592b7f5e9d105",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Elon Musk Eyes 95% Of Tesla Revenue From Optimus And Cybercab — But A SpaceX Merger Could Cost Investors, Analyst Warns",
-   "excerpt": "Analyst Gordon Johnson estimated that a merger could dilute SpaceX holders by 50%, with Tesla contributing just 12% of combined earnings power.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-tesla-revenue-optimus-cybercab-spacex-merger-cost-investors-analyst/cN54LNbR9At?.tsrc=rss",
-   "published": "2026-12-04T01:53:19+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "일론 머스크는 테슬라 매출의 95%가 옵티머스와 사이버캡에서 나올 것으로 보았다.",
-    "한 애널리스트는 스페이스X와의 합병이 지분 희석과 수익 기여도 저하를 초래할 수 있다고 경고했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "9c8fbb20d0f8c049",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Dow Jones Futures Fall After Palo Alto, Anthropic Lead New Buys; Jobs Report Due",
-   "excerpt": "The stock market held support as senators grilled Nvidia CEO Jensen Huang. Cybersecurity stocks soared on an encryption warning.",
-   "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall-after.html?.tsrc=rss",
-   "published": "2026-12-04T01:47:54+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "팔로알토와 앤스로픽 관련 매수세 유입 속에서 다우존스 선물은 하락했다.",
-    "증시는 지지선을 유지했으며, 의회 청문회와 암호화폐 암호화 경고 등의 소식이 다뤄졌다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "419fa0edf07c82ab",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Salesforce Just Dropped 11% After Earnings. Is It Time to Sell, or Load Up?",
-   "excerpt": "Key TakeawaysSalesforce (CRM) stock fell approximately 11% in after-hours trading on December 2 despite reporting double-digit revenue growth. Third-quarter revenue increased 13% to $11.",
-   "url": "https://www.tikr.com/blog/salesforce-just-dropped-11-after-earnings-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261203-jqr7m24m&.tsrc=rss",
-   "published": "2026-12-04T01:42:59+00:00",
-   "tickers": [
-    "CRM"
-   ],
-   "summary_ko": [
-    "세일즈포스는 두 자릿수 매출 성장을 발표했음에도 시간외 거래에서 주가가 약 11% 하락했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "a0dae1cc54539cb1",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Bitcoin Selloff Sparks Quantum Fears, But MSTR, ASST, COIN Stocks Recover Overnight – Crypto Bulls Say ‘No Need To Panic’",
-   "excerpt": "Bitcoin fell below $53,000 late on Thursday after a joint statement from eight technology and AI companies urged organizations to speed up the transition to post-quantum cryptography (PQC) standards amid growing risks.",
-   "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-selloff-sparks-quantum-fears-but-mstr-asst-coin-stocks-recover-overnight/cN54L7YR9As?.tsrc=rss",
-   "published": "2026-12-04T01:39:35+00:00",
-   "tickers": [
-    "MSTR"
-   ],
-   "summary_ko": [
-    "비트코인 하락세와 양자 암호화 전환 촉구 성명 속에서 관련 주식들은 야간에 회복세를 보였다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "b7f5532b615693eb",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "‘I Want the Total Truth to Come Out’: Trump Reportedly Says He Could ‘Very Easily Change My Mind’ on Nvidia CEO Jensen Huang",
-   "excerpt": "President Donald Trump reportedly said Republicans should feel free to investigate Jensen Huang, and he could change his mind about the Nvidia Corp. (NASDAQ:NVDA) chief after the Senate testimony. Keeps His Options Open Trump made the remarks in a telephone interview with The New York Times on Thursday as lawmakers from both parties questioned Huang at a Senate Banking Committee hearing. “I feel the Republicans should do whatever they want to do to feel comfortable,” Trump said. “I want the tota",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/want-total-truth-come-trump-013606928.html?.tsrc=rss",
-   "published": "2026-12-04T01:36:06+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "도널드 트럼프가 엔비디아 CEO 젠슨 황에 대한 공화당의 조사를 지지하며 입장을 바꿀 수 있다고 말했다고 전했다."
    ],
    "tone": "neu"
   }
