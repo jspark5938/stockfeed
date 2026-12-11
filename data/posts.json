@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-11T08:00:38.452809+00:00",
+ "updated": "2026-12-11T08:30:29.984376+00:00",
  "posts": [
+  {
+   "id": "7f24133bce37d135",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nvidia Stock Faces Export Probe And AI Project Funding Risks",
+   "excerpt": "Nvidia recently filed a delayed 10-Q that disclosed material weaknesses in internal controls, multiple government investigations into export-control compliance, and potential fines related to chip shipments, while an Nvidia-backed partner, Nscale, paused a major AI data center project due to financing challenges. These disclosures show Nvidia is now exposed not only to regulatory and governance risk around export rules and leadership conduct, but also to funding strains at key neocloud...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-faces-export-probe-081307505.html?.tsrc=rss",
+   "published": "2026-12-11T08:13:07+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아가 내부 통제 취약점과 수출 통제 관련 정부 조사를 공시했다고 다뤘다.",
+    "칩 선적과 관련된 잠재적 벌금 위험 및 파트너사의 자금난으로 인한 AI 프로젝트 중단 상황을 언급했다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "906ce06d32115159",
    "kind": "youtube",
@@ -77786,96 +77804,6 @@
    ],
    "summary_ko": [
     "인공지능에 대한 의구심과 엔비디아 관련 우려로 유럽 증시가 하락했다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "f38c37402a62f2ba",
-   "kind": "youtube",
-   "source": "Bloomberg Television",
-   "author": "Bloomberg Television",
-   "title": "Houthi Missile Debris Injures 4 in Riyadh, Eisenkot Faces Sunday Deadline",
-   "excerpt": "Saudi authorities say debris from an intercepted Houthi missile injured four people after falling on a Riyadh office tower, as renewed attacks keep regional security and oil supply risks in focus. Oil holds recent declines as traders balance Middle East tensions against concerns about a global supply glut. Nvidia CEO Jensen Huang faces growing scrutiny after bruising congressional testimony over chip diversion, national-security risks and undisclosed relationships. Senators signal that more questions are coming, while Huang says he remains confident Nvidia chips are not being diverted to China. Ivana Delevska of Spear Invest says the hearings are largely a non-event compared with broader national-security concerns. Markets remain volatile. Asian stocks rise, but Bitcoin falls toward a two-",
-   "url": "https://www.youtube.com/watch?v=IPVbvM_c2u8",
-   "published": "2026-12-04T08:19:01+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 젠슨 황 CEO가 의회 청문회에서 안보 리스크 등에 대해 증언했다고 다뤘다.",
-    "황 CEO는 중국으로의 칩 우회 유출 우려에 대해 자신감을 보였다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "03d8f30eb40efe75",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Rockwell Automation (ROK) Unveils Fully Offline AI For Factories With A New Partnership",
-   "excerpt": "Rockwell Automation (NYSE:ROK) and NVIDIA announced a partnership to deliver fully offline AI solutions for industrial automation, highlighted at NVIDIA GTC 2026. The new systems run AI models on local NVIDIA hardware inside factories, removing reliance on external cloud connections for real time control. Rockwell is pitching the on site approach as a way for manufacturers to keep proprietary production data and process IP within their own facilities. The move into secure offline industrial...",
-   "url": "https://finance.yahoo.com/technology/ai/articles/rockwell-automation-rok-unveils-fully-081535112.html?.tsrc=rss",
-   "published": "2026-12-04T08:15:35+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "로크웰 오토메이션과 엔비디아가 공장용 오프라인 AI 솔루션 파트너십을 체결했다고 밝혔다.",
-    "현장 하드웨어를 통해 외부 클라우드 연결 없이 실시간 제어가 가능하다고 설명했다.",
-    "제조업체가 내부 생산 데이터와 지식재산권을 보호할 수 있는 방식이라고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "f7fd620850a67b10",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "ASML Holding (NasdaqGS:ASML) Is Investing €1.3 Billion To Expand Into AI",
-   "excerpt": "ASML Holding (NasdaqGS:ASML) is being highlighted as a key beneficiary of an AI driven memory market boom. The chip equipment group is expanding directly into artificial intelligence through a €1.3b investment in French AI firm Mistral. Industry commentary is now debating whether AI demand is primarily disruptive or additive for ASML's longer term business model. The Mistral stake and memory boom thesis only capture part of how AI could reshape ASML's risk and opportunity profile. Ask...",
-   "url": "https://finance.yahoo.com/technology/ai/articles/asml-holding-nasdaqgs-asml-investing-081208665.html?.tsrc=rss",
-   "published": "2026-12-04T08:12:08+00:00",
-   "tickers": [
-    "ASML"
-   ],
-   "summary_ko": [
-    "ASML이 AI 시장 확대를 위해 프랑스 AI 기업 미스트랄에 13억 유로를 투자한다고 다뤘다.",
-    "반도체 장비 그룹인 ASML이 AI 주도 메모리 시장 호황의 주요 수혜주로 언급되었다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "81d8db38164b22b4",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Bill Gates warns Congress AI will soon beat people at most tasks and erase many jobs for good",
-   "excerpt": "Microsoft co-founder Bill Gates joined the growing list of tech heavyweights warning about artificial intelligence this week.",
-   "url": "https://finance.yahoo.com/technology/article/bill-gates-warns-congress-ai-will-soon-beat-people-at-most-tasks-and-erase-many-jobs-for-good-080200172.html?.tsrc=rss",
-   "published": "2026-12-04T08:02:00+00:00",
-   "tickers": [
-    "MSFT"
-   ],
-   "summary_ko": [
-    "빌 게이츠가 AI가 곧 대부분의 업무에서 인간을 추월할 것이라고 경고했다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "ddc3c83287c80426",
-   "kind": "youtube",
-   "source": "Bloomberg Television",
-   "author": "Bloomberg Television",
-   "title": "AI Stocks Tumble as OpenAI Concerns Spark Fresh Selloff",
-   "excerpt": "Bloomberg Daybreak Europe is your essential morning viewing to stay ahead. Live from Brussels, we set the agenda for your day, catching you up with overnight markets news from the US and Asia. And we'll tell you what matters for investors in Europe, giving you insight before trading begins. Stocks dropped along with US equity-index futures and precious metals after a report that OpenAI was falling short of internal revenue targets revived doubts about the durability of the AI trade. Jensen Huang’s three hours of public testimony laid bare the bipartisan frustration over Nvidia’s security practices and signaled his leadership of the world’s leading AI-chip company will remain under scrutiny. The cryptocurrency market’s total value fell below $2 trillion for the first time in two years as fe",
-   "url": "https://www.youtube.com/watch?v=zGBccCtLuKM",
-   "published": "2026-12-04T08:01:25+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "오픈AI의 매출 부진 우려로 AI 관련 주가가 하락했다고 보도했다.",
-    "젠슨 황 CEO가 의회 청문회에서 보안 관행 등에 대해 질의를 받았다고 전했다."
    ],
    "tone": "neg"
   }
