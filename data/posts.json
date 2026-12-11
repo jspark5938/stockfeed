@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-11T03:30:29.981131+00:00",
+ "updated": "2026-12-11T04:00:36.043282+00:00",
  "posts": [
+  {
+   "id": "fb2f118ac82edb3c",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "SOFI Stock On Track To Post 2nd Week Of Decline – Here’s Why This Analyst Softened Its Bearish Stance",
+   "excerpt": "Bank of America upgraded SoFi Technologies to ‘Neutral’ from ‘Underperform,’ citing valuation as a reason.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/sofi-stock-on-track-to-post-2nd-week-of-decline-here-s-why-this-analyst-softened-its-bearish-stance/cN5FwptR9Un?.tsrc=rss",
+   "published": "2026-12-11T03:49:45+00:00",
+   "tickers": [
+    "SOFI",
+    "BAC"
+   ],
+   "summary_ko": [
+    "뱅크오브아메리카는 밸류에이션을 이유로 소파이 테크놀로지의 투자의견을 상향 조정했다고 밝혔다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "8375731e0e7efaea",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tech’s Forward Earnings Estimates Topped 90% Growth, “Which We Have Just Never Seen Before,” Says Schwab’s Gordon. Can Nvidia Deliver?",
+   "excerpt": "Key TakeawaysSchwab’s Kevin Gordon said tech’s blended 12-month forward earnings estimates had risen more than 90% year over year at one point, a pace he had never seen before. Analysts expect Nvidia (NVDA) to roughly double its normalized EPS this fiscal year before growing another 72% the following year.",
+   "url": "https://www.tikr.com/blog/techs-forward-earnings-estimates-topped-90-growth-which-we-have-just-never-seen-before-says-schwabs-gordon-can-nvidia-deliver?ref=yahoofinance&tlnk=yf-261210-52mxv39h&.tsrc=rss",
+   "published": "2026-12-11T03:40:11+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "찰스 슈왑의 케빈 고든은 기술주의 예상 실적 성장세가 전례 없는 수준이라고 언급했다.",
+    "분석가들은 엔비디아가 이번 회계연도에 정규 주당순이익을 두 배가량 늘릴 것으로 예상했다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "867575f2f5ccc648",
    "kind": "youtube",
@@ -17,6 +53,58 @@
     "테슬라 등의 종목을 다루며 AI 버블 가능성을 언급했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "ff8a1e6bd64c9350",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Schneider Electric (ENXTPA:SU) Deepens AI Infrastructure Push With Two Global Partnerships",
+   "excerpt": "Schneider Electric (ENXTPA:SU) is partnering with AMD to co-develop rack-scale AI data center reference designs tailored for high-performance workloads. The business has also agreed a collaboration with SK Telecom in Korea that focuses on national AI data center power and cooling infrastructure. Together, the AMD rack-scale project and SK Telecom AI data center tie-up raise new questions that deserve space in a wider Schneider Electric view. Take a look at 1 warning sign we have identified...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/schneider-electric-enxtpa-su-deepens-032254487.html?.tsrc=rss",
+   "published": "2026-12-11T03:22:54+00:00",
+   "tickers": [
+    "AMD"
+   ],
+   "summary_ko": [
+    "슈나이더 일렉트릭은 AMD와 고성능 AI 데이터 센터 레퍼런스 디자인을 공동 개발하기로 했다.",
+    "또한 SK텔레콤과 협력하여 AI 데이터 센터 전력 및 냉각 인프라에 집중한다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "af9d93c5f2b59d39",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "As the Tesla-SpaceX Merger Talks End, Only One of the Stocks Is a Buy",
+   "excerpt": "SpaceX stock looks like the much better buy right now.",
+   "url": "https://www.fool.com/investing/2026/12/10/as-tesla-spacex-merger-talks-end-only-one-of-the-stocks-is-a-buy/?.tsrc=rss",
+   "published": "2026-12-11T03:21:02+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "테슬라와 스페이스X의 합병 논의가 종료된 가운데 스페이스X가 더 나은 매수 대상이라고 언급했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "d4e6631f1749e521",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tesla Stock Dropped After the SpaceX Merger Was Called Off. It's Still Overvalued.",
+   "excerpt": "Tesla dropped 10% after merger talks were halted, but that may be just the beginning.",
+   "url": "https://www.fool.com/investing/2026/12/10/tesla-stock-dropped-after-the-spacex-merger-was-called-off-it-s-still-overvalued/?.tsrc=rss",
+   "published": "2026-12-11T03:20:02+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "합병 논의 중단 이후 테슬라 주가는 10% 하락했으며 여전히 고평가 상태라고 주장했다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "6cda5324e7f94b28",
@@ -2642,6 +2730,23 @@
     "스페이스X와 테슬라의 합병이 무산되었다고 전했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "2b85faaff190a627",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "MSFT Stock Has the Most at Stake as OpenAI’s Sales Stall. Sam Altman Warned ‘Someone Is Going to Lose a Phenomenal Amount of Money’ on AI.",
+   "excerpt": "Altman warned that investors were overexcited about AI, and OpenAI's stalled revenue now puts Microsoft stock at risk, though Anthropic gives it a backup.",
+   "url": "https://www.barchart.com/story/news/9234523/msft-stock-has-the-most-at-stake-as-openais-sales-stall-sam-altman-warned-someone-is-going-to-lose-a-phenomenal-amount-of-money-on-ai?.tsrc=rss",
+   "published": "2026-12-10T21:36:55+00:00",
+   "tickers": [
+    "MSFT"
+   ],
+   "summary_ko": [
+    "오픈AI의 매출 정체와 AI 과열 우려로 인해 마이크로소프트 주식이 위험에 처할 수 있다고 다뤘다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "5a67cc2f1e06320d",
@@ -77984,40 +78089,6 @@
    ],
    "summary_ko": [
     "중국 미니맥스가 신형 M4 AI 모델을 출시한 후 주가가 급등했다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "fb64977e4b53641f",
-   "kind": "youtube",
-   "source": "Meet Kevin",
-   "author": "Meet Kevin",
-   "title": "We need to Talk about Tesla (and SpaceX).",
-   "excerpt": "✅ ReinvestOne code CyberWeek: Lock in LIFETIME Access ✅ Kalshi code MeetKevin: (sponsor) Get $25 when you make your first trade. Other Links, Affiliates, and Sponsors: 🏡 Last Reinvest Update 🏡 Support staff@reinvestone.com 🏡 Sponsors kevin@reinvestone.com 🥰 X 🥰 TikTok 🥰 Instagram 😇 Affiliate links (paid): 💎 Tesla 💎 Life Insurance 💎 HSA 💎 Banking 💎 Travel Card 💎 Silo Stock Points: --- Video: Tesla's 2026 shareholder meeting is over, and there is still no deal with SpaceX. Here's what Robyn Denholm and Elon Musk said: two special committees are negotiating, no definitive agreement, no guarantee. I cover who has to approve a merger, why I lean Tesla into one, and my price estimate. Then the fundamentals: FSD sign-ups and transfers, China and Europe approvals, old chips getting new life, chipm",
-   "url": "https://www.youtube.com/watch?v=zzBBWzF1LVs",
-   "published": "2026-12-04T04:00:26+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라와 스페이스X의 합병 협상 진행 상황과 펀더멘털을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "4d291108c4ead5b4",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Elon Musk Needles MKBHD on Head-Shaving Bet, Says Tesla Will Sell ‘a Few’ Cybercabs in December: Crypto Punters Aren’t Convinced",
-   "excerpt": "Elon Musk took a dig at tech YouTuber Marques Brownlee’s head-shaving bet on Thursday as the Tesla Inc. (NASDAQ:TSLA) CEO confirmed selling “a few” Cybercabs in December. ‘I Hate Losing Bets’ Musk alluded to the bet at Tesla’s annual shareholder...",
-   "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63861194/elon-musk-cybercab-marques-brownlee-deliveries-head-shaving-bet?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-   "published": "2026-12-04T03:30:55+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라 CEO 일론 머스크가 12월에 사이버캡을 일부 판매할 것이라고 확인했다고 전했다."
    ],
    "tone": "neu"
   }
