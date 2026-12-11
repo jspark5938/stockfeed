@@ -1,6 +1,77 @@
 {
- "updated": "2026-12-11T10:30:31.123695+00:00",
+ "updated": "2026-12-11T11:00:40.651441+00:00",
  "posts": [
+  {
+   "id": "4b7407aadf7e1a02",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "MSFT Stock Alert: Microsoft Scrambles to Fix Actively Exploited Server Vulnerability",
+   "excerpt": "Microsoft Warns Businesses to Patch Internet-Facing Servers Immediately",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/msft-stock-alert-microsoft-scrambles-105411692.html?.tsrc=rss",
+   "published": "2026-12-11T10:54:11+00:00",
+   "tickers": [
+    "MSFT"
+   ],
+   "summary_ko": [
+    "마이크로소프트가 활성 악용 중인 서버 취약점 해결에 나섰다고 다뤘다.",
+    "인터넷 연결 서버의 즉각적인 패치를 기업들에 경고했다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "35166593d0693db6",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "What Happens to Nvidia Stock if Jensen Huang Leaves for Good?",
+   "excerpt": "Nvidia lost its CEO and got him back within 11 days. Here is how to think about the shares if the board loses him again.",
+   "url": "https://www.fool.com/investing/2026/12/11/what-happens-to-nvidia-stock-if-jensen-huang-leaves-for-good/?.tsrc=rss",
+   "published": "2026-12-11T10:50:02+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아 CEO 젠슨 황이 영구적으로 떠날 경우 주가에 미칠 영향을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "380b8d5fc192741d",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nvidia-Nscale Outlooks Blunt Asian Stock Markets",
+   "excerpt": "Asian stock markets declined on Friday, as traders weighed reports that Nvidia (NVDA)-backed datac",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/nvidia-nscale-outlooks-blunt-asian-103805138.html?.tsrc=rss",
+   "published": "2026-12-11T10:38:05+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아 지원 데이터센터 관련 소식으로 아시아 증시가 하락했다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "e4c5c3b3db157efe",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Elon Musk Is Saving Tesla's Best Chip for Optimus. Here's the Supplier That Wins.",
+   "excerpt": "Taiwan Semiconductor will soon benefit from a burgeoning robotics chip industry.",
+   "url": "https://www.fool.com/investing/2026/12/11/elon-musk-is-saving-teslas-best-chip-for-optimus-heres-the-supplier-that-wins/?.tsrc=rss",
+   "published": "2026-12-11T10:26:01+00:00",
+   "tickers": [
+    "TSLA",
+    "TSM"
+   ],
+   "summary_ko": [
+    "일론 머스크가 테슬라의 최상급 칩을 옵티머스용으로 아끼고 있다고 전했다.",
+    "대만 반도체가 신흥 로봇 칩 산업의 수혜를 입을 것이라고 다뤘다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "b0be260e4422dde4",
    "kind": "news",
@@ -19,6 +90,42 @@
     "주주에게 중요한 것은 칩 사업이 창출하는 재무적 가치라고 언급했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "db12952d3aa4d7a3",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Buying a Car That Can’t Drive Itself Will Feel Like Buying One “Without a Steering Wheel,” Says Rivian’s CEO",
+   "excerpt": "Key TakeawaysRivian CEO RJ Scaringe says a car that can’t drive itself will soon feel like one without a steering wheel. Rivian is right to keep spending on self-driving, but Tesla’s lead means it’s paying to catch up while burning cash.",
+   "url": "https://www.tikr.com/blog/buying-a-car-that-cant-drive-itself-will-feel-like-buying-one-without-a-steering-wheel-says-rivians-ceo?ref=yahoofinance&tlnk=yf-261211-frc8x22x&.tsrc=rss",
+   "published": "2026-12-11T10:05:23+00:00",
+   "tickers": [
+    "TSLA",
+    "RIVN"
+   ],
+   "summary_ko": [
+    "리비안 CEO는 자율주행이 안 되는 차가 스티어링 휠 없는 차처럼 느껴질 것이라고 주장했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "d55537d3eeb077ac",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Lam Research Lost 16% in a Week. Citi Still Sees 88% Upside From Here",
+   "excerpt": "Key TakeawaysLam Research fell 16% in a week, along with Applied Materials and TSMC, after an OpenAI report, a Micron downgrade and a Fed hike. TSMC’s CEO wants more tools, but Micron, Lam’s largest customer, is shifting spending to buildings.",
+   "url": "https://www.tikr.com/blog/lam-research-lost-16-in-a-week-citi-still-sees-88-upside-from-here?ref=yahoofinance&tlnk=yf-261211-9m92r2fm&.tsrc=rss",
+   "published": "2026-12-11T10:05:20+00:00",
+   "tickers": [
+    "TSM",
+    "MU"
+   ],
+   "summary_ko": [
+    "램 리서치는 일주일간 하락했으나 시티는 상승 여력이 있다고 전망했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "9950d0aa0e42f16e",
@@ -231,6 +338,41 @@
     "반면 버켄스탁, 어도비, 우버는 의구심에 직면했다고 다뤘다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "1c0855b3965df023",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Shots Fired: Tesla’s Miami Cybercab Rides Are “Currently $5.” That’s a Problem for Uber",
+   "excerpt": "Key TakeawaysTesla started Cybercab rides in Miami on Dec. 10 at a flat $5 a ride, for now.",
+   "url": "https://www.tikr.com/blog/shots-fired-teslas-miami-cybercab-rides-are-currently-5-thats-a-problem-for-uber?ref=yahoofinance&tlnk=yf-261211-r84244hj&.tsrc=rss",
+   "published": "2026-12-11T08:26:34+00:00",
+   "tickers": [
+    "TSLA",
+    "UBER"
+   ],
+   "summary_ko": [
+    "테슬라가 마이애미에서 5달러 균일가로 사이버캐브 운행을 시작했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "3296bebb0b31c2a4",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Cloudflare Is Up 55% in a Year. Truist Sees Another 21%",
+   "excerpt": "Key TakeawaysTruist raised its Cloudflare price target to $400 from $350 on Dec. 10 and kept its Buy rating, 21% above that day’s $330.",
+   "url": "https://www.tikr.com/blog/cloudflare-is-up-55-in-a-year-truist-sees-another-21?ref=yahoofinance&tlnk=yf-261211-vw8w5mj2&.tsrc=rss",
+   "published": "2026-12-11T08:25:27+00:00",
+   "tickers": [
+    "NET"
+   ],
+   "summary_ko": [
+    "트루이스트가 클라우드플레어의 목표주가를 상향 조정했다고 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "7f24133bce37d135",
@@ -552,6 +694,24 @@
    "tone": "pos"
   },
   {
+   "id": "6f62035ed97be5db",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Hyperscaler Capex Was Set to Grow Nearly 40% in 2027. Joe Terranova Says “Cut It in Half.” Nvidia Feels It",
+   "excerpt": "Key TakeawaysJoe Terranova said the roughly 40% capex growth expected at the hyperscalers in 2027 should probably be cut in half. The big forecasters haven’t gone that far: JPMorgan’s analysts still see 44% at the five biggest spenders in 2027, then 10% in 2028.",
+   "url": "https://www.tikr.com/blog/hyperscaler-capex-was-set-to-grow-nearly-40-in-2027-joe-terranova-says-cut-it-in-half-nvidia-feels-it?ref=yahoofinance&tlnk=yf-261211-5wf24987&.tsrc=rss",
+   "published": "2026-12-11T06:11:42+00:00",
+   "tickers": [
+    "NVDA",
+    "JPM"
+   ],
+   "summary_ko": [
+    "조 테라노바는 2027년 하이퍼스케일러 설비투자 증가율을 반으로 줄여야 한다고 주장했다."
+   ],
+   "tone": "neu"
+  },
+  {
    "id": "fdb4be06898e2d9d",
    "kind": "youtube",
    "source": "Bloomberg Television",
@@ -586,6 +746,23 @@
     "AI 인프라 가동률 99.9% 보장을 제공한다고 발표했다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "b9c9343b3bc45386",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Debt-Funded AI Build-Out Is “Much More Sensitive to Interest Rate Hikes,” per Diane Swonk. Oracle and CoreWeave Feel It First",
+   "excerpt": "Key TakeawaysThe Fed raised rates a quarter point to 4% to 4. 25% on Dec.",
+   "url": "https://www.tikr.com/blog/debt-funded-ai-build-out-is-much-more-sensitive-to-interest-rate-hikes-per-diane-swonk-oracle-and-coreweave-feel-it-first?ref=yahoofinance&tlnk=yf-261211-mq6qx35v&.tsrc=rss",
+   "published": "2026-12-11T05:43:38+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "summary_ko": [
+    "부채로 자금 조달한 AI 인프라 구축이 금리 인상에 민감하다고 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "4503a890022889fc",
@@ -77259,250 +77436,6 @@
    ],
    "summary_ko": [
     "주식시장 투자자들이 경제의 급격한 침체 가능성을 충분히 걱정하지 않고 있다고 주장했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "2d824fb59ecbc1ab",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Is The Stock Market Fall Over?",
-   "excerpt": "Today's big story: What's Next With Nvidia Stock.",
-   "url": "https://www.trefis.com/stock/spy/articles/629553/is-the-stock-market-fall-over/2026-12-04?.tsrc=rss",
-   "published": "2026-12-04T11:00:40+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 주가의 향방에 대한 내용을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "0c872c63c7c283e1",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Inflation Fell All 8 Times Gas Price Gains Faded",
-   "excerpt": "Today's big story: What's Next With Nvidia Stock.",
-   "url": "https://www.trefis.com/stock/xom/articles/629954/inflation-fell-all-8-times-gas-price-gains-faded/2026-12-04?.tsrc=rss",
-   "published": "2026-12-04T11:00:40+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 주식과 관련된 이야기를 주요 소식으로 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "d29834d3bf6d6463",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Own IonQ? Past Jumps Hint At Some Give-Back",
-   "excerpt": "If you own IonQ, Thursday was a good day, because the stock rose about 20%. The question now is whether you get to keep it. IonQ's own record after big one-day jumps says the stock has more often slipped over the following month than kept climbing, but owners have usually held on to part of the gain.",
-   "url": "https://www.trefis.com/stock/ionq/articles/631286/own-ionq-past-jumps-hint-at-some-give-back/2026-12-04?.tsrc=rss",
-   "published": "2026-12-04T11:00:40+00:00",
-   "tickers": [
-    "IONQ"
-   ],
-   "summary_ko": [
-    "아이온큐의 주가 급등 이후 과거 기록을 바탕으로 향후 주가 움직임을 전망했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "28a0f4c7706bda5f",
-   "kind": "youtube",
-   "source": "The Motley Fool",
-   "author": "The Motley Fool",
-   "title": "Tesla and SpaceX Merger: Would Anything Change?",
-   "excerpt": "Podcast: Tesla and SpaceX merger rumors: what a deal could mean for investors, with SpaceX reportedly the acquirer. Motley Fool Hidden Gems hosts discuss the reported 20-25% premium for Tesla shareholders, the synergies between the two companies, and why one host calls it mostly a governance move. Hear more on Motley Fool Hidden Gems Investing, available on Apple Podcasts. #Shorts #Tesla #SpaceX #ElonMusk ------------------------------------------------------------------------ This video is brought to you by The Motley Fool. The Motley Fool Stock Advisor returns are 927% as of 8/5/2026 and measured against the S&P 500 returns of 211% as of 8/5/2026. Past performance is not an indicator of future results. All investing involves a risk of loss. Individual investment results may vary, not all",
-   "url": "https://www.youtube.com/watch?v=8ZCghuhbZak",
-   "published": "2026-12-04T11:00:20+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라와 스페이스X의 합병 루머가 투자자들에게 미칠 영향을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "ab7091824da4897b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "With Jensen Huang Back, Should You Buy Nvidia Before 2027?",
-   "excerpt": "The CEO drama grabbed the headlines, but Nvidia's own cash flow statement raises a bigger question about how the AI boom is being paid for.",
-   "url": "https://www.fool.com/investing/2026/12/04/with-jensen-huang-back-should-you-buy-nvidia-before-2027/?.tsrc=rss",
-   "published": "2026-12-04T11:00:01+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "CEO 관련 이슈와 함께 엔비디아의 현금흐름표가 AI 붐의 자금 조달에 대한 의문을 제기한다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "a23127d41beb6851",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "From Amazon's Early Days to Building Brands in America",
-   "excerpt": "Mitch Gould, founder of Nutritional Products International, reflects on a landmark $40 million Amazon purchase order and the business principles that continue to drive NPI's growth today.BOCA RATON, FL / ACCESS Newswire / December 4, 2026 / Before Amazon became a dominant force in health and wellness retail, the online marketplace faced a significant challenge: convincing established consumer brands to embrace a new distribution channel.",
-   "url": "https://finance.yahoo.com/small-business/articles/amazons-early-days-building-brands-110000577.html?.tsrc=rss",
-   "published": "2026-12-04T11:00:00+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "아마존의 초기 유통망 구축 과정과 관련된 사업 원칙을 회고했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "f54ffd3277d22ad1",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "JP Morgan expects sharp divergence across European internet stocks in 2027",
-   "excerpt": "JP Morgan expects pronounced differences in the performance of European internet companies to persist in 2027, favouring selective stock picking over a broad recovery as artificial intelligence (AI) disruption and higher interest rates weigh on valuations. The bank sees limited scope for a...",
-   "url": "https://www.proactiveinvestors.com/companies/news/1102977/jp-morgan-expects-sharp-divergence-across-european-internet-stocks-in-2027-1102977.html?.tsrc=rss",
-   "published": "2026-12-04T11:00:00+00:00",
-   "tickers": [
-    "JPM"
-   ],
-   "summary_ko": [
-    "JP모간은 2027년 유럽 인터넷 기업들의 실적 차별화가 심화될 것으로 전망했다.",
-    "AI 충격과 고금리가 밸류에이션에 부담을 주어 선별적 종목 선정이 유리하다고 분석했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "1ae278f4da6a0740",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Shopify’s AI Agent Sales Rose 3.3x. TBPN Hosts Warn It’s “a Mirage” Without 100x Next Year",
-   "excerpt": "Key TakeawaysShopify said Black Friday sales through AI shopping agents rose about 3. 3x from a year earlier.",
-   "url": "https://www.tikr.com/blog/shopifys-ai-agent-sales-rose-3-3x-tbpn-hosts-warn-its-a-mirage-without-100x-next-year?ref=yahoofinance&tlnk=yf-261204-cj7qqf9v&.tsrc=rss",
-   "published": "2026-12-04T10:54:31+00:00",
-   "tickers": [
-    "SHOP"
-   ],
-   "summary_ko": [
-    "쇼피파이는 블랙프라이데이 기간 AI 쇼핑 에이전트를 통한 판매량이 전년 대비 약 3.3배 증가했다고 밝혔다.",
-    "다만 일각에서는 내년에 100배 성장하지 않는다면 신기루에 불과하다는 주장이 제기됐다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "f58657360e712ea4",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Is Palantir Still a Millionaire-Maker Stock?",
-   "excerpt": "The AI data analytics company's business has never looked better, and longtime shareholders have already scored big.",
-   "url": "https://www.fool.com/investing/2026/12/04/is-palantir-still-a-millionaire-maker-stock/?.tsrc=rss",
-   "published": "2026-12-04T10:53:02+00:00",
-   "tickers": [
-    "PLTR"
-   ],
-   "summary_ko": [
-    "AI 데이터 분석 기업의 사업이 호조를 보이고 있다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "583e11f03046563c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Why Nvidia Stock Is Down Today and Broadcom, Oracle and AMD Are Falling With It After a Report That OpenAI’s Revenue Stalled at $50 Billion",
-   "excerpt": "Nvidia is down 3.5% before the bell and Broadcom, Oracle and AMD are falling with it after The Wall Street Journal reported that OpenAI's annualized revenue stalled at $50 billion. Here is who sells to OpenAI, how far each stock has dropped, and what Nvidia's past declines show.",
-   "url": "https://247wallst.com/investing/2026/12/04/why-nvidia-stock-is-down-today-and-broadcom-oracle-and-amd-are-falling-with-it-after-a-report-that-openais-revenue-stalled-at-50-billion/?.tsrc=rss",
-   "published": "2026-12-04T10:53:00+00:00",
-   "tickers": [
-    "NVDA",
-    "AMD",
-    "AVGO",
-    "ORCL"
-   ],
-   "summary_ko": [
-    "오픈AI의 매출이 500억 달러로 정체되었다는 보도가 나온 후 관련 종목들이 하락했다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "226dbda4d7957bfe",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms",
-   "excerpt": "Oil prices extended losses as rising U.S. supplies eased concerns over Middle East disruptions.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-slide-as-ai-fears-rattle-tech-stocks-nvda-s-amzn-in-focus-while-jobs-data-looms/cN54txXR9rp?.tsrc=rss",
-   "published": "2026-12-04T10:49:30+00:00",
-   "tickers": [
-    "NVDA",
-    "AMZN"
-   ],
-   "summary_ko": [
-    "AI 관련 우려로 기술주 중심의 주가지수 선물 하락세를 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "d40452eb99f13fff",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Starbucks Stock Yields 2.3%. Here's How Much $10,000 Invested Pays in 2027, Even Without Another Raise.",
-   "excerpt": "The stock is up 29% this year, but the yield is still attractive.",
-   "url": "https://www.fool.com/investing/2026/12/04/starbucks-yields-23-heres-how-much-10000-invested-pays-2027/?.tsrc=rss",
-   "published": "2026-12-04T10:45:02+00:00",
-   "tickers": [
-    "SBUX"
-   ],
-   "summary_ko": [
-    "스타벅스의 올해 주가 상승과 배당 수익률에 대해 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "cea437dcc0a93e0d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Alibaba Stock Is Still Near a 52-Week Low. Here's Why I'd Buy Before the End of This Year.",
-   "excerpt": "Political policy and industry rhetoric have been working against this ticker for some time now, but investors won’t be able to ignore the upside for much longer.",
-   "url": "https://www.fool.com/investing/2026/12/04/alibaba-stock-is-still-near-a-52-week-low-here-s-why-i-d-buy-before-the-end-of-this-year/?.tsrc=rss",
-   "published": "2026-12-04T10:35:02+00:00",
-   "tickers": [
-    "BABA"
-   ],
-   "summary_ko": [
-    "알리바바 주가가 52주 신저가 근처에 머물고 있다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "2408f44c58ea8777",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Warning for Nvidia: Elizabeth Warren Calls It “Too Big and Too Powerful.” Next Year She Gets a Gavel",
-   "excerpt": "Key TakeawaysOn Dec. 3, the day Jensen Huang testified before Senate Banking, Sen.",
-   "url": "https://www.tikr.com/blog/warning-for-nvidia-elizabeth-warren-calls-it-too-big-and-too-powerful-next-year-she-gets-a-gavel?ref=yahoofinance&tlnk=yf-261204-78cww93x&.tsrc=rss",
-   "published": "2026-12-04T10:32:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엘리자베스 워런 상원의원이 엔비디아를 너무 크고 강력하다고 지적했다고 전했다."
    ],
    "tone": "neg"
   }
