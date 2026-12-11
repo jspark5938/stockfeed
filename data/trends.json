@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:42:53.120976+00:00",
+ "updated": "2026-12-11T10:00:39.303658+00:00",
  "trends": [
   {
    "ticker": "OKLO",
@@ -58,6 +58,13 @@
    "ratio": 2.17
   },
   {
+   "ticker": "SHOP",
+   "name_ko": "쇼피파이",
+   "mentions_24h": 4,
+   "mentions_prev_24h": 2,
+   "ratio": 2.0
+  },
+  {
    "ticker": "XOM",
    "name_ko": "엑슨모빌",
    "mentions_24h": 4,
@@ -93,18 +100,18 @@
    "ratio": 1.67
   },
   {
+   "ticker": "ADBE",
+   "name_ko": "어도비",
+   "mentions_24h": 38,
+   "mentions_prev_24h": 23,
+   "ratio": 1.65
+  },
+  {
    "ticker": "QCOM",
    "name_ko": "퀄컴",
    "mentions_24h": 8,
    "mentions_prev_24h": 5,
    "ratio": 1.6
-  },
-  {
-   "ticker": "ADBE",
-   "name_ko": "어도비",
-   "mentions_24h": 38,
-   "mentions_prev_24h": 24,
-   "ratio": 1.58
   },
   {
    "ticker": "COIN",
@@ -126,13 +133,6 @@
    "mentions_24h": 15,
    "mentions_prev_24h": 11,
    "ratio": 1.36
-  },
-  {
-   "ticker": "SHOP",
-   "name_ko": "쇼피파이",
-   "mentions_24h": 4,
-   "mentions_prev_24h": 3,
-   "ratio": 1.33
   },
   {
    "ticker": "IONQ",
@@ -158,16 +158,16 @@
   {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 209,
-   "mentions_prev_24h": 202,
-   "ratio": 1.03
+   "mentions_24h": 208,
+   "mentions_prev_24h": 203,
+   "ratio": 1.02
   },
   {
    "ticker": "AVGO",
    "name_ko": "브로드컴",
    "mentions_24h": 74,
-   "mentions_prev_24h": 73,
-   "ratio": 1.01
+   "mentions_prev_24h": 74,
+   "ratio": 1.0
   },
   {
    "ticker": "WMT",
@@ -193,9 +193,9 @@
   {
    "ticker": "TSLA",
    "name_ko": "테슬라",
-   "mentions_24h": 52,
+   "mentions_24h": 53,
    "mentions_prev_24h": 56,
-   "ratio": 0.93
+   "ratio": 0.95
   },
   {
    "ticker": "AMD",
@@ -240,18 +240,18 @@
    "ratio": 0.82
   },
   {
+   "ticker": "BA",
+   "name_ko": "보잉",
+   "mentions_24h": 13,
+   "mentions_prev_24h": 16,
+   "ratio": 0.81
+  },
+  {
    "ticker": "JPM",
    "name_ko": "JP모건",
    "mentions_24h": 21,
    "mentions_prev_24h": 27,
    "ratio": 0.78
-  },
-  {
-   "ticker": "BA",
-   "name_ko": "보잉",
-   "mentions_24h": 13,
-   "mentions_prev_24h": 17,
-   "ratio": 0.76
   },
   {
    "ticker": "BAC",
@@ -266,6 +266,13 @@
    "mentions_24h": 3,
    "mentions_prev_24h": 4,
    "ratio": 0.75
+  },
+  {
+   "ticker": "RIVN",
+   "name_ko": "리비안",
+   "mentions_24h": 16,
+   "mentions_prev_24h": 22,
+   "ratio": 0.73
   },
   {
    "ticker": "MSFT",
@@ -293,13 +300,6 @@
    "name_ko": "마이크론",
    "mentions_24h": 39,
    "mentions_prev_24h": 57,
-   "ratio": 0.68
-  },
-  {
-   "ticker": "RIVN",
-   "name_ko": "리비안",
-   "mentions_24h": 15,
-   "mentions_prev_24h": 22,
    "ratio": 0.68
   },
   {
