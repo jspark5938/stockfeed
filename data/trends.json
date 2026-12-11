@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:30:29.984376+00:00",
+ "updated": "2026-12-11T09:00:39.578857+00:00",
  "trends": [
   {
    "ticker": "OKLO",
@@ -135,11 +135,11 @@
    "ratio": 1.33
   },
   {
-   "ticker": "AMZN",
-   "name_ko": "아마존",
-   "mentions_24h": 66,
-   "mentions_prev_24h": 59,
-   "ratio": 1.12
+   "ticker": "IONQ",
+   "name_ko": "아이온큐",
+   "mentions_24h": 6,
+   "mentions_prev_24h": 5,
+   "ratio": 1.2
   },
   {
    "ticker": "HOOD",
@@ -156,9 +156,16 @@
    "ratio": 1.11
   },
   {
+   "ticker": "AMZN",
+   "name_ko": "아마존",
+   "mentions_24h": 65,
+   "mentions_prev_24h": 60,
+   "ratio": 1.08
+  },
+  {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 209,
+   "mentions_24h": 208,
    "mentions_prev_24h": 206,
    "ratio": 1.01
   },
@@ -177,13 +184,6 @@
    "ratio": 1.0
   },
   {
-   "ticker": "IONQ",
-   "name_ko": "아이온큐",
-   "mentions_24h": 5,
-   "mentions_prev_24h": 5,
-   "ratio": 1.0
-  },
-  {
    "ticker": "DIS",
    "name_ko": "디즈니",
    "mentions_24h": 3,
@@ -191,18 +191,11 @@
    "ratio": 1.0
   },
   {
-   "ticker": "AAPL",
-   "name_ko": "애플",
-   "mentions_24h": 23,
-   "mentions_prev_24h": 24,
-   "ratio": 0.96
-  },
-  {
    "ticker": "TSLA",
    "name_ko": "테슬라",
-   "mentions_24h": 52,
-   "mentions_prev_24h": 55,
-   "ratio": 0.95
+   "mentions_24h": 51,
+   "mentions_prev_24h": 56,
+   "ratio": 0.91
   },
   {
    "ticker": "AMD",
@@ -219,11 +212,11 @@
    "ratio": 0.91
   },
   {
-   "ticker": "MSFT",
-   "name_ko": "마이크로소프트",
-   "mentions_24h": 28,
-   "mentions_prev_24h": 34,
-   "ratio": 0.82
+   "ticker": "AAPL",
+   "name_ko": "애플",
+   "mentions_24h": 22,
+   "mentions_prev_24h": 25,
+   "ratio": 0.88
   },
   {
    "ticker": "RKLB",
@@ -254,11 +247,11 @@
    "ratio": 0.78
   },
   {
-   "ticker": "RIVN",
-   "name_ko": "리비안",
-   "mentions_24h": 16,
-   "mentions_prev_24h": 21,
-   "ratio": 0.76
+   "ticker": "MSFT",
+   "name_ko": "마이크로소프트",
+   "mentions_24h": 27,
+   "mentions_prev_24h": 35,
+   "ratio": 0.77
   },
   {
    "ticker": "APP",
@@ -303,6 +296,13 @@
    "ratio": 0.68
   },
   {
+   "ticker": "RIVN",
+   "name_ko": "리비안",
+   "mentions_24h": 15,
+   "mentions_prev_24h": 22,
+   "ratio": 0.68
+  },
+  {
    "ticker": "UBER",
    "name_ko": "우버",
    "mentions_24h": 14,
@@ -313,8 +313,8 @@
    "ticker": "NKE",
    "name_ko": "나이키",
    "mentions_24h": 7,
-   "mentions_prev_24h": 12,
-   "ratio": 0.58
+   "mentions_prev_24h": 11,
+   "ratio": 0.64
   },
   {
    "ticker": "NVO",
