@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T04:30:28.519495+00:00",
+ "updated": "2026-12-12T05:00:35.361603+00:00",
  "trends": [
   {
    "ticker": "ABNB",
@@ -102,9 +102,16 @@
   {
    "ticker": "JPM",
    "name_ko": "JP모건",
-   "mentions_24h": 31,
-   "mentions_prev_24h": 21,
-   "ratio": 1.48
+   "mentions_24h": 30,
+   "mentions_prev_24h": 22,
+   "ratio": 1.36
+  },
+  {
+   "ticker": "ORCL",
+   "name_ko": "오라클",
+   "mentions_24h": 23,
+   "mentions_prev_24h": 17,
+   "ratio": 1.35
   },
   {
    "ticker": "NET",
@@ -126,13 +133,6 @@
    "mentions_24h": 4,
    "mentions_prev_24h": 3,
    "ratio": 1.33
-  },
-  {
-   "ticker": "ORCL",
-   "name_ko": "오라클",
-   "mentions_24h": 23,
-   "mentions_prev_24h": 18,
-   "ratio": 1.28
   },
   {
    "ticker": "SHOP",
@@ -208,15 +208,8 @@
    "ticker": "NVDA",
    "name_ko": "엔비디아",
    "mentions_24h": 197,
-   "mentions_prev_24h": 219,
-   "ratio": 0.9
-  },
-  {
-   "ticker": "BAC",
-   "name_ko": "뱅크오브아메리카",
-   "mentions_24h": 13,
-   "mentions_prev_24h": 15,
-   "ratio": 0.87
+   "mentions_prev_24h": 217,
+   "ratio": 0.91
   },
   {
    "ticker": "TSM",
@@ -233,18 +226,18 @@
    "ratio": 0.83
   },
   {
+   "ticker": "AMZN",
+   "name_ko": "아마존",
+   "mentions_24h": 54,
+   "mentions_prev_24h": 66,
+   "ratio": 0.82
+  },
+  {
    "ticker": "AAPL",
    "name_ko": "애플",
    "mentions_24h": 18,
    "mentions_prev_24h": 22,
    "ratio": 0.82
-  },
-  {
-   "ticker": "AMZN",
-   "name_ko": "아마존",
-   "mentions_24h": 54,
-   "mentions_prev_24h": 67,
-   "ratio": 0.81
   },
   {
    "ticker": "CRM",
@@ -254,11 +247,18 @@
    "ratio": 0.78
   },
   {
+   "ticker": "BAC",
+   "name_ko": "뱅크오브아메리카",
+   "mentions_24h": 12,
+   "mentions_prev_24h": 16,
+   "ratio": 0.75
+  },
+  {
    "ticker": "GOOGL",
    "name_ko": "알파벳(구글)",
-   "mentions_24h": 38,
-   "mentions_prev_24h": 50,
-   "ratio": 0.76
+   "mentions_24h": 37,
+   "mentions_prev_24h": 51,
+   "ratio": 0.73
   },
   {
    "ticker": "SNOW",
@@ -312,9 +312,9 @@
   {
    "ticker": "AVGO",
    "name_ko": "브로드컴",
-   "mentions_24h": 41,
-   "mentions_prev_24h": 79,
-   "ratio": 0.52
+   "mentions_24h": 40,
+   "mentions_prev_24h": 80,
+   "ratio": 0.5
   },
   {
    "ticker": "AMD",
@@ -361,16 +361,16 @@
   {
    "ticker": "PLTR",
    "name_ko": "팔란티어",
-   "mentions_24h": 7,
+   "mentions_24h": 8,
    "mentions_prev_24h": 26,
-   "ratio": 0.27
+   "ratio": 0.31
   },
   {
    "ticker": "ADBE",
    "name_ko": "어도비",
    "mentions_24h": 6,
-   "mentions_prev_24h": 39,
-   "ratio": 0.15
+   "mentions_prev_24h": 38,
+   "ratio": 0.16
   }
  ]
 }
