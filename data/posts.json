@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-12T10:30:30.576084+00:00",
+ "updated": "2026-12-12T11:00:37.051367+00:00",
  "posts": [
+  {
+   "id": "60a4d90254b6da5c",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "If You Had Invested $5,000 in Nvidia at the Beginning of the Year, Here’s How Much You’d Have Today -- and How Much You Could Have by 2028",
+   "excerpt": "Nvidia has lost nearly half its value since October.",
+   "url": "https://www.fool.com/investing/2026/12/12/if-you-had-invested-usd5-000-in-nvidia-at-the-beginning-of-the-year-here-s-how-much-you-d-have-today-and-how-much-you-could-have-by-2028/?.tsrc=rss",
+   "published": "2026-12-12T10:45:02+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아가 10월 이후 가치의 절반 가까이를 잃었다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "6019509554def712",
    "kind": "news",
@@ -13,9 +30,10 @@
    "tickers": [
     "NVDA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "11월 증시가 하락했으나 우수한 종목은 오래 하락하지 않는다고 주장했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "bce92f2e7fd067f5",
@@ -29,9 +47,10 @@
    "tickers": [
     "MSTR"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "비트코인 하락과 연준 금리 인상으로 전략 주식의 유동성이 압박받고 있다고 다뤘다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "89cf787e7f5397aa",
@@ -45,9 +64,10 @@
    "tickers": [
     "LCID"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "분석가들이 루시드 그룹의 공정가치 추정치를 하향 조정했다고 다뤘다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "139a1fc57f0e94ea",
@@ -61,9 +81,27 @@
    "tickers": [
     "SHOP"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "이커머스 주식이 몇 주 만에 20% 이상 상승했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "88ee3d63280bb872",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tesla Has “Relatively Flat Revenues, Declining Free Cash Flow,” per a Top VC. Optimus and Cybercab Have to Fix That",
+   "excerpt": "Key TakeawaysTesla ended its merger talks with SpaceX on Dec. 7, so the stock now stands on Tesla’s own numbers.",
+   "url": "https://www.tikr.com/blog/tesla-has-relatively-flat-revenues-declining-free-cash-flow-per-a-top-vc-optimus-and-cybercab-have-to-fix-that?ref=yahoofinance&tlnk=yf-261212-478f8pg2&.tsrc=rss",
+   "published": "2026-12-12T09:51:00+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "테슬라가 매출 정체와 잉여현금흐름 감소를 겪고 있다고 전했다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "9baebe9a55316bbf",
@@ -79,9 +117,10 @@
     "RGTI",
     "QBTS"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "아이온큐는 하락했으나 향후 대폭 증가한 매출 가이던스를 제시했다고 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "afb425fda56ec790",
@@ -136,6 +175,23 @@
     "올해 최악의 날에는 26% 하락하며 개장해 계속 떨어졌다고 언급했다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "d151bd6d32a1b486",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "DeepSeek Plans an IPO at About $250 Billion, More Than Alibaba’s Entire Market Cap. So Where Does That Leave Alibaba?",
+   "excerpt": "Key TakeawaysDeepSeek is reportedly planning a Shanghai IPO at about $250 billion, more than Alibaba’s entire market value of about $217 billion. Alibaba’s AI cloud is growing fast, but the stock trades at 10x forward earnings, below its five-year average of 13x.",
+   "url": "https://www.tikr.com/blog/deepseek-plans-an-ipo-at-about-250-billion-more-than-alibabas-entire-market-cap-so-where-does-that-leave-alibaba?ref=yahoofinance&tlnk=yf-261212-wqg55gf8&.tsrc=rss",
+   "published": "2026-12-12T08:57:36+00:00",
+   "tickers": [
+    "BABA"
+   ],
+   "summary_ko": [
+    "딥시크가 상하이 상장을 계획 중인 가운데 알리바바의 AI 클라우드가 성장 중이라고 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "f1f85ec03bf978b9",
@@ -305,6 +361,40 @@
    "tone": "pos"
   },
   {
+   "id": "faa4dd9c2cef86ed",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Costco Will Give “the Majority of Tariff Refunds Back to Members.” Don’t Count on a Profit Windfall",
+   "excerpt": "Key TakeawaysCostco’s fiscal first-quarter EPS rose 26% to $5. 66, but about half that gain came from tariff refunds and tax benefits that won’t repeat.",
+   "url": "https://www.tikr.com/blog/costco-will-give-the-majority-of-tariff-refunds-back-to-members-dont-count-on-a-profit-windfall?ref=yahoofinance&tlnk=yf-261212-g894xx8c&.tsrc=rss",
+   "published": "2026-12-12T04:28:38+00:00",
+   "tickers": [
+    "COST"
+   ],
+   "summary_ko": [
+    "코스트코의 이익 증가 중 상당 부분이 일회성 요인에서 비롯되었다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "b2eb522f667a21c1",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Bad News: Memory Prices Are “Up About 350% in a Year,” per CNBC. Apple’s CFO Pins Most of Its Margin Pressure on It",
+   "excerpt": "Key TakeawaysApple guided December-quarter gross margin to 45% to 46%, down from 47. 9% in September, mainly on higher memory costs.",
+   "url": "https://www.tikr.com/blog/bad-news-memory-prices-are-up-about-350-in-a-year-per-cnbc-apples-cfo-pins-most-of-its-margin-pressure-on-it?ref=yahoofinance&tlnk=yf-261212-r3cmxr5q&.tsrc=rss",
+   "published": "2026-12-12T04:19:33+00:00",
+   "tickers": [
+    "AAPL"
+   ],
+   "summary_ko": [
+    "애플이 메모리 비용 상승으로 인해 마진 압박을 겪고 있다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
    "id": "3d2dd34627df5249",
    "kind": "youtube",
    "source": "Solving The Money Problem",
@@ -351,9 +441,10 @@
    "tickers": [
     "NVDA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "조지 노블은 엔비디아가 크게 하락할 수 있다고 주장했다고 다뤘다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "90347ea5ff48faed",
@@ -75799,58 +75890,6 @@
     "미국 국가안보국의 양자 암호화 전환 권고에 따른 보안 지출 증가 기대감이 영향을 미쳤다고 다뤘다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "e9e19a67cd68d647",
-   "kind": "youtube",
-   "source": "Fox Business",
-   "author": "Fox Business",
-   "title": "'DUMBEST SMART GUY': GOP lawmaker HAMMERS Huang over testimony",
-   "excerpt": "Rep. Carlos Gimenez, R-Fla., discusses the Jensen Huang hearing, the national security implications amid chip smuggling allegations and more on 'Varney & Co.' 00:00 - NVIDIA CEO Admits to Chip Smuggling 00:44 - Gimenez Slams Jensen Huang's Testimony 01:30 - Breaking: Leaflets Dropped Over Havana 02:22 - Cuba's Humanitarian Crisis and Security Threat Subscribe to Fox Business: Watch more Fox Business Video: Watch Fox Business Network Live: FOX Business Network (FBN) is a financial news channel delivering real-time information across all platforms that impact both Main Street and Wall Street. Headquartered in New York — the business capital of the world — FBN launched in October 2007 and is one of the leading business networks on television. In 2025 it opened the year posting double-digit ad",
-   "url": "https://www.youtube.com/watch?v=2lV4pYnKt5I",
-   "published": "2026-12-05T11:00:01+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "공화당 의원이 황인찬의 청문회 증언과 칩 밀수 의혹을 강하게 비판했다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "f5d7bb1a7760c82e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "This Once-Popular Robotics Stock Has Plunged by 90%. Should You Buy the Dip or Run for the Hills?",
-   "excerpt": "This company has partnered with tech giants like Nvidia and Uber.",
-   "url": "https://www.fool.com/investing/2026/12/05/this-once-popular-robotics-stock-plunged-90-buy-dip-run-hills/?.tsrc=rss",
-   "published": "2026-12-05T10:45:02+00:00",
-   "tickers": [
-    "NVDA",
-    "UBER"
-   ],
-   "summary_ko": [
-    "과거 인기가 높았던 로보틱스 주식이 90% 하락했다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "18661cd1a1e269e6",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "He Nets $210,000 on Weekend Trades, Never Pays the Tax, and the IRS Can Take 15% of His $3,900 Social Security Check",
-   "excerpt": "Robinhood's coming weekend trading could turn a retiree's Saturday hobby into a tax bomb he never sees coming. The real danger sits in a chain of IRS notices, and each one starts a countdown to his monthly deposit.",
-   "url": "https://247wallst.com/personal-finance/social-security/2026/12/05/he-nets-210000-on-weekend-trades-never-pays-the-tax-and-the-irs-can-take-15-of-his-3900-social-security-check/?.tsrc=rss",
-   "published": "2026-12-05T10:34:12+00:00",
-   "tickers": [
-    "HOOD"
-   ],
-   "summary_ko": [
-    "로빈후드의 주말 거래가 은퇴자에게 예상치 못한 세금 부담을 줄 수 있다고 다뤘다."
-   ],
-   "tone": "neg"
   }
  ]
 }
