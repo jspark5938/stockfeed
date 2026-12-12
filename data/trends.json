@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:30:28.263853+00:00",
+ "updated": "2026-12-12T02:00:36.349439+00:00",
  "trends": [
   {
    "ticker": "ABNB",
@@ -16,13 +16,6 @@
    "ratio": 3.0
   },
   {
-   "ticker": "QQQ",
-   "name_ko": "나스닥100 ETF",
-   "mentions_24h": 3,
-   "mentions_prev_24h": 1,
-   "ratio": 3.0
-  },
-  {
    "ticker": "SCHD",
    "name_ko": "배당 ETF(SCHD)",
    "mentions_24h": 3,
@@ -35,6 +28,13 @@
    "mentions_24h": 25,
    "mentions_prev_24h": 9,
    "ratio": 2.78
+  },
+  {
+   "ticker": "SMCI",
+   "name_ko": "슈퍼마이크로",
+   "mentions_24h": 9,
+   "mentions_prev_24h": 4,
+   "ratio": 2.25
   },
   {
    "ticker": "NKE",
@@ -53,13 +53,6 @@
   {
    "ticker": "QBTS",
    "name_ko": "디웨이브",
-   "mentions_24h": 8,
-   "mentions_prev_24h": 4,
-   "ratio": 2.0
-  },
-  {
-   "ticker": "SMCI",
-   "name_ko": "슈퍼마이크로",
    "mentions_24h": 8,
    "mentions_prev_24h": 4,
    "ratio": 2.0
@@ -100,13 +93,6 @@
    "ratio": 1.6
   },
   {
-   "ticker": "BAC",
-   "name_ko": "뱅크오브아메리카",
-   "mentions_24h": 17,
-   "mentions_prev_24h": 11,
-   "ratio": 1.55
-  },
-  {
    "ticker": "XOM",
    "name_ko": "엑슨모빌",
    "mentions_24h": 6,
@@ -128,18 +114,18 @@
    "ratio": 1.43
   },
   {
-   "ticker": "ORCL",
-   "name_ko": "오라클",
-   "mentions_24h": 25,
-   "mentions_prev_24h": 18,
-   "ratio": 1.39
-  },
-  {
    "ticker": "UBER",
    "name_ko": "우버",
    "mentions_24h": 22,
    "mentions_prev_24h": 16,
    "ratio": 1.38
+  },
+  {
+   "ticker": "BAC",
+   "name_ko": "뱅크오브아메리카",
+   "mentions_24h": 16,
+   "mentions_prev_24h": 12,
+   "ratio": 1.33
   },
   {
    "ticker": "APP",
@@ -154,6 +140,13 @@
    "mentions_24h": 4,
    "mentions_prev_24h": 3,
    "ratio": 1.33
+  },
+  {
+   "ticker": "ORCL",
+   "name_ko": "오라클",
+   "mentions_24h": 24,
+   "mentions_prev_24h": 19,
+   "ratio": 1.26
   },
   {
    "ticker": "MSFT",
@@ -179,16 +172,9 @@
   {
    "ticker": "TSLA",
    "name_ko": "테슬라",
-   "mentions_24h": 58,
+   "mentions_24h": 57,
    "mentions_prev_24h": 49,
-   "ratio": 1.18
-  },
-  {
-   "ticker": "MU",
-   "name_ko": "마이크론",
-   "mentions_24h": 46,
-   "mentions_prev_24h": 39,
-   "ratio": 1.18
+   "ratio": 1.16
   },
   {
    "ticker": "TSM",
@@ -196,6 +182,13 @@
    "mentions_24h": 15,
    "mentions_prev_24h": 13,
    "ratio": 1.15
+  },
+  {
+   "ticker": "MU",
+   "name_ko": "마이크론",
+   "mentions_24h": 45,
+   "mentions_prev_24h": 40,
+   "ratio": 1.12
   },
   {
    "ticker": "IONQ",
@@ -219,11 +212,18 @@
    "ratio": 1.0
   },
   {
+   "ticker": "QQQ",
+   "name_ko": "나스닥100 ETF",
+   "mentions_24h": 2,
+   "mentions_prev_24h": 2,
+   "ratio": 1.0
+  },
+  {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 204,
-   "mentions_prev_24h": 217,
-   "ratio": 0.94
+   "mentions_24h": 199,
+   "mentions_prev_24h": 220,
+   "ratio": 0.9
   },
   {
    "ticker": "AAPL",
@@ -243,8 +243,8 @@
    "ticker": "AMZN",
    "name_ko": "아마존",
    "mentions_24h": 54,
-   "mentions_prev_24h": 69,
-   "ratio": 0.78
+   "mentions_prev_24h": 70,
+   "ratio": 0.77
   },
   {
    "ticker": "SBUX",
@@ -324,18 +324,18 @@
    "ratio": 0.55
   },
   {
+   "ticker": "AVGO",
+   "name_ko": "브로드컴",
+   "mentions_24h": 41,
+   "mentions_prev_24h": 80,
+   "ratio": 0.51
+  },
+  {
    "ticker": "WMT",
    "name_ko": "월마트",
    "mentions_24h": 5,
    "mentions_prev_24h": 10,
    "ratio": 0.5
-  },
-  {
-   "ticker": "AVGO",
-   "name_ko": "브로드컴",
-   "mentions_24h": 40,
-   "mentions_prev_24h": 81,
-   "ratio": 0.49
   },
   {
    "ticker": "PFE",
