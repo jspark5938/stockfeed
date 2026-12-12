@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-12T16:30:29.903080+00:00",
+ "updated": "2026-12-12T17:00:37.040620+00:00",
  "posts": [
+  {
+   "id": "a10ce9a9641024c3",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Goldman Executive Says the AI Selloff Is “An Opportunity,” Not a Reason to Sell",
+   "excerpt": "Nvidia has shed more than a third of its value and the S&P 500 is flirting with a correction, yet one Goldman Sachs leader sees a bargain. His reasoning hinges on a multitrillion-dollar financing wave that lands squarely on his own desk.",
+   "url": "https://247wallst.com/investing/2026/12/12/goldman-executive-says-the-ai-selloff-is-an-opportunity-not-a-reason-to-sell/?.tsrc=rss",
+   "published": "2026-12-12T16:48:45+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "골드만삭스 임원은 AI 관련 매도세를 매수 기회로 평가했다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "41790bd05eb2a42e",
+   "kind": "youtube",
+   "source": "Bloomberg Television",
+   "author": "Bloomberg Television",
+   "title": "G-20 Summit in Miami, Govt shutdown averted, Lutnick to Testify",
+   "excerpt": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Christopher Papakaliatis, Director, Writer, Actor, Adena Friedman, Nasdaq, Chair and CEO, Sadek Wahba, I Squared Capital, Chairman and Managing Partner, Barry Ritholtz, Ritholtz Wealth Management, Co-Founder & CIO, Brian Schimpf, Anduril, Co-Founder & CEO Chapters: 00:00:00 - The Weekend Show Begins 00:01:27 - News Now with Alexis Christoforous 00:03:53 - World Leaders Descend on Miami For G20 Summit 00:18:01 - News Now with Alexis Christoforous 00:19:16 - Nvidia Moves to Tighten Chip Tracking Over China Fears 00:33:20 - Companies to watch in 2027 00:41:55 - BTW: Pet Owners Are Rethinking How",
+   "url": "https://www.youtube.com/watch?v=kZuYeAxr6Z4",
+   "published": "2026-12-12T16:45:52+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "팟캐스트 방송에서 G20 정상회담과 정부 셧다운 회피 등 주말 주요 뉴스를 다뤘다.",
+    "엔비디아가 중국 우려로 칩 추적 강화를 추진한다고 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "e3988faacad379c3",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "AppLovin Soars 16% in a Week as Wall Street Shrugs Off a Short Seller’s “Scam Storefronts” Claim",
+   "excerpt": "Key TakeawaysAppLovin shares are up 16% in a week as Stifel, Wedbush and JPMorgan called it a buy. Short seller Culper Research says scam storefronts drive AppLovin’s e-commerce growth, but it gave no revenue figure.",
+   "url": "https://www.tikr.com/blog/applovin-soars-16-in-a-week-as-wall-street-shrugs-off-a-short-sellers-scam-storefronts-claim?ref=yahoofinance&tlnk=yf-261212-wgf4vwr3&.tsrc=rss",
+   "published": "2026-12-12T16:37:11+00:00",
+   "tickers": [
+    "JPM",
+    "APP"
+   ],
+   "summary_ko": [
+    "공매도 업체의 주장에도 불구하고 앱러빈 주가가 일주일간 상승했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "c3eb14c60430dd96",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Vera Rubin Will “Do Five Times the Tokens per Dollar” on Open Models, Says Jason Calacanis. Nvidia’s Edge Is Back",
+   "excerpt": "Key TakeawaysJason Calacanis said Nvidia (NVDA:NASDAQ)‘s Vera Rubin chips will “do five times the tokens per dollar” on open models. Cheaper tokens are Nvidia’s best answer to custom chips, and Rubin’s fast ramp suggests customers agree.",
+   "url": "https://www.tikr.com/blog/jason-calacanis-vera-rubin-tokens-per-dollar-nvidia?ref=yahoofinance&tlnk=yf-261212-h74q5hmv&.tsrc=rss",
+   "published": "2026-12-12T16:21:54+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "제이슨 칼라카니스는 엔비디아의 베라 루빈 칩이 오픈 모델에서 비용 효율성을 높일 것이라고 언급했다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "81fcd48ab97c3740",
    "kind": "news",
@@ -16,6 +86,23 @@
    ],
    "summary_ko": [
     "달러 제너럴이 새로운 배송 서비스를 추진한다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "8cca0ccbbcb9d48f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Rocket Lab (RKLB) Set To Launch A HASTE Missile Defense Mission",
+   "excerpt": "Rocket Lab (NasdaqGS:RKLB) is preparing a HASTE launch for Lockheed Martin's exo-atmospheric missile defense demonstration mission. The HASTE mission is scheduled to lift off in the near term to support real-world missile defense test data collection. Lockheed Martin plans to use the HASTE flight to inform future integrated air and missile defense architectures for defense customers. The HASTE launch for Lockheed Martin's missile defense demo is only one piece of the broader Rocket Lab...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-rklb-set-launch-161151288.html?.tsrc=rss",
+   "published": "2026-12-12T16:11:51+00:00",
+   "tickers": [
+    "RKLB"
+   ],
+   "summary_ko": [
+    "로켓랩이 록히드마틴의 미사일 방어 테스트 임무를 위한 HASTE 발사를 준비 중이라고 다뤘다."
    ],
    "tone": "neu"
   },
@@ -53,6 +140,24 @@
     "넷플릭스가 월드컵 중계권 계약을 체결했다고 다뤘다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "100b9ffeaf623553",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "“Basically Completely Booked Out”: Coherent Is Up 32% in 2026 but Still Far Below Its June High. Time to Buy?",
+   "excerpt": "Key TakeawaysCoherent stock is up 32% in 2026, though fears about AI spending cut its value by nearly two-thirds between its June high and its November low. Nvidia’s $2 billion stake helped drive the first-half run, while Lumentum and Marvell rode the same AI optics trade.",
+   "url": "https://www.tikr.com/blog/basically-completely-booked-out-coherent-is-up-32-in-2026-but-still-far-below-its-june-high-time-to-buy?ref=yahoofinance&tlnk=yf-261212-mj655gpr&.tsrc=rss",
+   "published": "2026-12-12T16:06:36+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "코히어런트 주가가 2026년에 상승했으나 과거 고점보다는 낮다고 전했다.",
+    "엔비디아의 지분 참여가 상반기 상승세를 이끌었다고 언급했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "c33290fd7def540c",
@@ -76000,75 +76105,6 @@
     "FTC가 월마트와 우버 등이 개인 데이터를 활용해 맞춤형 가격을 부과하는지 조사 중이라고 다뤘다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "90da1aa67883808d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Palo Alto Jumped 14% as Cybersecurity Stocks Rallied. Fundamentals Don’t Fully Justify the Rally.",
-   "excerpt": "PANW jumped 14% on Dec. 3 as cybersecurity stocks rallied on encryption fears and a U.S. government push to overhaul standards amid AI threats.",
-   "url": "https://www.barchart.com/story/news/9157017/palo-alto-jumped-14-as-cybersecurity-stocks-rallied-fundamentals-dont-fully-justify-the-rally?.tsrc=rss",
-   "published": "2026-12-05T17:00:02+00:00",
-   "tickers": [
-    "PANW"
-   ],
-   "summary_ko": [
-    "보안 관련 우려와 정부의 표준 개편 추진으로 사이버 보안주가 상승하며 팔로알토도 올랐다고 다뤘다.",
-    "다만 펀더멘털이 이번 상승을 온전히 정당화하지는 않는다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "747ec8da140d6cae",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "How Many Shares of Chevron, Exxon or National Fuel Gas Pay $1,000 a Month in Dividends?",
-   "excerpt": "Key TakeawaysAt today’s prices, $1,000 a month in dividends takes 1,686 shares of Chevron, 2,804 shares of ExxonMobil or 5,406 shares of National Fuel Gas. Chevron’s higher yield makes it the cheapest route, at about $358,000, against about $455,100 for ExxonMobil.",
-   "url": "https://www.tikr.com/blog/how-many-shares-of-chevron-exxon-or-national-fuel-gas-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261205-c6pgrw8x&.tsrc=rss",
-   "published": "2026-12-05T16:51:21+00:00",
-   "tickers": [
-    "XOM"
-   ],
-   "summary_ko": [
-    "월 1,000달러의 배당금을 받기 위해 셰브론, 엑슨모빌 등의 주식이 얼마나 필요한지 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "dcefd2afa6778b45",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Buffett Said “Buy Into A Business That’s Doing So Well An Idiot Could Run It, Because Sooner Or Later, One Will.” Here’s What It Means For A 62-Year-Old Trying To Decide What To Do With 1,000 Nvidia Shares",
-   "excerpt": "Nvidia's business passes Buffett's idiot test with ease, but its leadership and controls now face a harder one. For a 62-year-old holding 1,000 shares, the real risk may be hiding in the tax bill and a Medicare lookback.",
-   "url": "https://247wallst.com/personal-finance/2026/12/05/buffett-said-buy-into-a-business-thats-doing-so-well-an-idiot-could-run-it-because-sooner-or-later-one-will-heres-what-it-means-for-a-62-year-old-trying-to-decide-what-to-do-with-1000-nvid/?.tsrc=rss",
-   "published": "2026-12-05T16:49:47+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 사업은 버핏의 기준을 충족하지만 리더십과 통제력은 시험대에 올랐다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "d23813bf8d15ffe7",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Prediction: This Will Be Microsoft's Stock Price by the End of 2027",
-   "excerpt": "Microsoft looks like a safe stock pick for 2027.",
-   "url": "https://www.fool.com/investing/2026/12/05/prediction-this-will-be-microsoft-s-stock-price-by-the-end-of-2027/?.tsrc=rss",
-   "published": "2026-12-05T16:47:02+00:00",
-   "tickers": [
-    "MSFT"
-   ],
-   "summary_ko": [
-    "마이크로소프트가 2027년까지 안전한 주식 종목이 될 것이라고 전망했다."
-   ],
-   "tone": "pos"
   }
  ]
 }
