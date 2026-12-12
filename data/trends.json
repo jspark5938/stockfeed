@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:00:34.953598+00:00",
+ "updated": "2026-12-12T08:30:32.685740+00:00",
  "trends": [
   {
    "ticker": "NFLX",
@@ -58,13 +58,6 @@
    "ratio": 1.57
   },
   {
-   "ticker": "UBER",
-   "name_ko": "우버",
-   "mentions_24h": 21,
-   "mentions_prev_24h": 14,
-   "ratio": 1.5
-  },
-  {
    "ticker": "LLY",
    "name_ko": "일라이릴리",
    "mentions_24h": 12,
@@ -100,10 +93,10 @@
    "ratio": 1.4
   },
   {
-   "ticker": "NET",
-   "name_ko": "클라우드플레어",
-   "mentions_24h": 8,
-   "mentions_prev_24h": 6,
+   "ticker": "UBER",
+   "name_ko": "우버",
+   "mentions_24h": 20,
+   "mentions_prev_24h": 15,
    "ratio": 1.33
   },
   {
@@ -184,6 +177,13 @@
    "ratio": 1.0
   },
   {
+   "ticker": "NET",
+   "name_ko": "클라우드플레어",
+   "mentions_24h": 7,
+   "mentions_prev_24h": 7,
+   "ratio": 1.0
+  },
+  {
    "ticker": "META",
    "name_ko": "메타",
    "mentions_24h": 6,
@@ -200,23 +200,16 @@
   {
    "ticker": "TSLA",
    "name_ko": "테슬라",
-   "mentions_24h": 52,
-   "mentions_prev_24h": 53,
-   "ratio": 0.98
+   "mentions_24h": 51,
+   "mentions_prev_24h": 54,
+   "ratio": 0.94
   },
   {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 186,
-   "mentions_prev_24h": 219,
-   "ratio": 0.85
-  },
-  {
-   "ticker": "AMZN",
-   "name_ko": "아마존",
-   "mentions_24h": 55,
-   "mentions_prev_24h": 66,
-   "ratio": 0.83
+   "mentions_24h": 185,
+   "mentions_prev_24h": 215,
+   "ratio": 0.86
   },
   {
    "ticker": "CRWD",
@@ -224,6 +217,13 @@
    "mentions_24h": 5,
    "mentions_prev_24h": 6,
    "ratio": 0.83
+  },
+  {
+   "ticker": "AMZN",
+   "name_ko": "아마존",
+   "mentions_24h": 54,
+   "mentions_prev_24h": 67,
+   "ratio": 0.81
   },
   {
    "ticker": "BAC",
@@ -250,8 +250,8 @@
    "ticker": "GOOGL",
    "name_ko": "알파벳(구글)",
    "mentions_24h": 36,
-   "mentions_prev_24h": 51,
-   "ratio": 0.71
+   "mentions_prev_24h": 49,
+   "ratio": 0.73
   },
   {
    "ticker": "SNOW",
