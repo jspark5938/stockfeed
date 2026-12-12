@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-12T02:00:36.349439+00:00",
+ "updated": "2026-12-12T02:30:29.125599+00:00",
  "posts": [
+  {
+   "id": "9f201b95a051938d",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Shopify (SHOP) Just Scored a Major Win From These Twin Catalysts",
+   "excerpt": "Shopify Inc. (NASDAQ:SHOP) is one of the 10 Stocks Showing Resilience in a Weak Market. Shopify grew its share price by 10.31 percent on Friday to close at $161.28 apiece after being named as one of JPMorgan’s top picks for 2027, supported by Meta’s ongoing global rollout of its AI agent Muse. JPMorgan on Friday […]",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-just-scored-major-021909517.html?.tsrc=rss",
+   "published": "2026-12-12T02:19:09+00:00",
+   "tickers": [
+    "SHOP",
+    "JPM"
+   ],
+   "summary_ko": [
+    "JP모건의 2027년 최선호주 선정과 메타의 AI 에이전트 도입에 힘입어 주가가 상승했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "c4ac735ebf90ab27",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Jim Cramer gives Costco investors blunt advice after $30 payout",
+   "excerpt": "Pocketing the holiday bonus might be a mistake.",
+   "url": "https://www.thestreet.com/investing/stocks/jim-cramer-gives-costco-investors-blunt-advice-after-30-payout?.tsrc=rss",
+   "published": "2026-12-12T02:03:00+00:00",
+   "tickers": [
+    "COST"
+   ],
+   "summary_ko": [
+    "짐 크레이머가 30달러 배당금 지급 이후 코스트코 투자자들에게 조언을 전했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "7c1bd6d8186a3fec",
    "kind": "news",
@@ -1621,6 +1656,23 @@
    ],
    "summary_ko": [
     "코스트코는 2027 회계연도 1분기 실적에서 예상치를 웃도는 주당순이익과 매출을 기록했다고 밝혔다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "a50a54a3bc1a0570",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Up 100% YTD: The CrowdStrike Stock Rally Continues as Billionaire Bill Gates Warnings of Cyberattacks ‘Every Week’ by 2027",
+   "excerpt": "Bill Gates warns AI-powered cyberattacks could become more frequent and damaging in 2027. Here’s what his remarks mean for CrowdStrike stock.",
+   "url": "https://www.barchart.com/story/news/9249192/up-100-ytd-the-crowdstrike-stock-rally-continues-as-billionaire-bill-gates-warnings-of-cyberattacks-every-week-by-2027?.tsrc=rss",
+   "published": "2026-12-11T20:26:12+00:00",
+   "tickers": [
+    "CRWD"
+   ],
+   "summary_ko": [
+    "빌 게이츠가 2027년까지 사이버 공격 증가를 경고한 가운데, 크라우드스트라이크 주가 랠리와의 연관성을 다뤘다."
    ],
    "tone": "pos"
   },
@@ -75960,25 +76012,6 @@
    "summary_ko": [
     "엔비디아의 규제 및 수출 통제 우려를 다뤘다.",
     "대체할 수 있는 AI 인프라 종목들에 시선이 쏠린다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "c7cacb241857c054",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Alibaba (BABA) Shifts From Nvidia Chips And Signs Vehicle AI Deal",
-   "excerpt": "Alibaba Group Holding (NYSE:BABA) is shifting some AI hardware budgets from Nvidia chips to domestic suppliers after fresh US export controls. Chinese cloud and internet firms are reportedly reallocating orders toward local GPU makers as access to advanced US chips tightens. Alibaba Cloud has signed an AI framework deal with Desay SV to co-develop edge cloud AI systems for intelligent vehicles in China. The move away from Nvidia hardware and the new Desay SV auto AI agreement both feed into...",
-   "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-baba-shifts-nvidia-chips-021517894.html?.tsrc=rss",
-   "published": "2026-12-05T02:15:17+00:00",
-   "tickers": [
-    "NVDA",
-    "BABA"
-   ],
-   "summary_ko": [
-    "미국의 수출 통제 강화로 알리바바가 AI 하드웨어 예산을 국내 공급업체로 전환하고 있다고 전했다.",
-    "알리바바 클라우드는 디세이 SV와 차량용 AI 시스템 공동 개발 협약을 체결했다고 밝혔다."
    ],
    "tone": "neu"
   }
