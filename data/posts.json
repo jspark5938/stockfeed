@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-12T09:30:33.467784+00:00",
+ "updated": "2026-12-12T10:00:33.962905+00:00",
  "posts": [
+  {
+   "id": "afb425fda56ec790",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Apple Is Up 29% So Far This Year. Is It a Buy Heading Into 2027?",
+   "excerpt": "Apple is making some smart moves, but its shares look pricey.",
+   "url": "https://www.fool.com/investing/2026/12/12/apple-is-up-29-this-year-is-it-a-buy-heading-into-2027/?.tsrc=rss",
+   "published": "2026-12-12T09:35:02+00:00",
+   "tickers": [
+    "AAPL"
+   ],
+   "summary_ko": [
+    "애플 주가는 올해 들어 29% 상승했다고 다뤘다.",
+    "애플이 현명한 행보를 보이고 있으나 주가가 비싸 보인다고 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "55cec08a426ed063",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Southwest Is About to Get Its First 737 MAX 7 After Years of Delays. Here's Why That 1 Delivery Matters So Much for Boeing Stock.",
+   "excerpt": "Boeing is finally delivering a 737 MAX 7 to Southwest, but the industrial stock continues losing altitude.",
+   "url": "https://www.fool.com/investing/2026/12/12/southwest-is-about-to-get-its-first-737-max-7-after-years-of-delays-heres-why-that-1-delivery-matters-so-much-for-boeing-stock/?.tsrc=rss",
+   "published": "2026-12-12T09:26:01+00:00",
+   "tickers": [
+    "BA"
+   ],
+   "summary_ko": [
+    "보잉이 수년의 지연 끝에 사우스웨스트에 첫 737 MAX 7을 인도할 예정이라고 다뤘다.",
+    "해당 인도 건이 보잉 주식에 중요한 이유를 다뤘다고 언급했다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "c0d3d60dd82247eb",
    "kind": "news",
@@ -13,9 +49,29 @@
    "tickers": [
     "INTC"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "인텔 주식이 2026년에 하루 7% 이상 변동한 적이 40번 있었다고 다뤘다.",
+    "올해 최악의 날에는 26% 하락하며 개장해 계속 떨어졌다고 언급했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "f1f85ec03bf978b9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Opinion: “The Best Days of the AI Trade Are Now in the Rearview Mirror.” Nvidia Holders, Brace Yourselves",
+   "excerpt": "Key TakeawaysNvidia is down about 47% from its high, and Piper Sandler’s Michael Kantrowitz was introduced on CNBC as saying the AI trade’s best days are behind it. Much of that pessimism is already in the price, since Nvidia trades at 8.",
+   "url": "https://www.tikr.com/blog/opinion-the-best-days-of-the-ai-trade-are-now-in-the-rearview-mirror-nvidia-holders-brace-yourselves?ref=yahoofinance&tlnk=yf-261212-xxm2gm7g&.tsrc=rss",
+   "published": "2026-12-12T08:36:09+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아가 고점 대비 약 47% 하락했다고 다뤘다.",
+    "AI 거래의 가장 좋은 날들은 지나갔다는 분석을 다뤘다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "225d00fbf047236e",
@@ -220,6 +276,24 @@
    "tone": "neu"
   },
   {
+   "id": "0fbe0efcc6339553",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Trump: “The Fed Is Killing the Market.” Eight of America’s Biggest Banks Are Now in a Bear Market. Time to Buy?",
+   "excerpt": "Key TakeawaysBank of America, Goldman Sachs, Citigroup and Wells Fargo are among eight of the 10 largest US banks in a bear market. Bank of America’s plan already assumed the Fed’s latest hike.",
+   "url": "https://www.tikr.com/blog/trump-the-fed-is-killing-the-market-eight-of-americas-biggest-banks-are-now-in-a-bear-market-time-to-buy?ref=yahoofinance&tlnk=yf-261212-7x9mgvq6&.tsrc=rss",
+   "published": "2026-12-12T03:22:43+00:00",
+   "tickers": [
+    "BAC"
+   ],
+   "summary_ko": [
+    "미국 최대 은행 8곳이 약세장에 진입했다고 다뤘다.",
+    "뱅크오브아메리카의 계획에는 연준의 최근 금리 인상이 이미 반영되어 있었다고 언급했다."
+   ],
+   "tone": "neg"
+  },
+  {
    "id": "fe72a23828950ce1",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -238,6 +312,24 @@
    "tone": "pos"
   },
   {
+   "id": "a0878aeb7af9e4dd",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Alphabet Will “Do Well if AI Decelerates” Too, per Gil Luria. Its Negative Free Cash Flow Explains Why",
+   "excerpt": "Key TakeawaysAlphabet’s free cash flow turned negative in Q2 2026 for the first time as a public company. D.",
+   "url": "https://www.tikr.com/blog/alphabet-will-do-well-if-ai-decelerates-too-per-gil-luria-its-negative-free-cash-flow-explains-why?ref=yahoofinance&tlnk=yf-261212-h66j28jf&.tsrc=rss",
+   "published": "2026-12-12T03:15:14+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "길 루리아는 알파벳이 AI가 둔화해도 잘할 것이라고 전망했다.",
+    "알파벳의 잉여현금흐름이 상장 이후 처음으로 마이너스로 돌아섰다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
    "id": "372e6c141045a0ea",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -250,9 +342,11 @@
     "NVDA",
     "AVGO"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "브로드컴은 독점 방식이 락인과 엄청난 비용으로 이어진다고 주장했다.",
+    "엔비디아의 NVLink에 대한 경고를 다뤘다고 언급했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "fe6285061138f60d",
@@ -75729,77 +75823,6 @@
     "마크 워너 상원의원이 엔비디아를 AI 금융의 중앙은행으로 지칭했다고 전했다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "d4c5203a58ccee64",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Rigetti Wins UK Government Contract to Deliver Full-Stack Quantum Computing Testbed to Accelerate Roadmap and Advance UK Quantum Ecosystem",
-   "excerpt": "BERKELEY, Calif., Dec. 05, 2026 (GLOBE NEWSWIRE) -- Rigetti UK Limited, a wholly owned subsidiary of Rigetti Computing, Inc. (Nasdaq: RGTI) (“Rigetti” or the “Company”), a pioneer in full-stack quantum-classical computing, today announced that it was selected to participate in Phase 1 of ProQure, the UK's government program delivered by Innovate UK, to accelerate the development, validation and future deployment of quantum computing technologies in the UK. The contract is worth up to £8.5 millio",
-   "url": "https://finance.yahoo.com/technology/ai/articles/rigetti-wins-uk-government-contract-100000201.html?.tsrc=rss",
-   "published": "2026-12-05T10:00:00+00:00",
-   "tickers": [
-    "RGTI"
-   ],
-   "summary_ko": [
-    "Rigetti는 영국 정부 프로그램의 1단계에 선정되어 최대 850만 파운드 규모의 계약을 체결했다고 밝혔다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "d953af01813375b4",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Micron and Sandisk Can't Make AI Memory Chips Without This Equipment Company. Here's Why Its Stock Could Soar.",
-   "excerpt": "Memory chip manufacturing requires etch and deposition equipment — and one company dominates the market for those machines. Its stock has been cut roughly in half.",
-   "url": "https://www.fool.com/investing/2026/12/05/micron-and-sandisk-can-t-make-ai-memory-chips-without-this-growth-stock-here-s-why-it-could-soar/?.tsrc=rss",
-   "published": "2026-12-05T09:57:02+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "메모리 반도체 제조에 필수적인 식각 및 증착 장비 시장을 지배하는 특정 기업을 다뤘다.",
-    "해당 기업의 주가가 대략 반토막이 났으며 주가 상승 여력이 있다고 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "1f090fed3ad40ee0",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Is Nvidia Stock a Buy Below $140?",
-   "excerpt": "Nvidia's CEO saga has crushed the stock, but its business and valuation tell a different story.",
-   "url": "https://www.fool.com/investing/2026/12/05/is-nvidia-stock-a-buy-below-usd140/?.tsrc=rss",
-   "published": "2026-12-05T09:46:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "최근 엔비디아의 최고경영자 관련 이슈로 주가가 타격을 입었다고 언급했다.",
-    "그러나 회사의 사업과 밸류에이션은 다른 양상을 보여주고 있다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "c8b0469f4743549f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia Is Facing A 'Category Five Storm,' Says Dan Ives — But He Sees A Buying Opportunity",
-   "excerpt": "During an interview with CNBC, Ives said the NVDA stock is already reflecting an unusually pessimistic outlook, even as demand for Nvidia's AI chips continues to outstrip supply.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-facing-category-five-storm-dan-ives-but-sees-buying-opportunity/cN5Jz59R9st?.tsrc=rss",
-   "published": "2026-12-05T09:36:39+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "댄 아이브스는 엔비디아가 거센 폭풍에 직면했다고 진단했다.",
-    "그럼에도 AI 칩 수요가 공급을 웃도는 상황에서 주가에 비관적 전망이 이미 반영되어 있다고 보았다."
-   ],
-   "tone": "pos"
   }
  ]
 }
