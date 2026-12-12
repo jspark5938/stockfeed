@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-12T20:30:28.073927+00:00",
+ "updated": "2026-12-12T21:00:34.058268+00:00",
  "posts": [
+  {
+   "id": "96c50dd67d8d45e6",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Asked if Chinese Firms Use Oracle’s GPUs, Larry Ellison Said “I Don’t Know the Answer.” That’s a Problem for Oracle",
+   "excerpt": "Key TakeawaysOracle (ORCL) reportedly canceled a $7 billion AI-chip leasing agreement with Tencent, while analysts expect negative free cash flow of $37. 7 billion in fiscal 2027.",
+   "url": "https://www.tikr.com/blog/asked-if-chinese-firms-use-oracles-gpus-larry-ellison-said-i-dont-know-the-answer-thats-a-problem-for-oracle?ref=yahoofinance&tlnk=yf-261212-4hrc472g&.tsrc=rss",
+   "published": "2026-12-12T20:50:26+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "summary_ko": [
+    "오라클이 텐센트와의 AI 칩 임대 계약을 취소했다고 전했다.",
+    "애널리스트들은 2027 회계연도에 마이너스 잉여현금흐름을 예상했다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "11422642f7089612",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "“No More Jensen Put” for AI. Put Differently: Neoclouds Just Lost Their Safety Net",
+   "excerpt": "Key TakeawaysNscale paused a data center for Anthropic as its talks over an Nvidia credit backstop reportedly dragged on, and a wealth manager said there’s “no more Jensen put” for AI. Nvidia’s new quarterly report warned of neocloud financing delays, and its neocloud lease guarantees total just $3.",
+   "url": "https://www.tikr.com/blog/no-more-jensen-put-for-ai-put-differently-neoclouds-just-lost-their-safety-net?ref=yahoofinance&tlnk=yf-261212-7qxq6733&.tsrc=rss",
+   "published": "2026-12-12T20:36:19+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아의 신규 분기 보고서에서 네오클라우드 자금 조달 지연을 경고했다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "2532d781e5defeeb",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Adobe vs. ServiceNow: Which Software Stock Is a Better Buy for 2027?",
+   "excerpt": "Adobe's cash generation and ServiceNow's AI-driven growth paint very different pictures, and the valuation gap may matter as much as either.",
+   "url": "https://www.fool.com/coverage/better-buy/2026/12/12/adobe-vs-servicenow-which-software-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+   "published": "2026-12-12T20:26:31+00:00",
+   "tickers": [
+    "ADBE"
+   ],
+   "summary_ko": [
+    "어도비의 현금 창출력과 서비스나우의 AI 성장세가 서로 다른 모습을 보인다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "0dd33bfa5f1c8b7c",
    "kind": "news",
@@ -51,6 +103,24 @@
     "웨드부시는 엔비디아 투자자들에게 주목할 만한 신호를 보냈다고 다뤘다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "f8be999ec7a17dde",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "UnitedHealth Has Slumped Since July: Why Morgan Stanley Still Sees 55% Upside",
+   "excerpt": "Key TakeawaysUnitedHealth is 22% below its 52-week closing high after Washington proposed wider Medicare Advantage audits and a star-ratings overhaul, and both proposals also hit Humana and CVS Health. Morgan Stanley’s $531 target, the highest on the Street, sits 55% above the Dec.",
+   "url": "https://www.tikr.com/blog/unitedhealth-has-slumped-since-july-why-morgan-stanley-still-sees-55-upside?ref=yahoofinance&tlnk=yf-261212-9crgmx43&.tsrc=rss",
+   "published": "2026-12-12T20:06:27+00:00",
+   "tickers": [
+    "UNH"
+   ],
+   "summary_ko": [
+    "워싱턴의 메디케어 어드밴티지 규제안 등으로 유나이티드헬스가 하락했다고 전했다.",
+    "모건스탠리는 여전히 높은 주가 상승 여력이 있다고 전망했다고 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "00589be9f99bd61f",
@@ -172,6 +242,23 @@
    "summary_ko": [
     "스페이스X의 애리조나 캠퍼스 계획이 위원회 투표를 통과했다고 다뤘다.",
     "다만 BNP 파리바는 2027년까지 대규모 연산 능력을 추가하기 어렵다고 전망했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "1d8657f43f6ac5d2",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Broadcom CEO Hock Tan Is Only Counting on 60% of AI Data Centers Coming Online in 2028: Here's Why AI Demand Will Get a 'Haircut'",
+   "excerpt": "Quick Read Broadcom CEO Hock Tan expects only about 60% of the roughly 40 data center sites tracked for 2028 to come online, citing financing, permitting, power and supply-chain constraints. The company builds that uncertainty into its forecasts by applying...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-ceo-hock-tan-only-193006065.html?.tsrc=rss",
+   "published": "2026-12-12T19:30:06+00:00",
+   "tickers": [
+    "AVGO"
+   ],
+   "summary_ko": [
+    "브로드컴 CEO는 자금 조달과 전력 등 제약으로 2028년 AI 데이터센터의 60%만 가동될 것으로 예상했다고 다뤘다."
    ],
    "tone": "neu"
   },
@@ -76323,41 +76410,6 @@
     "마이크로소프트와 스노우플레이크의 다년산 애저 인프라 약정을 포함한 AI 파트너십을 다뤘다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "5f036eeaddf23a0e",
-   "kind": "youtube",
-   "source": "Schwab Network",
-   "author": "Schwab Network",
-   "title": "Energy's Risk to Fed Rate Hikes, Stocks Valuations Adds to Rally Runway",
-   "excerpt": "Michael Cuggino expects a 25-basis-point Fed rate hike but says a 50-basis-point increase remains possible if energy costs surge. He believes the economy has enough resilience to withstand a larger hike if necessary. Cuggino also highlights improving valuations fueling December’s market rally and discusses gold as a hedge against economic uncertainty and widening deficits. Segment originally aired Tuesday, December 1, 2026. ======== Schwab Network ======== Empowering every investor and trader, every market day. Subscribe to the Market Minute newsletter - Download the iOS app - Download the Amazon Fire Tv App - Watch on Sling - Watch on Vizio - Watch on DistroTV - Follow us on X – Follow us on Facebook – Follow us on LinkedIn - About Schwab Network: #fed #interestrates #gold #economy #finan",
-   "url": "https://www.youtube.com/watch?v=egIypO_Nh0g",
-   "published": "2026-12-05T21:00:12+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "마이클 쿠기노는 연준의 25bp 금리 인상을 예상하면서도 에너지 비용 급등 시 50bp 인상 가능성도 열어두었다.",
-    "그는 경제가 더 큰 폭의 금리 인상을 견딜 회복력을 지녔다고 언급하며, 금을 경제 불확실성의 헤지 수단으로 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "5d569b44d5059045",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Eli Lilly Stock Is Near $1,400 a Share. Is a Stock Split Next?",
-   "excerpt": "The stock is long past the point at which it has split its stock before.",
-   "url": "https://www.fool.com/investing/2026/12/05/eli-lilly-stock-is-near-1400-a-share-is-a-stock-split-next/?.tsrc=rss",
-   "published": "2026-12-05T20:50:02+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "summary_ko": [
-    "일라이릴리 주가가 1,400달러선에 근접한 가운데 액면분할 진행 여부를 다뤘다."
-   ],
-   "tone": "neu"
   }
  ]
 }
