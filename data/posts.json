@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-13T10:30:29.163587+00:00",
+ "updated": "2026-12-13T11:00:36.319142+00:00",
  "posts": [
+  {
+   "id": "b4875b5d9014fcd4",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "The AI infrastructure trade set for 2 key rebuttals as Lutnick heads for Congress: What to watch this week",
+   "excerpt": "After yet another dramatic week filled with more Nvidia intrigue and scandal, a turbulent stock market, and a more hawkish Fed, investors go into their last full week before Christmas feeling just a little on edge.",
+   "url": "https://finance.yahoo.com/markets/article/the-ai-infrastructure-trade-set-for-2-key-rebuttals-as-lutnick-heads-for-congress-what-to-watch-this-week-110000359.html?.tsrc=rss",
+   "published": "2026-12-13T11:00:00+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아 관련 논란과 변동성 장세 속에서 투자자들이 불안감을 느끼고 있다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "1d9be9b72ad860fa",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Palantir Billionaire Peter Thiel Buys an AI Index Fund That Can Crush the S&P 500 in 2027 (and Beyond)",
+   "excerpt": "Thiel Macro made a semiconductor fund its largest holding in the third quarter.",
+   "url": "https://www.fool.com/investing/2026/12/13/billionaire-peter-thiel-buys-index-fund-crush-sp-500/?.tsrc=rss",
+   "published": "2026-12-13T10:32:02+00:00",
+   "tickers": [
+    "PLTR"
+   ],
+   "summary_ko": [
+    "피터 틸의 틸 매크로가 3분기에 반도체 펀드를 최대 보유 자산으로 편입했다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "aee412f8ea1ab01f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "This One \"Magnificent Seven\" Stock Is Down 30% From Its High. Here's Why It's Worth Buying Before 2027.",
+   "excerpt": "Alphabet's cloud business is turning AI spending into profit, and ads and TPU sales add to the upside.",
+   "url": "https://www.fool.com/investing/2026/12/13/magnificent-seven-stock-down-30-from-high-why-worth-buying-before-2027/?.tsrc=rss",
+   "published": "2026-12-13T10:25:01+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "알파벳의 클라우드 사업이 AI 지출을 수익으로 전환하고 있다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "0c799e8747a194d5",
    "kind": "news",
@@ -35,6 +86,25 @@
    ],
    "summary_ko": [
     "이번 주 기업 실적 발표와 경제 지표가 투자자 심리에 영향을 줄 것으로 보았다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "dfe85d1637d2257e",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Opinion: Anthropic Is Going to Launch “a Windows Mac OS Competitor,” per Jason Calacanis. Microsoft and Apple Should Worry",
+   "excerpt": "Key TakeawaysJason Calacanis said on This Week in Startups that Anthropic is going to launch email, a Slack rival and “a Windows Mac OS competitor. ” Anthropic hasn’t announced any such plan.",
+   "url": "https://www.tikr.com/blog/opinion-anthropic-is-going-to-launch-a-windows-mac-os-competitor-per-jason-calacanis-microsoft-and-apple-should-worry?ref=yahoofinance&tlnk=yf-261213-7v99vjvp&.tsrc=rss",
+   "published": "2026-12-13T09:35:56+00:00",
+   "tickers": [
+    "AAPL",
+    "MSFT"
+   ],
+   "summary_ko": [
+    "제이슨 칼라카니스는 앤트로픽이 운영체제 경쟁 제품 등을 출시할 것이라고 주장했다.",
+    "다만 앤트로픽이 이러한 계획을 공식 발표한 적은 없다고 언급했다."
    ],
    "tone": "neu"
   },
@@ -110,6 +180,25 @@
    "summary_ko": [
     "미국의 대중국 AI 반도체 규제 공백 차단으로 엔비디아와 AMD 등이 주목받고 있다고 다뤘다.",
     "새로운 규제로 인해 첨단 컴퓨팅 칩 판매 기업들의 준법 장벽이 높아질 수 있다고 IO펀드 분석가들이 전망했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "8b4acfb64346ecdc",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "China’s Alibaba, Tencent and ByteDance Want Korean Memory Deals “Into 2035”. Bernstein Heard Order Cuts. Who’s Right?",
+   "excerpt": "Key TakeawaysAlibaba, Tencent and ByteDance reportedly want Korean memory deals running into 2035, even as Bernstein says Chinese cloud providers cut memory orders in recent weeks. Bernstein aimed its downgrade at Micron.",
+   "url": "https://www.tikr.com/blog/chinas-alibaba-tencent-and-bytedance-want-korean-memory-deals-into-2035-bernstein-heard-order-cuts-whos-right?ref=yahoofinance&tlnk=yf-261213-9v36rvfx&.tsrc=rss",
+   "published": "2026-12-13T08:30:43+00:00",
+   "tickers": [
+    "MU",
+    "BABA"
+   ],
+   "summary_ko": [
+    "알리바바, 텐센트, 바이트댄스가 한국 메모리 반도체 거래를 원한다고 전했다.",
+    "반면 번스타인은 중국 클라우드 업체의 주문 삭감을 언급하며 마이크론을 하향 조정했다고 다뤘다."
    ],
    "tone": "neu"
   },
@@ -363,6 +452,24 @@
     "테슬라와 스페이스엑스의 20년 가치 평가 모델을 다뤘다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "a32c626b2e9864aa",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "OpenAI’s Value Is Slipping to “$1.2 or $1.1” Trillion, per Dan Nathan. That’s Bad News for Microsoft",
+   "excerpt": "Key TakeawaysDan Nathan said OpenAI set out to raise $30 billion at a $1. 4 trillion valuation and will now raise $12 billion at $1.",
+   "url": "https://www.tikr.com/blog/openais-value-is-slipping-to-1-2-or-1-1-trillion-per-dan-nathan-thats-bad-news-for-microsoft?ref=yahoofinance&tlnk=yf-261213-34p86q37&.tsrc=rss",
+   "published": "2026-12-13T03:52:51+00:00",
+   "tickers": [
+    "MSFT"
+   ],
+   "summary_ko": [
+    "댄 네이선은 오픈아이가 목표했던 가치보다 낮은 규모로 자금 조달에 나설 것이라고 주장했다.",
+    "이는 마이크로소프트에 나쁜 소식이라고 언급했다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "0add44724fd986e5",
@@ -76117,77 +76224,6 @@
     "코스트코 멤버십 회비가 전체 매출에서 차지하는 비중과 이익 기여도를 다뤘다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "5cff3d419e202ddf",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Anthropic vs. Alphabet: Which Is the Better AI Stock to Own for the Next 5 Years?",
-   "excerpt": "Anthropic is growing faster than almost any company in history. Alphabet has benefited from that growth as a stakeholder. Now these top AI stocks go head-to-head.",
-   "url": "https://www.fool.com/investing/2026/12/06/anthropic-vs-alphabet-which-is-the-better-ai-stock-to-own-for-the-next-5-years/?.tsrc=rss",
-   "published": "2026-12-06T10:52:02+00:00",
-   "tickers": [
-    "GOOGL"
-   ],
-   "summary_ko": [
-    "앤스로픽과 알파벳의 향후 5년간 AI 주식 경쟁력을 비교하는 내용을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "1813a32357cdf715",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "SoFi Just Forecast $0.90 in Earnings Per Share in 2027. Here's What That Says About the Stock's Valuation.",
-   "excerpt": "The market appears to expect only a fraction of the earnings growth management has forecast.",
-   "url": "https://www.fool.com/investing/2026/12/06/sofi-just-forecast-usd0-90-in-earnings-per-share-in-2027-here-s-what-that-says-about-the-stock-s-valuation/?.tsrc=rss",
-   "published": "2026-12-06T10:50:02+00:00",
-   "tickers": [
-    "SOFI"
-   ],
-   "summary_ko": [
-    "소파이가 2027년 주당순이익 전망을 제시하며 밸류에이션에 미치는 의미를 다뤘다.",
-    "시장은 경영진이 전망한 이익 성장의 일부만 기대하고 있다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "2620fdb9aee6a318",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia’s Massive Investment Portfolio Is Really a Bet on 4 Companies",
-   "excerpt": "The chipmaker's equity investments add to its exposure to the same AI cycle that drives its chip sales.",
-   "url": "https://www.fool.com/investing/2026/12/06/nvidia-massive-investment-portfolio-is-really-a-bet-on-4-companies/?.tsrc=rss",
-   "published": "2026-12-06T10:48:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아의 대규모 투자 포트폴리오는 주로 4개 기업에 대한 베팅이라고 다뤘다.",
-    "지분 투자를 통해 칩 판매를 이끄는 AI 사이클에 대한 노출을 높인다고 설명했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "97b35b8a8a584333",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Shopify Merchants Sold $18.1 Billion Over Black Friday Weekend. Here's Why That Matters for Investors.",
-   "excerpt": "Shopify's record holiday weekend says a lot about the momentum in the business, after the stock's recent pullback.",
-   "url": "https://www.fool.com/investing/2026/12/06/shopify-merchants-sold-usd18-1-billion-over-black-friday-weekend-here-s-why-that-matters-for-investors/?.tsrc=rss",
-   "published": "2026-12-06T10:35:02+00:00",
-   "tickers": [
-    "SHOP"
-   ],
-   "summary_ko": [
-    "쇼피지 머신츠가 블랙프라이데이 주말 동안 181억 달러어치를 판매했다고 다뤘다.",
-    "기록적인 연휴 실적이 최근 주가 하락 이후 사업 모멘텀을 보여준다고 설명했다."
-   ],
-   "tone": "pos"
   }
  ]
 }
