@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-13T15:00:37.679081+00:00",
+ "updated": "2026-12-13T15:30:29.241173+00:00",
  "posts": [
+  {
+   "id": "9c2ec1d1731b0cf8",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Muse Rollout May Change The Case For Meta Stock",
+   "excerpt": "Prisjakt, Trivago, Zocdoc and Videowise each announced new integrations with Meta’s Muse AI agent, tying shopping, travel search, healthcare booking and live video commerce directly into Meta’s AI and ad infrastructure. The breadth of these third party links turns Muse into a transaction hub for Meta Platforms, connecting its ad-funded apps to real purchase and booking flows in retail, travel and healthcare. Now the focus shifts to how these Muse integrations affect Meta Platforms’ existing...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/muse-rollout-may-change-case-151034924.html?.tsrc=rss",
+   "published": "2026-12-13T15:10:34+00:00",
+   "tickers": [
+    "META"
+   ],
+   "summary_ko": [
+    "여러 기업이 메타의 AI 에이전트 '뮤즈'와 연동을 발표했다고 다뤘다.",
+    "이번 연동으로 뮤즈가 쇼핑과 예약 등 거래 허브 역할을 하게 될 것이라고 전했다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "b1ebeeef983f98d4",
    "kind": "news",
@@ -17,6 +35,25 @@
     "월스트리트 애널리스트가 아마존의 클라우드 사업 가속화와 탄탄한 재무구조를 언급했다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "299c7de29fc8d65d",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "AI’s Leverage Sits “Outside of the Banking System This Time,” per Danny Moses. That Spares JPMorgan, Not CoreWeave",
+   "excerpt": "Key TakeawaysMuch of the debt behind AI’s data centers sits with private lenders and bond buyers, outside banks like JPMorgan. An AI bust would hit borrowers like CoreWeave and Oracle, and lenders like Blackstone, before it reached the big banks.",
+   "url": "https://www.tikr.com/blog/ais-leverage-sits-outside-of-the-banking-system-this-time-per-danny-moses-that-spares-jpmorgan-not-coreweave?ref=yahoofinance&tlnk=yf-261213-jv4gc37f&.tsrc=rss",
+   "published": "2026-12-13T14:50:51+00:00",
+   "tickers": [
+    "ORCL",
+    "JPM"
+   ],
+   "summary_ko": [
+    "대니 모세스는 AI 관련 부채가 전통 은행권 외부에 있다고 주장했다.",
+    "AI 거품이 꺼질 경우 대형 은행보다는 대출 기관과 차입자가 타격을 입을 것이라고 보았다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "1a00b2b4d9b3dbf4",
@@ -5132,6 +5169,23 @@
    "tone": "pos"
   },
   {
+   "id": "1943745092ef2eea",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Trump Wants “the Lowest Interest Rate” in the World. Coinbase Holders Should Be Careful What They Wish For",
+   "excerpt": "Key TakeawaysPresident Trump called the Fed’s rate policy “INSANE” on Dec. 10, a day after the Fed raised rates by a quarter point.",
+   "url": "https://www.tikr.com/blog/trump-wants-the-lowest-interest-rate-in-the-world-coinbase-holders-should-be-careful-what-they-wish-for?ref=yahoofinance&tlnk=yf-261213-8f83462v&.tsrc=rss",
+   "published": "2026-12-12T07:06:15+00:00",
+   "tickers": [
+    "COIN"
+   ],
+   "summary_ko": [
+    "트럼프 대통령이 연방준비제도의 금리 정책을 비판했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
    "id": "7f6d723b34d79812",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -6369,6 +6423,23 @@
     "이는 브로드컴과 마블의 맞춤형 칩 전환 가속화에 영향을 준다고 다뤘다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "35876acb149227e4",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Reed Hastings: Netflix Loses to Fortnite “More Than HBO.” GTA VI Just Raised the Stakes",
+   "excerpt": "Key TakeawaysTake-Two Interactive expects up to $3. 5 billion of net bookings in the quarter it launched Grand Theft Auto VI, more than double the $1.",
+   "url": "https://www.tikr.com/blog/reed-hastings-netflix-loses-to-fortnite-more-than-hbo-gta-vi-just-raised-the-stakes?ref=yahoofinance&tlnk=yf-261213-vw64rr8r&.tsrc=rss",
+   "published": "2026-12-11T22:20:19+00:00",
+   "tickers": [
+    "NFLX"
+   ],
+   "summary_ko": [
+    "테이크투 인터랙티브가 GTA VI 출시 분기에 높은 순예약을 예상했다고 전했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "ac9abcb2470903e7",
@@ -76318,130 +76389,6 @@
     "골드만삭스가 엔비디아 투자자들을 향해 주목할 만한 신호를 보냈다고 다뤘다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "dd68d6a793f56818",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia's Q-10 Report Is Late. Here's What You Need to Know.",
-   "excerpt": "The delay comes as the chip designer’s CEO faces a board investigation.",
-   "url": "https://www.fool.com/investing/2026/12/06/nvidia-s-q-10-report-is-late-here-s-what-you-need-to-know/?.tsrc=rss",
-   "published": "2026-12-06T15:25:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아의 분기 보고서 제출이 지연된 가운데 CEO가 이사회 조사를 받고 있다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "f5ecd503dd2fd01c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Palantir’s $300 Million Poland Deal May Reveal What Wall Street Is Missing",
-   "excerpt": "Bernstein initiated Palantir at Outperform with a $274 target, citing overseas growth risk, while Poland's new $300 million Maven contract shows how such deals can still get done.",
-   "url": "https://www.marketbeat.com/articles/palantirs-300-million-poland-deal-may-reveal-what-wall-street-is-missing/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-   "published": "2026-12-06T15:25:00+00:00",
-   "tickers": [
-    "PLTR"
-   ],
-   "summary_ko": [
-    "번스타인은 팔란티어를 커버하며 해외 성장 위험 등을 언급했다고 다뤘다.",
-    "폴란드의 3억 달러 규모 계약 사례를 소개했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "3063136501d76762",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "AWS CEO Sees “50 to 90%” of Workloads on Open-Weights Models. That’s Good News for Amazon and Alphabet",
-   "excerpt": "Key TakeawaysAWS CEO Matt Garman says anywhere from 50% to 90% of AI workloads could end up on open-weights models, the same week Amazon released its own, Ergo. A Morgan Stanley survey shows American companies using open models such as Meta’s Llama and Alphabet’s Gemma, with little use of Chinese ones.",
-   "url": "https://www.tikr.com/blog/aws-ceo-sees-50-to-90-of-workloads-on-open-weights-models-thats-good-news-for-amazon-and-alphabet?ref=yahoofinance&tlnk=yf-261206-rhcxw6h5&.tsrc=rss",
-   "published": "2026-12-06T15:21:21+00:00",
-   "tickers": [
-    "GOOGL",
-    "AMZN"
-   ],
-   "summary_ko": [
-    "AWS CEO는 향후 AI 워크로드의 상당수가 오픈웨이트 모델을 사용할 것으로 전망했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "ea399bcb4367b28d",
-   "kind": "youtube",
-   "source": "Bloomberg Television",
-   "author": "Bloomberg Television",
-   "title": "Schumer Says He Won’t Seek Reelection in 2028",
-   "excerpt": "Veteran journalist and author Chris Wallace joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to discuss Senator Chuck Schumer’s decision not to seek reelection in 2028, the bipartisan scrutiny of Nvidia CEO Jensen Huang and the changing relationship between President Trump and congressional Republicans. Wallace also discusses his new book, Countdown to the Battle of the Bulge, exploring the pivotal World War II battle and the experiences of American soldiers who fought in it. -------- More on Bloomberg Television and Markets Like this video? Subscribe and turn on notifications so you don't miss any videos from Bloomberg Markets & Finance: Visit for business news & analysis, up-to-the-minute market data, features, profiles and more. Connect with Bloomberg Television ",
-   "url": "https://www.youtube.com/watch?v=U3l1pOQ9bXA",
-   "published": "2026-12-06T15:10:50+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "크리스 월리스가 블룸버그 방송에 출연해 척 슈머 상원의원의 2028년 불출마 선언을 다뤘다.",
-    "또한 엔비디아 젠슨 황 CEO에 대한 초당적 검증과 트럼프 대통령 및 공화당의 관계 변화를 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "48df21273c1b70d0",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Apple (AAPL) Faces IPhone Duo Repair Part Shortages Six Weeks After Launch",
-   "excerpt": "Apple (NasdaqGS:AAPL) is dealing with repair part shortages and early display cracking on the new iPhone Duo foldable, about six weeks after launch. Authorised service providers report constrained supplies of replacement foldable displays and hinges, extending repair wait times for affected iPhone Duo owners. Customer complaints highlight hairline cracks along the iPhone Duo fold line appearing under normal use, prompting additional diagnostic checks at service centers. These iPhone Duo...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-faces-iphone-duo-150928763.html?.tsrc=rss",
-   "published": "2026-12-06T15:09:28+00:00",
-   "tickers": [
-    "AAPL"
-   ],
-   "summary_ko": [
-    "애플이 신형 폴더블 아이폰 출시 약 6주 만에 수리 부품 부족과 초기 디스플레이 균열 문제를 겪고 있다고 전해졌다.",
-    "서비스 제공업체들은 대체 디스플레이와 힌지 공급 부족으로 수리 대기 시간이 길어졌다고 밝혔다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "f44128b4a0ee4d8a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Wealth Tax Debate Puts Amazon Stock And Consumer Discretionary Spending In Focus",
-   "excerpt": "Politics is suddenly colliding with portfolios as a proposed federal wealth tax on billionaires moves from talking point to real policy risk, and that debate could reshape where discretionary dollars eventually get spent. Investors watching this tug of war over taxation and redistribution may find fresh angles in consumer-facing stocks exposed to any future shift in household cash flow. This article examines three U.S. Consumer Discretionary stocks from our screener that appear aligned with...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/wealth-tax-debate-puts-amazon-150928610.html?.tsrc=rss",
-   "published": "2026-12-06T15:09:28+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "억만장자를 향한 연방 부유세 제안이 향후 소비 지출과 아마존 주가에 미칠 영향을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "5c52056f9ecddff8",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Micron Is the Most Divisive Stock in the S&P 500. Why That Could Be Bad News.",
-   "excerpt": "Wall Street's lowest and highest price targets for this S&P 500 stock are $2,639 apart.",
-   "url": "https://www.fool.com/investing/2026/12/06/micron-is-the-most-divisive-stock-in-the-s-and-p-500-why-that-could-be-bad-news/?.tsrc=rss",
-   "published": "2026-12-06T15:05:01+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "마이크론이 S&P 500 종목 중 가장 의견이 갈리는 주식이라고 다뤘다.",
-    "월스트리트의 최저 목표주가와 최고 목표주가의 격차가 매우 크다고 언급했다."
-   ],
-   "tone": "neu"
   }
  ]
 }
