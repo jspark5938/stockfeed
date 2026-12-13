@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:30:33.147016+00:00",
+ "updated": "2026-12-13T07:32:51.438574+00:00",
  "trends": [
   {
    "ticker": "BABA",
@@ -65,6 +65,13 @@
    "ratio": 0.57
   },
   {
+   "ticker": "LLY",
+   "name_ko": "일라이릴리",
+   "mentions_24h": 6,
+   "mentions_prev_24h": 12,
+   "ratio": 0.5
+  },
+  {
    "ticker": "PLTR",
    "name_ko": "팔란티어",
    "mentions_24h": 4,
@@ -114,13 +121,6 @@
    "ratio": 0.42
   },
   {
-   "ticker": "LLY",
-   "name_ko": "일라이릴리",
-   "mentions_24h": 5,
-   "mentions_prev_24h": 12,
-   "ratio": 0.42
-  },
-  {
    "ticker": "PFE",
    "name_ko": "화이자",
    "mentions_24h": 2,
@@ -159,7 +159,7 @@
    "ticker": "NVDA",
    "name_ko": "엔비디아",
    "mentions_24h": 64,
-   "mentions_prev_24h": 193,
+   "mentions_prev_24h": 192,
    "ratio": 0.33
   },
   {
@@ -172,6 +172,13 @@
   {
    "ticker": "ABNB",
    "name_ko": "에어비앤비",
+   "mentions_24h": 2,
+   "mentions_prev_24h": 6,
+   "ratio": 0.33
+  },
+  {
+   "ticker": "NVO",
+   "name_ko": "노보노디스크",
    "mentions_24h": 2,
    "mentions_prev_24h": 6,
    "ratio": 0.33
@@ -198,6 +205,13 @@
    "ratio": 0.29
   },
   {
+   "ticker": "NKE",
+   "name_ko": "나이키",
+   "mentions_24h": 3,
+   "mentions_prev_24h": 11,
+   "ratio": 0.27
+  },
+  {
    "ticker": "GOOGL",
    "name_ko": "알파벳(구글)",
    "mentions_24h": 9,
@@ -217,13 +231,6 @@
    "mentions_24h": 11,
    "mentions_prev_24h": 55,
    "ratio": 0.2
-  },
-  {
-   "ticker": "NKE",
-   "name_ko": "나이키",
-   "mentions_24h": 2,
-   "mentions_prev_24h": 11,
-   "ratio": 0.18
   },
   {
    "ticker": "MU",
