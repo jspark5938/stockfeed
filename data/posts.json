@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-13T10:00:36.640626+00:00",
+ "updated": "2026-12-13T10:30:29.163587+00:00",
  "posts": [
+  {
+   "id": "0c799e8747a194d5",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nvidia “Has Its Problems Right Now. Broadcom Does Not,” per Stephanie Link. Is It Time to Switch?",
+   "excerpt": "Key TakeawaysNvidia (NVDA) faces regulatory and governance concerns despite reporting 103% quarterly revenue growth. Broadcom (AVGO) reported 245% growth in AI semiconductor revenue and has a stronger two-year earnings growth outlook.",
+   "url": "https://www.tikr.com/blog/nvidia-has-its-problems-right-now-broadcom-does-not-per-stephanie-link-is-it-time-to-switch?ref=yahoofinance&tlnk=yf-261213-fgv55hrq&.tsrc=rss",
+   "published": "2026-12-13T09:50:36+00:00",
+   "tickers": [
+    "NVDA",
+    "AVGO"
+   ],
+   "summary_ko": [
+    "스테파니 링크는 엔비디아가 규제 및 지배구조 우려를 겪고 있다고 전했다.",
+    "반면 브로드컴은 AI 반도체 매출이 급증하고 긍정적인 실적 전망을 보인다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "c7cd327fed294b3e",
    "kind": "news",
@@ -93,6 +112,23 @@
     "새로운 규제로 인해 첨단 컴퓨팅 칩 판매 기업들의 준법 장벽이 높아질 수 있다고 IO펀드 분석가들이 전망했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "579174713899949d",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Jim Cramer: “You Could Do Worse Than Paying Four Times Next Year’s Earnings” for Micron. Time to Buy?",
+   "excerpt": "Key TakeawaysJim Cramer said on Dec. 10 that “you could do worse than paying four times next year’s earnings” for Micron, which traded at 4.",
+   "url": "https://www.tikr.com/blog/jim-cramer-you-could-do-worse-than-paying-four-times-next-years-earnings-for-micron-time-to-buy?ref=yahoofinance&tlnk=yf-261213-7phjpxp6&.tsrc=rss",
+   "published": "2026-12-13T08:23:21+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "짐 크레이머는 마이크론의 내년 예상 실적 대비 밸류에이션을 언급했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "c09e28a25937fa38",
@@ -76152,24 +76188,6 @@
     "기록적인 연휴 실적이 최근 주가 하락 이후 사업 모멘텀을 보여준다고 설명했다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "7ad45f5766254f87",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "With ULA and Blue Origin Grounded, Can Europe Save Amazon's LEO Satellite Plans?",
-   "excerpt": "Amazon hired ULA, Blue Origin, and Arianespace to launch its Leo internet satellites. Right now, only Arianespace can help with that.",
-   "url": "https://www.fool.com/investing/2026/12/06/ula-and-blue-origin-grounded-can-europe-save-amazon-leo-satellite-plans/?.tsrc=rss",
-   "published": "2026-12-06T10:25:02+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "아마존이 위성 발사를 위해 ULA, 블루 오리진 등을 고용했으나 현재 아리안스페이스만 남았다고 다뤘다.",
-    "유럽이 아마존의 LEO 위성 계획을 도울 수 있을지 의문을 제기했다."
-   ],
-   "tone": "neu"
   }
  ]
 }
