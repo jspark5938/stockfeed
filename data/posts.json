@@ -1,6 +1,79 @@
 {
- "updated": "2026-12-13T22:30:28.505573+00:00",
+ "updated": "2026-12-13T23:00:39.397134+00:00",
  "posts": [
+  {
+   "id": "fee525bf826cf7ee",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Netflix subscribers are getting a huge sports surprise",
+   "excerpt": "Netflix is set to stream key matches in the U.S. in 2030 and 2034, and Fox isn’t happy.",
+   "url": "https://www.thestreet.com/investing/stocks/netflix-streaming-2030-2034-mens-world-cup-subscribers-surprise?.tsrc=rss",
+   "published": "2026-12-13T22:47:00+00:00",
+   "tickers": [
+    "NFLX"
+   ],
+   "summary_ko": [
+    "넷플릭스가 2030년과 2034년에 미국 주요 경기를 스트리밍할 예정이라고 다뤘다.",
+    "이로 인해 폭스가 불만을 드러내고 있다고 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "6186a01ce76a5008",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook.",
+   "excerpt": "Marvell Technology is a rising star in the AI world.",
+   "url": "https://www.fool.com/investing/2026/12/13/not-nvidia-not-broadcom-this-ai-chip-just-posted-record-revenue-and-raised-its-outlook/?.tsrc=rss",
+   "published": "2026-12-13T22:30:02+00:00",
+   "tickers": [
+    "NVDA",
+    "AVGO"
+   ],
+   "summary_ko": [
+    "마블 기술이 기록적인 매출을 올리고 전망을 상향했다고 전했다.",
+    "이 기업이 AI 분야의 신흥 강자로 떠오르고 있음을 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "db0ed3def06f40c8",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Steve Ballmer Borrowed to Buy $46 Million of Microsoft Stock at 33 After a 27% Fall in 1989. Those Shares Would Be Worth About $60 Billion Today, and Microsoft Just Fell 21% From Its Record",
+   "excerpt": "Steve Ballmer bought 945,000 Microsoft shares on margin in 1989, when he was 33 and the stock had lost 27% in a month. They would be worth about $60 billion at Friday's close. The same loan taken out in February 2000 would have hit the forced-sale line in three months.",
+   "url": "https://247wallst.com/investing/2026/12/13/steve-ballmer-borrowed-to-buy-46-million-of-microsoft-stock-at-33-after-a-27-fall-in-1989-those-shares-would-be-worth-about-60-billion-today-and-microsoft-just-fell-21-from-its-record/?.tsrc=rss",
+   "published": "2026-12-13T22:23:00+00:00",
+   "tickers": [
+    "MSFT"
+   ],
+   "summary_ko": [
+    "스티브 발머가 1989년에 대출을 받아 마이크로소프트 주식을 매수했던 일화를 소개했다.",
+    "당시 매수한 주식의 가치와 최근 마이크로소프트 주가 하락세를 함께 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "db37621899ab688f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "TeraWulf Wins From Nscale’s Anthropic Pause: Its $19 Billion Lease Has a Backstop",
+   "excerpt": "Key TakeawaysNscale paused work on the West Virginia campus behind Anthropic’s roughly $45 billion commitment while it looks for financing. TeraWulf’s $19 billion Anthropic lease has a credit backstop from Alphabet’s Google, which Nscale’s campus lacks.",
+   "url": "https://www.tikr.com/blog/terawulf-wins-from-nscales-anthropic-pause-its-19-billion-lease-has-a-backstop?ref=yahoofinance&tlnk=yf-261213-q2mq7pwc&.tsrc=rss",
+   "published": "2026-12-13T22:20:31+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "엔스케일의 앤트로픽 관련 캠퍼스 공사 중단 소식과 테라울프의 계약을 다뤘다.",
+    "테라울프의 앤트로픽 리스는 구글의 신용 보강을 받고 있다고 설명했다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "44a5ac9006349a7c",
    "kind": "news",
@@ -36,6 +109,24 @@
     "AI4.5 프로세서 취소설과 AI5·AI6 칩의 중요성이 커지고 있다고 언급했다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "05048f11cabfa8cb",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Exxon Hits 1.1 Million Bpd in Guyana, but Its Newest Block Is in Limbo",
+   "excerpt": "Exxon takes over Guyana's Roraima block, but Venezuela calls any unilateral exploration \"not enforceable\" as the Essequibo dispute flares again.",
+   "url": "https://finance.yahoo.com/energy/articles/exxon-hits-1-1-million-220000393.html?.tsrc=rss",
+   "published": "2026-12-13T22:00:00+00:00",
+   "tickers": [
+    "XOM"
+   ],
+   "summary_ko": [
+    "엑슨이 가이아나에서 하루 110만 배럴을 달성했다고 전했다.",
+    "베네수엘라와의 에세키보 분쟁으로 신규 블록 탐사가 불확실하다고 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "65f23ecf5e789433",
@@ -76236,46 +76327,6 @@
    "summary_ko": [
     "월마트는 챗GPT의 인스턴트 체크아웃 전환율이 자사 사이트의 약 3분의 1 수준이라고 밝혔다.",
     "이는 외부 쇼핑 봇을 차단하는 아마존의 조치를 뒷받침하는 결과라고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "cf2dcefabad3ec97",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Cramer Says Jensen Huang Needs a Trump Pardon to Keep Running Nvidia",
-   "excerpt": "Jim Cramer says Huang needs a Trump pardon after Senate testimony, and he is steering investors toward AMD over Nvidia.",
-   "url": "https://beincrypto.com/cramer-jensen-huang-trump-pardon/?.tsrc=rss",
-   "published": "2026-12-06T23:00:00+00:00",
-   "tickers": [
-    "NVDA",
-    "AMD"
-   ],
-   "summary_ko": [
-    "짐 크레이머는 젠슨 황이 엔비디아를 계속 이끌려면 트럼프의 사면이 필요하다고 주장했다.",
-    "그는 또한 투자자들에게 엔비디아 대신 AMD를 권유하고 있다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "0b8a3f70e46b3f54",
-   "kind": "youtube",
-   "source": "Humphrey Yang",
-   "author": "Humphrey Yang",
-   "title": "The US Stock Market is set to be open for 23 hours a day, 5 days a week starting today, Dec 6th!",
-   "excerpt": "This will apply to the following exchanges: Nasdaq, NYSE Arca, Cboe EDGX, MEMX, and 24X National Exchange. Brokers supporting 23+ hour trading sessions: TradeStation Robinhood Charles Schwab Interactive Brokers WeBull and Public E*Trade Brokers Phasing In or Holding Off or Haven’t Announced: Fidelity (by summer 2027) Vanguard SoFi Merrill Edge Wellstrade Bank of America JP Morgan 🏦 My Favorite High Yield Savings Accounts: ➡️ Sign up for Vanguard Brokerage Account: 🌟 Free Templates and Resources: 👾 Join the free Discord Community: 🐪 Hump Days Newsletter ➭ WHO AM I? Hello 👋 I’m Humphrey, I used to be a financial advisor, worked in gaming/tech, and started my own eCommerce business. I make practical, rational content on investing, personal finance, the news, and much more with a data-backed a",
-   "url": "https://www.youtube.com/watch?v=evaRD71S8dA",
-   "published": "2026-12-06T22:45:14+00:00",
-   "tickers": [
-    "SOFI",
-    "HOOD",
-    "JPM",
-    "BAC"
-   ],
-   "summary_ko": [
-    "미국 주식시장이 12월 6일부터 주 5일, 하루 23시간 거래 체제로 운영을 시작했다고 다뤘다.",
-    "로빈후드와 찰스 슈왑 등 일부 브로커가 23시간 거래를 지원하며, 피델리티 등은 도입을 연기하거나 미정이라고 전했다."
    ],
    "tone": "neu"
   }
