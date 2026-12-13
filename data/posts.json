@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-13T02:00:34.298977+00:00",
+ "updated": "2026-12-13T02:30:28.989349+00:00",
  "posts": [
+  {
+   "id": "18b07c3232e937f8",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Cloudflare (NET) Stock Gets Fair Value Bump As Analysts Debate AI And Security Upside",
+   "excerpt": "Cloudflare’s analyst models now point to a modestly higher Fair Value Estimate, shifting from US$341.09 to US$352.14. That move sits against a wide spread of Street price targets from about US$181 to US$500, as analysts weigh how much of the company’s AI, Workers, and security potential is already in the stock. In the sections ahead, you will see how this evolving narrative might matter for your own view on Cloudflare and how to track future updates with more context. Stay updated as the Fair...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-net-stock-gets-fair-020706619.html?.tsrc=rss",
+   "published": "2026-12-13T02:07:06+00:00",
+   "tickers": [
+    "NET"
+   ],
+   "summary_ko": [
+    "애널리스트들은 클라우드플레어의 적정 가치를 341.09달러에서 352.14달러로 소폭 상향 조정했다.",
+    "목표주가는 181달러에서 500달러 사이로 넓게 분포하며 AI와 보안의 잠재력을 저울질하고 있다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "caf641e4cd8ef78d",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Dan Ives says Jensen Huang's time at Nvidia may be running out",
+   "excerpt": "Wall Street’s loudest Nvidia bull just named his AI winners for 2027. The company he calls the linchpin of the boom isn’t on the list.",
+   "url": "https://www.thestreet.com/investing/dan-ives-says-jensen-huangs-time-at-nvidia-may-be-running-out?.tsrc=rss",
+   "published": "2026-12-13T02:03:00+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "월스트리트의 대표적인 엔비디아 강세론자가 2027년 AI 수혜주를 선정했다고 다뤘다.",
+    "그는 엔비디아의 젠슨 황 체제가 막바지에 이를 수 있다고 언급했다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "3114193566f5b155",
    "kind": "news",
@@ -76231,25 +76267,6 @@
     "아마존은 AWS 매출 증가와 AI 인프라 등이 성장을 이끌 수 있다고 언급했다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "4277e8307234a972",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Apple, Google and Microsoft issue a rare warning on encryption",
-   "excerpt": "Eight tech giants, rivals on almost everything, just backed an urgent U.S. push to replace the encryption that guards your bank logins.",
-   "url": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption?.tsrc=rss",
-   "published": "2026-12-06T02:03:00+00:00",
-   "tickers": [
-    "AAPL",
-    "MSFT",
-    "GOOGL"
-   ],
-   "summary_ko": [
-    "애플, 구글, 마이크로소프트 등 8개 빅테크 기업이 암호화 교체에 대한 미국의 노력을 지지했다고 다뤘다."
-   ],
-   "tone": "neu"
   }
  ]
 }
