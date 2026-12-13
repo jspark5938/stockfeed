@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-13T22:00:40.386674+00:00",
+ "updated": "2026-12-13T22:30:28.505573+00:00",
  "posts": [
+  {
+   "id": "44a5ac9006349a7c",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "3 Bold Predictions for Tesla and SpaceX in 2027 (Including Whether They Finally Merge)",
+   "excerpt": "They’re not guarantees, but if they do pan out, it could certainly move their respective stocks.",
+   "url": "https://www.fool.com/investing/2026/12/13/3-bold-predictions-for-tesla-and-spacex-in-2027-including-whether-they-finally-merge/?.tsrc=rss",
+   "published": "2026-12-13T22:20:02+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "2027년 테슬라와 스페이스X에 대한 세 가지 대담한 전망을 다뤘다.",
+    "두 기업의 합병 여부 등이 주가에 영향을 줄 수 있다고 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "04760ed76deb70f4",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tesla’s Semiconductor Ambitions Could Undermine Samsung’s $16.5 Billion Chip Deal",
+   "excerpt": "Tesla's reported cancellation of its AI4.5 processor increases the strategic importance of its forthcoming AI5 and AI6 chips. Tesla is reportedly recruiting semiconductor engineers from the Samsung manufacturing facility expected to fulfill its $16.5 billion chip contract. Memory performance problems at Tesla and Japan's Rapidus illustrate the increasing technological barriers to developing advanced AI processors. […]",
+   "url": "https://247wallst.com/investing/2026/12/13/teslas-semiconductor-ambitions-could-undermine-samsungs-16-5-billion-chip-deal/?.tsrc=rss",
+   "published": "2026-12-13T22:10:59+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "테슬라의 반도체 자체 개발 행보가 삼성의 165억 달러 규모 칩 계약에 위협이 될 수 있다고 다뤘다.",
+    "AI4.5 프로세서 취소설과 AI5·AI6 칩의 중요성이 커지고 있다고 언급했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "65f23ecf5e789433",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Palo Alto and Cloudflare Are “the Next Generation AI Based Security,” per Ted Mortonson. Money Is Following",
+   "excerpt": "Key TakeawaysBaird technology strategist Ted Mortonson identified Palo Alto Networks (PANW), Cloudflare (NET), and CrowdStrike (CRWD) as AI security leaders attracting institutional interest. Palo Alto and Cloudflare both reported 39% quarterly revenue growth, while CrowdStrike agreed to acquire Zscaler (ZS) in a $43.",
+   "url": "https://www.tikr.com/blog/palo-alto-and-cloudflare-are-the-next-generation-ai-based-security-per-ted-mortonson-money-is-following?ref=yahoofinance&tlnk=yf-261213-7c48jv2w&.tsrc=rss",
+   "published": "2026-12-13T21:58:58+00:00",
+   "tickers": [
+    "CRWD",
+    "PANW",
+    "NET"
+   ],
+   "summary_ko": [
+    "전문가 분석을 인용해 팔로알토 네트웍스와 클라우드플레어 등이 차세대 AI 보안 리더라고 소개했다.",
+    "이들 기업이 기관 투자의 관심을 받으며 분기 매출 성장을 기록했다고 전했다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "010b7d3a18fcca50",
    "kind": "news",
@@ -18,6 +74,42 @@
     "엔비디아는 영업이익률이 크게 상승한 만큼 지출이 둔화되면 타격을 가장 크게 입을 수 있다고 언급했다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "b4a70a1c2a7c42a6",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Opinion: Musk “Does Not Earn His Cost of Capital,” per George Noble. Tesla’s Returns Will Decide Who’s Right",
+   "excerpt": "Key TakeawaysGeorge Noble, who is shorting Tesla, said on Prof G Markets that Elon Musk “does not earn his cost of capital. ”Tesla’s operating margin was 2.",
+   "url": "https://www.tikr.com/blog/opinion-musk-does-not-earn-his-cost-of-capital-per-george-noble-teslas-returns-will-decide-whos-right?ref=yahoofinance&tlnk=yf-261213-79gx9cw8&.tsrc=rss",
+   "published": "2026-12-13T21:35:31+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "공매도 투자자인 조지 노블의 주장을 인용해 일론 머스크가 자본 비용을 벌어들이지 못한다고 전했다.",
+    "테슬라의 향후 수익성이 평가의 향방을 결정할 것이라고 보았다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "9af5ed384fcf7cf7",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "“No AI Company Is Too Big to Fail,” Says Sen. Adam Schiff. CoreWeave and Oracle Shouldn’t Count on Washington",
+   "excerpt": "Key TakeawaysSen. Adam Schiff is introducing a resolution with Rep.",
+   "url": "https://www.tikr.com/blog/no-ai-company-is-too-big-to-fail-says-sen-adam-schiff-coreweave-and-oracle-shouldnt-count-on-washington?ref=yahoofinance&tlnk=yf-261213-gmfw9fm2&.tsrc=rss",
+   "published": "2026-12-13T21:35:28+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "summary_ko": [
+    "애덤 시프 상원의원이 AI 기업도 실패할 수 있다는 입장을 밝혔다고 보도했다.",
+    "코어위브와 오라클 등이 워싱턴의 지원을 쉽게 기대해서는 안 된다고 전했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "39cf4e27973642b8",
@@ -76186,76 +76278,6 @@
     "로빈후드와 찰스 슈왑 등 일부 브로커가 23시간 거래를 지원하며, 피델리티 등은 도입을 연기하거나 미정이라고 전했다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "a7b05f300a35dbd0",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Adobe vs. Arista Networks: Which Stock Is a Better Buy for 2027?",
-   "excerpt": "Adobe's subscription empire faces a rival built for AI data centers, and the valuation gap between them is hard to ignore.",
-   "url": "https://www.fool.com/coverage/better-buy/2026/12/06/adobe-vs-arista-networks-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-   "published": "2026-12-06T22:23:46+00:00",
-   "tickers": [
-    "ADBE"
-   ],
-   "summary_ko": [
-    "어도비의 구독 제국이 AI 데이터 센터에 맞춘 라이벌과 직면했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "03d71fb26f8bdfdd",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Why AI Wiz Turned Hedge Fund Manager Leopold Aschenbrenner is Bearish on Nvidia and Bullish on These AI Stocks",
-   "excerpt": "Aschenbrenner sees Anthropic and SK Hynix as big winners.",
-   "url": "https://www.fool.com/investing/2026/12/06/why-ai-wiz-turned-hedge-fund-manager-leopold-aschenbrenner-is-bearish-on-nvidia-and-bullish-on-these-ai-stocks/?.tsrc=rss",
-   "published": "2026-12-06T22:20:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "레오폴드 아셴브레너는 엔비디아에 대해 약세 전망을 보였다.",
-    "반면 앤스로픽과 SK하이닉스는 주요 수혜주가 될 것으로 보았다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "c756fb2b1624667f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Dell Technologies (DELL) Stock Fair Value Falls As Analysts Turn More Cautious On AI Valuation",
-   "excerpt": "The fair value estimate for Dell Technologies has shifted from US$578.88 to US$476.16, pointing to a lower modeled price target for the stock. Street research has generally turned more cautious on valuation while still highlighting what they view as strong execution and sizable AI related opportunities that some analysts think could support the story over time. As you read on, you will see how these price target moves fit into the evolving Dell Technologies narrative and what to watch going...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/dell-technologies-dell-stock-fair-220626955.html?.tsrc=rss",
-   "published": "2026-12-06T22:06:26+00:00",
-   "tickers": [
-    "DELL"
-   ],
-   "summary_ko": [
-    "애널리스트들의 신중한 평가로 델 테크놀로지스의 적정 가치가 하향 조정되었다.",
-    "일각에서는 강한 실행력과 AI 관련 기회가 여전히 지지 요인이 될 수 있다고 보았다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "e120555e2a7b659d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia Turned $1,000 Into $62,810 in 10 Years, Even After Falling 42% Since October",
-   "excerpt": "Key Takeaways$1,000 put into Nvidia 10 years ago is now worth $62,810, against $3,329 in the S&P 500 index, even after a 42% fall since October. AI data centers drove the gain: revenue grew about 46% a year to $215.",
-   "url": "https://www.tikr.com/blog/nvidia-turned-1000-into-62484-in-10-years-even-after-falling-42-since-october?ref=yahoofinance&tlnk=yf-261206-9wx5hrm6&.tsrc=rss",
-   "published": "2026-12-06T22:06:25+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "과거 10년간 엔비디아에 투자된 자금의 성과와 AI 데이터 센터의 매출 성장을 다뤘다."
-   ],
-   "tone": "pos"
   }
  ]
 }
