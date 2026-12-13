@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T03:30:28.563417+00:00",
+ "updated": "2026-12-13T04:00:34.182544+00:00",
  "trends": [
   {
    "ticker": "BABA",
@@ -7,13 +7,6 @@
    "mentions_24h": 2,
    "mentions_prev_24h": 1,
    "ratio": 2.0
-  },
-  {
-   "ticker": "SHOP",
-   "name_ko": "쇼피파이",
-   "mentions_24h": 6,
-   "mentions_prev_24h": 5,
-   "ratio": 1.2
   },
   {
    "ticker": "SBUX",
@@ -35,6 +28,13 @@
    "mentions_24h": 6,
    "mentions_prev_24h": 7,
    "ratio": 0.86
+  },
+  {
+   "ticker": "SHOP",
+   "name_ko": "쇼피파이",
+   "mentions_24h": 5,
+   "mentions_prev_24h": 6,
+   "ratio": 0.83
   },
   {
    "ticker": "COIN",
@@ -88,9 +88,9 @@
   {
    "ticker": "TSLA",
    "name_ko": "테슬라",
-   "mentions_24h": 25,
-   "mentions_prev_24h": 52,
-   "ratio": 0.48
+   "mentions_24h": 24,
+   "mentions_prev_24h": 53,
+   "ratio": 0.45
   },
   {
    "ticker": "IONQ",
@@ -114,18 +114,18 @@
    "ratio": 0.42
   },
   {
+   "ticker": "AVGO",
+   "name_ko": "브로드컴",
+   "mentions_24h": 17,
+   "mentions_prev_24h": 43,
+   "ratio": 0.4
+  },
+  {
    "ticker": "WMT",
    "name_ko": "월마트",
    "mentions_24h": 2,
    "mentions_prev_24h": 5,
    "ratio": 0.4
-  },
-  {
-   "ticker": "AVGO",
-   "name_ko": "브로드컴",
-   "mentions_24h": 16,
-   "mentions_prev_24h": 43,
-   "ratio": 0.37
   },
   {
    "ticker": "MSFT",
@@ -145,7 +145,7 @@
    "ticker": "NVDA",
    "name_ko": "엔비디아",
    "mentions_24h": 68,
-   "mentions_prev_24h": 200,
+   "mentions_prev_24h": 199,
    "ratio": 0.34
   },
   {
@@ -159,8 +159,8 @@
    "ticker": "BAC",
    "name_ko": "뱅크오브아메리카",
    "mentions_24h": 5,
-   "mentions_prev_24h": 17,
-   "ratio": 0.29
+   "mentions_prev_24h": 16,
+   "ratio": 0.31
   },
   {
    "ticker": "ABNB",
