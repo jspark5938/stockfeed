@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-14T00:00:39.260497+00:00",
+ "updated": "2026-12-14T00:30:28.785750+00:00",
  "posts": [
+  {
+   "id": "e3cb2da2d72e4ea5",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Jim Cramer sends a strong signal to Intel stock investors",
+   "excerpt": "One of Cramer’s biggest calls of the year is taking an unexpected turn.",
+   "url": "https://www.thestreet.com/investing/stocks/jim-cramer-sends-a-strong-signal-to-intel-stock-investors?.tsrc=rss",
+   "published": "2026-12-14T00:17:00+00:00",
+   "tickers": [
+    "INTC"
+   ],
+   "summary_ko": [
+    "짐 크레이머가 인텔 주주들에게 강력한 신호를 보냈다고 다뤘다.",
+    "올해 그의 주요 예측 중 하나가 예상치 못한 방향으로 전개되고 있다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "1c370012ea1bc786",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Will Palantir Be Paying a Dividend in 5 Years?",
+   "excerpt": "The AI software company is piling up billions in cash, yet it ended its stock buyback program in January.",
+   "url": "https://www.fool.com/investing/2026/12/13/will-palantir-be-paying-a-dividend-in-5-years/?.tsrc=rss",
+   "published": "2026-12-14T00:12:02+00:00",
+   "tickers": [
+    "PLTR"
+   ],
+   "summary_ko": [
+    "팔란티어가 5년 내에 배당금을 지급할지 여부를 다뤘다.",
+    "AI 소프트웨어 기업인 이 회사가 현금을 쌓으면서도 자사주 매입 프로그램은 종료했다고 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "ebe0601e6c673ae0",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Boeing and Sun PhuQuoc Airways Announce Order for up to 20 777X Jets",
+   "excerpt": "Boeing [NYSE: BA] and Sun PhuQuoc Airways (SPA) today announced the Vietnamese carrier is the newest 777X customer with an order for up to 20 777-9 airplanes. The order will support the airline's international expansion and its vision of developing Phu Quoc, a tropical island off Vietnam's southwestern coast, into a global tourism destination.",
+   "url": "https://finance.yahoo.com/technology/articles/boeing-sun-phuquoc-airways-announce-000800160.html?.tsrc=rss",
+   "published": "2026-12-14T00:08:00+00:00",
+   "tickers": [
+    "BA"
+   ],
+   "summary_ko": [
+    "보잉과 선 푸꾸옥 항공이 최대 20대의 777X 제트기 주문을 발표했다고 전했다.",
+    "이번 주문은 베트남 항공사의 국제선 확장과 푸꾸옥 관광지 개발을 지원할 것이라고 밝혔다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "fbeb86951b206714",
    "kind": "news",
@@ -56,6 +110,24 @@
    "summary_ko": [
     "다우존스 선물이 상승하며 시장 반등 가능성을 언급했다.",
     "오라클과 마이크론의 실적 발표를 앞두고 있다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "d5343eed7ae71a27",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Home Depot or Pfizer: Only One Gets My Dividend Dollars for the Next 10 Years",
+   "excerpt": "Key TakeawaysPfizer yields 6. 2% and Home Depot yields 2.",
+   "url": "https://www.tikr.com/blog/home-depot-or-pfizer-only-one-gets-my-dividend-dollars-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261213-f9rqhr9m&.tsrc=rss",
+   "published": "2026-12-13T23:06:08+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "summary_ko": [
+    "향후 10년간 배당금을 투자할 종목으로 홈 dépôt과 화이자를 비교했다.",
+    "화이자의 배당 수익률은 6.2%, 홈 dépôt의 배당 수익률은 2% 수준이라고 언급했다."
    ],
    "tone": "neu"
   },
@@ -76276,60 +76348,6 @@
    ],
    "summary_ko": [
     "10년 전 AMD에 투자한 금액과 S&P 500에 투자한 금액의 수익률을 비교했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "a56a80cd51b01189",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus",
-   "excerpt": "Investing.com-- U.S. stock index futures rose slightly on Sunday evening after the U.S. justice department flagged no evidence of criminal activity by Nvidia or CEO Jensen Huang in an ongoing probe over illegal chip shipments to China.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html?.tsrc=rss",
-   "published": "2026-12-07T00:30:06+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "미국 법무부가 엔비디아와 CEO의 중국향 칩 선적 조사에서 범죄 혐의를 찾지 못했다고 다뤘다.",
-    "이 소식의 안도감과 연방준비제도의 금리 인상 주시 속에 미국 주가지수 선물이 소폭 상승했다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "9a8f220d93857ce5",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Amazon Could Scrap NYC Warehouse Plans Over Mamdani's Bill. Bill Ackman: 'This Would Be Bad'",
-   "excerpt": "Quick Read Billionaire investor Bill Ackman is warning that Amazon could pull back from New York City if Mayor Zohran Mamdani’s proposed Delivery Protection Act passes without changes. Amazon has paused plans for new warehouses in Queens and the Bronx,...",
-   "url": "https://finance.yahoo.com/economy/policy/articles/amazon-could-scrap-nyc-warehouse-003006714.html?.tsrc=rss",
-   "published": "2026-12-07T00:30:06+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "빌 액먼은 뉴욕시의 법안이 통과되면 아마존이 뉴욕에서 물류센터 계획을 철회할 수 있다고 경고했다.",
-    "아마존은 이미 퀸즈와 브롱크스의 신규 물류센터 건립 계획을 중단한 상태라고 언급했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "5eee7c9852aa79df",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Zscaler (ZS) Unveils AI Guard To Inspect Live Audio Threats In Enterprise AI",
-   "excerpt": "Zscaler (NasdaqGS: ZS) introduced AI Guard, a real-time audio inspection tool for enterprise AI security. The product uses NVIDIA Nemotron 3.5 ASR to transcribe and inspect audio streams directly on Zscaler's platform. AI Guard targets emerging threats that use audio files and voice inputs as a path into corporate AI workflows. The launch of AI Guard with NVIDIA Nemotron 3.5 ASR is only one part of the broader Zscaler story for investors. We have also spotted 1 warning sign worth knowing...",
-   "url": "https://finance.yahoo.com/technology/ai/articles/zscaler-zs-unveils-ai-guard-001138553.html?.tsrc=rss",
-   "published": "2026-12-07T00:11:38+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "Zscaler는 기업 AI 보안을 위한 실시간 오디오 검사 도구인 AI Guard를 공개했다고 밝혔다.",
-    "이 도구는 NVIDIA Nemotron 3.5 ASR을 활용해 기업 AI 워크플로의 음성 위협을 겨냥한다고 전했다."
    ],
    "tone": "pos"
   }
