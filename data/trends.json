@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:30:34.020968+00:00",
+ "updated": "2026-12-14T02:00:39.192447+00:00",
  "trends": [
   {
    "ticker": "META",
@@ -21,13 +21,6 @@
    "mentions_24h": 3,
    "mentions_prev_24h": 1,
    "ratio": 3.0
-  },
-  {
-   "ticker": "JPM",
-   "name_ko": "JP모건",
-   "mentions_24h": 5,
-   "mentions_prev_24h": 2,
-   "ratio": 2.5
   },
   {
    "ticker": "ORCL",
@@ -86,8 +79,22 @@
    "ratio": 1.36
   },
   {
+   "ticker": "AMZN",
+   "name_ko": "아마존",
+   "mentions_24h": 16,
+   "mentions_prev_24h": 12,
+   "ratio": 1.33
+  },
+  {
    "ticker": "CRM",
    "name_ko": "세일즈포스",
+   "mentions_24h": 4,
+   "mentions_prev_24h": 3,
+   "ratio": 1.33
+  },
+  {
+   "ticker": "JPM",
+   "name_ko": "JP모건",
    "mentions_24h": 4,
    "mentions_prev_24h": 3,
    "ratio": 1.33
@@ -98,13 +105,6 @@
    "mentions_24h": 5,
    "mentions_prev_24h": 4,
    "ratio": 1.25
-  },
-  {
-   "ticker": "AMZN",
-   "name_ko": "아마존",
-   "mentions_24h": 16,
-   "mentions_prev_24h": 13,
-   "ratio": 1.23
   },
   {
    "ticker": "PANW",
