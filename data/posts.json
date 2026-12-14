@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-14T07:00:37.794107+00:00",
+ "updated": "2026-12-14T07:30:35.871829+00:00",
  "posts": [
+  {
+   "id": "6e4720f1f1b4e7d5",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Anthropic PBC (ANT) Publicly Clashes Over China Chip Rules With A Key Supplier",
+   "excerpt": "Anthropic PBC (NasdaqGS:ANT) and key supplier Nvidia publicly disagreed this week over US AI chip export controls to China. Nvidia executives warned that tighter export limits could restrict its GPU shipments, while Anthropic urged regulators to prioritise security over broader access. The clash follows Nvidia's earlier US$10b investment commitment in Anthropic, highlighting strain inside a major AI hardware and model partnership. The Anthropic and Nvidia dispute over China AI chip export...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-pbc-ant-publicly-clashes-070657178.html?.tsrc=rss",
+   "published": "2026-12-14T07:06:57+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "Anthropic과 엔비디아가 중국 AI 반도체 수출 통제를 두고 공개적으로 충돌했다고 다뤘다.",
+    "엔비디아는 규제 강화가 GPU 선적을 제한할 수 있다고 경고한 반면, 앤스로픽은 보안 우선을 촉구했다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "5ddaa0f581b8d060",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "BofA names top picks in European hearing aids sector",
+   "excerpt": "Investing.com -- Bank of America has ranked its top picks in the European hearing aids sector, with both stocks carrying a \"Buy\" rating.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-names-top-picks-european-070108317.html?.tsrc=rss",
+   "published": "2026-12-14T07:01:08+00:00",
+   "tickers": [
+    "BAC"
+   ],
+   "summary_ko": [
+    "뱅크오브아메리카가 유럽 보청기 부문의 최선호 종목을 선정했다고 밝혔다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "cf8f8f7adf19c260",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Google Reportedly Keeps Next-Gen AI Chips In-House — Cathie Wood Says AI Agents Put Google Search In Harm’s Way",
+   "excerpt": "Google plans to reserve its next-generation TPU V9 AI chips for internal use.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/google-reportedly-keeps-next-gen-ai-chips-in-house-cathie-wood-says-ai-agents-put-google-search-in-harm-s-way/cN5vN34R9Cl?.tsrc=rss",
+   "published": "2026-12-14T06:56:53+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "구글이 차세대 TPU V9 AI 칩을 내부용으로만 유지할 계획이라고 보도했다.",
+    "캐시 우드는 AI 에이전트가 구글 검색에 위협이 될 수 있다고 언급했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "baf4b803ef0e58dd",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tom Lee Reveals 7 Picks For 2027 — Sees An AI ‘Demand Shock Ahead’ Amid CoreWeave And Oracle Funding Concerns",
+   "excerpt": "Tom Lee picked technology stocks outside the Magnificent Seven, financials, Bitcoin, long-term bonds, software, private credit and Ether for his 2027 portfolio.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/tom-lee-7-picks-2027-ai-demand-shock-coreweave-oracle-funding-concerns/cN5vNdZR9Ck?.tsrc=rss",
+   "published": "2026-12-14T06:56:16+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "summary_ko": [
+    "톰 리가 2027년 포트폴리오를 위한 7가지 투자처를 공개했다고 전했다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "6105a4d60a6b22e3",
    "kind": "news",
@@ -18,6 +88,24 @@
     "노무라는 2027년에 맞춤형 칩 공급이 급증해 엔비디아의 칩 공급량을 넘어설 것으로 전망했다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "00bed62c67d6c08f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Instagram, WhatsApp and Facebook Face Widespread Outages as Meta Flags ‘High Disruptions’ (UPDATED)",
+   "excerpt": "Editor’s Note: This story has been updated to reflect the latest developments in the Meta outage. Update: WhatsApp Business is now allowing some users to send messages, images and voice notes that were previously failing to deliver. Instagram and Facebook apps also appear to be functioning normally for some users. However, Meta’s status dashboard continues to flag high disruptions across Facebook Ads Manager, the Marketing API and the WhatsApp Business Platform On Sunday, Meta Platforms, Inc. (N",
+   "url": "https://finance.yahoo.com/media-advertising/articles/instagram-whatsapp-facebook-face-widespread-061256653.html?.tsrc=rss",
+   "published": "2026-12-14T06:12:56+00:00",
+   "tickers": [
+    "META"
+   ],
+   "summary_ko": [
+    "인스타그램, 왓츠앱, 페이스북 등 메타 플랫폼에서 광범위한 서비스 중단이 발생했다고 다뤘다.",
+    "메타는 상태 대시보드를 통해 주요 서비스의 높은 장애를 경고했다고 전했다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "ff48c94e6b7e41ea",
@@ -76212,42 +76300,6 @@
     "잭스 애널리스트 블로그에서 인터컨티넨탈 익스체인지, 나스닥, 코인베이스, CME 그룹, 로빈후드를 다뤘다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "54cd17da702a8936",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Zacks Industry Outlook Highlights Dell and Apple",
-   "excerpt": "Dell and Apple have been highlighted in this Industry Outlook article.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-dell-072000974.html?.tsrc=rss",
-   "published": "2026-12-07T07:20:00+00:00",
-   "tickers": [
-    "AAPL",
-    "DELL"
-   ],
-   "summary_ko": [
-    "잭스 산업 전망 기사에서 델과 애플이 조명되었다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "2021fc9e0d5b2055",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "NVDA Slips After South Korean Cloud Hack Linked To GPU Flaw — CEO Jensen Huang Faces Another Congressional Hearing",
-   "excerpt": "South Korea’s national cloud operator, NHN Cloud said that it faced an intrusion through a “vulnerability in certain NVIDIA GPU drivers.”",
-   "url": "https://stocktwits.com/news-articles/markets/equity/nvda-slips-after-south-korean-cloud-hack-linked-to-gpu-flaw-ceo-jensen-huang-faces-another-congressional-hearing/cN5WJWgR9to?.tsrc=rss",
-   "published": "2026-12-07T07:05:15+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "한국의 NHN클라우드가 엔비디아 GPU 드라이버의 취약점으로 인해 침해 사고를 겪었다고 밝혔다.",
-    "이와 관련해 엔비디아 주가가 하락했으며 젠슨 황 CEO가 의회 청문회를 앞두고 있다고 다뤘다."
-   ],
-   "tone": "neg"
   }
  ]
 }
