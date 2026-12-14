@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-14T06:00:36.282665+00:00",
+ "updated": "2026-12-14T06:30:30.973094+00:00",
  "posts": [
+  {
+   "id": "ff48c94e6b7e41ea",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nvidia: Evercore cuts price target on rising neocloud financing risks",
+   "excerpt": "Investing.com-- Evercore cut its price target on Nvidia, citing financing challenges among major artificial intelligence infrastructure providers and growing questions about the sustainability of a key source of demand for the chipmaker.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-evercore-cuts-price-target-060633174.html?.tsrc=rss",
+   "published": "2026-12-14T06:06:33+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "에버코어가 인공지능 인프라 공급업체의 자금 조달 문제를 이유로 엔비디아의 목표주가를 낮췄다고 다뤘다.",
+    "핵심 수요처의 지속 가능성에 대한 의문이 커지고 있다고 전했다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "59d4ab3cc67ede5a",
    "kind": "news",
@@ -76244,75 +76262,6 @@
    "summary_ko": [
     "Space42와 Amazon Leo가 아랍에미리트에서 저궤도 광대역 서비스를 구축하기로 했다.",
     "2027년 4분기에 서비스가 제공될 예정이다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "c62eedef9ebc23e9",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens",
-   "excerpt": "Investing.com -- Taiwan stocks tumbled on Monday, extending pressure on the technology-heavy market after Nvidia said it was reviewing certain product shipments in Taiwan for compliance with U.S. regulations, while a downgrade to forecasts for global AI server shipments added to concerns.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-slide-nvidia-reviews-062338674.html?.tsrc=rss",
-   "published": "2026-12-07T06:23:38+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아가 대만 내 일부 제품 출하를 검토하면서 대만 증시가 하락했다고 다뤘다.",
-    "글로벌 AI 서버 출하량 전망치 하향 조정도 우려를 더했다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "8c3e448186103855",
-   "kind": "youtube",
-   "source": "Bloomberg Television",
-   "author": "Bloomberg Television",
-   "title": "Wall Street's 23-Hour Trading Day Gets Underway in Asia",
-   "excerpt": "“Bloomberg: The China Show” is your definitive source for news and analysis on the world's second-biggest economy. From politics and policy to tech and trends, Yvonne Man and David Ingles give global investors unique insight, delivering in-depth discussions with the newsmakers who matter. Chapters: 00:00:00 - Bloomberg: The China Show opens 00:04:03 - DOJ says no evidence Nvidia or Jensen Huang committed crimes 00:07:36 - Breaking: LG Energy halts global production after cyberattack 00:10:30 - What to expect from Wall Street's debut 23-hour trading session 00:16:24 - BCA Research's Jing Sima on China's 2027 outlook 00:27:18 - MiniMax CEO offers blunt assessment of latest AI model 00:31:12 - Moody's Ratings' Lina Choi on China's 2027 tech sector outlook 00:42:06 - NTT Data Group CEO on expa",
-   "url": "https://www.youtube.com/watch?v=VuiE4PlJsoY",
-   "published": "2026-12-07T06:18:34+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "미국 법무부가 엔비디아와 젠슨 황 CEO의 범죄 혐의와 관련해 증거가 없다고 밝혔다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "f6d06e8c7f25951a",
-   "kind": "youtube",
-   "source": "Bloomberg Television",
-   "author": "Bloomberg Television",
-   "title": "Jensen Huang to Face More Questions as Nvidia Scandal Deepens",
-   "excerpt": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Sydney and Singapore with Haidi Stroud-Watts and Avril Hong, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping global markets. Chapters: 00:00:00 - Bloomberg: The Asia Trade begins 00:02:26 - Nvidia delays quarterly SEC filing in wake of Jensen Huang scandal 00:09:23 - Asia stocks may track US peers lower on AI worries 00:16:27 - Oxford Economics' Louise Loo on this week's central bank decisions 00:22:00 - US Senate Democratic leader Chuck Schumer won't seek re-election (7D) Asian markets brace for more volatility 00:26:33 - Asian markets brace for more volatility 00:31:17 - BREAKING: DOJ conducting crimi",
-   "url": "https://www.youtube.com/watch?v=EjgaIZCdoT8",
-   "published": "2026-12-07T06:02:35+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아가 젠슨 황 관련 스캔들 여파로 분기 SEC 보고서 제출을 연기했다고 보도했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "9e367b056323cf7f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Tesla’s AI Software Head Guesses Only “Closer to 1%” of Americans Know How Good FSD Is. That’s Tesla’s Untapped Market",
-   "excerpt": "Key TakeawaysTesla’s vice president of AI software, Ashok Elluswamy, guessed that “closer to 1%” of Americans know how good Full Self-Driving is. Three in four new North American buyers already pay for FSD, so its room to grow is with people who haven’t tried it, and Gary Black says Tesla has no marketing.",
-   "url": "https://www.tikr.com/blog/teslas-ai-software-head-guesses-only-closer-to-1-of-americans-know-how-good-fsd-is-thats-teslas-untapped-market?ref=yahoofinance&tlnk=yf-261207-qg4pjvhp&.tsrc=rss",
-   "published": "2026-12-07T06:01:51+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "FSD의 우수성을 아는 미국인이 적어 향후 성장 잠재력이 남아있다고 다뤘다."
    ],
    "tone": "pos"
   }
