@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-13T23:30:28.337156+00:00",
+ "updated": "2026-12-14T00:00:39.260497+00:00",
  "posts": [
+  {
+   "id": "fbeb86951b206714",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Story of the MOST important startup in the world.",
+   "excerpt": "No more small boy spreadsheets, build your business on the free HubSpot CRM: more quality videos subscribe here → Turn on notifications to stay updated with new uploads",
+   "url": "https://myfirstmillion.videonest.co/videos/1787282/story-of-the-most-important-startup-in-the-world-6Ic0WWQ_r6?.tsrc=rss",
+   "published": "2026-12-13T23:34:11+00:00",
+   "tickers": [
+    "CRM"
+   ],
+   "summary_ko": [
+    "무료 허브스팟 CRM을 통해 사업을 구축하라는 내용을 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "7cf1c7174bbef624",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Opinion: “The U.S. Economy Is Basically an AI Economy,” per a CNBC Guest. Nvidia’s Slide Is Everyone’s Problem Now",
+   "excerpt": "Key TakeawaysNvidia (NVDA) hit its lowest share price of 2026 on December 11, despite quarterly revenue more than doubling year over year. Microsoft (MSFT) and Amazon (AMZN) have dramatically increased capital spending, while Alphabet (GOOG) and Meta Platforms (META) expect combined capital expenditures of $330 billion to $350 billion in 2026.",
+   "url": "https://www.tikr.com/blog/opinion-the-u-s-economy-is-basically-an-ai-economy-per-a-cnbc-guest-nvidias-slide-is-everyones-problem-now?ref=yahoofinance&tlnk=yf-261213-qw927xqg&.tsrc=rss",
+   "published": "2026-12-13T23:27:45+00:00",
+   "tickers": [
+    "NVDA",
+    "MSFT",
+    "GOOGL",
+    "AMZN",
+    "META"
+   ],
+   "summary_ko": [
+    "미국 경제가 기본적으로 AI 경제라는 CNBC 게스트의 의견을 다뤘다.",
+    "엔비디아의 주가 하락과 빅테크 기업들의 대규모 자본 지출을 언급했다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "2f39febab4fc26ad",
    "kind": "news",
@@ -21,6 +60,24 @@
    "tone": "neu"
   },
   {
+   "id": "f2e36630f2ee17b9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Stock Futures Are Rising Ahead of Oracle, Micron Earnings",
+   "excerpt": "The week will also feature testimony by Commerce Secretary Howard Lutnick as the Senate questions oversight of U.S. export controls.",
+   "url": "https://finance.yahoo.com/m/cb3d07fb-f643-30da-9117-f21890cff1fe/stock-futures-are-rising.html?.tsrc=rss",
+   "published": "2026-12-13T23:05:00+00:00",
+   "tickers": [
+    "MU",
+    "ORCL"
+   ],
+   "summary_ko": [
+    "오라클과 마이크론의 실적 발표를 앞두고 주가 선물 상승 소식을 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
    "id": "01d2da4bdd9ad855",
    "kind": "youtube",
    "source": "The Motley Fool",
@@ -37,6 +94,23 @@
     "2027년 1분기 말까지 FDA 승인을 신청할 것으로 예상된다고 전했다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "0ad6799c48e92ad6",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Why Wall Street Sees Just 1.3% Upside in Apple's Largest-Ever Product Cycle",
+   "excerpt": "Analysts see just 1.3% upside for Apple stock despite a record 2027 launch slate. Bulls and bears explain why.",
+   "url": "https://beincrypto.com/apple-stock-2027-product-cycle-upside/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "published": "2026-12-13T23:00:00+00:00",
+   "tickers": [
+    "AAPL"
+   ],
+   "summary_ko": [
+    "월스트리트가 애플의 역대 최대 제품 주기에도 상승 여력이 1.3%에 불과하다고 보는 이유를 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "c25409e27386afb9",
@@ -56,6 +130,23 @@
     "오라클과 마이크론의 실적 발표를 앞두고 있다고 다뤘다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "cf765ed791e2c21a",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Is Wells Fargo Wrong to Give Up on Uber? Wall Street Still Sees $97",
+   "excerpt": "Key TakeawaysWells Fargo downgraded Uber to Equal Weight and cut its price target to $64 from $87. That makes four downgrades of the stock in four days.",
+   "url": "https://www.tikr.com/blog/is-wells-fargo-wrong-to-give-up-on-uber-wall-street-still-sees-97?ref=yahoofinance&tlnk=yf-261213-5342f3qw&.tsrc=rss",
+   "published": "2026-12-13T22:51:44+00:00",
+   "tickers": [
+    "UBER"
+   ],
+   "summary_ko": [
+    "웰스파고가 우버에 대한 투자의견을 하향 조정하고 목표주가를 낮춘 사실을 다뤘다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "f138476076d6d33b",
@@ -76241,42 +76332,6 @@
     "이 도구는 NVIDIA Nemotron 3.5 ASR을 활용해 기업 AI 워크플로의 음성 위협을 겨냥한다고 전했다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "76755696f8365265",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "‘90% safety company’: Flying car CEO touts $1B in pre-orders and weighs in on Tesla’s Roadster",
-   "excerpt": "Alef Aeronautics CEO Jim Dukhovny says his startup is a '90% safety company' and warns Tesla still faces years of testing after its hovering Roadster showcase.",
-   "url": "https://www.foxbusiness.com/technology/90-safety-company-flying-car-ceo-touts-1b-pre-orders-weighs-teslas-roadster?.tsrc=rss",
-   "published": "2026-12-06T23:52:53+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "알레프 에어로노틱스의 CEO는 자사를 안전 중심 기업으로 소개하며 10억 달러어치 사전 주문을 받았다고 밝혔다.",
-    "또한 테슬라의 신형 로드스터가 출시되기까지 수년간의 테스트 과정이 남아있다고 경고했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "54c4bbc2117c5609",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Goldman Warns of “Not Enough Data Center Shells” by 2028. Micron Has 75% of 2027 Sold",
-   "excerpt": "Key TakeawaysMicron stock fell 14% on Nov. 20, after a Goldman Sachs note warned of too many chips and too few data center buildings by 2028.",
-   "url": "https://www.tikr.com/blog/goldman-warns-of-not-enough-data-center-shells-by-2028-micron-has-75-of-2027-sold?ref=yahoofinance&tlnk=yf-261206-vgrg594j&.tsrc=rss",
-   "published": "2026-12-06T23:35:15+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "골드만삭스는 2028년까지 데이터센터 건물이 부족할 수 있다고 경고했다고 전했다.",
-    "마이크론 주가는 칩은 많고 데이터센터 건물은 부족하다는 경고 이후 하락했다고 다뤘다."
-   ],
-   "tone": "neg"
   }
  ]
 }
