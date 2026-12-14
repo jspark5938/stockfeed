@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-14T06:30:30.973094+00:00",
+ "updated": "2026-12-14T07:00:37.794107+00:00",
  "posts": [
+  {
+   "id": "6105a4d60a6b22e3",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Beth Kindig Flags A ‘Buying Spree’ At NVDA’s 13-Year Valuation Low — Nomura Sees 52% AI Chip Supply Surge In 2027",
+   "excerpt": "Nomura expects custom chip supply to nearly double to 33.4 GW in 2027, overtaking Nvidia’s VR200 chips at 30.3 GW.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/beth-kindig-buying-spree-nvda-13-year-valuation-low-nomura-ai-chip-supply-surge-2027/cN5vZXZR9C0?.tsrc=rss",
+   "published": "2026-12-14T06:26:40+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "베스 킨딕은 엔비디아가 13년 만의 밸류에이션 저점에서 매수세를 보이고 있다고 전했다.",
+    "노무라는 2027년에 맞춤형 칩 공급이 급증해 엔비디아의 칩 공급량을 넘어설 것으로 전망했다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "ff48c94e6b7e41ea",
    "kind": "news",
@@ -36,6 +54,25 @@
     "이러한 지출 증가 전망이 엔비디아에 호재가 될 것이라고 다뤘다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "0846d2818c2fda4b",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Apple Isn’t Taking a ‘Passive Role’ in AI, Says John Ternus, but Is Siri Really ‘Uniquely’ Capable?",
+   "excerpt": "Apple Inc. (NASDAQ:AAPL) CEO John Ternus has defended the company’s AI strategy amid criticism that it is falling behind rivals, including OpenAI’s ChatGPT, Space Exploration Technologies Corp.’s (NASDAQ:SPCX) Grok and Alphabet Inc.’s (NASDAQ:GOOG) (NASDAQ:GOOGL) Google Gemini, as it works to make Siri a more powerful AI assistant. John Ternus Pushes Back on Apple’s AI Criticism In an interview with OMR founder Philipp Westermeyer in Berlin, released over the weekend, Ternus rejected suggestions",
+   "url": "https://finance.yahoo.com/technology/ai/articles/apple-isn-t-taking-passive-052733055.html?.tsrc=rss",
+   "published": "2026-12-14T05:27:33+00:00",
+   "tickers": [
+    "AAPL",
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "애플의 존 터너스는 회사가 AI 경쟁에서 뒤처지고 있다는 비판에 대해 반박했다.",
+    "그는 시리를 더 강력한 AI 비서로 만들기 위해 노력하고 있다고 밝혔다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "b438b2269b67f257",
@@ -76211,59 +76248,6 @@
     "이와 관련해 엔비디아 주가가 하락했으며 젠슨 황 CEO가 의회 청문회를 앞두고 있다고 다뤘다."
    ],
    "tone": "neg"
-  },
-  {
-   "id": "f7d4247165841f21",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "MARKETS LIVE: Dow edges higher as Nasdaq and S&P 500 fall at the open",
-   "excerpt": "Dow Jones up 13.85 points to 50,774.64 Nasdaq down 354.03 points to 23,832.75 S&P 500 down 58.26 points to 7,238.55 Verizon leads Dow gainers, up 80 cents to $49.25 9.30 EST: Verizon leads Dow gainers while Nvidia falls 7% Dow Jones edged up 13.85 points to 50,774.64 at Monday’s open,...",
-   "url": "https://www.proactiveinvestors.com/companies/news/1103035/markets-live-nasdaq-100-futures-lead-declines-as-nvidia-and-tesla-fall-1103035.html?.tsrc=rss",
-   "published": "2026-12-07T07:00:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "개장 초 다우지수는 소폭 상승한 반면 나스닥과 S&P 500은 하락했다고 보도했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "787c4e6d532b5c88",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "IonQ CEO Sounds ‘Clarion Call’ On Post-Quantum Cryptography — ‘A Quarter Late Is Catastrophic And Existential’",
-   "excerpt": "IonQ CEO Niccolo De Masi urged investment in quantum-safe security, warning cyberattacks could intensify here on.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/ion-q-ceo-sounds-clarion-call-post-quantum-cryptography-quarter-late-is-catastrophic-and-existential/cN5WemgR9tn?.tsrc=rss",
-   "published": "2026-12-07T06:35:09+00:00",
-   "tickers": [
-    "IONQ"
-   ],
-   "summary_ko": [
-    "IonQ CEO는 양자 내성 보안 투자의 필요성을 촉구했다.",
-    "사이버 공격이 더욱 심화될 수 있다고 경고했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "6121d5b9d2ce8647",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Space42 and Amazon Leo Establish Low Earth Orbit Broadband Services in the UAE",
-   "excerpt": "ABU DHABI, United Arab Emirates, Dec. 07, 2026 (GLOBE NEWSWIRE) -- Space42 (ADX: SPACE42), the UAE-based AI-powered SpaceTech company with global reach, and Amazon Leo today announced an agreement to deliver high-capacity low Earth orbit broadband in the UAE. Services are expected to be available in Q4 2027.Under the agreement, Space42 will deliver Space42 Connect, powered by Amazon Leo, the company's new broadband service for public sector, enterprise, and residential customers across the UAE.A",
-   "url": "https://finance.yahoo.com/technology/articles/space42-amazon-leo-establish-low-063300336.html?.tsrc=rss",
-   "published": "2026-12-07T06:33:00+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "Space42와 Amazon Leo가 아랍에미리트에서 저궤도 광대역 서비스를 구축하기로 했다.",
-    "2027년 4분기에 서비스가 제공될 예정이다."
-   ],
-   "tone": "pos"
   }
  ]
 }
