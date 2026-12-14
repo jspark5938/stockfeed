@@ -1,6 +1,43 @@
 {
- "updated": "2026-12-14T04:30:34.195231+00:00",
+ "updated": "2026-12-14T05:00:36.986111+00:00",
  "posts": [
+  {
+   "id": "7fbefeb2916183e5",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "‘Big Short’ Investor Steve Eisman Doubts DOJ Will Investigate Jensen Huang — But Says Too Soon To Call Bottom In NVDA Stock",
+   "excerpt": "‘Big Short’ Investor Steve Eisman Has A Warning For Nvidia Bulls: ‘The Bottom Can’t Be Predicted Yet’",
+   "url": "https://stocktwits.com/news-articles/markets/equity/big-short-steve-eisman-doj-jensen-huang-too-soon-bottom-nvda-stock/cN5vSKER9CQ?.tsrc=rss",
+   "published": "2026-12-14T04:38:28+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "스티브 아이즈먼은 법무부가 젠슨 황을 조사할 가능성이 낮다고 보았다.",
+    "다만 엔비디아 주가의 바닥을 예단하기에는 아직 이르다고 경고했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "362d2ee91be19b58",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Amazon Just Reiterated Its Plan to Deploy 2 Million More Nvidia GPUs. Here's What I Think of Nvidia Stock Now.",
+   "excerpt": "In the same keynote, Amazon pitched its own AI chips as the cheaper choice.",
+   "url": "https://www.fool.com/investing/2026/12/13/amazon-just-reiterated-its-plan-to-deploy-2-million-more-nvidia-gpus-here-s-what-i-think-of-nvidia-stock-now/?.tsrc=rss",
+   "published": "2026-12-14T04:33:01+00:00",
+   "tickers": [
+    "NVDA",
+    "AMZN"
+   ],
+   "summary_ko": [
+    "아마존은 엔비디아 GPU 200만 개를 추가 도입할 계획이라고 밝혔다.",
+    "동시에 자체 AI 칩을 더 저렴한 선택지로 내세웠다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "b7cc039084a53a91",
    "kind": "youtube",
@@ -35,6 +72,60 @@
     "AI 거래 위험과 G20 협상 기대감 약화 등을 다뤘다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "8cb5e9e0a8635823",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "This Technology Stock Has Been A Big Winner In 2026 Even As The Sector Struggles To Keep Up",
+   "excerpt": "Apple shares are up 25% so far this year, eclipsing most major technology stocks and outperforming the S&P 500.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/this-technology-stock-has-been-a-big-winner-in-2026-even-as-the-sector-struggles-to-keep-up/cN5vSdQR9Cf?.tsrc=rss",
+   "published": "2026-12-14T04:25:37+00:00",
+   "tickers": [
+    "AAPL"
+   ],
+   "summary_ko": [
+    "애플 주가는 올해 25% 상승하며 주요 기술주와 S&P 500을 웃돌았다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "17f7b32025bb066a",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Caris Life Sciences And 2 Other AI Stocks To Watch",
+   "excerpt": "Fresh attention on AI spending after Oracle and Micron put data center demand and memory needs under the microscope has reminded investors that artificial intelligence is not just a story about mega caps. Smaller US companies building the tools, software, and infrastructure behind this trend offer focused ways to tap that spending. This article highlights three early stage AI specialists from the small cap universe to watch. The stocks highlighted below are just a first slice of the...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/caris-life-sciences-2-other-042335233.html?.tsrc=rss",
+   "published": "2026-12-14T04:23:35+00:00",
+   "tickers": [
+    "MU",
+    "ORCL"
+   ],
+   "summary_ko": [
+    "오라클과 마이크론의 실적 이후 AI 지출에 대한 관심이 다시 집중되었다.",
+    "기사가 소형주 유니버스의 초기 AI 전문기업 세 곳을 주목할 종목으로 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "e7b01040024d9d0a",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "What Is Intel (INTC) Telling Investors About Alleged Government Pressure?",
+   "excerpt": "Intel (NasdaqGS: INTC) is facing shareholder lawsuits after reports that its board and CEO were pressured by the Trump administration to accept a funding deal involving a government equity stake. Plaintiffs allege the US government conditioned financial support for Intel on the firm agreeing to issue a direct ownership interest to the state. The suits claim Intel's directors and chief executive agreed to the arrangement under coercion, raising questions about how voluntarily the deal was...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-telling-investors-alleged-042245318.html?.tsrc=rss",
+   "published": "2026-12-14T04:22:45+00:00",
+   "tickers": [
+    "INTC"
+   ],
+   "summary_ko": [
+    "인텔은 정부 지분 인수를 수용하도록 압박을 받았다는 의혹과 관련해 주주 소송에 직면했다.",
+    "원고들은 경영진이 강압에 의해 해당 계약에 합의했다고 주장했다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "22dd5471a93d2726",
@@ -76278,41 +76369,6 @@
     "AI 네오클라우드 업체들이 자금 조달 및 데이터센터 건설 문제로 지출을 40% 줄일 전망이라고 다뤘다."
    ],
    "tone": "neg"
-  },
-  {
-   "id": "303a795834bab184",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "A Wall Street Giant Just Wrote the XRP Ledger Into a Formal Patent Claim",
-   "excerpt": "Bank of America holds United States Patent 12,818,334 B1, which names the Ripple's XRP Ledger in three claims.",
-   "url": "https://beincrypto.com/bank-of-america-patent-xrp-ledger/?.tsrc=rss",
-   "published": "2026-12-07T05:00:00+00:00",
-   "tickers": [
-    "BAC"
-   ],
-   "summary_ko": [
-    "뱅크오브아메리카가 리플의 XRP 원장을 공식 특허 청구항에 포함했다고 보도했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "619df32524e12627",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Broadcom Reports Dec. 9. History Says What the Stock Usually Does the Month After Its December Report.",
-   "excerpt": "The chip designer's best and worst months after its year-end report both were in the past two years.",
-   "url": "https://www.fool.com/investing/2026/12/06/broadcom-reports-dec-9-history-says-what-the-stock-usually-does-the-month-after-its-december-report/?.tsrc=rss",
-   "published": "2026-12-07T04:56:02+00:00",
-   "tickers": [
-    "AVGO"
-   ],
-   "summary_ko": [
-    "브로드컴의 12월 9일 실적 발표를 앞두고 과거 실적 발표 한 달 후 주가 흐름을 다뤘다.",
-    "칩 설계 기업의 실적 발표 이후 최고치와 최저치 기록이 모두 최근 2년 사이에 발생했다고 언급했다."
-   ],
-   "tone": "neu"
   }
  ]
 }
