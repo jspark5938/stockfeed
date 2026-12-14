@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:00:38.943118+00:00",
+ "updated": "2026-12-14T20:30:29.814166+00:00",
  "trends": [
   {
    "ticker": "BA",
@@ -65,6 +65,20 @@
    "ratio": 7.0
   },
   {
+   "ticker": "AAPL",
+   "name_ko": "애플",
+   "mentions_24h": 31,
+   "mentions_prev_24h": 5,
+   "ratio": 6.2
+  },
+  {
+   "ticker": "BAC",
+   "name_ko": "뱅크오브아메리카",
+   "mentions_24h": 18,
+   "mentions_prev_24h": 3,
+   "ratio": 6.0
+  },
+  {
    "ticker": "SNOW",
    "name_ko": "스노우플레이크",
    "mentions_24h": 6,
@@ -74,30 +88,16 @@
   {
    "ticker": "ORCL",
    "name_ko": "오라클",
-   "mentions_24h": 63,
+   "mentions_24h": 64,
    "mentions_prev_24h": 11,
-   "ratio": 5.73
-  },
-  {
-   "ticker": "BAC",
-   "name_ko": "뱅크오브아메리카",
-   "mentions_24h": 17,
-   "mentions_prev_24h": 3,
-   "ratio": 5.67
-  },
-  {
-   "ticker": "AAPL",
-   "name_ko": "애플",
-   "mentions_24h": 31,
-   "mentions_prev_24h": 6,
-   "ratio": 5.17
+   "ratio": 5.82
   },
   {
    "ticker": "AMD",
    "name_ko": "AMD",
-   "mentions_24h": 15,
+   "mentions_24h": 17,
    "mentions_prev_24h": 3,
-   "ratio": 5.0
+   "ratio": 5.67
   },
   {
    "ticker": "SOFI",
@@ -152,15 +152,15 @@
    "ticker": "UNH",
    "name_ko": "유나이티드헬스",
    "mentions_24h": 4,
-   "mentions_prev_24h": 1,
+   "mentions_prev_24h": 0,
    "ratio": 4.0
   },
   {
    "ticker": "MU",
    "name_ko": "마이크론",
-   "mentions_24h": 56,
+   "mentions_24h": 57,
    "mentions_prev_24h": 15,
-   "ratio": 3.73
+   "ratio": 3.8
   },
   {
    "ticker": "CRM",
@@ -198,32 +198,39 @@
    "ratio": 3.0
   },
   {
-   "ticker": "MSFT",
-   "name_ko": "마이크로소프트",
-   "mentions_24h": 46,
-   "mentions_prev_24h": 17,
-   "ratio": 2.71
-  },
-  {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 111,
+   "mentions_24h": 115,
    "mentions_prev_24h": 43,
-   "ratio": 2.58
+   "ratio": 2.67
+  },
+  {
+   "ticker": "MSFT",
+   "name_ko": "마이크로소프트",
+   "mentions_24h": 45,
+   "mentions_prev_24h": 18,
+   "ratio": 2.5
+  },
+  {
+   "ticker": "ADBE",
+   "name_ko": "어도비",
+   "mentions_24h": 5,
+   "mentions_prev_24h": 2,
+   "ratio": 2.5
   },
   {
    "ticker": "AMZN",
    "name_ko": "아마존",
-   "mentions_24h": 36,
+   "mentions_24h": 37,
    "mentions_prev_24h": 15,
-   "ratio": 2.4
+   "ratio": 2.47
   },
   {
-   "ticker": "AVGO",
-   "name_ko": "브로드컴",
-   "mentions_24h": 26,
-   "mentions_prev_24h": 11,
-   "ratio": 2.36
+   "ticker": "NET",
+   "name_ko": "클라우드플레어",
+   "mentions_24h": 7,
+   "mentions_prev_24h": 3,
+   "ratio": 2.33
   },
   {
    "ticker": "GOOGL",
@@ -231,6 +238,13 @@
    "mentions_24h": 32,
    "mentions_prev_24h": 14,
    "ratio": 2.29
+  },
+  {
+   "ticker": "AVGO",
+   "name_ko": "브로드컴",
+   "mentions_24h": 26,
+   "mentions_prev_24h": 12,
+   "ratio": 2.17
   },
   {
    "ticker": "META",
@@ -242,13 +256,6 @@
   {
    "ticker": "LLY",
    "name_ko": "일라이릴리",
-   "mentions_24h": 6,
-   "mentions_prev_24h": 3,
-   "ratio": 2.0
-  },
-  {
-   "ticker": "NET",
-   "name_ko": "클라우드플레어",
    "mentions_24h": 6,
    "mentions_prev_24h": 3,
    "ratio": 2.0
@@ -275,6 +282,13 @@
    "ratio": 2.0
   },
   {
+   "ticker": "SCHD",
+   "name_ko": "배당 ETF(SCHD)",
+   "mentions_24h": 2,
+   "mentions_prev_24h": 1,
+   "ratio": 2.0
+  },
+  {
    "ticker": "XOM",
    "name_ko": "엑슨모빌",
    "mentions_24h": 2,
@@ -282,29 +296,22 @@
    "ratio": 2.0
   },
   {
-   "ticker": "ADBE",
-   "name_ko": "어도비",
-   "mentions_24h": 5,
-   "mentions_prev_24h": 3,
-   "ratio": 1.67
-  },
-  {
    "ticker": "TSLA",
    "name_ko": "테슬라",
-   "mentions_24h": 37,
-   "mentions_prev_24h": 23,
-   "ratio": 1.61
-  },
-  {
-   "ticker": "COIN",
-   "name_ko": "코인베이스",
-   "mentions_24h": 7,
-   "mentions_prev_24h": 5,
-   "ratio": 1.4
+   "mentions_24h": 38,
+   "mentions_prev_24h": 22,
+   "ratio": 1.73
   },
   {
    "ticker": "PLTR",
    "name_ko": "팔란티어",
+   "mentions_24h": 8,
+   "mentions_prev_24h": 5,
+   "ratio": 1.6
+  },
+  {
+   "ticker": "COIN",
+   "name_ko": "코인베이스",
    "mentions_24h": 7,
    "mentions_prev_24h": 5,
    "ratio": 1.4
@@ -328,13 +335,6 @@
    "name_ko": "알리바바",
    "mentions_24h": 3,
    "mentions_prev_24h": 3,
-   "ratio": 1.0
-  },
-  {
-   "ticker": "SCHD",
-   "name_ko": "배당 ETF(SCHD)",
-   "mentions_24h": 2,
-   "mentions_prev_24h": 2,
    "ratio": 1.0
   }
  ]
