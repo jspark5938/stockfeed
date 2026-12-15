@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-15T10:30:30.302018+00:00",
+ "updated": "2026-12-15T11:00:39.484233+00:00",
  "posts": [
+  {
+   "id": "3bafe3d34e227953",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Oracle's AI boom comes with a $24.4 billion cash flow nightmare",
+   "excerpt": "Oracle continue perform horribly on this one important metric.",
+   "url": "https://finance.yahoo.com/markets/article/oracles-ai-boom-comes-with-a-244-billion-cash-flow-nightmare-105808723.html?.tsrc=rss",
+   "published": "2026-12-15T10:58:08+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "summary_ko": [
+    "오라클의 AI 붐과 관련된 막대한 현금 흐름 문제를 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "1bd4f80dfdcc1936",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Is Micron Stock a Buy at $740? Here's What I'm Watching When It Reports Earnings on Dec. 17",
+   "excerpt": "Micron has more than doubled this year, and Wall Street's average target implies much more upside.",
+   "url": "https://www.fool.com/investing/2026/12/15/is-micron-stock-a-buy-at-740-here-s-what-im-watching-when-it-reports-earnings-on-dec-17/?.tsrc=rss",
+   "published": "2026-12-15T10:52:02+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "마이크론 주가와 실적 발표를 앞두고 주목할 점을 다뤘다.",
+    "월가 목표주가에 상승 여력이 있다는 내용을 언급했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "9e66316fa7ab5520",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Stock Futures Rise Ahead Of PPI Data — NVDA, ORCL, AZN, ZEC In Focus",
+   "excerpt": "Oil prices edged lower as concerns over a global supply surplus outweighed Saudi Arabia’s production cuts and fresh attacks in the Middle East.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-rise-ahead-of-ppi-data-nvda-orcl-azn-zec-in-focus/cN5Uz1BRaGx?.tsrc=rss",
+   "published": "2026-12-15T10:48:40+00:00",
+   "tickers": [
+    "NVDA",
+    "ORCL"
+   ],
+   "summary_ko": [
+    "PPI 발표를 앞두고 주가지수 선물 상승과 관련된 내용을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "24c450745dc818a0",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Oracle Just Burned $24 Billion in One Quarter. A 61-Year-Old Who Bought 1,000 Shares at the Record Has 12 Trading Days to Decide What to Do With a $230,000 Loss",
+   "excerpt": "Oracle beat forecasts and burned about $24 billion in cash in the same quarter, and its backlog shrank. For a holder with a big loss in a taxable account, Dec. 31 is the deadline to use it.",
+   "url": "https://247wallst.com/investing/2026/12/15/oracle-just-burned-24-billion-in-one-quarter-a-61-year-old-who-bought-1000-shares-at-the-record-has-12-trading-days-to-decide-what-to-do-with-a-230000-loss/?.tsrc=rss",
+   "published": "2026-12-15T10:43:00+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "summary_ko": [
+    "오라클이 예상을 웃도는 실적과 함께 큰 현금을 소모했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "1c7098188cdf0dfc",
    "kind": "news",
@@ -13,9 +83,63 @@
    "tickers": [
     "NVDA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "엔비디아의 밸류에이션 하락과 관련된 차트를 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "6ce61e63a52f4cf1",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Quantum Computing Stocks IonQ, Rigetti Computing, and D-Wave Quantum Are Sending Shockwaves Through Wall Street With This $900 Million Warning",
+   "excerpt": "The people who know the stock market’s pure-play quantum computing stocks best are sending all the wrong signals.",
+   "url": "https://www.fool.com/investing/2026/12/15/quantum-computing-stocks-ionq-rigetti-and-dwave-send-shockwaves-through-wall-street-with-900-million-warning/?.tsrc=rss",
+   "published": "2026-12-15T10:26:02+00:00",
+   "tickers": [
+    "IONQ",
+    "RGTI",
+    "QBTS"
+   ],
+   "summary_ko": [
+    "양자 컴퓨팅 주식들과 관련된 월가의 경고를 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "6b07c6c8ab9261da",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Smuggled Blackwells Are an “Irrelevant Amount of Compute,” Says Gavin Baker. Nvidia’s Bigger Problem Is Washington",
+   "excerpt": "Key TakeawaysWill Depue estimates that 27,000 to 40,000 Nvidia (NVDA) Blackwell GPUs are in mainland China, representing just 0. 27% to 0.",
+   "url": "https://www.tikr.com/blog/smuggled-blackwells-are-an-irrelevant-amount-of-compute-says-gavin-baker-nvidias-bigger-problem-is-washington?ref=yahoofinance&tlnk=yf-261215-jgpcc34q&.tsrc=rss",
+   "published": "2026-12-15T10:25:42+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "중국 내 밀반입된 블랙웰 규모가 미미하다는 주장을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "1ff4fa40b0ec552a",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Cloudflare to supply CPU infrastructure in $8.6bn deal",
+   "excerpt": "The deal includes $7.9bn for CPU compute infrastructure and over $750m in cloud services.",
+   "url": "https://www.verdict.co.uk/cloudflare-supply-cpu-infrastructure-deal/?.tsrc=rss",
+   "published": "2026-12-15T10:24:29+00:00",
+   "tickers": [
+    "NET"
+   ],
+   "summary_ko": [
+    "클라우드플레어가 CPU 인프라 공급 계약을 체결했다고 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "0491273031061ed5",
@@ -30,9 +154,10 @@
     "AAPL",
     "INTC"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "애플과 인텔의 투자 가치를 비교하는 내용을 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "e4ef91215b6d9b41",
@@ -47,9 +172,29 @@
     "LLY",
     "NVO"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "웰스파고가 일라이 릴리에 대해 매수 의견을 유지하고 목표주가를 상향했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "e5cca9a55c1ca2ff",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "US Stock Futures Rise After Oracle Earnings Beat as Investors Await Inflation Data and Bitcoin Falls: Dow Jones, S&P, Nasdaq, Wall Street",
+   "excerpt": "US stock futures advanced on Tuesday following stronger-than-expected quarterly results from Oracle (NYSE:ORCL), supported by growing demand for artificial intelligence infrastructure. Meanwhile, Nvidia (NASDAQ:NVDA) has reportedly extended payment terms for major customers, including Amazon (NASDAQ:AMZN), while investors await November’s US producer price data for further indications of inflationary pressures.",
+   "url": "https://investorshub.advfn.com/market-news/article/41836/us-stock-futures-rise-after-oracle-earnings-beat-as-investors-await-inflation-data-and-bitcoin-falls-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
+   "published": "2026-12-15T10:02:15+00:00",
+   "tickers": [
+    "NVDA",
+    "AMZN",
+    "ORCL"
+   ],
+   "summary_ko": [
+    "오라클의 양호한 실적 발표 이후 미국 주가지수 선물이 상승했다고 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "1eff922ceb39ebd6",
@@ -63,9 +208,10 @@
    "tickers": [
     "AMZN"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "아마존의 드론 배송으로 인한 소음 불만 사례를 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "619c8742d688be44",
@@ -79,9 +225,10 @@
    "tickers": [
     "ORCL"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "오라클이 AI 채택을 돕기 위해 클라우드 유니버설 크레딧을 도입했다고 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "6c1eb5a6603811f8",
@@ -95,9 +242,10 @@
    "tickers": [
     "TSLA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "테슬라의 사이버캡 출시와 관련된 시장의 평가를 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "3000c1558ae568a5",
@@ -111,9 +259,10 @@
    "tickers": [
     "ORCL"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 2
+   "summary_ko": [
+    "오라클이 실적 호조를 보인 가운데 신용등급 하락 가능성에 대한 예측 시장의 반응을 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "b829112329d37a8c",
@@ -128,9 +277,10 @@
     "NVDA",
     "BABA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 2
+   "summary_ko": [
+    "알리바바 임원과 연계된 기업이 규제 대상인 엔비디아 호퍼 칩에 접근했다고 보도됐다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "af7572aedea5443c",
@@ -146,9 +296,11 @@
     "AMZN",
     "ORCL"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 2
+   "summary_ko": [
+    "인공지능 수요에 힘입어 오라클의 분기 실적이 예상을 웃돌았다고 다뤘다.",
+    "엔비디아가 아마존에 AI 칩 대금 납부 유예 기간을 제공했다고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "12d554796c0d0c31",
@@ -162,9 +314,10 @@
    "tickers": [
     "ORCL"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 2
+   "summary_ko": [
+    "투자자들이 오라클의 실적을 평가하고 물가 지표를 기다렸다고 전했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "a3dd0505a539fe7d",
@@ -178,9 +331,10 @@
    "tickers": [
     "RIVN"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 2
+   "summary_ko": [
+    "리비안이 로보택시 출시 전에 무인 운전 기술을 통해 수익화를 추진하고 있다고 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "f3cf1d77eea7aa88",
@@ -194,9 +348,10 @@
    "tickers": [
     "INTC"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 2
+   "summary_ko": [
+    "인텔이 AI 칩 패키징 병목 현상을 해결하기 위해 일본의 도레이 엔지니어링과 협력한다고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "e08fce248564d5d5",
@@ -211,9 +366,10 @@
     "AAPL",
     "MSFT"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 2
+   "summary_ko": [
+    "빌 게이츠의 마이크로소프트가 1997년 애플에 투자했던 과거와 그 가치 변화를 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "6e4813c19e548a28",
@@ -279,9 +435,10 @@
    "tickers": [
     "GOOGL"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 2
+   "summary_ko": [
+    "구글 퀀텀 AI 연구원들이 비트코인과 관련된 새로운 공격 시나리오를 제시했다고 전했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "b4c0e013bf25cb70",
@@ -296,9 +453,10 @@
     "NVDA",
     "BABA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 2
+   "summary_ko": [
+    "엔비디아의 중국용 AI 칩 공급 중단이 중국 클라우드 및 AI 인프라 구축에 차질을 빚게 했다고 다뤘다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "6b35320abf38c170",
@@ -313,9 +471,10 @@
     "RIVN",
     "SBUX"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "리비안이 자율주행 및 AI 데이 행사를 통해 무인 차량 프로토타입과 소프트웨어 기술을 선보였다고 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "1872c56106fc9973",
@@ -329,9 +488,10 @@
    "tickers": [
     "NVDA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "엔비디아 칩 밀수 혐의로 미국 조사를 받은 중국인 임원이 사임했다고 전했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "8ca7130abd828e32",
@@ -556,9 +716,10 @@
     "NVDA",
     "AMZN"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "엔비디아가 아마존에 AI 하드웨어 대금 지급 기한을 최대 1년까지 제공하기로 했다고 보도했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "8b356404c31bb48b",
@@ -617,21 +778,39 @@
    "tone": "pos"
   },
   {
+   "id": "6a744a34c5a48d74",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Costco Is Up 17% in a Year. Jefferies Says That’s Enough",
+   "excerpt": "Key TakeawaysJefferies downgraded Costco to Hold from Buy on Dec. 14 and kept its $1,100 price target, saying the stock’s valuation already reflects much of its growth.",
+   "url": "https://www.tikr.com/blog/costco-is-up-17-in-a-year-jefferies-says-thats-enough?ref=yahoofinance&tlnk=yf-261215-gw8hghwx&.tsrc=rss",
+   "published": "2026-12-15T06:41:15+00:00",
+   "tickers": [
+    "COST"
+   ],
+   "summary_ko": [
+    "제프리스가 코스트코에 대한 투자의견을 하향 조정했다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
    "id": "a4ba9b6fced015da",
    "kind": "news",
    "source": "Yahoo Finance",
    "author": "Yahoo Finance",
-   "title": "Alibaba Executive’s Firm Was a Client of Alleged Nvidia Smuggler",
-   "excerpt": "A Shanghai firm controlled by an Alibaba Group Holding Ltd. executive was a big customer for computing from companies affiliated with Megaspeed founder Alice Huang and Shuwei “Sam” Shao, central figures of investigations into diversion of Nvidia Corp. chips to China.",
+   "title": "Alibaba Executive's Firm Was a Client of Alleged Nvidia Smuggler",
+   "excerpt": "A Shanghai firm controlled by an Alibaba Group Holding Ltd. executive was a big customer for computing from companies affiliated with Megaspeed founder Alice Huang and Shuwei \"Sam\" Shao, central figures of investigations into diversion of Nvidia Corp. chips to China.",
    "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-executive-firm-client-alleged-063600520.html?.tsrc=rss",
    "published": "2026-12-15T06:36:00+00:00",
    "tickers": [
     "NVDA",
     "BABA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "알리바바 임원이 통제하는 상하이 기업이 엔비디아 칩 밀수 관련 기업의 주요 고객이었다고 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "a20bcb208a10ae30",
@@ -700,8 +879,10 @@
    "tickers": [
     "NFLX"
    ],
-   "summary_ko": null,
-   "tone": null
+   "summary_ko": [
+    "제프리스가 넷플릭스의 목표주가를 낮췄으나 매수 의견은 유지했다고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "0b05f07677098d51",
@@ -715,9 +896,10 @@
    "tickers": [
     "TSLA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "스티펠이 테슬라의 목표주가를 하향 조정했으나 상승 여력이 있다고 보았다고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "a8be8af0a372857e",
@@ -74566,110 +74748,6 @@
     "AMD 주가의 하락세가 저가 매수 기회인지 경고 신호인지에 대한 내용을 다뤘다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "6dea406e0a915f07",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Amazon Same-Day Fresh Grocery Delivery Now Reaches 3,000+ Cities and Towns, Adds New Shopping and Delivery Features",
-   "excerpt": "SEATTLE, December 08, 2026--Amazon Same-Day fresh grocery delivery now reaches 3,000+ U.S. cities and towns, with free delivery for Prime members on orders over $25.",
-   "url": "https://finance.yahoo.com/media-advertising/articles/amazon-same-day-fresh-grocery-110000003.html?.tsrc=rss",
-   "published": "2026-12-08T11:00:00+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "아마존의 당일 신선식품 배송 서비스가 3,000개 이상의 도시로 확장되고 새로운 쇼핑 및 배송 기능을 추가했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "4d8b10108c0520a6",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "MI woman accused of using a fake, likely AI-built Walmart app to leave an Oklahoma store with $1,100 in gaming consoles",
-   "excerpt": "Police say Walmart staff were fooled by a counterfeit delivery app, and experts warn that AI is making convincing fakes easier for criminals to build.",
-   "url": "https://finance.yahoo.com/technology/ai/articles/mi-woman-accused-using-fake-110000376.html?.tsrc=rss",
-   "published": "2026-12-08T11:00:00+00:00",
-   "tickers": [
-    "WMT"
-   ],
-   "summary_ko": [
-    "미시간주의 한 여성이 AI로 제작된 가짜 월마트 앱을 이용해 1,100달러 상당의 게임기를 가져간 혐의로 기소되었다고 경찰이 밝혔다.",
-    "전문가들은 AI 기술 덕분에 범죄자들이 더욱 정교한 위조 앱을 만들기 쉬워졌다고 경고했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "139e878cf3e9ec66",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Arm Dropped 10% in a Week as Hunterbrook Claims SoftBank Is “Propping Up” Arm. Time to Sell, or Load Up?",
-   "excerpt": "Key TakeawaysArm Holdings fell 10% in the past week as OpenAI’s stalled revenue dragged down AI chip stocks, including Nvidia. Short seller Hunterbrook is right that SoftBank drove most of Arm’s growth last fiscal year.",
-   "url": "https://www.tikr.com/blog/arm-dropped-10-in-a-week-as-hunterbrook-claims-softbank-is-propping-up-arm-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261208-8wvv82ph&.tsrc=rss",
-   "published": "2026-12-08T10:57:16+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "암 홀딩스는 소프트뱅크의 성장 주도 주장과 AI 칩 주식 약세 속에서 주가가 하락했다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "dd3f7b3a18b55d9a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nike at $35 or UPS at $119: Which Beaten-Down Dividend Stock Could Make You Richer by 2031?",
-   "excerpt": "Nike and UPS have fallen out of favor with investors, pushing their dividend yields to enticing levels. One of these turnaround stocks has the potential to grow a $1,000 investment into more money over the next five years.",
-   "url": "https://www.fool.com/investing/2026/12/08/nike-at-usd35-or-ups-at-usd119-which-beaten-down-dividend-stock-could-make-you-richer-by-2031/?.tsrc=rss",
-   "published": "2026-12-08T10:53:02+00:00",
-   "tickers": [
-    "NKE"
-   ],
-   "summary_ko": [
-    "나이키와 UPS 같은 하락세를 겪은 배당주들이 투자자들의 관심을 끌고 있는지 다뤘다.",
-    "이러한 턴어라운드 종목 중 하나가 향후 투자금을 더 불려줄 잠재력이 있다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "d3575e5d01e4aaab",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Oklo Sinks 14% in a Week, NuScale Down 13%, as the AI Selloff Buries Oklo’s First Isotope Deal",
-   "excerpt": "Key TakeawaysOklo fell 14% in the past week, mostly on Dec. 4, when a report that OpenAI’s revenue had stalled hit AI-power stocks, including NuScale Power and Centrus Energy.",
-   "url": "https://www.tikr.com/blog/oklo-sinks-14-in-a-week-nuscale-down-13-as-the-ai-selloff-buries-oklos-first-isotope-deal?ref=yahoofinance&tlnk=yf-261208-4wvf7jrp&.tsrc=rss",
-   "published": "2026-12-08T10:46:02+00:00",
-   "tickers": [
-    "OKLO"
-   ],
-   "summary_ko": [
-    "AI 관련주 매도세 여파로 오클로 등 관련 종목들이 하락세를 보였다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "7418d3f8b23cd135",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "NIO Is Down 18% in a Week and Just Hit a New 52-Week Low. Is the Selling Overdone?",
-   "excerpt": "Key TakeawaysNIO fell 18% in the past week to a new 52-week low after a weak fourth-quarter delivery forecast. In November, NIO’s deliveries dropped 5.",
-   "url": "https://www.tikr.com/blog/nio-is-down-18-in-a-week-and-just-hit-a-new-52-week-low-is-the-selling-overdone?ref=yahoofinance&tlnk=yf-261208-694wj4v6&.tsrc=rss",
-   "published": "2026-12-08T10:44:55+00:00",
-   "tickers": [
-    "NIO"
-   ],
-   "summary_ko": [
-    "니오는 4분기 인도량 전망 부진과 11월 인도량 감소로 신저가를 기록했다고 다뤘다."
-   ],
-   "tone": "neg"
   }
  ]
 }
