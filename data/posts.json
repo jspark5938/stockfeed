@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-15T03:30:29.709641+00:00",
+ "updated": "2026-12-15T04:00:37.187948+00:00",
  "posts": [
+  {
+   "id": "6e1d42d2687ed033",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Boeing lands $19.5 billion aircraft deal, but there's a catch",
+   "excerpt": "The American aircraft manufacturer has another reason for optimism heading into a pivotal year for its recovery.",
+   "url": "https://www.thestreet.com/investing/boeing-lands-19-5-billion-aircraft-deal-but-theres-a-catch?.tsrc=rss",
+   "published": "2026-12-15T03:33:00+00:00",
+   "tickers": [
+    "BA"
+   ],
+   "summary_ko": [
+    "보잉이 195억 달러 규모의 항공기 계약을 체결했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "a52efd37b1727b55",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Asia stocks fall as chipmakers slide, AI concerns outweigh Oracle beat",
+   "excerpt": "Investing.com-- Asian share markets fell on Tuesday with semiconductor stocks leading declines, as persistent concerns over artificial intelligence valuations and spending weighed on investor sentiment, offsetting a positive earnings surprise from Oracle on Wall Street.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-fall-chipmakers-slide-033148654.html?.tsrc=rss",
+   "published": "2026-12-15T03:31:48+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "summary_ko": [
+    "오라클의 호실적에도 불구하고 AI 우려가 지속되면서 아시아 증시가 하락했다고 전했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "0de1606f49c22d78",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Cathie Wood’s ARK Invest Trims NVDA Stock For Second Week, Doubles Down On This Gene-Editing Company",
+   "excerpt": "ARK Investment Management sold 42,518 Nvidia shares worth $5.3 million, while buying 333,808 shares in Crispr Therapeutics AG worth $13.2 million on Monday.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-trims-nvda-stock-for-second-week-doubles-down-on-this-gene-editing-company/cN5UF8lRaG4?.tsrc=rss",
+   "published": "2026-12-15T03:25:04+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "캐시 우드의 아크 인베스트가 엔비디아 주식을 매도했다고 다뤘다.",
+    "크리스퍼 테라퓨틱스 주식은 추가로 매수했다고 전했다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "6f4dcf16b16e4c00",
    "kind": "news",
@@ -15,6 +67,58 @@
    ],
    "summary_ko": [
     "월스트리트가 엔비디아 주가의 또 다른 주요 역풍을 소화하는 데 어려움을 겪고 있다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "9e15a1d1c00aa92f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "3 Stocks Retail Investors Are Watching for AI Data Center Power Demand",
+   "excerpt": "AI data centers are turning into the new power grid for the digital world, and the Nvidia scandal is throwing a spotlight on who supplies the brains and plumbing behind that build out. When leadership at a giant like Nvidia is under pressure and power hungry chips hit real world limits, the door opens for other businesses tied to servers, cooling and energy efficient infrastructure. This article walks through 3 stocks from our screener that appear especially exposed to these shifts, and why...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-retail-investors-watching-031410817.html?.tsrc=rss",
+   "published": "2026-12-15T03:14:10+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "AI 데이터센터의 전력 수요 증가와 관련된 3개 종목을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "fcef9854c7ea61d9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "What Is Eli Lilly (LLY) Really Gaining From Its New Myelofibrosis Trial Data?",
+   "excerpt": "Eli Lilly (NYSE:LLY) reported positive Phase 1 data for LY5830966, a type II JAK2 inhibitor in myelofibrosis patients. The early trial in previously treated, type I JAK2 inhibitor resistant myelofibrosis patients showed reductions in spleen volume and symptom burden. Investigators also reported reductions in mutant disease burden and a favorable safety profile, and Lilly plans to advance LY5830966 into Phase 3 testing. The LY5830966 Phase 1 readout for resistant myelofibrosis patients sits...",
+   "url": "https://finance.yahoo.com/healthcare/articles/eli-lilly-lly-really-gaining-031339261.html?.tsrc=rss",
+   "published": "2026-12-15T03:13:39+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "summary_ko": [
+    "일라이 릴리가 긍정적인 골수섬유증 치료제 임상 1상 데이터를 발표했다고 다뤘다.",
+    "3상 임상 시험으로 진전시킬 계획이라고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "bdefce37bed3ef74",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "JPMorgan Chase (JPM) Faces New Defamation Claim Over Trump Account Closures",
+   "excerpt": "JPMorgan Chase (NYSE:JPM) now faces a new defamation claim from Donald Trump linked to prior account closures at the bank. The new allegation adds to existing legal friction between Trump and the lender over how his personal and business banking ties were handled. Trump’s filing questions JPMorgan Chase’s communications around the account closures and argues those statements harmed his public reputation. The added defamation claim over JPMorgan Chase’s handling of Trump account closures is...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-jpm-faces-defamation-031302373.html?.tsrc=rss",
+   "published": "2026-12-15T03:13:02+00:00",
+   "tickers": [
+    "JPM"
+   ],
+   "summary_ko": [
+    "도널드 트럼프가 계좌 폐쇄와 관련해 JP모건 체이스를 상대로 명예훼손 소송을 제기했다고 다뤘다."
    ],
    "tone": "neg"
   },
@@ -34,6 +138,23 @@
     "제이미 다이먼은 AI 데이터센터 부채와 관련해 누군가 다칠 것이라고 경고했다고 전했다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "e554e3ea57a1454d",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Palantir Technologies (PLTR) Wins Pentagon Drone Fleet AI Prize Challenge",
+   "excerpt": "Palantir Technologies (NasdaqGS:PLTR) was selected by the U.S. Department of Defense as a winner in the Autonomous Vehicle Orchestrator prize challenge for drone fleet AI software. The Pentagon award highlights Palantir's role in software for coordinating low cost, multi domain autonomous systems across military operations. The AVO prize challenge win underscores Palantir's push into sovereign AI tools tailored for defense decision making and mission planning. Palantir's AVO prize challenge...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/palantir-technologies-pltr-wins-pentagon-031258815.html?.tsrc=rss",
+   "published": "2026-12-15T03:12:58+00:00",
+   "tickers": [
+    "PLTR"
+   ],
+   "summary_ko": [
+    "팔란티어 테크놀로지가 미 국방부의 드론 함대 AI 소프트웨어 경진대회에서 수상했다고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "210a635c1ad45a9c",
@@ -74472,162 +74593,6 @@
    ],
    "summary_ko": [
     "테슬라와 스페이스X의 합병 논의가 무산되었다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "032ffe4eb3467c10",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Why the Tesla-SpaceX Merger Failed and What Comes Next for Both",
-   "excerpt": "The Tesla-SpaceX merger stalled over price. Here is what went wrong and what it means for both companies next.",
-   "url": "https://beincrypto.com/why-tesla-spacex-merger-failed/?.tsrc=rss",
-   "published": "2026-12-08T04:00:00+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라와 스페이스X의 합병이 가격 문제로 좌절되었다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "a47bba5d1bc8fe76",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus",
-   "excerpt": "On Monday, the technology trade on Wall Street took a sharp hit amid the ongoing Nvidia scandal and the end of potential merger talks between Tesla and SpaceX.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-struggle-to-rebound-after-tech-rout-on-ai-jitters-fed-rate-hike-concerns-tsla-oklo-cogt-soxx-in-focus/cN50ak1R9uW?.tsrc=rss",
-   "published": "2026-12-08T03:59:24+00:00",
-   "tickers": [
-    "NVDA",
-    "TSLA",
-    "OKLO"
-   ],
-   "summary_ko": [
-    "월스트리트 기술주가 엔비디아 관련 논란과 테슬라·스페이스X 합병 결렬로 타격을 입었다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "8c0706808aae186a",
-   "kind": "youtube",
-   "source": "Real Vision",
-   "author": "Real Vision",
-   "title": "The Biggest Macro Week of the Year? with Andreas Steno & Mikkel Rosenvold | Macro Mondays",
-   "excerpt": "Andreas Steno and Mikkel Rosenvold are back on Macro Mondays to break down a potentially pivotal week for financial markets. With the Fed decision on Wednesday, CPI on Thursday, and the government funding deadline on Friday, could three major macro catalysts reshape the market outlook heading into 2027? Plus, they unpack the latest developments surrounding Tesla and SpaceX and what’s behind the ongoing crypto selloff. This episode is brought to you by SABCOR INDEX, the geopolitical intelligence platform for traders and investors. Import your portfolio, and My Exposure alerts you when a world event is likely to hit one of your positions. Founding seats are open until 14 December: $649, once, for life. Try the free demo at Sponsored by Kalshi: sign up at kalshi.com/r/steno with the code Sten",
-   "url": "https://www.youtube.com/watch?v=pwXN_3eSX40",
-   "published": "2026-12-08T03:54:16+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 3
-  },
-  {
-   "id": "d58e80ce4f4161c0",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Ross Gerber Says Micron Should ‘Buy Back the Whole Company’ as Repurchase Window Opens Wednesday: ‘Let the Profits Do the Talking’",
-   "excerpt": "Micron Technology Inc. (NASDAQ:MU) can resume share repurchases as soon as Wednesday, and investor Ross Gerber said the chipmaker should use its cash flow to buy back the whole company. A Bigger Buyback Micron’s share buybacks are limited by its direct funding agreement with the Department of Commerce under the U.S. CHIPS Act, which was finalized in December 2024. In a post on X, Gerber said Micron “just needs to buy back the whole company with its cash flow,” as the repurchases could begin this",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/ross-gerber-says-micron-buy-035336197.html?.tsrc=rss",
-   "published": "2026-12-08T03:53:36+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "로스 거버는 마이크론이 현금 흐름으로 자사주를 매입해야 한다고 주장했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "54f830c9a4a42a32",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Rubrik (RBRK) Shares Lose Momentum as Investors React",
-   "excerpt": "Rubrik Inc. (NYSE:RBRK) is one of the 10 Stocks Investors Are Rushing to Dump. Shares in Rubrik dropped by 10 percent on Monday to close at $110.47 apiece as investors took profits from last week’s double-digit gains. The stock fell alongside its counterparts, namely Palo Alto, Fortinet, Zscaler, and CrowdStrike, among others, all losing to […]",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/rubrik-rbrk-shares-lose-momentum-034605399.html?.tsrc=rss",
-   "published": "2026-12-08T03:46:05+00:00",
-   "tickers": [
-    "CRWD"
-   ],
-   "summary_ko": [
-    "루브릭 주가가 10% 하락했으며, 이는 지난주 상승에 따른 차익 실현 때문이라고 전했다.",
-    "팔로알토, 크라우드스트라이크 등 동종 업계 주가도 함께 하락했다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "dbb8c7c766ceffda",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Tempo Announces Post-Quantum Alliance With Stripe, Coinbase and Uniswap",
-   "excerpt": "Tempo, the stablecoin payments blockchain incubated by Stripe and crypto venture firm Paradigm, said Monday it has ...",
-   "url": "https://www.cryptoprowl.com/releases/tempo-announces-post-quantum-alliance-with-stripe-coinbase-and-uniswap-8270?.tsrc=rss",
-   "published": "2026-12-08T03:44:00+00:00",
-   "tickers": [
-    "COIN"
-   ],
-   "summary_ko": [
-    "스트라이프와 패러다임이 인큐베이팅한 템포가 포스트 퀀텀 얼라이언스를 발표했다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "acb350de8c252d3f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Tesla (TSLA) Shares Just Hit a Speed Bump. Here’s What Went Wrong",
-   "excerpt": "Tesla Inc. (NASDAQ:TSLA) is one of the 10 Stocks Investors Are Rushing to Dump. Tesla fell for a second day on Monday, slashing 10.36 percent to finish at $368.12 apiece after dropping a plan to merge with SpaceX, citing failure to reach an agreement on valuation. The firms, both owned by billionaire Elon Musk, earlier […]",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-shares-just-hit-034109640.html?.tsrc=rss",
-   "published": "2026-12-08T03:41:09+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라 주가가 스페이스와의 합병 계획 철회 여파로 이틀 연속 하락했다고 전했다.",
-    "가치 산정 합의 실패가 합병 무산의 원인이라고 언급했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "84178d275086f8dd",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "‘Big Short’ Investor Steve Eisman Won’t Sell ‘Very Expensive’ Apple Stock — Weighs Musk’s ‘Telepocalypse’ And Meta’s Soaring Costs",
-   "excerpt": "Eisman won’t sell his “very expensive” Apple shares because taxes could take 30% to 35% of his gains.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/big-short-steve-eisman-wont-sell-apple-musk-telepocalypse-meta--costs/cN509DWR9ug?.tsrc=rss",
-   "published": "2026-12-08T03:34:38+00:00",
-   "tickers": [
-    "AAPL"
-   ],
-   "summary_ko": [
-    "스티브 아이스먼이 애플 주식이 매우 비싸지만 세금 문제로 매도하지 않겠다고 밝혔다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "859534bc79587877",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Micron's big run hits a surprising speed bump",
-   "excerpt": "A veteran Bernstein analyst expects memory chip prices to peak soon, with effects for investors and gadget buyers.",
-   "url": "https://www.thestreet.com/investing/stocks/micron-big-run-hits-surprising-speed-bump?.tsrc=rss",
-   "published": "2026-12-08T03:33:00+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "버른스틴의 한 분석가는 메모리 반도체 가격이 곧 정점에 이를 것으로 예상했다고 다뤘다."
    ],
    "tone": "neu"
   }
