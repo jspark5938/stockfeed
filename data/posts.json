@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-15T05:30:30.222436+00:00",
+ "updated": "2026-12-15T06:00:40.796565+00:00",
  "posts": [
+  {
+   "id": "e8a783c9929d5948",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Forecast-topping revenue from Oracle unable to ease AI concerns",
+   "excerpt": "Investors remain cautious of AI despite Oracle's better-than-expected earnings and revenue for the fiscal second quarter.View on euronews",
+   "url": "https://www.euronews.com/2026/12/15/forecast-topping-revenue-from-oracle-unable-to-ease-ai-concerns?.tsrc=rss",
+   "published": "2026-12-15T05:37:08+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "summary_ko": [
+    "오라클이 회계연도 2분기에 예상치를 웃도는 매출과 실적을 기록했다.",
+    "그럼에도 불구하고 투자자들은 인공지능(AI)과 관련해 여전히 신중한 태도를 유지하고 있다고 전했다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "5f72303253a67e04",
    "kind": "news",
@@ -122,6 +140,26 @@
     "그는 오라클 경영진이 재무적 리스크를 완전히 이해하고 있는지 의문을 제기했다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "82fa489c8dec91ee",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "SpaceX Faces Fresh Competition as Ex-Google CEO Eric Schmidt Lands Massive Amazon Rocket Deal",
+   "excerpt": "Quick Read Amazon ordered 28 launches from Eric Schmidt’s Relativity Space as it races to build its satellite internet network and compete with SpaceX. With SpaceX prioritizing its own Starlink launches, Relativity and Rocket Lab are positioning themselves to capture...",
+   "url": "https://finance.yahoo.com/technology/articles/spacex-faces-fresh-competition-ex-043006534.html?.tsrc=rss",
+   "published": "2026-12-15T04:30:06+00:00",
+   "tickers": [
+    "GOOGL",
+    "AMZN",
+    "RKLB"
+   ],
+   "summary_ko": [
+    "아마존이 위성 인터넷망 구축을 위해 에릭 슈머의 렐러티비티 스페이스로부터 로켓 발사를 대거 확보했다.",
+    "스페이스X가 자체 스타링크 발사에 집중하는 사이, 경쟁사들이 새로운 기회를 잡기 위해 움직이고 있음을 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "20e3270cc0c65979",
@@ -74508,43 +74546,6 @@
     "에마드 모스타크는 1년 내에 맥북에서 오푸스 5.5 수준의 모델이 구동될 것이라고 예측했다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "3a14975d10e1ed5c",
-   "kind": "youtube",
-   "source": "Bloomberg Television",
-   "author": "Bloomberg Television",
-   "title": "Nvidia Lawyer's Testimony Raises More Questions",
-   "excerpt": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Sydney and Singapore with Haidi Stroud-Watts and Avril Hong, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping global markets. Chapters: 00:00:00 - Bloomberg: The Asia Trade begins 00:03:06 - Asian stocks to drop as Nvidia woes roil AI trade 00:06:26 - Transcript shows Nvidia’s Tim Teter left US Congress with doubts 00:11:11 - SpaceX, Tesla end talks on potential megamerger 00:16:09 - Bokeh Capital Partners' Kim Forrest on US equity market outlook 00:24:16 - BREAKING: Japan October labor cash earnings rise 3.6% Y/Y; est. +3.8% 00:25:50 - China vows support for stocks and the property sector 00:30:27 - Cre",
-   "url": "https://www.youtube.com/watch?v=wbTKq0K2Rc4",
-   "published": "2026-12-08T05:52:07+00:00",
-   "tickers": [
-    "NVDA",
-    "TSLA"
-   ],
-   "summary_ko": [
-    "블룸버그 방송은 엔비디아 변호사의 증언과 아시아 증시 동향 등을 다뤘다.",
-    "엔비디아 관련 우려가 AI 거래에 영향을 미치고 있다고 언급했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "71098b37025b0195",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia Faces Wednesday Filing Deadline as Some Directors Push for More Time: Report",
-   "excerpt": "View more earnings on NVDA Some Nvidia Corp. (NASDAQ:NVDA) board members would reportedly rather take more time to address questions about the company’s financial controls than meet the deadline to submit its delayed quarterly report. Board Caution Over the Deadline According to a Semafor report on Monday, some board members are “wary of racing to meet a regulatory deadline” and “would rather take more time to fully address questions swirling around its financial reporting and controls,” people",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-faces-wednesday-filing-deadline-055118725.html?.tsrc=rss",
-   "published": "2026-12-08T05:51:18+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 일부 이사들이 재무 통제 관련 질문을 해결하기 위해 제출 기한을 연장하길 원한다고 보도되었다.",
-    "규제 마감일을 맞추기 위해 서두르기보다 재무 보고 문제를 완전히 해결하는 데 더 시간을 쏟으려 한다고 전했다."
-   ],
-   "tone": "neu"
   }
  ]
 }
