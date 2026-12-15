@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-14T23:30:31.153703+00:00",
+ "updated": "2026-12-15T00:00:38.049383+00:00",
  "posts": [
+  {
+   "id": "123862bc5886af26",
+   "kind": "youtube",
+   "source": "Bloomberg Television",
+   "author": "Bloomberg Television",
+   "title": "Sen. Johnson Weighs Congress’s Final-Week Agenda",
+   "excerpt": "Republican Senator Ron Johnson of Wisconsin and chair of the Senate Budget Committee, discusses the farm bill, annual defense bill and other legislation on Congress’s docket in its final week. He also says he expects senators from both parties to press Commerce Secretary Howard Lutnick at Thursday’s hearing over Nvidia's handling of chips to China. He speaks with Kailey Leinz and Joe Mathieu on Bloomberg’s Balance of Power. -------- More on Bloomberg Television and Markets Like this video? Subscribe and turn on notifications so you don't miss any videos from Bloomberg Markets & Finance: Visit for business news & analysis, up-to-the-minute market data, features, profiles and more. Connect with Bloomberg Television on: X: Facebook: Instagram: Connect with Bloomberg Business on: X: Facebook: ",
+   "url": "https://www.youtube.com/watch?v=gQ79DH9Wc5Q",
+   "published": "2026-12-14T23:55:43+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "존슨 상원의원이 의회의 마지막 주 안건을 논의했다고 다뤘다.",
+    "상원의원들이 청문회에서 엔비디아의 대중국 칩 처리를 압박할 것으로 예상했다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "f09818f1538fce35",
+   "kind": "youtube",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Could AI Data Centers Revive Small-Town America?",
+   "excerpt": "AI data centers are hitting the real world: strained power grids, water use, noise and angry neighbors. Karman Industries co-founder and CEO David Tearse, whose startup uses rocket-inspired technology and pressurized carbon dioxide to cool data centers and just raised $320 million from backers including Google and Microsoft, tells Deirdre Bosa why labor is now the biggest bottleneck, whether gigawatt campuses will become the norm, why some data centers are so loud, and why he thinks data centers could revive the towns around them. Presented by Factory. 0:00 From the Factory Floor, presented by Factory 0:43 Karman Industries CEO David Tearse 1:13 Bringing rocket tech to data centers 2:28 Rethinking power and cooling 2:57 Will gigawatt data centers be the norm? 4:02 Training vs. inference 4:",
+   "url": "https://www.youtube.com/watch?v=J01XnlME8Uc",
+   "published": "2026-12-14T23:30:15+00:00",
+   "tickers": [
+    "MSFT",
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "AI 데이터 센터가 겪는 전력망, 소음 등 현실적 문제를 다뤘다.",
+    "카만 인더스트리 CEO가 데이터 센터가 소도시를 부흥시킬 수 있다고 주장했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "af786513cf7949be",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Bank of America vs. JPMorgan Chase: Which Bank Stock Is a Better Buy for 2027?",
+   "excerpt": "Bank of America's revenue grew 7% last year while JPMorgan Chase earned $57 billion, but which banking giant deserves a place in your portfolio for 2027?",
+   "url": "https://www.fool.com/coverage/better-buy/2026/12/14/bank-of-america-vs-jpmorgan-chase-which-bank-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+   "published": "2026-12-14T23:30:01+00:00",
+   "tickers": [
+    "JPM",
+    "BAC"
+   ],
+   "summary_ko": [
+    "뱅크오브아메리카와 JP모건체이스의 실적을 언급하며 2027년 유망한 은행주를 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "e6a8afb0800844ed",
    "kind": "news",
@@ -35,6 +90,24 @@
     "다만 부정적인 잉여현금흐름과 불규칙한 자본지출이 전망에 부담을 준다고 전했다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "9030f96cdcbe6417",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Shopify (SHOP) Stock Looks Overvalued Despite Strong Cash Flow Growth",
+   "excerpt": "Shopify has ridden a powerful e-commerce and AI wave, and with the stock around US$164, the real issue for you is whether that price lines up with the cash the business is expected to generate. Strong headlines and a long run in the share price put the focus squarely on what those future cash flows are actually worth today. Over the past 3 years, Shopify has returned 112.9%, which puts a lot of weight on the question of whether its current valuation can be fully supported by its cash...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-stock-looks-overvalued-231435119.html?.tsrc=rss",
+   "published": "2026-12-14T23:14:35+00:00",
+   "tickers": [
+    "SHOP"
+   ],
+   "summary_ko": [
+    "쇼피지의 주가가 강한 현금 흐름 성장에도 불구하고 고평가되어 보인다고 다뤘다.",
+    "현재 주가가 미래 현금 흐름 가치를 정당화할 수 있는지가 핵심이라고 전했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "80bcd8f1968c2cd4",
@@ -105,6 +178,23 @@
    "summary_ko": [
     "오라클이 실적 발표에서 예상을 상회했으나 RPO 부진이 지적되었다고 다뤘다.",
     "전문가는 실적이 탄탄하지만 고객 집중 위험과 AI 인프라 구축 지속에 대해 언급했다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "e11ce34c6dbafb89",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Deutsche Bank and BofA Reveal Where the US Stock Market Is Headed in 2027",
+   "excerpt": "Wall Street's 2027 S&P 500 targets run from 7,800 to 9,000. See why Bank of America is the most cautious bank.",
+   "url": "https://beincrypto.com/wall-street-sp-500-targets-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "published": "2026-12-14T23:00:00+00:00",
+   "tickers": [
+    "BAC"
+   ],
+   "summary_ko": [
+    "월스트리트 은행들이 2027년 S&P 500 지수 전망치를 제시했다고 다뤘다."
    ],
    "tone": "neu"
   },
@@ -74348,218 +74438,6 @@
     "정부 소식통을 인용해 아마존이 영국 최대 데이터센터 건설의 유력 후보로 꼽힌다고 보도했다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "9a6fe65635235c0e",
-   "kind": "youtube",
-   "source": "Schwab Network",
-   "author": "Schwab Network",
-   "title": "Stock Market Today: NVDA, MU Sell-Offs Hit AI Chips; TSLA Plunges #shorts",
-   "excerpt": "Tesla (TSLA) sold off after merger talks with the company and SpaceX (SPCX) fell through. Nvidia (NVDA) plunged after delaying its 10-Q filing, as did Micron (MU) after receiving a downgrade. Marley Kayden turns to the biggest stock stories in the first 23/5 trading session on Wall Street. ======== Schwab Network ======== Empowering every investor and trader, every market day. Subscribe to the Market Minute newsletter - Download the iOS app - Download the Amazon Fire Tv App - Watch on Sling - Watch on Vizio - Watch on DistroTV - Follow us on X – Follow us on Facebook – Follow us on LinkedIn - About Schwab Network: #nvidia #micron #tesla #economy #finance #investing #marketnews #stock #stockmarket #trading #live #schwabnetwork #nvda #mu #tsla #ai #artificialintelligence #chips #jensenhuang ",
-   "url": "https://www.youtube.com/watch?v=T6NWWtJjepE",
-   "published": "2026-12-08T00:00:24+00:00",
-   "tickers": [
-    "NVDA",
-    "TSLA",
-    "AMZN",
-    "MU"
-   ],
-   "summary_ko": [
-    "테슬라와 엔비디아, 마이크론 등 주요 기술주들이 악재로 인해 하락세를 보였다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "c42028675158cf5b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Elon Musk sends strong signal to Tesla and SpaceX stock investors",
-   "excerpt": "Two massive bets are testing Wall Street’s patience.",
-   "url": "https://www.thestreet.com/investing/stocks/elon-musk-tesla-spacex-stock-signal?.tsrc=rss",
-   "published": "2026-12-08T00:00:00+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "일론 머스크의 행보가 테슬라와 스페이스X 주식 투자자들에게 강한 신호를 보내고 있음을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "4c5fc359018cad28",
-   "kind": "youtube",
-   "source": "Bloomberg Television",
-   "author": "Bloomberg Television",
-   "title": "Nvidia General Counsel Interview Transcript Released",
-   "excerpt": "\"Balance of Power: Late Edition\" focuses on the intersection of politics and global business. On today's show, Sen. Jack Reed (D) Rhode Island, Sen. Rick Scott (R) FL, Advancing American Freedom Board Chairman Marc Short, Harvard Kennedy School Ash Center Democracy Visiting Fellow Jeanne Sheehan Zaino, Stonecourt Capital Partner Rick Davis, and Bloomberg News' Michael Shepard, Kate Sullivan, and Norah Mulinda. -------- More on Bloomberg Television and Markets Like this video? Subscribe and turn on notifications so you don't miss any videos from Bloomberg Markets & Finance: Visit for business news & analysis, up-to-the-minute market data, features, profiles and more. Connect with Bloomberg Television on: X: Facebook: Instagram: Connect with Bloomberg Business on: X: Facebook: Instagram: Tik",
-   "url": "https://www.youtube.com/watch?v=DbIxYkpBoQo",
-   "published": "2026-12-07T23:58:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "정치와 글로벌 비즈니스의 교차점을 다루는 프로그램에서 엔비디아 관련 인터뷰를 다뤘다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "7a6ebb55e7410a3c",
-   "kind": "youtube",
-   "source": "Bloomberg Television",
-   "author": "Bloomberg Television",
-   "title": "Short: Huang Intervention Was a ‘Tremendous Blunder’",
-   "excerpt": "Marc Short, former chief of staff to Vice President Mike Pence, says the Trump administration made a “tremendous blunder” and a national security mistake by intervening in support of Jensen Huang’s return as Nvidia CEO. Short predicts Democrats will turn their scrutiny toward the White House when they take control of congressional committees and that Howard Lutnick’s upcoming testimony could cost the Commerce secretary his job. He speaks with Kailey Leinz and Joe Mathieu on Bloomberg’s Balance of Power. -------- More on Bloomberg Television and Markets Like this video? Subscribe and turn on notifications so you don't miss any videos from Bloomberg Markets & Finance: Visit for business news & analysis, up-to-the-minute market data, features, profiles and more. Connect with Bloomberg Televis",
-   "url": "https://www.youtube.com/watch?v=sHHA2rQUFhM",
-   "published": "2026-12-07T23:51:36+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "트럼프 행정부의 젠슨 황 복귀 지원 개입이 국가 안보적 실수라는 주장이 제기됐다.",
-    "민주당이 의회 위원회를 장악하면 백악관을 겨냥할 것이라는 전망이 나왔다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "ecc7ae3e786bfbcf",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Oracle Has Lost 62% Since Its June High. Bank of America Still Sees $240",
-   "excerpt": "Key TakeawaysBank of America reiterated its Buy rating and $240 price target on Oracle on Dec. 7.",
-   "url": "https://www.tikr.com/blog/oracle-has-lost-62-since-its-june-high-bank-of-america-still-sees-240?ref=yahoofinance&tlnk=yf-261208-882c4995&.tsrc=rss",
-   "published": "2026-12-07T23:49:49+00:00",
-   "tickers": [
-    "ORCL",
-    "BAC"
-   ],
-   "summary_ko": [
-    "뱅크오브아메리카가 오라클에 대해 매수 의견과 목표주가를 유지했다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "b2cbf96e12643a0b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Micron Is Up 138% in 2026 but 46% Off Its June High: Take Profits, or Buy More?",
-   "excerpt": "Key TakeawaysMicron is up 138% in 2026 after three straight record quarters, but it’s 46% below the high it hit the day after its June report. Investors fear memory prices will peak by 2028.",
-   "url": "https://www.tikr.com/blog/micron-is-up-138-in-2026-but-46-off-its-june-high-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261207-84hvjqp9&.tsrc=rss",
-   "published": "2026-12-07T23:42:32+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "마이크론이 2026년에 크게 상승했으나 고점 대비 하락한 상태라고 다뤘다.",
-    "메모리 가격이 정점에 이를 것이라는 우려가 존재한다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "3b0069a785a90a1d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Warning for Nvidia: “If We Believe” A800 Is a National Security Risk, So Are Its RTX 5090 Gaming Cards",
-   "excerpt": "Key TakeawaysAt a Senate hearing on Dec. 3, a senator read CEO Jensen Huang a CNBC report that 16 NVIDIA A800 chips trained the AI on a Chinese satellite that Iran later bought.",
-   "url": "https://www.tikr.com/blog/warning-for-nvidia-if-we-believe-a800-is-a-national-security-risk-so-are-its-rtx-5090-gaming-cards?ref=yahoofinance&tlnk=yf-261207-7xvg8jpm&.tsrc=rss",
-   "published": "2026-12-07T23:40:55+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "상원 청문회에서 엔비디아 칩 관련 안보 우려 내용이 다뤄졌다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "01a1d57d0097d4af",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "JPMorgan is Falling Behind on Tokenization, Despite $7 Billion in Volume",
-   "excerpt": "JPMorgan's Kinexys ranks 21st of 21 tokenization platforms on the BeInCrypto Live Index, while US startups Securitize and Superstate lead. Here's why.",
-   "url": "https://beincrypto.com/jpmorgan-ranks-last-tokenization-index/?.tsrc=rss",
-   "published": "2026-12-07T23:40:49+00:00",
-   "tickers": [
-    "JPM"
-   ],
-   "summary_ko": [
-    "JP모간의 토큰화 플랫폼이 거래량에도 불구하고 지수 순위에서 하위권에 머물고 있다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "3ef8f0fb9783cbff",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Tesla’s $29,990 Cybercab “Only Moves With a $299-a-Month Subscription,” per Electrek. Problem for Consumers, Recurring Revenue for Tesla",
-   "excerpt": "Key TakeawaysTesla is selling its first Cybercabs to invited buyers at $29,990, and every one needs a $299-a-month autonomy subscription to move. For buyers, that’s a tough deal: the two-seater only drives inside Tesla’s service areas and can’t earn money as a robotaxi yet.",
-   "url": "https://www.tikr.com/blog/teslas-29990-cybercab-only-moves-with-a-299-a-month-subscription-per-electrek-problem-for-consumers-recurring-revenue-for-tesla?ref=yahoofinance&tlnk=yf-261207-5f8856vq&.tsrc=rss",
-   "published": "2026-12-07T23:39:51+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라의 사이버캡 구매자가 자율주행 구독료를 지불해야 한다는 점을 다뤘다.",
-    "소비자에게는 부담이지만 테슬라에는 반복 매출원이 된다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "7b49a97a80cbb9b6",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Bernstein Says Micron’s DRAM Is Trending Less Favorably. Lam Research Got 16% of Its Fiscal 2026 Revenue From Micron",
-   "excerpt": "Key TakeawaysBernstein downgraded Micron to Market Perform and cut its target to $760 from $1,300 on weaker conventional DRAM trends, and Lam Research fell [6%] today. Micron was Lam Research’s largest customer in fiscal 2026, at 16% of revenue.",
-   "url": "https://www.tikr.com/blog/bernstein-says-microns-dram-is-trending-less-favorably-lam-research-got-16-of-its-fiscal-2026-revenue-from-micron?ref=yahoofinance&tlnk=yf-261207-mg8rqqr6&.tsrc=rss",
-   "published": "2026-12-07T23:38:13+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "번스타인이 마이크론의 등급을 하향 조정하고 목표주가를 낮췄다고 전했다.",
-    "마이크론의 D램 트렌드가 다소 불리해지고 있다고 언급했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "a9a788e74e96a999",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030",
-   "excerpt": "Key TakeawaysBloomberg Intelligence now expects neoclouds such as CoreWeave and Nebius to spend $515 billion less through 2030 than it forecast before. That’s bad news for Nvidia, since analysts expect its revenue to reach $727 billion in fiscal 2028.",
-   "url": "https://www.tikr.com/blog/bad-news-for-nvidia-neoclouds-are-now-expected-to-spend-515-billion-less-through-2030?ref=yahoofinance&tlnk=yf-261207-292hh4vx&.tsrc=rss",
-   "published": "2026-12-07T23:35:25+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "네오클라우드 기업들의 지출 전망치가 하향 조정되면서 엔비디아에 악재가 될 수 있다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "711fd0d4f7d03330",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Tesla Battery Chief Reportedly Exits As Cell Constraints Persist, SpaceX Merger Talks Collapse",
-   "excerpt": "Bonne Eggleston, a Tesla vice president, exited about a month ago, Bloomberg reported, citing people familiar with the matter.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/tesla-battery-chief-reportedly-exits-as-cell-constraints-persist-space-x-merger-talks-collapse/cN5WUsIR9uR?.tsrc=rss",
-   "published": "2026-12-07T23:34:40+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라 배터리 책임자가 퇴사했으며 스페이스X 합병 논의가 무산되었다고 보도했다."
-   ],
-   "tone": "neg"
   }
  ]
 }
