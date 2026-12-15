@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-15T02:30:34.717219+00:00",
+ "updated": "2026-12-15T03:00:38.782360+00:00",
  "posts": [
+  {
+   "id": "39f0dc8b6bae721c",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Bank of America CEO faces harsh reality after 17% stock slump",
+   "excerpt": "The banking giant’s ambitious turnaround plans are encountering some uncomfortable obstacles heading into 2027.",
+   "url": "https://www.thestreet.com/investing/bank-of-america-ceo-faces-harsh-reality-after-17-percent-stock-slump?.tsrc=rss",
+   "published": "2026-12-15T02:47:00+00:00",
+   "tickers": [
+    "BAC"
+   ],
+   "summary_ko": [
+    "뱅크오브아메리카 CEO가 17% 주가 하락 이후 현실에 직면했다고 다뤘다.",
+    "회사의 의욕적인 턴어라운드 계획이 2027년을 앞두고 장애물에 부딪히고 있다고 전했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "b8b3431885f1ac27",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "In August, Oracle Was the Smallest AI Spender. It Just Doubled the Spending Pace.",
+   "excerpt": "How is Oracle paying for its surging AI capital spending? Customers, vendors, and shareholders are all picking up a piece of the tab.",
+   "url": "https://www.fool.com/investing/2026/12/14/in-august-oracle-was-the-smallest-ai-spender-it-just-doubled-the-spending-pace/?.tsrc=rss",
+   "published": "2026-12-15T02:39:01+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "summary_ko": [
+    "오라클이 AI 지출 속도를 두 배로 늘렸다고 다뤘다.",
+    "고객, 공급업체, 주주들이 AI 자본 지출 비용을 분담하고 있다고 언급했다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "2e8fd6d02d64c7ff",
    "kind": "news",
@@ -13,9 +49,11 @@
    "tickers": [
     "PLTR"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "댄 아이브스는 팔란티어가 AI를 실용적인 비즈니스 도구로 전환하고 있다고 밝혔다.",
+    "기업 수요가 증가함에 따라 고객에게 유스케이스를 제공하고 있다고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "eccb2597f901ccb8",
@@ -29,9 +67,11 @@
    "tickers": [
     "COST"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "코스트코 CFO가 주요 고가 품목의 가격 상승을 경고했다고 다뤘다.",
+    "소비자들이 핵심 제품에 대해 더 많은 비용을 지불할 준비를 해야 한다고 전했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "61b5bd820041db1b",
@@ -45,9 +85,11 @@
    "tickers": [
     "JOBY"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "조비 에비에이션은 전기 에어택시가 두 도시형 버티포트 간 첫 비행을 완료했다고 밝혔다.",
+    "이번 비행은 첫 국제 고객 비행을 향한 주요 단계라고 회사는 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "27e69e3a2e43bc8d",
@@ -97,6 +139,24 @@
    ],
    "summary_ko": [
     "디웨이브 퀀텀이 양자 컴퓨팅을 실제 응용 사례로 확장하고 있다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "66792e13e3853ec6",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Oracle Wraps Abilene Data Center Ahead of Schedule, Earning Praise From OpenAI’s Greg Brockman: ‘Grateful for Our Partnership’",
+   "excerpt": "On Monday, OpenAI president and co-founder Greg Brockman praised Oracle Corp. (NYSE:ORCL) after the company completed a massive AI data center campus in Abilene, Texas, ahead of schedule, marking a major milestone in their infrastructure partnership. Greg Brockman Praises Oracle Partnership “Grateful for our partnership with Oracle,” Brockman wrote in a post on X. grateful for our partnership with Oracle Greg Brockman (@gdb) December 15, 2026 The Abilene campus is a flag",
+   "url": "https://finance.yahoo.com/technology/ai/articles/oracle-wraps-abilene-data-center-014632123.html?.tsrc=rss",
+   "published": "2026-12-15T01:46:32+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "summary_ko": [
+    "오라클이 애빌린 AI 데이터 센터 캠퍼스를 예정보다 일찍 완공했다고 다뤘다.",
+    "오픈AI의 그레그 브록먼이 파트너십에 대해 감사를 표했다고 전했다."
    ],
    "tone": "pos"
   },
@@ -893,9 +953,11 @@
    "tickers": [
     "PANW"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "팔로 알토 네트웍스 CEO는 AI 기반 공격으로 인해 대응팀이 주당 80시간 근무 중이라고 밝혔다.",
+    "AI로 인해 일반 해커들이 더 적은 자원으로 끈질겨졌다고 전했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "e6a8afb0800844ed",
@@ -74602,110 +74664,6 @@
    ],
    "summary_ko": [
     "블룸버그 인텔리전스가 마이크로소프트와 아마존의 지출 전망치를 하향 조정했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "df9ed4bb0145832f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Why one Nvidia bull keeps less tech than the S&P 500",
-   "excerpt": "George Seay, founder and chairman of Annandale Capital, explains why he is buying select AI stocks while putting a greater share of his portfolio into energy.",
-   "url": "https://www.thestreet.com/investing/why-one-nvidia-bull-keeps-less-tech-than-the-sp-500?.tsrc=rss",
-   "published": "2026-12-08T02:57:57+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "앤대일 커피털의 조지 씨는 일부 AI 주식을 매수하면서 포트폴리오의 더 큰 비중을 에너지에 할당하는 이유를 설명했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "38d467b7d90fe42c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Tesla Stock Plunged After the SpaceX Merger Talks Ended. History Says What Usually Follows a Drop This Steep.",
-   "excerpt": "The EV company has seen 33 other days this rough since 2010, and four of them left the shares down a year later.",
-   "url": "https://www.fool.com/investing/2026/12/07/tesla-stock-plunged-after-the-spacex-merger-talks-ended-history-says-what-usually-follows-a-drop-this-steep/?.tsrc=rss",
-   "published": "2026-12-08T02:57:02+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "스페이스X 합병 논의 종료 후 테슬라 주가가 급락했으며 과거 유사한 하락 이후의 주가 흐름을 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "95ac7382d12d7a94",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Here's Why Tesla Stock Crashed Today",
-   "excerpt": "A much-anticipated acquisition was called off.",
-   "url": "https://www.fool.com/investing/2026/12/07/why-tesla-stock-crashed-today/?.tsrc=rss",
-   "published": "2026-12-08T02:48:57+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라 주가가 급락한 이유로 기대되었던 인수가 철회된 점을 꼽았다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "f824355476239c04",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "George Lucas Sold Star Wars to Disney and Took Almost Half the Price in Stock. Disney Just Raised Its Dividend 33%, and Those Shares Now Pay About $74 Million a Year",
-   "excerpt": "George Lucas took 37 million Disney shares when he sold Star Wars in 2012. After a 33% dividend raise, those shares pay about $74 million a year. Disney holders who want the January check need the stock before Dec. 16.",
-   "url": "https://247wallst.com/investing/2026/12/07/george-lucas-sold-star-wars-to-disney-and-took-almost-half-the-price-in-stock-disney-just-raised-its-dividend-33-and-those-shares-now-pay-about-74-million-a-year/?.tsrc=rss",
-   "published": "2026-12-08T02:47:00+00:00",
-   "tickers": [
-    "DIS"
-   ],
-   "summary_ko": [
-    "조지 루카스가 과거 스타워즈 매각 대금으로 받은 디즈니 주식이 배당 인상으로 연간 약 7,400만 달러를 지급받게 되었다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "18a93cb15f003fdf",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "NVDA Dips 14% In December: Nvidia Lawyer Reveals Chipmaker Did Not Inform OEMs After Blacklisting Megaspeed, Blocked Some Super Micro Deals",
-   "excerpt": "Tim Teter confirmed several blocked deals with server-computer provider Super Micro over concerns about the potential end users of the chipmaker’s technology.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/nvda-dips-14-in-december-nvidia-lawyer-reveals-chipmaker-did-not-inform-oe-ms-after-blacklisting-megaspeed-blocked-some-super-micro-deals/cN50Jj0R9u9?.tsrc=rss",
-   "published": "2026-12-08T02:43:28+00:00",
-   "tickers": [
-    "NVDA",
-    "SMCI"
-   ],
-   "summary_ko": [
-    "엔비디아 변호사가 메가스피드 블랙리스트 등재 사실을 OEM에 알리지 않았으며 슈퍼마이크로와의 일부 거래를 차단했다고 밝혔다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "bb76da0f904b2c0c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes – AAPL, AMZN Also Make The List, Says Eric Balchunas",
-   "excerpt": "He asked followers to name other assets that belong in what he called the \"Rocky Balboa Club.\"",
-   "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-is-the-king-of-comebacks-after-7-major-crashes-aapl-amzn-also-make-the-list-says-eric-balchunas/cN50JB4R9uB?.tsrc=rss",
-   "published": "2026-12-08T02:33:19+00:00",
-   "tickers": [
-    "AAPL",
-    "AMZN"
-   ],
-   "summary_ko": [
-    "에릭 발추나스가 비트코인을 비롯해 애플과 아마존을 주요 하락 이후 반등한 자산으로 언급했다."
    ],
    "tone": "neu"
   }
