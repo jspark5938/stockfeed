@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-15T00:30:29.934601+00:00",
+ "updated": "2026-12-15T01:00:37.256925+00:00",
  "posts": [
+  {
+   "id": "68ad5a29e765fa7a",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "U.S. stock futures advance after tech losses dent Wall St; Oracle rises",
+   "excerpt": "Investing.com-- U.S. stock index futures rose slightly on Monday evening as upbeat earnings from Oracle helped spur some buying into battered technology and artificial intelligence stocks.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-advance-tech-005018842.html?.tsrc=rss",
+   "published": "2026-12-15T00:50:18+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "summary_ko": [
+    "오라클의 긍정적인 실적이 기술주와 인공지능 관련주의 매수세를 자극했다고 전했다.",
+    "월스트리트의 기술주 하락 이후 미국 주가지수 선물은 소폭 상승했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "9a64e7521cfb85b2",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+   "excerpt": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/oracle-thumbs-nose-ai-bears-004647914.html?.tsrc=rss",
+   "published": "2026-12-15T00:46:47+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "summary_ko": [
+    "오라클은 AI 구축을 위해 2030년까지 자금이 완전히 마련되어 있다고 밝혔다.",
+    "다만 남은 계약 의무는 자본 지출과 매출 사이의 간극을 보여준다고 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "3d5ff57e23a9dc16",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Oracle jumps 1.5% as cloud revenue surges 80%, positive cash flow forecast",
+   "excerpt": "Oracle shares jumped 1.5% Monday after the tech giant reported better-than-expected earnings, including an 80% rise in cloud revenue, and predicted a return to positive cash flow soon.",
+   "url": "https://nypost.com/2026/12/14/business/oracle-jumps-1-5-as-cloud-revenue-surges-80-positive-cash-flow-forecast/?.tsrc=rss",
+   "published": "2026-12-15T00:30:50+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "summary_ko": [
+    "오라클은 클라우드 매출 급증을 포함한 예상을 웃도는 실적을 발표했다고 다뤘다.",
+    "이로 인해 주가가 상승했으며, 긍정적인 현금 흐름 전환을 전망했다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "5c2dd075698160c7",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Wells Fargo Slashes Coinbase Price Target 39%, Citing Slower Crypto Trading",
+   "excerpt": "Wells Fargo (NYSE: WFC) lowered its price targets on Coinbase (NASDAQ: $COIN), Robinhood Markets (NASDAQ: $HOOD) an...",
+   "url": "https://www.cryptoprowl.com/releases/wells-fargo-slashes-coinbase-price-target-39-citing-slower-crypto-trading-8387?.tsrc=rss",
+   "published": "2026-12-15T00:25:00+00:00",
+   "tickers": [
+    "COIN",
+    "HOOD"
+   ],
+   "summary_ko": [
+    "웰스파고는 암호화폐 거래 둔화를 이유로 코인베이스 등의 목표주가를 하향 조정했다고 밝혔다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "b7c95cea47975c77",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nvidia Trades at Just 12 Times Its Run Rate Earnings. Here's What the Market Is Afraid Of.",
+   "excerpt": "At 12 times run rate earnings, investors are being paid to take on a lot of uncertainty.",
+   "url": "https://www.fool.com/investing/2026/12/14/nvidia-trades-at-just-12-times-its-run-rate-earnings-here-s-what-the-market-is-afraid-of/?.tsrc=rss",
+   "published": "2026-12-15T00:24:02+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아가 런레이트 이익의 12배 수준에서 거래되고 있다고 전했다.",
+    "현재 주가 수준에서 투자자들은 많은 불확실성을 감수해야 하는 상황이라고 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "74ef3c99de57cc08",
    "kind": "news",
@@ -15,6 +105,23 @@
    ],
    "summary_ko": [
     "코스트코에서 구입한 골드이글의 가치가 하락한 상황과 관련 세금 규정을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "986a585ecf518b1a",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Could Coinbase Actually Climb 65%? Or Is Goldman Sachs Totally Wrong?",
+   "excerpt": "Key TakeawaysGoldman Sachs kept its Buy rating on Coinbase on Dec. 4 but cut its price target to $156 from $181.",
+   "url": "https://www.tikr.com/blog/could-coinbase-actually-climb-65-or-is-goldman-sachs-totally-wrong?ref=yahoofinance&tlnk=yf-261214-jrw4w46m&.tsrc=rss",
+   "published": "2026-12-15T00:21:15+00:00",
+   "tickers": [
+    "COIN"
+   ],
+   "summary_ko": [
+    "골드만삭스는 코인베이스에 대한 매수 의견을 유지하면서도 목표주가를 낮췄다고 다뤘다."
    ],
    "tone": "neu"
   },
@@ -38,6 +145,24 @@
    "tone": "neu"
   },
   {
+   "id": "ea7862032ff1eb99",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Shopify (SHOP) Rolls Out 25 International Storefronts For Shopify Plus",
+   "excerpt": "Shopify (NasdaqGS:SHOP) has introduced new international commerce tools for Shopify Plus clients focused on multi-market and B2B selling. The rollout includes expansion stores for separate country or regional storefronts and support for up to 25 custom headless storefronts. Shopify Plus users gain access to unlimited B2B catalogs, along with centralized controls for pricing, currencies, tax compliance, and localized content. These Shopify Plus international upgrades reshape how larger brands...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-rolls-25-international-001530206.html?.tsrc=rss",
+   "published": "2026-12-15T00:15:30+00:00",
+   "tickers": [
+    "SHOP"
+   ],
+   "summary_ko": [
+    "쇼피파이는 쇼피파이 플러스 고객을 위한 새로운 국제 커머스 도구를 출시했다고 밝혔다.",
+    "다중 시장 및 B2B 판매에 초점을 맞춘 다양한 확장 기능이 포함되었다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
    "id": "e8517b9e78a598ef",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -55,6 +180,59 @@
    "tone": "pos"
   },
   {
+   "id": "146833fd8ec905a3",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Microsoft (MSFT) Said An Internal Glitch Caused Its Azure Storage Outage",
+   "excerpt": "Microsoft (NasdaqGS:MSFT) experienced a multi region Azure Storage outage traced to an internal agent glitch, rather than a cyberattack. The disruption affected customers across several cloud regions before services were restored, raising fresh questions about Azure Storage resilience. Microsoft engineers identified the faulty internal component as the source of the incident and began adjustments to help prevent a recurrence. The Azure Storage outage tied to an internal agent fault is only...",
+   "url": "https://finance.yahoo.com/technology/articles/microsoft-msft-said-internal-glitch-001306188.html?.tsrc=rss",
+   "published": "2026-12-15T00:13:06+00:00",
+   "tickers": [
+    "MSFT"
+   ],
+   "summary_ko": [
+    "마이크로소프트는 내부 에이전트 결함으로 인해 Azure 스토리지 중단이 발생했다고 밝혔다.",
+    "사이버 공격이 아니며 엔지니어들이 재발 방지를 위한 조치에 나섰다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "1e634f6cc0263389",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Is FSD Subscription Expansion Altering The Investment Case For Tesla (TSLA)?",
+   "excerpt": "Tesla has added China to the list of markets eligible for its monthly Full Self-Driving subscription and is preparing to roll out FSD Supervised to four Latin American countries, extending its shift toward software and recurring revenue beyond its core vehicle sales. The move gives Tesla another way to monetize its installed base at a time when China vehicle demand has been under pressure, which may increase the relative importance of software margins and usage based income in the overall...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/fsd-subscription-expansion-altering-investment-001237964.html?.tsrc=rss",
+   "published": "2026-12-15T00:12:37+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "테슬라는 중국 등으로 월간 완전자율주행 구독 서비스를 확대하고 있다고 밝혔다.",
+    "소프트웨어 및 반복 매출 비중을 높여 핵심 차량 판매를 보완하려는 움직임이라고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "576f60616527fc90",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Walmart (WMT) Hit With $535 Million India Penalty Threat And $3 Billion Suit",
+   "excerpt": "Walmart (NasdaqGS:WMT) faces twin legal challenges involving its Indian unit Myntra and separate tariff refund claims in the US. India's Enforcement Directorate has reportedly proposed a penalty of about $535 million against Myntra for alleged breaches of e-commerce rules. In the US, Walmart is being sued for allegedly retaining nearly $3 billion in tariff refunds instead of passing them back to shoppers. These parallel Myntra penalties and US tariff refund claims deserve to be weighed...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-hit-535-million-001228225.html?.tsrc=rss",
+   "published": "2026-12-15T00:12:28+00:00",
+   "tickers": [
+    "WMT"
+   ],
+   "summary_ko": [
+    "월마트는 인도 법인과 관련된 잠재적 벌금 및 미국 내 관세 환급 소송에 직면했다고 밝혔다."
+   ],
+   "tone": "neg"
+  },
+  {
    "id": "2e842663cf8a7715",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -70,6 +248,40 @@
     "오라클은 강한 수요에도 불구하고 대규모 자본 지출과 부채 증가로 마진 압박이 있을 것이라고 경고했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "1e702beb150f5fc1",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Forget U.S. Exporters: Nike Has the Most Riding on Trump’s Vietnam Deal",
+   "excerpt": "Key TakeawaysVietnam will cut its tariffs on U. S.",
+   "url": "https://www.tikr.com/blog/forget-u-s-exporters-nike-has-the-most-riding-on-trumps-vietnam-deal?ref=yahoofinance&tlnk=yf-261214-7v23g5rr&.tsrc=rss",
+   "published": "2026-12-15T00:06:36+00:00",
+   "tickers": [
+    "NKE"
+   ],
+   "summary_ko": [
+    "베트남이 미국에 대한 관세를 인하할 예정인 가운데 나이키가 베트남 협상에 큰 영향을 받는다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "ec9b778d91bda28d",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "AI Is at “the Cusp of Recursive Self-Improvement,” Says Micron’s CEO. He Needs That to Keep Demand Running Hot",
+   "excerpt": "Key TakeawaysMicron Technology (MU) CEO Sanjay Mehrotra believes recursive self-improvement in AI could become another major driver of memory demand. Sandisk (SNDK) saw its data center revenue surge 61% sequentially, while Lam Research (LRCX) reported 62% year-over-year systems revenue growth.",
+   "url": "https://www.tikr.com/blog/ai-is-at-the-cusp-of-recursive-self-improvement-says-microns-ceo-he-needs-that-to-keep-demand-running-hot?ref=yahoofinance&tlnk=yf-261214-3x3p6v9j&.tsrc=rss",
+   "published": "2026-12-15T00:06:27+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "마이크론 CEO는 AI의 재귀적 자기 개선이 메모리 수요의 주요 동력이 될 수 있다고 언급했다고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "12eed1135f08ab75",
@@ -147,6 +359,40 @@
    "tone": "neg"
   },
   {
+   "id": "6f23801bd8859aa0",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Could Rivian Actually Climb 85% After Its AI Day Selloff? Or Is Stifel Totally Wrong?",
+   "excerpt": "Key TakeawaysRivian stock is 47% below its 52-week high, and Stifel reiterated its Buy rating and $22 price target after the company’s Autonomy & AI Day. Stifel’s case rests on R2 orders turning into sales and on self-driving features winning Rivian market share.",
+   "url": "https://www.tikr.com/blog/could-rivian-actually-climb-85-after-its-ai-day-selloff-or-is-stifel-totally-wrong?ref=yahoofinance&tlnk=yf-261214-855gmwx5&.tsrc=rss",
+   "published": "2026-12-14T23:38:27+00:00",
+   "tickers": [
+    "RIVN"
+   ],
+   "summary_ko": [
+    "스티펠은 자율주행 및 AI 데이 이후 리비안에 대해 매수 의견과 목표주가를 유지했다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "56cf59ef91aa0f4f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "77% Upside for Oracle? Morgan Stanley Thinks So, and Here’s How",
+   "excerpt": "Key TakeawaysMorgan Stanley cut its Oracle target to $175 from $180 on Dec. 14, which is still 77% above the stock’s close that day.",
+   "url": "https://www.tikr.com/blog/77-upside-for-oracle-morgan-stanley-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261214-v67x7f6c&.tsrc=rss",
+   "published": "2026-12-14T23:38:12+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "summary_ko": [
+    "모건스탠리는 오라클의 목표주가를 하향 조정했으나 여전히 큰 상승 여력이 있다고 보았다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
    "id": "f09818f1538fce35",
    "kind": "youtube",
    "source": "Yahoo Finance",
@@ -216,6 +462,23 @@
     "오라클의 대규모 AI 인프라 투자로 인해 주가가 최고점에서 하락했다고 언급했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "b60f447ca8ce90d6",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Micron Has Tumbled Since June: Why Rosenblatt Still Sees 157% Upside",
+   "excerpt": "Key TakeawaysRosenblatt kept its Buy rating and $1,900 target on Micron on Dec. 14, 157% above that day’s close, after a string of other firms cut their targets.",
+   "url": "https://www.tikr.com/blog/micron-has-tumbled-since-june-why-rosenblatt-still-sees-157-upside?ref=yahoofinance&tlnk=yf-261214-38gvv4qh&.tsrc=rss",
+   "published": "2026-12-14T23:21:22+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "로젠블랫은 목표주가 하향 조정 물결 속에서도 마이크론에 대한 매수 의견과 목표주가를 유지했다고 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "f878c50856a8298d",
@@ -2472,6 +2735,24 @@
     "테슬라의 로보택시 확장 가능성을 다뤘다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "0d98fc565560bbdb",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "1 Analyst Sees Micron at $760. Another Sees $3,000. Why December 17 Will Be a Make-or-Break Day for MU Stock.",
+   "excerpt": "Analysts' MU stock targets range from $760 to $3,000 on memory boom fears, and its Dec. 17 earnings will show who's right.",
+   "url": "https://www.barchart.com/story/news/9277482/1-analyst-sees-micron-at-760-another-sees-3-000-why-december-17-will-be-a-make-or-break-day-for-mu-stock?.tsrc=rss",
+   "published": "2026-12-14T18:39:05+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "애널리스트들의 마이크론(MU) 주가 목표치가 760달러에서 3,000달러까지 엇갈린다고 다뤘다.",
+    "다가오는 12월 17일 실적 발표가 이러한 전망의 당위성을 가를 중요한 날이 될 것이라고 보도했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "3e1421d763ba34d6",
@@ -74152,186 +74433,6 @@
    ],
    "summary_ko": [
     "미국과 한국 간의 관세 논의가 반도체 및 프리미엄 AI 칩 리더들에 미치는 영향을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "ba09cf6764fd3080",
-   "kind": "youtube",
-   "source": "Schwab Network",
-   "author": "Schwab Network",
-   "title": "Ted Weisberg Sees Opportunities in META, CRWV, CME & VIX as Big Tech Takes Beating",
-   "excerpt": "Seaport Securities' Ted Weisberg sees a stark reversal from last year as Big Tech struggles and market volatility \"just gets worse and worse.\" He highlights the VIX and CME Group (CME) as ways to capitalize on volatility while identifying CoreWeave (CRWV) and Meta Platforms (META) as potential year-end buying opportunities amid tax-loss selling, citing their long-term appeal. ======== Schwab Network ======== Empowering every investor and trader, every market day. Subscribe to the Market Minute newsletter - Download the iOS app - Download the Amazon Fire Tv App - Watch on Sling - Watch on Vizio - Watch on DistroTV - Follow us on X – Follow us on Facebook – Follow us on LinkedIn - About Schwab Network: #meta #coreweave #volatility #economy #finance #investing #marketnews #stock #stockmarket ",
-   "url": "https://www.youtube.com/watch?v=TtHqF41gMLw",
-   "published": "2026-12-08T01:00:23+00:00",
-   "tickers": [
-    "AMZN",
-    "META"
-   ],
-   "summary_ko": [
-    "Ted Weisberg는 빅테크 부진과 시장 변동성 속에서도 META와 CRWV 등을 주목했다.",
-    "그는 VIX와 CME 그룹을 통해 변동성을 활용할 수 있다고 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "6857be471c53c7b1",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Review & Preview: Tech Turbulence",
-   "excerpt": "Tesla and Nvidia led the market lower. Plus, SpaceX stock hits a key milestone.",
-   "url": "https://finance.yahoo.com/m/bce99cd8-1712-3f6c-b5b3-c81ff860c060/review-%26-preview%3A-tech.html?.tsrc=rss",
-   "published": "2026-12-08T00:55:00+00:00",
-   "tickers": [
-    "NVDA",
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라와 엔비디아가 시장 하락세를 주도했으며 스페이스X 주식은 주요 이정표에 도달했다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "8021a6d907198e76",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Jensen Huang’s Nvidia Stake Has Lost $81 Billion Since October. He Hasn’t Sold a Share on the Market Since March",
-   "excerpt": "Key TakeawaysJensen Huang’s Nvidia shares were worth $81. 46 billion less at the Nov.",
-   "url": "https://www.tikr.com/blog/jensen-huangs-nvidia-stake-has-lost-82-billion-since-october-he-hasnt-sold-a-share-on-the-market-since-march?ref=yahoofinance&tlnk=yf-261207-q3j9jmp9&.tsrc=rss",
-   "published": "2026-12-08T00:50:16+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "젠슨 황의 엔비디아 지분 가치가 10월 이후 큰 폭으로 감소했다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "414b42784a7167de",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines.",
-   "excerpt": "The chip giant's stock is cheaper than when I called it a buy last month, and I like it less.",
-   "url": "https://www.fool.com/investing/2026/12/07/nvidia-stock-has-lost-about-45-since-its-october-record-here-s-why-i-m-staying-on-the-sidelines/?.tsrc=rss",
-   "published": "2026-12-08T00:38:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 주가가 10월 최고가 대비 약 45% 하락했다고 언급했다.",
-    "작성자는 주가가 더 저렴해졌음에도 불구하고 관망세를 유지하겠다는 입장을 밝혔다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "127432d21594b1a1",
-   "kind": "youtube",
-   "source": "Financial Education",
-   "author": "Financial Education",
-   "title": "They are Panic Selling at any price‼️",
-   "excerpt": "✅ Join My Private Stock & apply here → ❤️ Support the Channel & See Weekly Buys on Patreon 🔑 Grab Your Free Workshops. Pick the topic most relevant to your investing journey and dive in → __________________ SOCIALS: IG: X: FB: My Jeremy Lefebvre website 1000XStocks Instagram link 1000XStocks X link This is a Jeremy Lefebvre Production | Financial Education with Jeremy Lefebvre | Stock Market Investing | Stocks to Watch | Nasdaq | Tech Stocks | Tesla | Palantir | Nvidia | Jeremy Lefebvre Portfolio | Jeremy Lefebvre Private Stock Group Financial Education, Created by Jeremy Lefebvre",
-   "url": "https://www.youtube.com/watch?v=P0Rv65QwVGk",
-   "published": "2026-12-08T00:37:59+00:00",
-   "tickers": [
-    "NVDA",
-    "TSLA",
-    "PLTR"
-   ],
-   "summary_ko": [
-    "시장에서 공포 매도가 발생하고 있는 상황을 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "2e6c786351d92ef5",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Alphabet’s 15x P/E Is Seriously Boosted by Its Anthropic and SpaceX Stakes. Here’s What the Business Actually Trades at",
-   "excerpt": "Key TakeawaysSpaceX and Anthropic both fell on Monday, and their quarter-end prices flow straight into Alphabet’s earnings. Stake gains added a net $8.",
-   "url": "https://www.tikr.com/blog/alphabets-15x-p-e-is-seriously-boosted-by-its-anthropic-and-spacex-stakes-heres-what-the-business-actually-trades-at?ref=yahoofinance&tlnk=yf-261208-qqg7g8gr&.tsrc=rss",
-   "published": "2026-12-08T00:35:18+00:00",
-   "tickers": [
-    "GOOGL"
-   ],
-   "summary_ko": [
-    "알파벳의 P/E 비율이 앤트로픽과 스페이스X 지분 가치의 영향을 받았다고 분석했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "51a78a65412d0bbb",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Eli Lilly’s CEO says it can roll out a new obesity drug every year for 4-5 years — and an experimental one beat Zepbound",
-   "excerpt": "In new data, patients on retatrutide lost significantly more weight than those on Zepbound.",
-   "url": "https://finance.yahoo.com/healthcare/articles/eli-lilly-ceo-says-roll-003500856.html?.tsrc=rss",
-   "published": "2026-12-08T00:35:00+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "summary_ko": [
-    "일라이 릴리 CEO는 향후 4~5년간 매년 새로운 비만 치료제를 출시할 수 있다고 밝혔다.",
-    "실험용 신약인 레타트루티드가 새로운 데이터에서 제프바운드보다 더 큰 체중 감량 효과를 보였다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "fdb4ebb9500adad6",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Berkshire Hathaway Sold Its Costco Stake in 2020. Charlie Munger Kept His Own Shares and Said, ‘I’m Never Going to Sell a Share.’ Costco Just Paid Holders a $30 Special Dividend, Twice the Size of the Last One",
-   "excerpt": "Charlie Munger called himself \"a total addict\" of Costco and vowed never to sell. On Dec. 4, Costco paid holders a $30-a-share special dividend, twice its last one. Here is what that meant for 100 shares, and what to watch when Costco reports Thursday.",
-   "url": "https://247wallst.com/investing/2026/12/07/berkshire-hathaway-sold-its-costco-stake-in-2020-charlie-munger-kept-his-own-shares-and-said-im-never-going-to-sell-a-share-costco-just-paid-holders-a-30-special-dividend-twice-the-size-of/?.tsrc=rss",
-   "published": "2026-12-08T00:33:23+00:00",
-   "tickers": [
-    "COST"
-   ],
-   "summary_ko": [
-    "버크셔 해서웨이는 2020년 코스트코 지분을 매각했으나, 찰리 멍거는 보유 지분을 팔지 않겠다고 밝혔었다.",
-    "코스트코가 이전보다 두 배 늘어난 주당 30달러의 특별 배당을 지급했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "2ec602b627d8832f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "'Big Short' Investor Michael Burry Was Right to Doubt Nvidia's Filing Weeks Ago. Should You Sell?",
-   "excerpt": "The \"Big Short\" investor agreed that Nvidia's slow paperwork looked suspicious. The company's own disclosure has since given new weight to his skepticism.",
-   "url": "https://www.fool.com/investing/2026/12/07/big-short-investor-michael-burry-was-right-to-doubt-nvidia-s-filing-weeks-ago-should-you-sell/?.tsrc=rss",
-   "published": "2026-12-08T00:33:13+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "빅숏 투자자 마이클 버리가 엔비디아의 서류 제출 지연에 대해 의문을 제기한 것이 타당했다고 다뤘다.",
-    "회사의 자체 공시로 인해 그의 회의론에 새로운 무게가 실리고 있다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "2bec7978436af6cb",
-   "kind": "youtube",
-   "source": "CNBC Television",
-   "author": "CNBC Television",
-   "title": "Nvidia lawyer Tim Teter's transcript to House committees contradicts Huang's testimony",
-   "excerpt": "The transcript of Nvidia general counsel Tim Teter’s testimony about CEO Jensen Huang to two House committee leaders was released on Monday. CNBC’s Megan Cassella has the details.",
-   "url": "https://www.youtube.com/watch?v=e1ed56p9c2Y",
-   "published": "2026-12-08T00:30:38+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 법률 고문 팀 테터의 하원 위원회 증언 녹취록이 공개되었다.",
-    "해당 녹취록은 젠슨 황 CEO의 증언과 상충되는 내용을 담고 있다고 다뤘다."
    ],
    "tone": "neu"
   }
