@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:00:37.092263+00:00",
+ "updated": "2026-12-16T07:30:29.750357+00:00",
  "trends": [
   {
    "ticker": "QBTS",
@@ -51,13 +51,6 @@
    "ratio": 4.0
   },
   {
-   "ticker": "SBUX",
-   "name_ko": "스타벅스",
-   "mentions_24h": 10,
-   "mentions_prev_24h": 3,
-   "ratio": 3.33
-  },
-  {
    "ticker": "RGTI",
    "name_ko": "리게티",
    "mentions_24h": 9,
@@ -88,16 +81,16 @@
   {
    "ticker": "NET",
    "name_ko": "클라우드플레어",
-   "mentions_24h": 44,
-   "mentions_prev_24h": 18,
-   "ratio": 2.44
+   "mentions_24h": 43,
+   "mentions_prev_24h": 19,
+   "ratio": 2.26
   },
   {
-   "ticker": "UNH",
-   "name_ko": "유나이티드헬스",
-   "mentions_24h": 8,
+   "ticker": "SBUX",
+   "name_ko": "스타벅스",
+   "mentions_24h": 9,
    "mentions_prev_24h": 4,
-   "ratio": 2.0
+   "ratio": 2.25
   },
   {
    "ticker": "ABNB",
@@ -128,6 +121,13 @@
    "ratio": 1.57
   },
   {
+   "ticker": "INTC",
+   "name_ko": "인텔",
+   "mentions_24h": 15,
+   "mentions_prev_24h": 10,
+   "ratio": 1.5
+  },
+  {
    "ticker": "HOOD",
    "name_ko": "로빈후드",
    "mentions_24h": 6,
@@ -142,6 +142,13 @@
    "ratio": 1.5
   },
   {
+   "ticker": "NVDA",
+   "name_ko": "엔비디아",
+   "mentions_24h": 181,
+   "mentions_prev_24h": 125,
+   "ratio": 1.45
+  },
+  {
    "ticker": "AMZN",
    "name_ko": "아마존",
    "mentions_24h": 69,
@@ -149,17 +156,10 @@
    "ratio": 1.44
   },
   {
-   "ticker": "NVDA",
-   "name_ko": "엔비디아",
-   "mentions_24h": 179,
-   "mentions_prev_24h": 126,
-   "ratio": 1.42
-  },
-  {
-   "ticker": "INTC",
-   "name_ko": "인텔",
-   "mentions_24h": 14,
-   "mentions_prev_24h": 10,
+   "ticker": "UNH",
+   "name_ko": "유나이티드헬스",
+   "mentions_24h": 7,
+   "mentions_prev_24h": 5,
    "ratio": 1.4
   },
   {
@@ -226,18 +226,18 @@
    "ratio": 1.14
   },
   {
+   "ticker": "BAC",
+   "name_ko": "뱅크오브아메리카",
+   "mentions_24h": 21,
+   "mentions_prev_24h": 19,
+   "ratio": 1.11
+  },
+  {
    "ticker": "NFLX",
    "name_ko": "넷플릭스",
    "mentions_24h": 15,
    "mentions_prev_24h": 14,
    "ratio": 1.07
-  },
-  {
-   "ticker": "BAC",
-   "name_ko": "뱅크오브아메리카",
-   "mentions_24h": 21,
-   "mentions_prev_24h": 20,
-   "ratio": 1.05
   },
   {
    "ticker": "TSM",
