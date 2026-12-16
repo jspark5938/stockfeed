@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-16T03:42:42.442060+00:00",
+ "updated": "2026-12-16T04:00:40.667956+00:00",
  "posts": [
+  {
+   "id": "15e80952cf64f64f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Netflix is betting big on something subscribers barely watch",
+   "excerpt": "Netflix’s co-CEO pointed to a telling detail days before the World Cup reports. It says a lot about where your monthly payment goes.",
+   "url": "https://www.thestreet.com/investing/netflix-live-sports-bet-subscribers-pay?.tsrc=rss",
+   "published": "2026-12-16T03:47:00+00:00",
+   "tickers": [
+    "NFLX"
+   ],
+   "summary_ko": [
+    "넷플릭스의 공동 CEO가 월드컵 보도 직전에 의미 있는 세부 사항을 언급했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "99779f66d25cddc9",
    "kind": "news",
@@ -160,6 +177,24 @@
    ],
    "summary_ko": [
     "마이클 베리는 서버 감가상각 방식과 관련해 하이퍼스케일러들의 비용 과소평가 가능성을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "3098d69af837d0ad",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "‘Good Buy Signal’: Ross Gerber Sees Potential Opportunity as Nvidia Stock Crashes to 19-Month Low",
+   "excerpt": "Investor Ross Gerber said Tuesday that it is typically a good sign to buy when sentiment sours, as investors dump Nvidia Corp. (NASDAQ:NVDA) shares to their lowest level in more than a year and a half. Barron’s Closes Its Nvidia Call Barron’s told readers it is closing out its recommendation to buy shares in the “GPU giant” and will re-evaluate when the stock hits $100, according to a post on X by CNBC’s Carl Quintanilla. “It’s time to admit defeat—and our mistakes,” Barron’s said, just days ear",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/good-buy-signal-ross-gerber-024211940.html?.tsrc=rss",
+   "published": "2026-12-16T02:42:11+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "투자자 로스 거버는 엔비디아 주가 하락이 매수 기회일 수 있다고 주장했다.",
+    "배런스는 엔비디아 매수 추천을 철회하고 100달러 도달 시 재평가하겠다고 밝혔다."
    ],
    "tone": "neu"
   },
@@ -1736,6 +1771,23 @@
     "아마존 등이 AI 수요에 힘입어 성장 잠재력을 지니고 있다고 전했다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "2f2c015258793ca8",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Stocks Settle Lower on the Prospects of Higher Interest Rates",
+   "excerpt": "The S&P 500 Index ($SPX ) (SPY ) closed down -1.30% on Tuesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -1.62%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -0.86%. December E-mini S&P futures (ESZ26 ) fell -1.26%, and December E-mini Nasdaq futures...",
+   "url": "https://www.barchart.com/story/news/9298987/stocks-settle-lower-on-the-prospects-of-higher-interest-rates?.tsrc=rss",
+   "published": "2026-12-15T21:37:56+00:00",
+   "tickers": [
+    "QQQ"
+   ],
+   "summary_ko": [
+    "금리 인상 전망의 영향으로 S&P 500과 다우존스 등 주요 주가지수가 하락 마감했다고 다뤘다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "6d2dce152fe43200",
@@ -75277,41 +75329,6 @@
     "한 전문가가 칩 밀수 의혹을 이유로 엔비디아 CEO의 해임을 주장했다고 방송에서 전했다."
    ],
    "tone": "neg"
-  },
-  {
-   "id": "8671e30bad267951",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "RBC Just Cut Its Oracle Target From $165 to $100. Is the Bad News Priced In?",
-   "excerpt": "Key TakeawaysRBC Capital cut its Oracle price target to $100 from $165 on Dec. 8 and kept its Sector Perform rating.",
-   "url": "https://www.tikr.com/blog/rbc-just-cut-its-oracle-target-from-165-to-100-is-the-bad-news-priced-in?ref=yahoofinance&tlnk=yf-261209-83vx7v97&.tsrc=rss",
-   "published": "2026-12-09T03:52:20+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "RBC 캐피털이 오라클의 목표주가를 165달러에서 100달러로 낮췄다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "b1b6841181c61100",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Robinhood Brings Crypto Perpetual Futures To US Users With Up To 10X Bitcoin And Ethereum Leverage Limit",
-   "excerpt": "The launch comes 10 weeks after Robinhood introduced the product at its HOOD Summit in Houston in September.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/hood-stock-robinhood-crypto-perpetual-futures-us-launch-bitcoin/cN5j1f4R9vB?.tsrc=rss",
-   "published": "2026-12-09T03:45:39+00:00",
-   "tickers": [
-    "HOOD"
-   ],
-   "summary_ko": [
-    "로빈후드가 미국 사용자들을 대상으로 암호화폐 무기한 선물 거래를 출시했다고 전했다.",
-    "해당 상품은 비트코인과 이더리움에 대해 최대 10배의 레버리지 한도를 제공한다고 언급했다."
-   ],
-   "tone": "neu"
   }
  ]
 }
