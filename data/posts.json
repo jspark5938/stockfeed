@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-16T06:00:40.334057+00:00",
+ "updated": "2026-12-16T06:30:31.397901+00:00",
  "posts": [
+  {
+   "id": "79b9d55b091e1478",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "MSTR Stock Crashes To 52-Week Low, Strategy Reconsiders $6B STRC Issuance: ‘We Did Over-Issue’",
+   "excerpt": "Last week, Strategy spent about 13 times more on STRC than Bitcoin, mostly on its MSTR shares.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/mstr-stock-crashes-to-52-week-low-strategy-strc-issuance-we-did-over-issue/cN56C0GRaR0?.tsrc=rss",
+   "published": "2026-12-16T06:18:56+00:00",
+   "tickers": [
+    "MSTR"
+   ],
+   "summary_ko": [
+    "MSTR 주가가 52주 신저가로 급락했으며, 회사는 STRC 발행 규모를 재고하고 과도한 발행을 인정했다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "9c2966d2cfa7bd32",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
+   "excerpt": "Morningstar cites wide competitive advantages, attractive valuations and earnings potential.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/msft-googl-cat-mdlz-bac-schw-6-discounted-blue-chip-giants-for-2027/cN56CTQRaRi?.tsrc=rss",
+   "published": "2026-12-16T06:03:27+00:00",
+   "tickers": [
+    "MSFT",
+    "GOOGL",
+    "BAC"
+   ],
+   "summary_ko": [
+    "월스트리트가 2027년을 대비해 할인된 대형 우량주 6개를 간과하고 있다고 분석가가 전했다.",
+    "모닝스타는 넓은 경쟁 우위와 매력적인 밸류에이션 및 이익 잠재력을 언급했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "238181f114cad228",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "MU, SKHY, SNDK Rise Overnight Ahead Of Micron Earnings: Sam Altman Says AI Could Make ‘Lots Of Cheap RAM’",
+   "excerpt": "Elon Musk sees signs of cheaper RAM, although Omdia expects DRAM prices to rise another 30% in 2027 before falling in 2028.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/mu-skhy-sndk-micron-earnings-sam-altman-ai-cheap-ram/cN56yuvRaRL?.tsrc=rss",
+   "published": "2026-12-16T05:56:47+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "마이크론 실적 발표를 앞두고 관련 종목들이 상승했으며, AI가 저렴한 램을 만들 수 있다고 샘 알트먼이 언급했다.",
+    "일론 머스크도 램 가격 인하 조짐을 언급했으나, 옴디아는 2027년에 DRAM 가격이 오른 뒤 2028년에 하락할 것으로 전망했다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "d815f2d6bbe8a55f",
    "kind": "news",
@@ -193,6 +248,24 @@
     "막대한 지출과 부채, 고객 집중도에 대한 경고가 이어졌다고 언급했다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "38f42b3e444971ae",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Strategy’s Bitcoin floor price risks and what could trigger forced selling",
+   "excerpt": "Investing.com -- Strategy Inc (MSTR) said on Dec 15, 2026 that it cut its Bitcoin price floor to $16,152 from an annual peak of $25,414. The floor is the Bitcoin price at which its holdings plus cash still cover its obligations. The company got there through \"capital management\", meaning it reduced capital and debt obligations (Dec 15, 2026).",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-bitcoin-floor-price-risks-050510661.html?.tsrc=rss",
+   "published": "2026-12-16T05:05:10+00:00",
+   "tickers": [
+    "MSTR"
+   ],
+   "summary_ko": [
+    "Strategy Inc는 비트코인 가격 하한선을 하향 조정했다고 밝혔다.",
+    "해당 하한선은 보유 자산과 현금으로 채무를 충당할 수 있는 비트코인 가격을 의미한다고 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "43a08869a1a12961",
@@ -75326,40 +75399,6 @@
     "미국의 엔비디아 블랙웰 중국 판매 차단 움직임과 AI 칩 우려를 다뤘다."
    ],
    "tone": "neg"
-  },
-  {
-   "id": "510806cdb1a9ca23",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "ASML Stock And 2 Chip Equipment Picks As US Export Rules Tighten",
-   "excerpt": "Washington is quietly redrawing the map for advanced chips, and the latest US defense bill puts semiconductor equipment makers in the spotlight. Export limits on AI hardware to China could reshape who supplies the world’s most advanced fabs, creating both pressure and potential openings. This article explains what that shift might mean and profiles 3 stocks from the screener that are directly exposed to this news. The three stocks highlighted below are just a sample from this theme, while the...",
-   "url": "https://finance.yahoo.com/technology/articles/asml-stock-2-chip-equipment-061649786.html?.tsrc=rss",
-   "published": "2026-12-09T06:16:49+00:00",
-   "tickers": [
-    "ASML"
-   ],
-   "summary_ko": [
-    "미국의 대중국 AI 하드웨어 수출 제한이 반도체 장비 제조사에 미치는 영향을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "1b1bf6c1f229f32e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Trump Says Nvidia “Is (Was!) Perhaps the Most Important Company in the World.” Here’s What Its Multiple Says",
-   "excerpt": "Key TakeawaysPresident Trump praised Sen. Ted Cruz for defending Nvidia, but put it in the past tense as perhaps the world’s most important company.",
-   "url": "https://www.tikr.com/blog/trump-says-nvidia-is-was-perhaps-the-most-important-company-in-the-world-heres-what-its-multiple-says?ref=yahoofinance&tlnk=yf-261209-6ph3pr7m&.tsrc=rss",
-   "published": "2026-12-09T06:02:27+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "트럼프가 엔비디아를 언급하며 과거의 중요성에 대해 발언했다고 전했다."
-   ],
-   "tone": "neu"
   }
  ]
 }
