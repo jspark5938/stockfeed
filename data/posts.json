@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-16T02:30:28.511229+00:00",
+ "updated": "2026-12-16T03:00:37.482605+00:00",
  "posts": [
+  {
+   "id": "111838ab7f396073",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Amazon & Meta shares could rise before their free cash flow rebounds",
+   "excerpt": "Evercore’s Mark Mahaney sees a potential turning point for internet stocks if investors gain confidence that heavy AI spending will eventually pay off.",
+   "url": "https://www.thestreet.com/investing/amazon-meta-shares-could-rise-before-their-free-cash-flow-rebounds?.tsrc=rss",
+   "published": "2026-12-16T02:56:41+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "summary_ko": [
+    "에버코어의 마크 매해니는 인공지능 투자 성과에 대한 신뢰가 회복되면 인터넷 주식이 반등할 수 있다고 전망했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "602db73fb72463a1",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Dow Jones Futures: Techs Rise After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
+   "excerpt": "Another solid open fizzled, with the Dow Jones and Nvidia setting fresh lows. Anthropic and Cloudflare were winners.",
+   "url": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures%3A-techs-rise.html?.tsrc=rss",
+   "published": "2026-12-16T02:47:26+00:00",
+   "tickers": [
+    "NVDA",
+    "NET"
+   ],
+   "summary_ko": [
+    "기술주가 상승세를 보였으나 다우존스와 엔비디아는 새로운 최저점을 기록했다고 전했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "7f2c3d723762aa66",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Michael Burry Says 2027 Bear Market Warning ‘Sounds Familiarish’ — Jim Cramer Shares 3 Rules To Survive The Rout",
+   "excerpt": "Burry uses a four-year server depreciation schedule, compared with Oracle’s six, and previously estimated hyperscalers would understate depreciation by $176 billion through 2028.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-2027-bear-market-warning-familiarish-jim-cramer-3-rules-survive-rout/cN56MA3RaRE?.tsrc=rss",
+   "published": "2026-12-16T02:45:41+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "summary_ko": [
+    "마이클 베리는 서버 감가상각 방식과 관련해 하이퍼스케일러들의 비용 과소평가 가능성을 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "90e2bcd495790cd6",
    "kind": "news",
@@ -155,6 +207,23 @@
    "summary_ko": [
     "소파이 임원들이 약 155만 달러 규모의 주식 매각 계획을 공시했다.",
     "이 소식으로 소파이 주가가 시간외 거래에서 하락했다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "2336031139853e0a",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "The AI Boom Has an Unexpected Casualty: Affordable Smartphones",
+   "excerpt": "Quick Read The AI Boom Is Driving Up Smartphone Chip and Memory Costs, Threatening to Make Affordable Phones Harder to Find. Global Smartphone Chip Shipments Could Fall 20% in 2026 as Qualcomm, MediaTek and Other Suppliers Prioritize Premium Processors and...",
+   "url": "https://finance.yahoo.com/technology/articles/ai-boom-unexpected-casualty-affordable-013004652.html?.tsrc=rss",
+   "published": "2026-12-16T01:30:04+00:00",
+   "tickers": [
+    "QCOM"
+   ],
+   "summary_ko": [
+    "인공지능 붐으로 인해 스마트폰 칩과 메모리 비용이 상승하며 저렴한 스마트폰 공급이 위협받고 있다고 보도했다."
    ],
    "tone": "neg"
   },
@@ -2217,6 +2286,23 @@
     "스트래티지의 비트코인 전략이 보통주 주주들에게 불리하게 작용할 수 있다고 경고했다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "1846ea976e006d91",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Costco Is Outlining a New Growth Plan. What That Means for COST Stock Investors Here.",
+   "excerpt": "Costco plans to expand its warehouse network to 1,000 locations by fiscal 2028, supported by strong membership growth and rising sales, although its premium valuation remains a concern.",
+   "url": "https://www.barchart.com/story/news/9297918/costco-is-outlining-a-new-growth-plan-what-that-means-for-cost-stock-investors-here?.tsrc=rss",
+   "published": "2026-12-15T20:46:00+00:00",
+   "tickers": [
+    "COST"
+   ],
+   "summary_ko": [
+    "코스트코는 2028 회계연도까지 1,000개 매장 확장을 계획하고 있으며, 높은 밸류에이션이 우려 요인으로 꼽힌다고 전했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "8d777783b7c419c8",
@@ -75277,40 +75363,6 @@
     "AI 보안에 대한 낙관론과 플랫폼 통합 기대감이 반영된 결과라고 설명했다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "ab7599cc30da3082",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Meta Is Losing AI Talent “Like Crazy” per Top VC. That’s Great News for Alphabet",
-   "excerpt": "Key TakeawaysVenture capitalist Steve Jurvetson said on 20VC today that Meta loses AI talent “like crazy” and that Google has been hiring people back. Meta can pay for an AI build it guides to $135-145 billion this year, so the researchers who use that compute are the harder thing to secure.",
-   "url": "https://www.tikr.com/blog/meta-is-losing-ai-talent-like-crazy-per-top-vc-thats-great-news-for-alphabet?ref=yahoofinance&tlnk=yf-261209-j7rph3hx&.tsrc=rss",
-   "published": "2026-12-09T02:59:59+00:00",
-   "tickers": [
-    "GOOGL"
-   ],
-   "summary_ko": [
-    "메타가 AI 인재를 잃고 있으며 알파벳이 인재를 다시 채용하고 있다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "ef0ef2c14a549247",
-   "kind": "youtube",
-   "source": "Solving The Money Problem",
-   "author": "Solving The Money Problem",
-   "title": "SpaceX CFO Responds To Tesla Merger “Fail”",
-   "excerpt": "► AG1 (FREE Welcome Kit: Vitamin D3+K2 & Travel Packs) ► My 20-year Tesla & SpaceX Valuation: ► Browse NEW Merch! ► Join Patreon: ► Subscribe on X (early access): ► UNLOCK 350+ Exclusive Videos: Want More Content? Early Access? My 20-year Tesla & SpaceX Valuation Model? Check the pinned comment! AFFILIATE DISCLOSURE: I earn a commission on every purchase made through my links. 🚀 SUPPORT THE CHANNEL ON PATREON ◆ Patreon BECOME A MEMBER OF THE CHANNEL ◆ Join CHANNEL MERCH ◆ Merch Store ◆ Don’t Bet Against Elon Mug ◆ Don’t Bet Against Elon Hat ◆ Don’t Bet Against Elon Tee ◆ Don’t Bet Against Elon Premium Hoodie AFFILIATES - Health/Wellness/Peak Performance ◆ AG1 (Comprehensive and Convenient Daily Nutrition) FREE Welcome Kit including Vitamin D3+K2 and AG1 Travel Packs AFFILIATE DISCLOSURE: I",
-   "url": "https://www.youtube.com/watch?v=fbPPmahM79g",
-   "published": "2026-12-09T02:45:38+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라와 스페이스X의 합병 실패설과 관련해 스페이스X CFO의 대응을 다뤘다."
-   ],
-   "tone": "neu"
   }
  ]
 }
