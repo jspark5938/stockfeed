@@ -1,6 +1,111 @@
 {
- "updated": "2026-12-16T09:00:36.968378+00:00",
+ "updated": "2026-12-16T09:30:30.368683+00:00",
  "posts": [
+  {
+   "id": "077037d4101f082d",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Amazon expands 30-minute delivery service to 300 US locations",
+   "excerpt": "The expanded footprint covers major metropolitan areas including Los Angeles, Chicago, Houston, Miami, Washington, DC, and Nashville.",
+   "url": "https://www.retail-insight-network.com/news/amazon-30-minute-delivery-300-us-locations/?.tsrc=rss",
+   "published": "2026-12-16T09:07:51+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "summary_ko": [
+    "아마존이 30분 배송 서비스를 미국 내 300개 지역으로 확대했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "2bb2ee643b6e7387",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Microsoft Stock Has Finished Lower in Only 10 Calendar Years. With 2026 Set to Be the 11th, History Says What Usually Came Next.",
+   "excerpt": "This year's loss looks a lot more like 2010's than 2022's, and what followed those two years was very different.",
+   "url": "https://www.fool.com/investing/2026/12/16/microsoft-stock-has-finished-lower-in-only-10-calendar-years-with-2026-set-to-be-the-11th-history-says-what-usually-came-next/?.tsrc=rss",
+   "published": "2026-12-16T09:07:02+00:00",
+   "tickers": [
+    "MSFT"
+   ],
+   "summary_ko": [
+    "마이크로소프트 주가는 캘린더 연도 기준으로 하락 마감한 해가 드물다고 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "7402d901197bc724",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Opinion: Fast Custom Chips “Could Be Very Bad for TSMC,” per a Podcast Guest. Its Moat Rests on Slow Design",
+   "excerpt": "Key TakeawaysTaiwan Semiconductor Manufacturing (TSM) could face long-term pricing pressure from faster AI-designed custom chips, according to Square Tower COO Daniel Painter. Broadcom (AVGO) reported $22.",
+   "url": "https://www.tikr.com/blog/opinion-fast-custom-chips-could-be-very-bad-for-tsmc-per-a-podcast-guest-its-moat-rests-on-slow-design?ref=yahoofinance&tlnk=yf-261216-hmqvghvc&.tsrc=rss",
+   "published": "2026-12-16T09:03:45+00:00",
+   "tickers": [
+    "AVGO",
+    "TSM"
+   ],
+   "summary_ko": [
+    "빠른 맞춤형 칩이 TSMC에 부정적일 수 있다는 주장을 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "1bc52471518c031a",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Google Unveils New Flow Agent to Expand AI Video Creation",
+   "excerpt": "The new feature allows users to create and edit AI-generated videos lasting up to 60 seconds.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/google-unveils-flow-agent-expand-090126699.html?.tsrc=rss",
+   "published": "2026-12-16T09:01:26+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "구글이 AI 동영상 제작 기능을 확장하기 위해 새로운 플로우 에이전트를 공개했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "3f733bfbbed5a4b0",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Walmart's Myntra Wins Court Relief in $535 Million India Case",
+   "excerpt": "An Indian court temporarily halts proceedings over alleged violations of foreign investment rules.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/walmarts-myntra-wins-court-relief-090101385.html?.tsrc=rss",
+   "published": "2026-12-16T09:01:01+00:00",
+   "tickers": [
+    "WMT"
+   ],
+   "summary_ko": [
+    "월마트의 민트라가 인도 법원 소송에서 일시적인 구제를 받았다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "88c4bc4f57b98f03",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "AMZN, GOOGL, ORCL, Other Cloud Stocks In Focus As Pentagon Reportedly Seeks $50B Infusion To Expand Compute Capacity",
+   "excerpt": "The Pentagon is seeking the funds mainly for compute to support AI used in combat operations, intelligence collection and analysis, The Washington Post reported.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/amzn-googl-orcl-other-cloud-stocks-in-focus-as-pentagon-reportedly-seeks-50-b-infusion-to-expand-compute-capacity/cNdGcnIRaRM?.tsrc=rss",
+   "published": "2026-12-16T08:56:14+00:00",
+   "tickers": [
+    "GOOGL",
+    "AMZN",
+    "ORCL"
+   ],
+   "summary_ko": [
+    "펜타곤이 연산 능력 확대를 위해 500억 달러 규모의 투자를 모색하고 있다고 전했다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "dc69bb804d1202f4",
    "kind": "youtube",
@@ -1142,6 +1247,23 @@
     "배런스는 엔비디아 매수 추천을 철회하고 100달러 도달 시 재평가하겠다고 밝혔다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "dede5284e3f8b779",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Oracle’s CEO Sees a “Higher Demand Environment” Than Ever as Cloud Infrastructure Revenue More Than Doubles",
+   "excerpt": "Key TakeawaysOracle’s cloud infrastructure revenue rose 146% to $10. 0 billion, ahead of the $9.",
+   "url": "https://www.tikr.com/blog/oracles-ceo-sees-a-higher-demand-environment-than-ever-as-cloud-infrastructure-revenue-more-than-doubles?ref=yahoofinance&tlnk=yf-261216-gff33328&.tsrc=rss",
+   "published": "2026-12-16T02:25:58+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "summary_ko": [
+    "오라클 CEO는 클라우드 인프라 매출이 두 배 이상 증가하며 높은 수요 환경을 보이고 있다고 밝혔다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "90e2bcd495790cd6",
@@ -75292,178 +75414,6 @@
    ],
    "summary_ko": [
     "엔비디아의 10-Q 보고서 제출 기한과 연준의 결정을 앞두고 시장 움직임을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "fd811ab74848d64b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Google releases Nano Banana 3 for enterprise creative workflows",
-   "excerpt": "The enterprise image model offers component-level editing, decomposable layers, and vector output while matching its predecessor's per-image pricing.",
-   "url": "https://www.verdict.co.uk/google-nano-banana-3-enterprise/?.tsrc=rss",
-   "published": "2026-12-09T09:26:05+00:00",
-   "tickers": [
-    "GOOGL"
-   ],
-   "summary_ko": [
-    "구글이 기업용 크리에이티브 워크플로를 위한 나노 바나나 3를 출시했다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "e94de19a9acd9412",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nscale Axes $1.65 Billion Anyscale Deal in Deepening Cash Crunch",
-   "excerpt": "Nscale Plc is dropping a $1.65 billion deal for software startup Anyscale to help alleviate a cash crunch after the British data center startup hit delays in a crucial credit backstop with Nvidia Corp. and put off its initial public offering.",
-   "url": "https://finance.yahoo.com/technology/articles/nscale-axes-1-65-billion-092442824.html?.tsrc=rss",
-   "published": "2026-12-09T09:24:42+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔스케일이 현금 경색을 완화하기 위해 애니스케일과의 16억 5천만 달러 규모 거래를 중단했다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "d27ba13fbc51ad95",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Market Chatter: Gorilla Technology Seeks $1.7 Billion Loan to Finance Nvidia AI Infrastructure in India",
-   "excerpt": "Gorilla Technology (GRRR) is seeking a $1.7 billion credit facility to finance artificial intelligen",
-   "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-gorilla-technology-seeks-092258308.html?.tsrc=rss",
-   "published": "2026-12-09T09:22:58+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "고릴라 테크놀로지가 인도 내 엔비디아 AI 인프라 자금 조달을 위해 대출을 모색 중이라고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "ef10155dee5eeb7c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Why Is BABA Up Premarket?",
-   "excerpt": "Alibaba is reportedly restructuring its business to create a new enterprise-focused AI division.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/why-is-baba-up-premarket/cN5jqOhR9wG?.tsrc=rss",
-   "published": "2026-12-09T09:21:51+00:00",
-   "tickers": [
-    "BABA"
-   ],
-   "summary_ko": [
-    "알리바바가 기업 중심의 AI 부서를 신설하기 위해 사업 구조조정에 나섰다는 보도를 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "62716d8d794d4c36",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "NOK Stock Eyes Third Straight Annual Gain: Nokia Connects The Dots On AI-Native Networks With Nvidia, SK Telecom",
-   "excerpt": "Nokia is teaming up with SK Telecom and Nvidia to test AI-RAN capabilities.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/nok-stock-eyes-third-straight-annual-gain-nokia-connects-the-dots-on-ai-native-networks-with-nvidia-sk-telecom/cN5jqBGR9v6?.tsrc=rss",
-   "published": "2026-12-09T09:19:40+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "노키아가 SK텔레콤, 엔비디아와 함께 AI-RAN 기능을 테스트하기 위해 협력한다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "36695e9dc00bcbcf",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "3 US Chip Stocks to Watch as China Export Controls Shift Fab Spending",
-   "excerpt": "Sudden legal heat around diverted Nvidia GPU servers to China has turned a niche export control story into a front-page risk for chip hardware, compliance teams and investors alike. When rules tighten, capital often looks for new corridors, and that can reshape where money, manufacturing capacity and government support flow. This article walks through three stocks exposed to these Nvidia export control headlines and explains why that matters for your portfolio decisions. The stocks covered...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/3-us-chip-stocks-watch-091244711.html?.tsrc=rss",
-   "published": "2026-12-09T09:12:44+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "중국 수출 통제와 엔비디아 GPU 서버 우회 문제로 반도체 하드웨어 업계의 리스크가 커졌다고 다뤘다.",
-    "이러한 규제 변화가 자본 흐름과 제조 역량, 정부 지원에 미치는 영향을 다루는 종목들을 소개했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "68c6db36ebf08baa",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Boeing (BA) Stock May Trade At A Discount After 737 Delay News",
-   "excerpt": "Boeing has been under pressure in recent years, and with the share price around US$163.92, investors are increasingly asking whether that valuation is still aligned with what the company is earning. After a long stretch of operational headlines, the key issue now is how the current earnings profile stacks up against the price you see on the screen. The stock has fallen 34.1% over the past 3 years, which puts the focus squarely on whether the current earnings can support even this lower share...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-ba-stock-may-trade-091126561.html?.tsrc=rss",
-   "published": "2026-12-09T09:11:26+00:00",
-   "tickers": [
-    "BA"
-   ],
-   "summary_ko": [
-    "보잉의 737 인도 지연 소식과 함께 최근 주가 하락 및 밸류에이션을 다뤘다.",
-    "현재의 이익 프로필이 낮아진 주가를 뒷받침할 수 있는지에 대한 의문을 제기했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "b08cbb9503286ef9",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Binance Is 0.2 Points From Overtaking Coinbase as Top Crypto Exchange",
-   "excerpt": "Coinbase leads Binance by just 0.2 points on BeInCrypto's daily Live Index of 55 crypto exchanges, down from 1.3 a day earlier. Who's on top today?",
-   "url": "https://beincrypto.com/binance-coinbase-top-crypto-exchange-live-index/?.tsrc=rss",
-   "published": "2026-12-09T09:05:24+00:00",
-   "tickers": [
-    "COIN"
-   ],
-   "summary_ko": [
-    "바이낸스가 일일 라이브 지수에서 코인베이스를 0.2점 차이로 바짝 추격하고 있음을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "099f3fea37c8da9b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Cloudflare and Nebius to integrate security into AI cloud",
-   "excerpt": "Native integration will embed Cloudflare's security and delivery tools directly into the Nebius Cloud console for AI workloads.",
-   "url": "https://www.verdict.co.uk/cloudflare-nebius-ai-cloud-security/?.tsrc=rss",
-   "published": "2026-12-09T09:01:45+00:00",
-   "tickers": [
-    "NET"
-   ],
-   "summary_ko": [
-    "클라우드플레어와 네비우스가 AI 클라우드 콘솔에 보안 및 전송 도구를 기본 통합할 것이라고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "3ef99d1110757498",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "TSLA Stock Slips Overnight: Retail Debates A SpaceX Selloff As The Lockup On Tesla’s Stake Ends This Month",
-   "excerpt": "Tesla's SpaceX stake, valued at $2.87 billion in September, unlocks this month.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-retail-spacex-selloff-lockup-tesla-stake-ends-this-month/cN5jpsQR9vC?.tsrc=rss",
-   "published": "2026-12-09T09:01:01+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라의 스페이스X 지분 락업 해제를 앞두고 관련 매도 가능성을 다뤘다."
    ],
    "tone": "neu"
   }
