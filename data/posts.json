@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-16T22:37:25.545444+00:00",
+ "updated": "2026-12-16T23:00:38.655508+00:00",
  "posts": [
+  {
+   "id": "6f41b834dbec445d",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Oracle wants to help pay power bills near its new data center",
+   "excerpt": "Oracle offered bill credits to families in one corner of New Mexico. What it wants in return is the bigger story.",
+   "url": "https://www.thestreet.com/technology/oracle-wants-to-help-pay-power-bills?.tsrc=rss",
+   "published": "2026-12-16T22:47:00+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "summary_ko": [
+    "오라클이 뉴멕시코 주민들에게 전기요금 크레딧을 제안한 내용을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "8ecf3cc7d92cacde",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Stock Market Today, Dec. 16: Oracle Stock Jumps Nearly 4%, Extending Its Rally as AI Cloud Demand Accelerates",
+   "excerpt": "Strong earnings and an improving growth outlook have helped restore investor confidence, but Oracle still faces a critical test in turning its massive infrastructure investments into sustainable profits.",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-oracle-stock-jumps-nearly-4-extending-its-rally-as-ai-cloud-demand-accelerates/?.tsrc=rss",
+   "published": "2026-12-16T22:40:45+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "summary_ko": [
+    "AI 클라우드 수요 가속화로 오라클 주가가 상승했다고 다뤘다.",
+    "인프라 투자를 지속 가능한 이익으로 전환하는 과제가 남았다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "d9893a296a5a543a",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "NYC lawmakers blindsided by Amazon ultimatum on controversial delivery bill: ‘There was no line in the sand’: source",
+   "excerpt": "New York City politicians were blindsided by Amazon’s bombshell ultimatum this week over the city’s controversial delivery bill, The Post has learned.",
+   "url": "https://nypost.com/2026/12/16/business/nyc-lawmakers-blindsided-by-amazon-ultimatum-on-controversial-delivery-bill/?.tsrc=rss",
+   "published": "2026-12-16T22:40:19+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "summary_ko": [
+    "아마존의 배송법 관련 통보로 뉴욕시 의원들이 당혹스러워했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "e838c4355c4dbbf5",
    "kind": "news",
@@ -19,6 +71,60 @@
    "tone": "neu"
   },
   {
+   "id": "22f33958e0632af3",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
+   "excerpt": "Just five end customers accounted for 50% of Broadcom's net revenue in fiscal 2026, up from 40% a year earlier, according to a new filing.",
+   "url": "https://finance.yahoo.com/markets/stocks/article/broadcom-partners-with-spacex-as-chipmaker-reveals-half-its-revenue-comes-from-5-customers-225402334.html?.tsrc=rss",
+   "published": "2026-12-16T22:35:56+00:00",
+   "tickers": [
+    "AVGO"
+   ],
+   "summary_ko": [
+    "브로드컴은 스페이스X와 파트너십을 맺었다고 밝혔다.",
+    "회계연도 2026년 기준 5개 고객사가 순매출의 절반을 차지한다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "539e9ca3458f87c9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "SpaceX partners with Broadcom to develop custom AI chip, Reuters reports",
+   "excerpt": "Investing.com -- SpaceX (NASDAQ:SPCX) is developing a custom artificial intelligence chip in partnership with Broadcom Inc (NASDAQ:AVGO), Reuters reported Wednesday, citing two people briefed on the plans. The initiative positions Elon Musk’s aerospace and technology firm to diversify its silicon supply chain and potentially reduce its reliance on Nvidia.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/spacex-partners-broadcom-develop-custom-223311851.html?.tsrc=rss",
+   "published": "2026-12-16T22:33:11+00:00",
+   "tickers": [
+    "NVDA",
+    "AVGO"
+   ],
+   "summary_ko": [
+    "스페이스X가 브로드컴과 맞춤형 AI 칩을 개발 중이라고 보도했다.",
+    "엔비디아 의존도를 줄이려는 움직임과 관련이 있다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "3a674275e6bd4cfb",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+   "excerpt": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/tesla-kicks-off-regulatory-push-223049179.html?.tsrc=rss",
+   "published": "2026-12-16T22:30:49+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "테슬라가 캘리포니아에서 로보택시 서비스를 위한 규제 승인 절차를 시작했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
    "id": "e15f9ad1e497779b",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -33,6 +139,57 @@
    "summary_ko": [
     "오라클의 2분기 실적이 자금 우려를 완화하면서 AI 사업의 부담이 줄었다고 언급했다.",
     "38%의 매출 성장을 통해 오라클이 충분한 자금을 확보하고 있음을 확인했다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "f515bbd35eb0b858",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Google’s latest service shutdown says a lot about where it’s headed",
+   "excerpt": "Google just switched off a service it spent years building. Its next move points somewhere very different.",
+   "url": "https://www.thestreet.com/crypto/technology/googles-latest-service-shutdown-says-a-lot-about-where-its-headed?.tsrc=rss",
+   "published": "2026-12-16T22:30:00+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "구글이 구축에 오랜 시간이 걸린 서비스를 중단했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "45d8b969ed78d5d9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "HOOD Stock Adds 1%: Robinhood Applies For National Banking Trust License",
+   "excerpt": "Robinhood Markets filed with federal regulators to establish a New York-based national trust bank focused on crypto custody and related services.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/hood-stock-adds-1-robinhood-applies-for-national-banking-trust-license/cNdGFJqRacT?.tsrc=rss",
+   "published": "2026-12-16T22:25:43+00:00",
+   "tickers": [
+    "HOOD"
+   ],
+   "summary_ko": [
+    "로빈후드가 암호화폐 커스터디 등을 다루는 뉴욕 기반 신탁 은행 설립을 신청했다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "c23135e02bb2c15a",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Micron Soars 8% in Chip Rebound Before Earnings: Strategist Says “Nobody Thinks Micron Is Going to Miss”",
+   "excerpt": "Key TakeawaysMicron shares rose 8% today as chip stocks rebounded a day before Micron’s fiscal first-quarter report. Analysts expect $38.",
+   "url": "https://www.tikr.com/blog/micron-soars-8-in-chip-rebound-before-earnings-strategist-says-nobody-thinks-micron-is-going-to-miss?ref=yahoofinance&tlnk=yf-261216-8wpqmxfg&.tsrc=rss",
+   "published": "2026-12-16T22:25:03+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "실적 발표를 앞두고 칩 관련주가 반등하며 마이크론 주가가 상승했다고 다뤘다."
    ],
    "tone": "pos"
   },
@@ -73,6 +230,23 @@
    "tone": "pos"
   },
   {
+   "id": "7e4f2e16f691bd9c",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Jensen Huang and Nvidia face scrutiny over Megaspeed timeline",
+   "excerpt": "Commerce Secretary Howard Lutnick is set to testify before Congress on Thursday about his handling of chip exports, and it might be the most consequential testimony yet for Nvidia CEO Jensen Huang.",
+   "url": "https://www.axios.com/2026/12/16/jensen-huang-howard-lutnick-megaspeed#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
+   "published": "2026-12-16T22:21:08+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "젠슨 황과 엔비디아가 메가스피드 일정과 관련해 조사를 마주하고 있다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
    "id": "90081da1a49963d9",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -104,6 +278,23 @@
    "summary_ko": [
     "미·중 반도체 협력 보도와 텍사스 공장 소식에 대만 반도체가 상승했다고 전했다.",
     "CEO는 시장 수요가 엄청나다고 언급했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "d12e5220236fc5fa",
+   "kind": "youtube",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Cybersecurity Could Be AI's Next Gold Rush | Deirdre Bosa Live",
+   "excerpt": "Deirdre Bosa makes the case that cybersecurity is the next big wave of AI demand: always on, non-negotiable and hungry for compute. Cyberstarts founder Gili Raanan on Cyera's $1 billion round and whether cyber startups can compete with the AI labs. Hydra Host CEO Aaron Ginn on GPU prices, Nvidia's financing deals and what to watch in Howard Lutnick's testimony. OpenAI's Ari Weinstein on Skydive's reception, costs and what's next, and AMP's Anjney Midha on why security could need a massive amount of compute. Presented by Silicon Data. 0:00 Today on the show 0:35 Why cybersecurity is AI's next wave 2:21 Cyberstarts founder Gili Raanan 2:53 Cyera's $20 billion valuation 3:39 The AI \"control gap\" 5:53 Can cyber startups compete with the AI labs? 9:08 Why AI and security will converge 10:10 Tod",
+   "url": "https://www.youtube.com/watch?v=EENtoGG5ktU",
+   "published": "2026-12-16T22:17:25+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "사이버보안이 AI 수요의 다음 물결이 될 수 있다는 주장을 다뤘다."
    ],
    "tone": "pos"
   },
@@ -354,6 +545,109 @@
    "tone": "neu"
   },
   {
+   "id": "81065008c95ae1a4",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Uber Technologies (UBER) Outpaces Stock Market Gains: What You Should Know",
+   "excerpt": "Uber Technologies (UBER) concluded the recent trading session at $58.48, signifying a +1.5% move from its prior day's close.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/uber-technologies-uber-outpaces-stock-214506117.html?.tsrc=rss",
+   "published": "2026-12-16T21:45:06+00:00",
+   "tickers": [
+    "UBER"
+   ],
+   "summary_ko": [
+    "우버 테크놀로지스가 전장 대비 상승 마감했다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "731990e9748fc494",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Starbucks (SBUX) Stock Sinks As Market Gains: What You Should Know",
+   "excerpt": "Starbucks (SBUX) concluded the recent trading session at $100.72, signifying a -2.12% move from its prior day's close.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/starbucks-sbux-stock-sinks-market-214506691.html?.tsrc=rss",
+   "published": "2026-12-16T21:45:06+00:00",
+   "tickers": [
+    "SBUX"
+   ],
+   "summary_ko": [
+    "스타벅스가 시장 상승세 속에서 하락 마감했다고 전했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "51e8ae02eacc177d",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Alphabet (GOOGL) Rises Higher Than Market: Key Facts",
+   "excerpt": "Alphabet (GOOGL) reached $266 at the closing of the latest trading day, reflecting a +1.31% change compared to its last close.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-rises-higher-market-214504697.html?.tsrc=rss",
+   "published": "2026-12-16T21:45:04+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "알파벳이 직전 거래일 대비 상승했다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "b7a238268a82d371",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Alphabet Inc. (GOOG) Outperforms Broader Market: What You Need to Know",
+   "excerpt": "Alphabet Inc. (GOOG) closed the most recent trading day at $262.33, moving +1.32% from the previous trading session.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-inc-goog-outperforms-broader-214504590.html?.tsrc=rss",
+   "published": "2026-12-16T21:45:04+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "알파벳이 광범위한 시장 대비 우수한 성과를 보였다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "4041a9c37b442851",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Robinhood Markets, Inc. (HOOD) Ascends But Remains Behind Market: Some Facts to Note",
+   "excerpt": "The latest trading day saw Robinhood Markets, Inc. (HOOD) settling at $64.6, representing a +1.05% change from its previous close.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-markets-inc-hood-ascends-214504345.html?.tsrc=rss",
+   "published": "2026-12-16T21:45:04+00:00",
+   "tickers": [
+    "HOOD"
+   ],
+   "summary_ko": [
+    "로빈후드 마켓 주가가 이전 종가 대비 1.05% 상승한 64.6달러로 마감했다고 전했다.",
+    "주가가 상승했음에도 불구하고 전체 시장보다는 뒤처져 있는 상태라고 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "f39be931bc2b4ce2",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Eli Lilly (LLY) Stock Declines While Market Improves: Some Information for Investors",
+   "excerpt": "Eli Lilly (LLY) closed the most recent trading day at $1, moving 1.59% from the previous trading session.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-lly-stock-declines-214504317.html?.tsrc=rss",
+   "published": "2026-12-16T21:45:04+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "summary_ko": [
+    "일라이 릴리 주가가 시장이 개선되는 동안 하락세를 보였다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
    "id": "bb3a9ef442a1ff27",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -475,6 +769,24 @@
    ],
    "summary_ko": [
     "ST마이크로일렉트로닉스가 아마존 및 AWS 데이터 센터를 지원하기 위한 대규모 계약을 체결했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "4380b8319574949a",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Rubio, Stephen Miller Signal Nvidia Chip Sales to Saudi Arabia Can Continue — But There’s a Catch",
+   "excerpt": "Quick Read White House officials said Saudi Arabia can keep getting advanced Nvidia chips as long as it follows U.S. rules on letting third parties access them. Stephen Miller said Saudi Arabia is eager to comply. Some approved shipments are...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/rubio-stephen-miller-signal-nvidia-213006751.html?.tsrc=rss",
+   "published": "2026-12-16T21:30:06+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "사우디아라비아가 미국의 규정을 준수하는 조건으로 엔비디아의 첨단 칩을 계속 받을 수 있다고 전했다.",
+    "스티븐 밀러는 사우디가 규정을 준수할 의지가 강하다고 언급했다."
    ],
    "tone": "pos"
   },
@@ -75394,265 +75706,6 @@
     "엔비디아의 보고서에는 대배심 소환장과 정부 조사 내용이 담겼다고 언급했다."
    ],
    "tone": "neg"
-  },
-  {
-   "id": "aca12b1274847c34",
-   "kind": "youtube",
-   "source": "Schwab Network",
-   "author": "Schwab Network",
-   "title": "Quantum's Threat to Crypto, Bitcoin Technical Trends After Hitting $41,000",
-   "excerpt": "Quantum computing has served as a lasting overhang on cryptocurrencies but recently became a stronger sticking point for bears as Big Tech ramps up encryption efforts. @CharlesSchwab's Nathan Peterson explains what the headline means for the Bitcoin and other cryptocurrencies. There are bullish indicators Nate sees when it comes to the regulatory environment for the crypto space. He turns to technical trends in Bitcoin after nearly tapping 3-year lows at $41,000. ======== Schwab Network ======== Empowering every investor and trader, every market day. Subscribe to the Market Minute newsletter - Download the iOS app - Download the Amazon Fire Tv App - Watch on Sling - Watch on Vizio - Watch on DistroTV - Follow us on X – Follow us on Facebook – Follow us on LinkedIn - About Schwab Network: #",
-   "url": "https://www.youtube.com/watch?v=nOjzv1m-VYI",
-   "published": "2026-12-09T23:00:37+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "양자 컴퓨팅이 암호화폐 시장에 위협 요소로 작용하고 있다고 다뤘다.",
-    "비트코인이 41,000달러를 기록한 후의 기술적 동향과 규제 환경을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "97ef5140501537d9",
-   "kind": "youtube",
-   "source": "CNBC Television",
-   "author": "CNBC Television",
-   "title": "Rubio on whether Huang's return to Nvidia poses a national security risk",
-   "excerpt": "Secretary of State Marco Rubio responds to a question from CNBC’s Megan Cassella about whether Jensen Huang returning as CEO of Nvidia poses a national security risk.",
-   "url": "https://www.youtube.com/watch?v=nhLsoSjeC1A",
-   "published": "2026-12-09T23:00:36+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "마르코 루비오 국무장관이 젠슨 황의 엔비디아 복귀가 국가 안보에 위험이 되는지에 대한 질문에 답했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "114d77f8aa11a582",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Why Broadcom's Record Quarter Leaves Its $115 Billion AI Target in Question",
-   "excerpt": "Broadcom AI chip sales hit a record $22.3 billion, but its earnings release left the $115 billion 2027 target open.",
-   "url": "https://beincrypto.com/broadcom-record-quarter-ai-target-question/?.tsrc=rss",
-   "published": "2026-12-09T23:00:00+00:00",
-   "tickers": [
-    "AVGO"
-   ],
-   "summary_ko": [
-    "브로드컴의 AI 칩 매출이 사상 최고치를 기록했으나, 1,150억 달러의 2027년 목표에 대해서는 의문이 제기된다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "8aa906abdf0810c6",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Update: Nvidia Files Delayed 10-Q Quarterly Report",
-   "excerpt": "(Updates with further information in the seventh, eighth and ninth paragraphs.) Nvidia (NVDA) fil",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-files-delayed-10-q-225844637.html?.tsrc=rss",
-   "published": "2026-12-09T22:58:44+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아가 지연되었던 10-Q 분기 보고서를 제출했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "35a6b09f79313520",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Billionaire Seth Klarman Trusts This Stock: Should You Buy?",
-   "excerpt": "We just published the list of the 77% Conviction: The 10 Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio and Alphabet Inc. (NASDAQ:GOOG) ranked 6th on this list. Seth Klarman has spent more than four decades looking for opportunities where other investors see little value. The billionaire co-founded Baupost Group in 1982 […]",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-seth-klarman-trusts-stock-225843558.html?.tsrc=rss",
-   "published": "2026-12-09T22:58:43+00:00",
-   "tickers": [
-    "GOOGL"
-   ],
-   "summary_ko": [
-    "억만장자 세스 클라먼의 포트폴리오에서 알파벳이 상위권에 올랐다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "893aca35bcccb270",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Broadcom Scores Big on Both AI Chips and Software",
-   "excerpt": "The chip maker narrowly bested analysts’ estimates but continues to be weighed down by the broader sector’s travails.",
-   "url": "https://finance.yahoo.com/m/04658eda-d738-36b0-8727-41d5b77cc32d/broadcom-scores-big-on-both.html?.tsrc=rss",
-   "published": "2026-12-09T22:56:00+00:00",
-   "tickers": [
-    "AVGO"
-   ],
-   "summary_ko": [
-    "브로드컴이 AI 반도체와 소프트웨어 부문에서 좋은 성과를 냈다고 다뤘다.",
-    "다만 전반적인 섹터의 어려움으로 부담을 겪고 있다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "3eedbf622270ea51",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Why Is Apple Inc. (AAPL) Attracting Billionaire Investors Despite Its Expensive Valuation?",
-   "excerpt": "Apple Inc. (NASDAQ:AAPL) is placed tenth on our list of What Is Billionaire Richard Chilton Buying? His 10 Biggest Stock Holdings. Richard Chilton, the billionaire founder and CEO of Chilton Investment Company, has built his reputation over more than three decades on disciplined, fundamental value investing. Since launching his firm in 1992 with just $5 […]",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/why-apple-inc-aapl-attracting-224958601.html?.tsrc=rss",
-   "published": "2026-12-09T22:49:58+00:00",
-   "tickers": [
-    "AAPL"
-   ],
-   "summary_ko": [
-    "애플이 밸류에이션 부담에도 억만장자 투자자들의 주목을 받고 있는 배경을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "b87d698f751f3595",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Update: Nvidia Files Delayed 10-Q Quarterly Report",
-   "excerpt": "(Updates with further information in the fourth, fifth and sixth paragraphs.) Nvidia (NVDA) filed",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-files-delayed-10-q-224956561.html?.tsrc=rss",
-   "published": "2026-12-09T22:49:56+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아가 지연되었던 10-Q 분기 보고서를 제출했다고 보도했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "91ea230d99cf81a3",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Why This Analyst Says Oracle Stock Is ‘Too Cheap to Ignore’ in December 2026",
-   "excerpt": "Oracle shares receive a fresh \"Buy\" rating from Truist. Here’s why analyst Miller Jump is bullish on ORCL stock heading into 2027.",
-   "url": "https://www.barchart.com/story/news/9215268/why-this-analyst-says-oracle-stock-is-too-cheap-to-ignore-in-december-2026?.tsrc=rss",
-   "published": "2026-12-09T22:49:50+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "트루이스트의 애널리스트 밀러 점프가 오라클 주식에 대해 신규 매수 등급을 부여했다고 다뤘다.",
-    "2027년을 앞두고 오라클 주식이 무시할 수 없을 정도로 저렴하다고 평가했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "8b63a20d82791bca",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Opinion: Healthcare, Financials and Energy “Probably Does Better Than Tech” for Five Years, per Sonu Varghese",
-   "excerpt": "Key TakeawaysCarson Group’s Sonu Varghese says an equal-weight mix of healthcare, financials and energy will probably beat tech over the next five years. I think he’s right: Eli Lilly and JPMorgan Chase are expected to grow fast, while tech outside the chipmakers grows far slower.",
-   "url": "https://www.tikr.com/blog/opinion-healthcare-financials-and-energy-probably-does-better-than-tech-for-five-years-per-sonu-varghese?ref=yahoofinance&tlnk=yf-261210-669c786h&.tsrc=rss",
-   "published": "2026-12-09T22:49:36+00:00",
-   "tickers": [
-    "JPM",
-    "LLY"
-   ],
-   "summary_ko": [
-    "헬스케어, 금융, 에너지 섹터가 향후 5년간 기술주보다 더 나은 성과를 낼 것이라고 전망했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "6fbc0f554fe23532",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Is Alphabet Inc. (GOOGL) One of the Best AI Investments to Buy for 2027?",
-   "excerpt": "Alphabet Inc. (NASDAQ:GOOGL) is placed seventh on our list of What Is Billionaire Richard Chilton Buying? His 10 Biggest Stock Holdings. Richard Chilton, the billionaire founder and CEO of Chilton Investment Company, has built his reputation over more than three decades on disciplined, fundamental value investing. Since launching his firm in 1992 with just $5 […]",
-   "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-inc-googl-one-best-224852642.html?.tsrc=rss",
-   "published": "2026-12-09T22:48:52+00:00",
-   "tickers": [
-    "GOOGL"
-   ],
-   "summary_ko": [
-    "알파벳이 2027년 주목할 만한 AI 투자 종목 중 하나로 꼽히는지 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "27274836fd0f5a8f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing",
-   "excerpt": "Nvidia says losing Jensen Huang, investigations as new risk factors in its latest 10-Q.",
-   "url": "https://finance.yahoo.com/technology/article/nvidia-lists-losing-jensen-huang-investigations-as-new-risk-factors-in-delayed-10-q-filing-224819578.html?.tsrc=rss",
-   "published": "2026-12-09T22:48:19+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아가 10-Q 보고서를 통해 젠슨 황의 부재 가능성과 조사를 새로운 리스크 요인으로 언급했다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "381aaaf7b1d110ba",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen.",
-   "excerpt": "My bull case for Nvidia needs three things to go right.",
-   "url": "https://www.fool.com/investing/2026/12/09/prediction-nvidia-stock-could-be-worth-as-much-as-usd475-in-2030-here-s-what-has-to-happen/?.tsrc=rss",
-   "published": "2026-12-09T22:43:01+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 주가가 2030년에 특정 조건 충족 시 높은 가치를 기록할 수 있다는 전망을 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "f611c65eb935459c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Prediction: Tesla Stock Will Do This in 2027 (Hint: It's Not About Cars)",
-   "excerpt": "Musk's track record on deadlines suggests Optimus won't rescue Tesla in 2027, but a SpaceX deal could.",
-   "url": "https://www.fool.com/investing/2026/12/09/prediction-tesla-stock-will-do-this-2027-hint-not-about-cars-spacex/?.tsrc=rss",
-   "published": "2026-12-09T22:43:01+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라의 옵티머스 대신 스페이스엑스 관련 계약이 2027년 주가에 영향을 줄 수 있다고 전망했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "044dca4eb7b063b9",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Micron Stock Is Rallying Today — What Top Analysts See Ahead of December 17 Earnings",
-   "excerpt": "Micron (MU) stock is rallying at Wednesday’s open, climbing more than 7%, as two-year CHIPS Act share buyback restrictions expire on December 9 and investors position ahead of its fiscal first-quarter earnings on December 17. The stock is drawing close attention from Wall Street with RBC Capital, Stifel, and Bernstein weighing in this week. Ahead of the report, Wall Street holds a Strong Buy consensus on the stock, with an average MU price target of $1,500, implying 119% upside from current leve",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-rallying-today-top-223843423.html?.tsrc=rss",
-   "published": "2026-12-09T22:38:43+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "마이크론 주가가 칩스법 자사주 매입 제한 만료와 실적 발표를 앞두고 상승세를 보였다고 다뤘다."
-   ],
-   "tone": "pos"
   }
  ]
 }
