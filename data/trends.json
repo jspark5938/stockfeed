@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:30:31.557839+00:00",
+ "updated": "2026-12-16T22:37:25.545444+00:00",
  "trends": [
   {
    "ticker": "ADBE",
@@ -177,6 +177,13 @@
    "ratio": 1.0
   },
   {
+   "ticker": "RKLB",
+   "name_ko": "로켓랩",
+   "mentions_24h": 12,
+   "mentions_prev_24h": 12,
+   "ratio": 1.0
+  },
+  {
    "ticker": "META",
    "name_ko": "메타",
    "mentions_24h": 10,
@@ -205,11 +212,11 @@
    "ratio": 1.0
   },
   {
-   "ticker": "RKLB",
-   "name_ko": "로켓랩",
-   "mentions_24h": 11,
-   "mentions_prev_24h": 12,
-   "ratio": 0.92
+   "ticker": "AVGO",
+   "name_ko": "브로드컴",
+   "mentions_24h": 20,
+   "mentions_prev_24h": 22,
+   "ratio": 0.91
   },
   {
    "ticker": "BABA",
@@ -233,11 +240,11 @@
    "ratio": 0.89
   },
   {
-   "ticker": "AVGO",
-   "name_ko": "브로드컴",
-   "mentions_24h": 19,
-   "mentions_prev_24h": 22,
-   "ratio": 0.86
+   "ticker": "LLY",
+   "name_ko": "일라이릴리",
+   "mentions_24h": 7,
+   "mentions_prev_24h": 8,
+   "ratio": 0.88
   },
   {
    "ticker": "PLTR",
@@ -280,13 +287,6 @@
    "mentions_24h": 4,
    "mentions_prev_24h": 5,
    "ratio": 0.8
-  },
-  {
-   "ticker": "LLY",
-   "name_ko": "일라이릴리",
-   "mentions_24h": 7,
-   "mentions_prev_24h": 9,
-   "ratio": 0.78
   },
   {
    "ticker": "MSFT",
@@ -341,7 +341,7 @@
    "ticker": "ORCL",
    "name_ko": "오라클",
    "mentions_24h": 66,
-   "mentions_prev_24h": 143,
+   "mentions_prev_24h": 144,
    "ratio": 0.46
   },
   {
@@ -376,8 +376,8 @@
    "ticker": "NET",
    "name_ko": "클라우드플레어",
    "mentions_24h": 15,
-   "mentions_prev_24h": 39,
-   "ratio": 0.38
+   "mentions_prev_24h": 38,
+   "ratio": 0.39
   },
   {
    "ticker": "JPM",
