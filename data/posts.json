@@ -1,6 +1,97 @@
 {
- "updated": "2026-12-16T08:30:30.114594+00:00",
+ "updated": "2026-12-16T09:00:36.968378+00:00",
  "posts": [
+  {
+   "id": "dc69bb804d1202f4",
+   "kind": "youtube",
+   "source": "Bloomberg Television",
+   "author": "Bloomberg Television",
+   "title": "Nvidia Loses Half Its Value From Peak as Huang Scrutiny Deepens, Fresh Cyberattacks Hit Global Firms",
+   "excerpt": "Nvidia shares have fallen about 50% from their peak as scrutiny around Jensen Huang continues to weigh on the company and the wider AI trade. Trump says he did not make the wrong call backing Huang, while fresh reports add to questions around the Nvidia CEO’s conduct. Asian stocks decline, led by financials, while Bitcoin falls back below $45,000 as risk appetite weakens. Anthropic shares rise following the expiration of its lockup period, keeping attention on the broader AI trade. At the G20, Trump puts himself at the center of the summit as world leaders warn about growing risks from artificial intelligence. China’s Xi Jinping also signals cooperation on chips, while US Trade Representative Jamieson Greer says he remains confident the US-China trade truce will be extended. New York Fed P",
+   "url": "https://www.youtube.com/watch?v=22-avf0s_UU",
+   "published": "2026-12-16T08:51:19+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아 주가가 고점 대비 약 50% 하락했다고 다뤘다.",
+    "젠슨 황 CEO를 둘러싼 검증과 사이버 공격 등이 AI 테마 전반에 부담을 주고 있다고 언급했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "2c578d73c18110a1",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "HOOD Stock Slides Toward 52-Week Low Despite Fresh Buy Rating — Insider Doubles Down With Fresh $15M Purchase",
+   "excerpt": "A fund associated with Robinhood’s independent director, Meyer Malka, also recently bought shares during the dip.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/hood-stock-meyer-malka-fund-buying-jim-cramer-bullish/cNdGcgWRaRt?.tsrc=rss",
+   "published": "2026-12-16T08:46:34+00:00",
+   "tickers": [
+    "HOOD"
+   ],
+   "summary_ko": [
+    "로빈후드 주가가 52주 신저가 부근으로 하락했다고 전했다.",
+    "독립이사인 마이어 말카와 연관된 펀드가 주가 하락 시기에 대규모 매수를 진행했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "5c94894047b22d2f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Uber Is “One of the Most Misunderstood and Mispriced Names,” per Eric Sheridan. At a Mid-Teens P/E, Time to Buy?",
+   "excerpt": "Key TakeawaysGoldman Sachs analyst Eric Sheridan believes investors are overestimating the near-term threat to Uber (UBER) from Alphabet (GOOG) and its Waymo business, as well as Tesla (TSLA). Uber’s Delivery gross bookings rose 22% in the third quarter, while DoorDash (DASH) reported 23% growth in Marketplace Gross Order Value, excluding Deliveroo.",
+   "url": "https://www.tikr.com/blog/uber-is-one-of-the-most-misunderstood-and-mispriced-names-per-eric-sheridan-at-a-mid-teens-p-e-time-to-buy?ref=yahoofinance&tlnk=yf-261216-4744g8ph&.tsrc=rss",
+   "published": "2026-12-16T08:30:19+00:00",
+   "tickers": [
+    "TSLA",
+    "GOOGL",
+    "UBER"
+   ],
+   "summary_ko": [
+    "골드만삭스 분석가는 알파벳 웨이모와 테슬라로부터의 단기적 위협이 과장되었다고 주장했다.",
+    "우버의 3분기 배달 총예약금과 도어내시의 마켓플레이스 주문액이 증가했다고 언급했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "c4db8db4687e5dd2",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Where Will Nvidia Stock Be in 3 Years?",
+   "excerpt": "The next phase of AI growth could be enormously lucrative for the chipmaker.",
+   "url": "https://www.fool.com/investing/2026/12/16/where-will-nvidia-stock-be-in-3-years/?.tsrc=rss",
+   "published": "2026-12-16T08:30:02+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "AI 성장의 다음 단계가 칩 제조업체에게 매우 수익성이 높을 수 있다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "ecef712848fcc1a9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes",
+   "excerpt": "The investment research firm expects TSM stock to gain 120% over the next 12 months.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/tsmc-a-stronger-buy-after-ai-selloff-goldman-sachs-says-as-chip-stocks-rally-on-us-china-cooperation-hopes/cNdGTNaRaRq?.tsrc=rss",
+   "published": "2026-12-16T08:16:52+00:00",
+   "tickers": [
+    "TSM"
+   ],
+   "summary_ko": [
+    "골드만삭스는 AI 매도세 이후 TSMC가 더 매력적인 종목이 되었다고 평가했다.",
+    "향후 12개월 동안 TSMC 주가가 상승할 것으로 전망했다고 전했다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "76d3f89ddc183b87",
    "kind": "news",
@@ -146,6 +237,44 @@
    "tone": "neg"
   },
   {
+   "id": "fd7e53fe9f7b73c0",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Zacks Investment Ideas feature highlights: Anthropic, Google, Meta, Microsoft, Amazon and Oracle",
+   "excerpt": "Despite record-low AI sentiment, surging hyperscaler spending, resilient GPU demand and improving cash flow prospects signal long-term growth potential.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/zacks-investment-ideas-feature-highlights-075000502.html?.tsrc=rss",
+   "published": "2026-12-16T07:50:00+00:00",
+   "tickers": [
+    "MSFT",
+    "GOOGL",
+    "AMZN",
+    "ORCL"
+   ],
+   "summary_ko": [
+    "AI 투자 심리가 최저 수준임에도 불구하고 장기적 성장 잠재력이 있다고 다뤘다.",
+    "하이퍼스케일러의 지출 급증과 GPU 수요가 긍정적 신호라고 언급했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "f802acee573d4baa",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Zacks Investment Ideas feature highlights: General Mills, Nike, Adidas, Deckers Outdoor and On",
+   "excerpt": "GIS and NKE face a crucial earnings test on Dec. 17 as investors seek turnaround signs amid weak demand, profitability pressures and steep stock declines.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-074600200.html?.tsrc=rss",
+   "published": "2026-12-16T07:46:00+00:00",
+   "tickers": [
+    "NKE"
+   ],
+   "summary_ko": [
+    "제너럴 밀스와 나이키가 수요 부진과 수익성 압박 속에서 실적 발표를 앞두고 있다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
    "id": "f0178a3611c95d30",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -165,6 +294,59 @@
     "마이크론은 목표주가 인하에도 불구하고 뱅크오브아메리카의 2027년 상위 5개 종목에 포함되었다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "fc604623d4cf676c",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "The Zacks Analyst Blog Highlights Amazon, Morgan Stanley, Applied Materials and Alpha Pro Tech",
+   "excerpt": "AMZN, MS, AMAT and APT offer growth opportunities backed by AI demand, expanding wealth management operations and improving profitability.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-amazon-073900961.html?.tsrc=rss",
+   "published": "2026-12-16T07:39:00+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "summary_ko": [
+    "아마존과 모건스탠리 등이 AI 수요와 자산관리 부문 확장을 통해 성장 기회를 제공한다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "f6f70c57c74909c8",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "The Zacks Analyst Blog Highlights NVIDIA, AMD, Micron Technology and Sandisk",
+   "excerpt": "MU and SNDK could emerge as the next AI success stories in 2027, fueled by surging memory demand, tight supply and robust earnings growth prospects.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-nvidia-073600464.html?.tsrc=rss",
+   "published": "2026-12-16T07:36:00+00:00",
+   "tickers": [
+    "NVDA",
+    "AMD",
+    "MU"
+   ],
+   "summary_ko": [
+    "마이크론과 샌디스크가 급증하는 메모리 수요와 공급 부족을 바탕으로 AI 수혜주가 될 수 있다고 전망했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "760bc8b8a9abf95c",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Boeing Layoffs Hit Puget Sound: 835 Jobs to Go Next Month, Weeks After Report of 2,500 Planned Cuts",
+   "excerpt": "More layoffs are set to hit Boeing Co. (NYSE:BA), with more than 800 jobs in Washington’s Puget Sound region to be cut next month, according to a notice. Cuts Start Next Month In the notice filed last week with the Washington Employment Security Department, Boeing will cut 835 permanent roles at its Puget Sound operations starting Jan. 22. Puget Sound is the center of Boeing’s Washington airplane production, and the company had more than 65,000 employees in Washington as of December 2025. Read A",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-layoffs-hit-puget-sound-073416901.html?.tsrc=rss",
+   "published": "2026-12-16T07:34:16+00:00",
+   "tickers": [
+    "BA"
+   ],
+   "summary_ko": [
+    "보잉이 워싱턴주 퓨젯사운드 지역에서 다음 달부터 800개가 넘는 정규직 일자리를 감축할 것이라고 전했다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "1d5a11d1e22b302d",
@@ -75284,41 +75466,6 @@
     "테슬라의 스페이스X 지분 락업 해제를 앞두고 관련 매도 가능성을 다뤘다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "e76327716887173f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nike or H&R Block: Only One Gets My Dividend Dollars for the Next 10 Years",
-   "excerpt": "Key TakeawaysNike (NKE) yields approximately 4. 8%, but its dividend consumed 115% of free cash flow over the trailing 12 months.",
-   "url": "https://www.tikr.com/blog/nike-or-hr-block-only-one-gets-my-dividend-dollars-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261209-4rmmc477&.tsrc=rss",
-   "published": "2026-12-09T08:49:23+00:00",
-   "tickers": [
-    "NKE"
-   ],
-   "summary_ko": [
-    "나이키의 배당수익률은 약 4.8%이나, 최근 12개월간 잉여현금흐름의 115%가 배당에 소모되었다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "87366b4cb98eeaf3",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "European shares tread water ahead of Fed dot-plot and ECB’s comments",
-   "excerpt": "Investing.com - European equities treaded water on Wednesday, struggling to latch onto a modest global rebound as deepening regulatory turmoil around Nvidia and nagging doubts over the artificial intelligence spending boom kept trading desks glued to the sidelines ahead of a high-stakes U.S. Federal Reserve interest rate decision.",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-tread-water-ahead-083524413.html?.tsrc=rss",
-   "published": "2026-12-09T08:35:24+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "유럽 증시는 연방준비제도 금리 결정을 앞두고 관망세를 보였다고 전했다.",
-    "엔비디아 관련 규제 우려와 AI 지출 붐에 대한 의구심이 거래에 영향을 미쳤다고 언급했다."
-   ],
-   "tone": "neg"
   }
  ]
 }
