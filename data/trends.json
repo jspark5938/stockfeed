@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T03:30:28.299649+00:00",
+ "updated": "2026-12-16T03:42:42.442060+00:00",
  "trends": [
   {
    "ticker": "DIS",
@@ -37,6 +37,13 @@
    "ratio": 4.5
   },
   {
+   "ticker": "APP",
+   "name_ko": "앱러빈",
+   "mentions_24h": 4,
+   "mentions_prev_24h": 1,
+   "ratio": 4.0
+  },
+  {
    "ticker": "QQQ",
    "name_ko": "나스닥100 ETF",
    "mentions_24h": 4,
@@ -49,13 +56,6 @@
    "mentions_24h": 10,
    "mentions_prev_24h": 3,
    "ratio": 3.33
-  },
-  {
-   "ticker": "APP",
-   "name_ko": "앱러빈",
-   "mentions_24h": 3,
-   "mentions_prev_24h": 1,
-   "ratio": 3.0
   },
   {
    "ticker": "RDDT",
@@ -81,9 +81,9 @@
   {
    "ticker": "NET",
    "name_ko": "클라우드플레어",
-   "mentions_24h": 40,
+   "mentions_24h": 42,
    "mentions_prev_24h": 17,
-   "ratio": 2.35
+   "ratio": 2.47
   },
   {
    "ticker": "UNH",
@@ -158,16 +158,16 @@
   {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 177,
+   "mentions_24h": 178,
    "mentions_prev_24h": 125,
    "ratio": 1.42
   },
   {
    "ticker": "ORCL",
    "name_ko": "오라클",
-   "mentions_24h": 135,
-   "mentions_prev_24h": 96,
-   "ratio": 1.41
+   "mentions_24h": 134,
+   "mentions_prev_24h": 97,
+   "ratio": 1.38
   },
   {
    "ticker": "NFLX",
@@ -205,18 +205,18 @@
    "ratio": 1.17
   },
   {
+   "ticker": "JPM",
+   "name_ko": "JP모건",
+   "mentions_24h": 31,
+   "mentions_prev_24h": 27,
+   "ratio": 1.15
+  },
+  {
    "ticker": "MSFT",
    "name_ko": "마이크로소프트",
    "mentions_24h": 56,
    "mentions_prev_24h": 49,
    "ratio": 1.14
-  },
-  {
-   "ticker": "JPM",
-   "name_ko": "JP모건",
-   "mentions_24h": 30,
-   "mentions_prev_24h": 27,
-   "ratio": 1.11
   },
   {
    "ticker": "TSM",
@@ -355,8 +355,8 @@
    "ticker": "COST",
    "name_ko": "코스트코",
    "mentions_24h": 8,
-   "mentions_prev_24h": 18,
-   "ratio": 0.44
+   "mentions_prev_24h": 17,
+   "ratio": 0.47
   },
   {
    "ticker": "CRM",
@@ -375,9 +375,9 @@
   {
    "ticker": "BA",
    "name_ko": "보잉",
-   "mentions_24h": 15,
-   "mentions_prev_24h": 40,
-   "ratio": 0.38
+   "mentions_24h": 14,
+   "mentions_prev_24h": 41,
+   "ratio": 0.34
   },
   {
    "ticker": "SNOW",
