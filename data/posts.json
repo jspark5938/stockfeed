@@ -1,6 +1,59 @@
 {
- "updated": "2026-12-17T00:30:35.673957+00:00",
+ "updated": "2026-12-17T01:00:36.338611+00:00",
  "posts": [
+  {
+   "id": "a5e3a5ec4ee7be20",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Here's Where I Think Taiwan Semiconductor Stock Will Be in 3 Years",
+   "excerpt": "My three-year estimate leaves the chipmaker's shares short of the record they set in October.",
+   "url": "https://www.fool.com/investing/2026/12/16/here-s-where-i-think-taiwan-semiconductor-stock-will-be-in-3-years/?.tsrc=rss",
+   "published": "2026-12-17T00:52:02+00:00",
+   "tickers": [
+    "TSM"
+   ],
+   "summary_ko": [
+    "필자가 제시한 3년 뒤 전망에서 대만 반도체 주가는 10월 기록한 최고가에 미치지 못할 것으로 예상됐다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "17b584d8990b87d9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Netflix has a subscriber problem that Amazon Prime avoids",
+   "excerpt": "Americans have regrets, and that’s an issue for the streaming giant.",
+   "url": "https://www.thestreet.com/technology/netflix-has-a-subscriber-problem-that-amazon-prime-avoids?.tsrc=rss",
+   "published": "2026-12-17T00:37:00+00:00",
+   "tickers": [
+    "NFLX"
+   ],
+   "summary_ko": [
+    "미국인들의 구독 후회가 스트리밍 기업인 넷플릭스에 문제가 되고 있다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "d0859371615ccca2",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks — META, ANT, NVDA, AVGO In Focus",
+   "excerpt": "Anthropic PBC is reportedly in talks with lenders to raise about $17 billion to buy chips from Nvidia Corp, Bloomberg reported.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-gain-amid-uptick-in-chipmaker-stocks-meta-ant-nvda-avgo-in-focus/cNdTUWSRac5?.tsrc=rss",
+   "published": "2026-12-17T00:34:19+00:00",
+   "tickers": [
+    "NVDA",
+    "AVGO"
+   ],
+   "summary_ko": [
+    "반도체 주가 상승 속 S&P 500과 나스닥 선물 상승세를 다뤘다.",
+    "앤트로픽이 엔비디아 칩 구매를 위해 대출을 논의 중이라고 전해졌다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "9f5b89b5a98d6307",
    "kind": "youtube",
@@ -18,6 +71,58 @@
     "일상적인 비유를 통해 주가 변동 요인과 개인 투자자의 장기 자산 형성 방법을 설명했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "e80f719851fd06e9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "‘All Good’: Retail Investors Shrug Off RKLB Drop, See Recurring Revenue Upside As Rocket Lab-Iridium Deal Nears Close",
+   "excerpt": "Rocket Lab’s planned acquisition of Iridium is expected to close on or about December 17.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/all-good-retail-investors-shrug-off-rklb-drop-see-recurring-revenue-upside-as-rocket-lab-iridium-deal-nears-close/cNdTU4SRacP?.tsrc=rss",
+   "published": "2026-12-17T00:26:13+00:00",
+   "tickers": [
+    "RKLB"
+   ],
+   "summary_ko": [
+    "개인 투자자들은 로켓랩의 주가 하락을 대수롭지 않게 여기며 반복 매출 상승을 기대했다고 전했다.",
+    "로켓랩과 이리디움의 거래는 12월 17일경 마감될 것으로 예상된다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "f200ba7e089bf77f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Adobe (ADBE) Unveils Personal AI Agent Tools For Brands",
+   "excerpt": "Adobe (NasdaqGS:ADBE) introduced a new suite of personal AI agent optimization tools within Adobe CX Enterprise for brands. The toolkit is designed to help marketers identify, benchmark, and improve how personal AI agents represent consumer intent in e-commerce. Adobe said the new capabilities support discovery, recommendation, and transaction flows where AI agents act directly on behalf of shoppers. Adobe's launch of personal AI agent optimization tools deserves to be weighed against the...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/adobe-adbe-unveils-personal-ai-001750185.html?.tsrc=rss",
+   "published": "2026-12-17T00:17:50+00:00",
+   "tickers": [
+    "ADBE"
+   ],
+   "summary_ko": [
+    "어도비는 브랜드용 개인 AI 에이전트 최적화 도구를 새롭게 공개했다고 밝혔다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "b084aa52700a2064",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Qualcomm (QCOM) Completed AiMotive Acquisition For Snapdragon Ride Integration",
+   "excerpt": "Qualcomm (NasdaqGS:QCOM) has completed its acquisition of aiMotive, folding the automotive software specialist into its product stack. aiMotive's simulation, AI, computer vision, and data processing tools are being built into the Snapdragon Ride platform for automated driving. The combined offering targets carmakers and Tier 1 suppliers that want a single hardware and software platform for assisted and autonomous driving features. Qualcomm's completion of the aiMotive deal and its...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-qcom-completed-aimotive-acquisition-001739009.html?.tsrc=rss",
+   "published": "2026-12-17T00:17:39+00:00",
+   "tickers": [
+    "QCOM"
+   ],
+   "summary_ko": [
+    "퀄컴은 스냅드래곤 라이드 통합을 위해 오토모티브 소프트웨어 기업 아이모티브 인수를 완료했다고 밝혔다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "b9e4d4367f3e0d48",
@@ -3058,6 +3163,23 @@
    "tone": "pos"
   },
   {
+   "id": "8072a14253c15121",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Why It’s Time to Load Up on Cloudflare Stock",
+   "excerpt": "Cloudflare's outlook remains solid, with a multibillion-dollar AI infrastructure agreement improving long-term revenue visibility.",
+   "url": "https://www.barchart.com/story/news/9315907/why-its-time-to-load-up-on-cloudflare-stock?.tsrc=rss",
+   "published": "2026-12-16T18:54:44+00:00",
+   "tickers": [
+    "NET"
+   ],
+   "summary_ko": [
+    "클라우드플레어의 견조한 전망과 AI 인프라 계약이 장기 매출 가시성을 높인다고 주장했다."
+   ],
+   "tone": "pos"
+  },
+  {
    "id": "c2d5e5a7cc2e105e",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -3444,6 +3566,26 @@
     "JP모간은 앤트로픽에 대해 비중확대 의견을 제시하며 향후 AI 성장을 전망했다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "fc60f027510b9394",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Dario Amodei’s Anthropic Joins the Nasdaq-100 on December 21. Why QQQ Owners Already Have More ANT Exposure Than They Think.",
+   "excerpt": "Anthropic joins the Nasdaq-100 on Dec. 21, but QQQ owners already had indirect exposure through Amazon's and Alphabet's big stakes in the company.",
+   "url": "https://www.barchart.com/story/news/9315529/dario-amodeis-anthropic-joins-the-nasdaq-100-on-december-21-why-qqq-owners-already-have-more-ant-exposure-than-they-think?.tsrc=rss",
+   "published": "2026-12-16T18:30:10+00:00",
+   "tickers": [
+    "GOOGL",
+    "AMZN",
+    "QQQ"
+   ],
+   "summary_ko": [
+    "앤트로픽이 12월 21일 나스닥-100에 합류한다고 전했다.",
+    "QQQ 보유자들은 아마존과 알파벳 지분을 통해 이미 간접적으로 노출되어 있다고 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "e11f5531e1b15b10",
@@ -75417,145 +75559,6 @@
    ],
    "summary_ko": [
     "정부의 보안 업그레이드 권고와 관련해 클라우드플레어의 성과 요인을 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "3165d51e1425647d",
-   "kind": "youtube",
-   "source": "Schwab Network",
-   "author": "Schwab Network",
-   "title": "AVGO Earnings Nearly Double Y/Y, \"Great News\" for AI Ecosystem",
-   "excerpt": "HyperFRAME's Ron Westfall joins Marley Kayden to break down an earnings beat for Broadcom (AVGO), which showed revenue nearly doubling from a year ago. He argues the print reinforces the AI trade and shows the company's XPU business has a long runway ahead as the data center buildout continues. Ron adds that these earnings continue to show Broadcom has power to stand against Nvidia (NVDA) as a strong competitor. ======== Schwab Network ======== Empowering every investor and trader, every market day. Subscribe to the Market Minute newsletter - Download the iOS app - Download the Amazon Fire Tv App - Watch on Sling - Watch on Vizio - Watch on DistroTV - Follow us on X – Follow us on Facebook – Follow us on LinkedIn - About Schwab Network: #broadcom #earnings #options #economy #finance #inves",
-   "url": "https://www.youtube.com/watch?v=9mP7JDLaot0",
-   "published": "2026-12-10T01:00:09+00:00",
-   "tickers": [
-    "NVDA",
-    "AMZN",
-    "AVGO"
-   ],
-   "summary_ko": [
-    "브로드컴의 실적이 전년 대비 거의 두 배로 증가했다고 다뤘다.",
-    "이번 실적이 AI 생태계에 큰 호재라고 주장했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "715417e97604b04e",
-   "kind": "youtube",
-   "source": "Bloomberg Television",
-   "author": "Bloomberg Television",
-   "title": "Sen. Daines: Nvidia Must ‘Tighten Up’ Its Governance",
-   "excerpt": "Senator Steve Daines, a Montana Republican who spent six years in China with Procter & Gamble and later helped take a cloud-computing company public, says Nvidia’s board should closely examine the company’s corporate governance and that companies and the federal government both have responsibilities under the chip export-control system. He also urges Congress to establish the facts before moving export-control authority out of the Commerce Department or considering leadership changes, ahead of Secretary Howard Lutnick’s testimony next week before the Senate Banking Committee. He speaks with Kailey Leinz and Joe Mathieu on Bloomberg’s Balance of Power. -------- More on Bloomberg Television and Markets Like this video? Subscribe and turn on notifications so you don't miss any videos from Blo",
-   "url": "https://www.youtube.com/watch?v=0Yo_dqVRpXU",
-   "published": "2026-12-10T00:46:56+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "스티브 데인스 상원의원은 엔비디아가 기업 거버넌스를 엄격히 살펴봐야 한다고 주장했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "a2b17038a9b51a12",
-   "kind": "youtube",
-   "source": "Fox Business",
-   "author": "Fox Business",
-   "title": "Bank of America CEO WARNS against sharing banking credentials with AI agents",
-   "excerpt": "Bank of America CEO Brian Moynihan discusses how artificial intelligence could continue to benefit the economy and warns clients against sharing banking credentials with AI agents on ‘The Claman Countdown.’ #business #economy #ai Subscribe to Fox Business: Watch more Fox Business Video: Watch Fox Business Network Live: FOX Business Network (FBN) is a financial news channel delivering real-time information across all platforms that impact both Main Street and Wall Street. Headquartered in New York — the business capital of the world — FBN launched in October 2007 and is one of the leading business networks on television. In 2025 it opened the year posting double-digit advantages across business day, market hours and total day viewers in January. Additionally, the network continued to lead b",
-   "url": "https://www.youtube.com/watch?v=MZI8kQiotdY",
-   "published": "2026-12-10T00:45:18+00:00",
-   "tickers": [
-    "BAC"
-   ],
-   "summary_ko": [
-    "뱅크오브아메리카 CEO는 AI 에이전트와 은행 인증 정보를 공유하지 말라고 경고했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "46f7f91b88a48081",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "China Executive Charged by US Sold Underwear Before Nvidia Chips",
-   "excerpt": "The executive accused by the US on Tuesday of smuggling Nvidia Corp. chips into China sold underwear before pivoting his family business to artificial intelligence.",
-   "url": "https://finance.yahoo.com/technology/ai/articles/china-executive-charged-us-sold-004413194.html?.tsrc=rss",
-   "published": "2026-12-10T00:44:13+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "미국에서 엔비디아 칩 밀수 혐의로 기소된 중국 기업 임원의 과거 이력을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "391c0889ff0f8b08",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "U.S. stock futures rise after Nvidia files delayed 10-Q, Fed hikes rates",
-   "excerpt": "Investing.com-- U.S. stock index futures rose on Wednesday evening, buoyed by gains in Nvidia after the chipmaker submitted a delayed filing and cleared a regulatory overhang for the stock.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-nvidia-004018960.html?.tsrc=rss",
-   "published": "2026-12-10T00:40:18+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아의 지연된 서류 제출로 규제 불확실성이 해소되면서 미국 주가지수 선물은 상승했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "99691b8a8aad1089",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia just issued a slew of new warnings about problems with its business",
-   "excerpt": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-   "url": "https://finance.yahoo.com/technology/articles/nvidia-just-issued-slew-warnings-003814192.html?.tsrc=rss",
-   "published": "2026-12-10T00:38:14+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아의 공식 10-Q 보고서에는 수출 규정 준수와 중국 매출 등 사업상 문제점에 대한 경고가 담겼다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "a6c315116514fd76",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Micron Technology (MU) Soars Ahead of This Multi-Billion-Dollar Move",
-   "excerpt": "Micron Technology Inc. (NASDAQ:MU) is one of the 10 Stocks Shining in a Lackluster Market. Micron Technology snapped a three-day losing streak on Wednesday, jumping 11.13 percent to end at $739.08 apiece, as investors began positioning portfolios ahead of an expected hundred-billion-dollar buyback program. This followed the expiration of a two-year government ban on Micron […]",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-soars-ahead-003331084.html?.tsrc=rss",
-   "published": "2026-12-10T00:33:31+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "대규모 자사주 매입 프로그램에 대한 기대감으로 마이크론 테크놀로지 주가가 상승했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "fbf26a7db4df4eb4",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Coinbase (COIN) is Winning Big. Here’s What Propelled the Rally",
-   "excerpt": "Coinbase Global Inc. (NASDAQ:COIN) is one of the 10 Stocks Shining in a Lackluster Market. Coinbase Global extended its winning streak to a third consecutive day on Wednesday, jumping 8.84 percent to finish at $107.39 after teaming up with Solana and other financial technology firms to implement security upgrades against threats of post-quantum cryptography. The […]",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/coinbase-coin-winning-big-propelled-003119665.html?.tsrc=rss",
-   "published": "2026-12-10T00:31:19+00:00",
-   "tickers": [
-    "COIN"
-   ],
-   "summary_ko": [
-    "코인베이스가 솔라나 등과 협력하여 보안 업그레이드를 진행한 후 주가가 상승했다고 전했다."
    ],
    "tone": "pos"
   }
