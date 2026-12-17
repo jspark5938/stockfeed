@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:30:35.140389+00:00",
+ "updated": "2026-12-17T20:33:11.486314+00:00",
  "trends": [
   {
    "ticker": "ARM",
@@ -51,6 +51,13 @@
    "ratio": 1.71
   },
   {
+   "ticker": "GOOGL",
+   "name_ko": "알파벳(구글)",
+   "mentions_24h": 98,
+   "mentions_prev_24h": 61,
+   "ratio": 1.61
+  },
+  {
    "ticker": "ASML",
    "name_ko": "ASML",
    "mentions_24h": 8,
@@ -63,13 +70,6 @@
    "mentions_24h": 8,
    "mentions_prev_24h": 5,
    "ratio": 1.6
-  },
-  {
-   "ticker": "GOOGL",
-   "name_ko": "알파벳(구글)",
-   "mentions_24h": 97,
-   "mentions_prev_24h": 61,
-   "ratio": 1.59
   },
   {
    "ticker": "SBUX",
@@ -86,6 +86,13 @@
    "ratio": 1.42
   },
   {
+   "ticker": "AMD",
+   "name_ko": "AMD",
+   "mentions_24h": 19,
+   "mentions_prev_24h": 15,
+   "ratio": 1.27
+  },
+  {
    "ticker": "SNOW",
    "name_ko": "스노우플레이크",
    "mentions_24h": 5,
@@ -98,13 +105,6 @@
    "mentions_24h": 5,
    "mentions_prev_24h": 4,
    "ratio": 1.25
-  },
-  {
-   "ticker": "AMD",
-   "name_ko": "AMD",
-   "mentions_24h": 18,
-   "mentions_prev_24h": 15,
-   "ratio": 1.2
   },
   {
    "ticker": "SMCI",
@@ -123,9 +123,9 @@
   {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 239,
+   "mentions_24h": 241,
    "mentions_prev_24h": 214,
-   "ratio": 1.12
+   "ratio": 1.13
   },
   {
    "ticker": "MSFT",
@@ -191,6 +191,13 @@
    "ratio": 0.89
   },
   {
+   "ticker": "AMZN",
+   "name_ko": "아마존",
+   "mentions_24h": 61,
+   "mentions_prev_24h": 69,
+   "ratio": 0.88
+  },
+  {
    "ticker": "AAPL",
    "name_ko": "애플",
    "mentions_24h": 50,
@@ -205,13 +212,6 @@
    "ratio": 0.88
   },
   {
-   "ticker": "AMZN",
-   "name_ko": "아마존",
-   "mentions_24h": 60,
-   "mentions_prev_24h": 69,
-   "ratio": 0.87
-  },
-  {
    "ticker": "INTC",
    "name_ko": "인텔",
    "mentions_24h": 9,
@@ -223,6 +223,13 @@
    "name_ko": "팔란티어",
    "mentions_24h": 9,
    "mentions_prev_24h": 12,
+   "ratio": 0.75
+  },
+  {
+   "ticker": "IONQ",
+   "name_ko": "아이온큐",
+   "mentions_24h": 6,
+   "mentions_prev_24h": 8,
    "ratio": 0.75
   },
   {
@@ -286,13 +293,6 @@
    "name_ko": "화이자",
    "mentions_24h": 10,
    "mentions_prev_24h": 16,
-   "ratio": 0.62
-  },
-  {
-   "ticker": "IONQ",
-   "name_ko": "아이온큐",
-   "mentions_24h": 5,
-   "mentions_prev_24h": 8,
    "ratio": 0.62
   },
   {
