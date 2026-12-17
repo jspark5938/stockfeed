@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:30:33.828464+00:00",
+ "updated": "2026-12-17T09:44:26.173585+00:00",
  "trends": [
   {
    "ticker": "ADBE",
@@ -144,9 +144,9 @@
   {
    "ticker": "GOOGL",
    "name_ko": "알파벳(구글)",
-   "mentions_24h": 63,
-   "mentions_prev_24h": 52,
-   "ratio": 1.21
+   "mentions_24h": 62,
+   "mentions_prev_24h": 53,
+   "ratio": 1.17
   },
   {
    "ticker": "BAC",
@@ -163,18 +163,18 @@
    "ratio": 1.14
   },
   {
-   "ticker": "NVDA",
-   "name_ko": "엔비디아",
-   "mentions_24h": 210,
-   "mentions_prev_24h": 186,
-   "ratio": 1.13
-  },
-  {
    "ticker": "HOOD",
    "name_ko": "로빈후드",
    "mentions_24h": 9,
    "mentions_prev_24h": 8,
    "ratio": 1.12
+  },
+  {
+   "ticker": "NVDA",
+   "name_ko": "엔비디아",
+   "mentions_24h": 208,
+   "mentions_prev_24h": 188,
+   "ratio": 1.11
   },
   {
    "ticker": "PANW",
@@ -233,6 +233,13 @@
    "ratio": 0.86
   },
   {
+   "ticker": "INTC",
+   "name_ko": "인텔",
+   "mentions_24h": 12,
+   "mentions_prev_24h": 14,
+   "ratio": 0.86
+  },
+  {
    "ticker": "SOFI",
    "name_ko": "소파이",
    "mentions_24h": 6,
@@ -250,15 +257,8 @@
    "ticker": "TSLA",
    "name_ko": "테슬라",
    "mentions_24h": 42,
-   "mentions_prev_24h": 51,
-   "ratio": 0.82
-  },
-  {
-   "ticker": "INTC",
-   "name_ko": "인텔",
-   "mentions_24h": 11,
-   "mentions_prev_24h": 14,
-   "ratio": 0.79
+   "mentions_prev_24h": 52,
+   "ratio": 0.81
   },
   {
    "ticker": "BABA",
@@ -338,22 +338,22 @@
    "ratio": 0.5
   },
   {
-   "ticker": "NKE",
-   "name_ko": "나이키",
-   "mentions_24h": 6,
-   "mentions_prev_24h": 14,
-   "ratio": 0.43
-  },
-  {
    "ticker": "ORCL",
    "name_ko": "오라클",
-   "mentions_24h": 54,
-   "mentions_prev_24h": 132,
-   "ratio": 0.41
+   "mentions_24h": 55,
+   "mentions_prev_24h": 131,
+   "ratio": 0.42
   },
   {
    "ticker": "NFLX",
    "name_ko": "넷플릭스",
+   "mentions_24h": 6,
+   "mentions_prev_24h": 15,
+   "ratio": 0.4
+  },
+  {
+   "ticker": "NKE",
+   "name_ko": "나이키",
    "mentions_24h": 6,
    "mentions_prev_24h": 15,
    "ratio": 0.4
