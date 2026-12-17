@@ -1,6 +1,59 @@
 {
- "updated": "2026-12-17T01:00:36.338611+00:00",
+ "updated": "2026-12-17T01:30:29.844637+00:00",
  "posts": [
+  {
+   "id": "c1c29c5cdb2afdf8",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Google Locks In 519K SF In San Francisco Financial District Office Complex",
+   "excerpt": "Google renews and expands its Rincon Center office lease through 2038, occupying both San Francisco towers.",
+   "url": "https://www.bisnow.com/news/san-francisco/office/google-locks-in-519k-sf-in-financial-district-office-complex?.tsrc=rss",
+   "published": "2026-12-17T01:21:36+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "구글이 샌프란시스코 링콘 센터의 오피스 임대 계약을 2038년까지 연장 및 확장했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "5023f329f77250fa",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "iPhone 18 shoppers have a Jan. 8 problem with Apple",
+   "excerpt": "Buying now and swapping later sounds like a safe bet. The return dates say otherwise, with one exception.",
+   "url": "https://www.thestreet.com/retail/iphone-18-shoppers-have-a-jan-8-problem-with-apple?.tsrc=rss",
+   "published": "2026-12-17T01:03:00+00:00",
+   "tickers": [
+    "AAPL"
+   ],
+   "summary_ko": [
+    "아이폰 18 구매자와 애플의 반품 기한과 관련된 문제를 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "8e914cea8b11615e",
+   "kind": "youtube",
+   "source": "Schwab Network",
+   "author": "Schwab Network",
+   "title": "Dietze: Santa Claus Rally for Stock Market in Sight, NVDA on Discount",
+   "excerpt": "A Santa Claus rally is on the horizon, says David Dietze. He details his bullish take on the stock market by highlighting the latest PPI report and decreasing energy costs ahead of the holidays. On AI overspending, David calls it a \"perfect storm\" as demand increases and hyperscalers make massive investments. He's also still bullish on Nvidia (NVDA) and believes the Mag 7 stock is oversold. ======== Schwab Network ======== Empowering every investor and trader, every market day. Subscribe to the Market Minute newsletter - Download the iOS app - Download the Amazon Fire Tv App - Watch on Sling - Watch on Vizio - Watch on DistroTV - Follow us on X – Follow us on Facebook – Follow us on LinkedIn - About Schwab Network: #nvidia #ai #volatility #economy #finance #investing #marketnews #stock #st",
+   "url": "https://www.youtube.com/watch?v=KQDzzTVyhg0",
+   "published": "2026-12-17T01:00:24+00:00",
+   "tickers": [
+    "NVDA",
+    "AMZN"
+   ],
+   "summary_ko": [
+    "데이비드 디츠는 산타 랠리가 다가오고 있다고 전망했다.",
+    "그는 AI 수요 증가와 투자를 언급하며 엔비디아가 저평가되었다고 주장했다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "a5e3a5ec4ee7be20",
    "kind": "news",
@@ -2847,6 +2900,40 @@
     "일론 머스크는 전기차가 화석연료로 전력을 공급받더라도 가솔린차보다 효율적이라고 주장했다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "3e867e136987e7b4",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "How to Play Boeing Stock as 777X Engine Woes Drag On",
+   "excerpt": "The latest 777X engine troubles have complicated Boeing's recovery, but its gradual recovery suggests there is still plenty to build on.",
+   "url": "https://www.barchart.com/story/news/9316178/how-to-play-boeing-stock-as-777x-engine-woes-drag-on?.tsrc=rss",
+   "published": "2026-12-16T19:14:06+00:00",
+   "tickers": [
+    "BA"
+   ],
+   "summary_ko": [
+    "777X 엔진 문제로 보잉의 회복 과정이 복잡해졌다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "38557f41741fda00",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Why Jefferies Analysts Are Pounding the Table on Broadcom Stock for 2027",
+   "excerpt": "Jefferies issued a bullish research note on Broadcom stock. Here’s what the firm told clients.",
+   "url": "https://www.barchart.com/story/news/9316169/why-jefferies-analysts-are-pounding-the-table-on-broadcom-stock-for-2027?.tsrc=rss",
+   "published": "2026-12-16T19:13:27+00:00",
+   "tickers": [
+    "AVGO"
+   ],
+   "summary_ko": [
+    "제프리스 분석가들이 브로드컴 주식에 대해 낙관적인 연구 노트를 발행했다고 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "d47507d5c3306914",
@@ -75349,218 +75436,6 @@
     "엔비디아의 10-Q 공시 내용과 임원 보상, 소송 등을 다뤘다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "7bd74d395e0d5620",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed",
-   "excerpt": "RResearchers said in a report that it would take 13 quantum computers operating simultaneously and powered by technology yet to be developed to crack a single Bitcoin private key in about 21 seconds.",
-   "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/btc-coin-mstr-asst-hood-jump-google-research-bitcoin-quantum-threat/cN5ZZsIR9DB?.tsrc=rss",
-   "published": "2026-12-10T01:26:52+00:00",
-   "tickers": [
-    "GOOGL",
-    "MSTR"
-   ],
-   "summary_ko": [
-    "비트코인과 관련 종목들이 상승한 가운데 구글 연구진의 양자 컴퓨터 관련 보고서 내용을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "d77c6816c13bb709",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Core Scientific (CORZ) Names Brittany Miller COO For AI Data Center Push",
-   "excerpt": "Core Scientific (NasdaqGS:CORZ) appointed Brittany Miller as Chief Operating Officer to lead its data center expansion and AI infrastructure push. Miller brings leadership experience from NTT, Microsoft, and Intel, with a background in large scale cloud and data center operations. The new COO role is tied to Core Scientific's shift toward colocation and high performance computing services away from Bitcoin mining. Brittany Miller's appointment to lead AI and high performance computing build...",
-   "url": "https://finance.yahoo.com/technology/ai/articles/core-scientific-corz-names-brittany-011745233.html?.tsrc=rss",
-   "published": "2026-12-10T01:17:45+00:00",
-   "tickers": [
-    "MSFT",
-    "INTC"
-   ],
-   "summary_ko": [
-    "코어 스웨이래픽이 AI 데이터 센터 확장을 위해 브리타니 밀러를 최고운영책임자로 선임했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "48b840a7e5767af7",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Take Two Interactive Software (TTWO) Is Bringing Grand Theft Auto VI To Smart TVs",
-   "excerpt": "Take-Two Interactive Software (NasdaqGS:TTWO) is bringing Grand Theft Auto VI to Samsung Smart TVs via cloud gaming with no console required. The rollout uses Microsoft’s Xbox cloud gaming on Samsung Gaming Hub, giving access through Xbox Game Pass or pay-as-you-go options. Samsung TV owners will be able to stream GTA VI using a compatible controller once the title becomes available on the Xbox cloud service. The Grand Theft Auto VI launch on Samsung Smart TVs through cloud streaming is only...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-software-ttwo-bringing-011706996.html?.tsrc=rss",
-   "published": "2026-12-10T01:17:06+00:00",
-   "tickers": [
-    "MSFT"
-   ],
-   "summary_ko": [
-    "테이크투 인터랙티브가 삼성 스마트 TV를 통해 클라우드 게이밍으로 GTA 6를 선보일 예정이라고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "1fd0af366457b664",
-   "kind": "youtube",
-   "source": "Financial Education",
-   "author": "Financial Education",
-   "title": "Everything just changed for Stocks‼️",
-   "excerpt": "✅ Join My Private Stock Group & apply here → ❤️ Support the Channel & See Weekly Buys on Patreon 🔑 Grab Your Free Workshops. Pick the topic most relevant to your investing journey and dive in → __________________ SOCIALS: IG: X: FB: My Jeremy Lefebvre website 1000XStocks Instagram link 1000XStocks X link This is a Jeremy Lefebvre Production | Financial Education with Jeremy Lefebvre | Stock Market Investing | Stocks to Watch | Nasdaq | Tech Stocks | Tesla | Palantir | Nvidia | Jeremy Lefebvre Portfolio | Jeremy Lefebvre Private Stock Group Financial Education, Created by Jeremy Lefebvre",
-   "url": "https://www.youtube.com/watch?v=rJ3jb_sdcow",
-   "published": "2026-12-10T01:16:40+00:00",
-   "tickers": [
-    "NVDA",
-    "TSLA",
-    "PLTR"
-   ],
-   "summary_ko": [
-    "제레미 레페브르의 주식 시장 관련 내용을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "6f79a23006f6695a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Adobe Sinks 6% as Software Slides Before Q4 Earnings: Morgan Stanley Sees “Limited Catalysts”",
-   "excerpt": "Key TakeawaysAdobe fell 6% today ahead of tonight’s fiscal fourth-quarter report, along with Salesforce, Workday and ServiceNow. New CEO Anil Chakravarthy’s first fiscal 2027 outlook is the real test, after Adobe’s backlog grew just 8% last quarter.",
-   "url": "https://www.tikr.com/blog/adobe-sinks-6-as-software-slides-before-q4-earnings-morgan-stanley-sees-limited-catalysts?ref=yahoofinance&tlnk=yf-261209-r2fqrf6j&.tsrc=rss",
-   "published": "2026-12-10T01:16:14+00:00",
-   "tickers": [
-    "CRM",
-    "ADBE"
-   ],
-   "summary_ko": [
-    "실적 발표를 앞두고 어도비 주가가 6% 하락했다고 다뤘다.",
-    "모건스탠리는 제한적인 촉매제를 언급했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "58a990a826d271cd",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Braze (BRZE) Stock Could Be Undervalued On Its 44% Run",
-   "excerpt": "Braze has delivered a 43.5% gain year to date, and with Salesforce agreeing to acquire the business, the real question for investors is how well that share price lines up with the cash flows the company can generate over time. A 43.5% year to date return puts meaningful expectations into the current valuation. The key issue is whether the underlying cash generation can carry that load. Recent revenue growth and the build out of BrazeAI may support expectations for stronger future cash flows,...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/braze-brze-stock-could-undervalued-011601205.html?.tsrc=rss",
-   "published": "2026-12-10T01:16:01+00:00",
-   "tickers": [
-    "CRM"
-   ],
-   "summary_ko": [
-    "브레이즈의 주가 상승과 세일즈포스의 인수 합병 가능성 속에서 현금 창출력에 대한 의문을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "a8ecb3a94157a137",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Broadcom Q4 Earnings Call Highlights",
-   "excerpt": "Broadcom (NASDAQ:AVGO) raised its fiscal 2027 artificial intelligence revenue forecast to $125 billion after reporting fourth-quarter sales that nearly doubled, as demand for custom AI chips and networking products continued to outstrip supply. The company expects first-quarter fiscal 2027 revenue",
-   "url": "https://www.marketbeat.com/instant-alerts/transcript-broadcom-q4-earnings-call-highlights-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-   "published": "2026-12-10T01:13:07+00:00",
-   "tickers": [
-    "AVGO"
-   ],
-   "summary_ko": [
-    "브로드컴이 4분기 매출 증가에 힘입어 2027 회계연도 AI 매출 전망을 상향했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "1afdb28c13fd9bf0",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Lowe's Companies Unveils Walmart Partnership in Push to Grow Without a Housing Recovery",
-   "excerpt": "Lowe's Companies (NYSE:LOW) outlined a plan to gain market share regardless of housing market conditions at its 2026 Analyst & Investor Conference, pairing a new appliance-selling partnership with Walmart with investments in professional customers, delivery and artificial intelligence. Chairman",
-   "url": "https://www.marketbeat.com/instant-alerts/event-lowes-companies-unveils-walmart-partnership-in-push-to-grow-without-a-housing-recovery-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-   "published": "2026-12-10T01:13:07+00:00",
-   "tickers": [
-    "WMT"
-   ],
-   "summary_ko": [
-    "로우스가 월마트와의 파트너십 계획을 공개했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "ead5202c51db11d8",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Adobe Q4 Earnings Call Highlights",
-   "excerpt": "Adobe (NASDAQ:ADBE) reported fiscal fourth-quarter revenue and earnings above its targets, but annual recurring revenue growth fell short as the company struggled to convert individual users and saw smaller enterprise expansions. The software company expects its creativity subscription revenue to b",
-   "url": "https://www.marketbeat.com/instant-alerts/transcript-adobe-q4-earnings-call-highlights-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-   "published": "2026-12-10T01:13:06+00:00",
-   "tickers": [
-    "ADBE"
-   ],
-   "summary_ko": [
-    "어도비의 4분기 매출과 순이익은 목표치를 상회했다고 다뤘다.",
-    "다만 연간 반복 매출 성장세는 기대에 미치지 못했다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "3a0bee152bdc5bb2",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Tesla Falls 4% as Morgan Stanley Says SpaceX Merger Revival May Need a “$1T Market Cap Gap”",
-   "excerpt": "Key TakeawaysTesla fell 4% today after Morgan Stanley’s Adam Jonas wrote that SpaceX may need to be worth as much as $1 trillion more than Tesla before merger talks restart. That gap was about $400 billion at the Dec.",
-   "url": "https://www.tikr.com/blog/tesla-falls-4-as-morgan-stanley-says-spacex-merger-revival-may-need-a-1t-market-cap-gap?ref=yahoofinance&tlnk=yf-261209-hxcpc5fp&.tsrc=rss",
-   "published": "2026-12-10T01:05:39+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라 주가가 4% 하락했다고 다뤘다.",
-    "스페이스와의 합병 재개에 큰 시가총액 격차가 필요할 수 있다고 언급했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "099b571154bbde33",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Is Amazon Stock a Buy After AWS re:Invent?",
-   "excerpt": "The same week the tech giant showed off its next AI chip, it borrowed another $13 billion.",
-   "url": "https://www.fool.com/investing/2026/12/09/is-amazon-stock-a-buy-after-aws-re-invent/?.tsrc=rss",
-   "published": "2026-12-10T01:02:02+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "아마존이 새로운 AI 칩을 선보인 주에 추가로 차입을 진행했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "fdb064ed9d99ffa8",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "1 Reason Cloudflare Stock Could Outperform in 2027",
-   "excerpt": "The government just told companies to upgrade their security, and one stock is already ahead of the curve.",
-   "url": "https://www.fool.com/investing/2026/12/09/1-reason-cloudflare-stock-could-outperform-in-2027/?.tsrc=rss",
-   "published": "2026-12-10T01:02:02+00:00",
-   "tickers": [
-    "NET"
-   ],
-   "summary_ko": [
-    "정부의 보안 업그레이드 권고와 관련해 클라우드플레어의 성과 요인을 다뤘다."
-   ],
-   "tone": "pos"
   }
  ]
 }
