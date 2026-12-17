@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-17T06:00:35.189058+00:00",
+ "updated": "2026-12-17T06:30:33.788914+00:00",
  "posts": [
+  {
+   "id": "b6ed680076f7aa69",
+   "kind": "youtube",
+   "source": "Bloomberg Television",
+   "author": "Bloomberg Television",
+   "title": "Anthropic Seeks $17B Financing Deal for Nvidia Chips",
+   "excerpt": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Sydney with Haidi Stroud-Watts, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping global markets. Chapters: 00:00:00 - Bloomberg: The Asia Trade begins 00:03:17 - Anthropic seeks $17B in financing to buy Nvidia chips 00:07:39 - Howard Lutnick strikes combative tone ahead of Senate hearing 00:12:44 - Can the semiconductor rebound sustain its momentum? 00:16:43 - BMO Wealth Management CIO Dan Phillips on AI market rebound 00:24:24 - India and EU sign landmark trade deal in shift away from Trump 00:27:37 - Bloomberg Economics on AI guardrails, chip export concerns after Trump-Xi meeting 00:35:47 - Investors ",
+   "url": "https://www.youtube.com/watch?v=93oz8OcaPDk",
+   "published": "2026-12-17T06:26:46+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "블룸버그는 앤스로픽이 엔비디아 칩 구매를 위해 170억 달러 규모의 자금 조달을 추진하고 있다고 보도했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "543f26507e85e939",
+   "kind": "youtube",
+   "source": "Bloomberg Television",
+   "author": "Bloomberg Television",
+   "title": "Lutnick Strikes Combative Tone Ahead of Chips Hearing",
+   "excerpt": "\"Bloomberg: The China Show is your definitive source for news and analysis on the world's second-biggest economy. From politics and policy to tech and trends, Yvonne Man and David Ingles give global investors unique insight, delivering in-depth discussions with the newsmakers who matter.\" Chapters: 00:00:00 - The China Show opens 00:04:20 - Sources: Anthropic seeks $17B for Nvidia chips 00:11:41 - Lutnick strikes combative tone ahead of Nvidia chips hearing 00:17:42 - StashAway's Stephanie Leung on AI trade 00:23:18 - Markets open in China, Hong Kong 00:27:19 - StashAway's Stephanie Leung on investment outlook 00:30:43 - Sources: CK Hutchison's AS Watson said to plan IPO filings by year end 00:33:58 - MiniMax shares rally since late November 00:38:04 - Bloomberg Intelligence: Macau 2H gami",
+   "url": "https://www.youtube.com/watch?v=KOBKInwgriw",
+   "published": "2026-12-17T06:03:30+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "블룸버그는 앤스로픽이 엔비디아 칩을 구매하기 위해 170억 달러를 조달하려 한다고 전했다.",
+    "또한 엔비디아 칩 관련 청문회를 앞두고 루트닉이 공격적인 태도를 취했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "8aca6a12d00cedcf",
    "kind": "news",
@@ -576,6 +611,24 @@
     "마이크론을 다음 시험대로 지목했다고 전했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "497ccf07e9b59839",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Meta shares early holiday shopping data from Adobe Analytics",
+   "excerpt": "For the five-day Black Friday-to-Cyber Monday period, U.S. online spending rose nearly 10%, with a 91% increase in artificial intelligence retail traffic on Cyber Monday.",
+   "url": "https://www.socialmediatoday.com/news/meta-shares-early-holiday-shopping-data-from-adobe-analytics/886127/?.tsrc=rss",
+   "published": "2026-12-17T02:21:08+00:00",
+   "tickers": [
+    "ADBE"
+   ],
+   "summary_ko": [
+    "메타는 어도비 애널리틱스의 초기 홀리데이 쇼핑 데이터를 공유했다고 밝혔다.",
+    "블랙프라이데이부터 사이버먼데이까지 미국 온라인 지출이 약 10% 증가했다고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "bcd7fc24740f88f3",
@@ -75526,126 +75579,6 @@
     "엔비디아가 대만 출하와 관련해 중대한 벌금이 부과될 수 있다고 경고했다는 내용을 다뤘다."
    ],
    "tone": "neg"
-  },
-  {
-   "id": "f62f0f1e80f3f826",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Revisiting Former Stock Picks Walmart, Armstrong World Industries, and Atlanta Braves Holdings",
-   "excerpt": "A fresh look at the charts and key price levels for three September stock picks.",
-   "url": "https://finance.yahoo.com/m/965e6d99-987a-375f-928e-ba11475731d1/revisiting-former-stock-picks.html?.tsrc=rss",
-   "published": "2026-12-10T06:28:00+00:00",
-   "tickers": [
-    "WMT"
-   ],
-   "summary_ko": [
-    "과거 추천 종목들의 차트와 주요 가격대를 다시 살펴보는 내용을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "63bdafa71b68323c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "The Zacks Analyst Blog Highlights ASML, AbbVie, Tencent, Canterbury Park and Autoscope",
-   "excerpt": "ASML, AbbVie, Tencent, Canterbury Park and Autoscope are included in this Analyst Blog.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-asml-062300165.html?.tsrc=rss",
-   "published": "2026-12-10T06:23:00+00:00",
-   "tickers": [
-    "ASML"
-   ],
-   "summary_ko": [
-    "분석가 블로그에서 ASML을 포함한 여러 기업을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "e30f7f8f8d38638e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
-   "excerpt": "U.S. stock futures are sliding early Thursday as Wall Street digests the Federal Reserve’s unanimous quarter-point rate hike and hawkish 2027 projections, while bracing for November’s Consumer Price Index (CPI) inflation report and Nvidia Corp. (NASDAQ:NVDA) CEO Jensen Huang’s House...",
-   "url": "https://www.benzinga.com/markets/equities/26/12/64022042/stock-market-will-sp-500-open-up-or-down-today-92?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-   "published": "2026-12-10T06:17:45+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "연방준비제도의 금리 인하와 매파적 전망 등을 소화하며 미국 주가지수 선물이 하락했다고 전했다.",
-    "소비자물가지수 발표와 엔비디아 최고경영자의 일정을 앞두고 있는 상황을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "3a0817ad75f53100",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Joby Aviation (JOBY) Nears Pilotless Flights With FAA Cleared AI And Test Routes",
-   "excerpt": "Joby Aviation (NYSE:JOBY) reported new progress on autonomous eVTOL integration into national airspace, targeting future pilotless operations. The company highlighted advances in its Superpilot autonomous flight system, including FAA approved AI software for flight control. Joby also completed point to point test flights using Superpilot, aiming to prove reliable routing for future commercial use. There is more to Joby Aviation than the recent Superpilot autonomous flight and airspace...",
-   "url": "https://finance.yahoo.com/technology/ai/articles/joby-aviation-joby-nears-pilotless-061709243.html?.tsrc=rss",
-   "published": "2026-12-10T06:17:09+00:00",
-   "tickers": [
-    "JOBY"
-   ],
-   "summary_ko": [
-    "조비 에비에이션이 FAA 승인 AI를 활용한 무인 비행 및 자율주행 통합 진척 상황을 보고했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "119aa3a8af468c1e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "The Zacks Analyst Blog Highlights Robinhood, Interactive Brokers and Charles Schwab",
-   "excerpt": "Robinhood, Interactive Brokers and Charles Schwab are included in this Analyst Blog.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-robinhood-061600234.html?.tsrc=rss",
-   "published": "2026-12-10T06:16:00+00:00",
-   "tickers": [
-    "HOOD"
-   ],
-   "summary_ko": [
-    "분석가 블로그에서 로빈후드, 인터랙티브 브로커스, 찰스 슈왑을 다뤘다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "1919189ba116850b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Coinbase Global (COIN) Drawn Into Industry Push For Post Quantum Crypto Security",
-   "excerpt": "Coinbase Global (NasdaqGS:COIN) has been named in industry calls from OKX to co fund and adopt post quantum cryptography in 2026. Major exchanges such as Binance are helping lead a sector wide move toward quantum resistant security standards for digital assets. Coinbase has already discussed integrating agent based AI across its operations, which links directly to decisions on new cryptographic tools. The push for post quantum cryptography, and Coinbase's potential role in it, sits alongside...",
-   "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-global-coin-drawn-industry-061520130.html?.tsrc=rss",
-   "published": "2026-12-10T06:15:20+00:00",
-   "tickers": [
-    "COIN"
-   ],
-   "summary_ko": [
-    "코인베이스 글로벌이 업계의 양자 후 암호화 보안 도입 움직임과 관련해 언급되었다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "0b4180fd77304d8d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "The Zacks Analyst Blog Highlights Morgan Stanley, JPMorgan and Goldman Sachs",
-   "excerpt": "Morgan Stanley, JPMorgan and Goldman Sachs are included in this Analyst Blog.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-morgan-060400403.html?.tsrc=rss",
-   "published": "2026-12-10T06:04:00+00:00",
-   "tickers": [
-    "JPM"
-   ],
-   "summary_ko": [
-    "분석가 블로그에서 모건스탠리, JP모건, 골드만삭스를 다뤘다고 언급했다."
-   ],
-   "tone": "neu"
   }
  ]
 }
