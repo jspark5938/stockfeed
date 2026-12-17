@@ -1,6 +1,77 @@
 {
- "updated": "2026-12-17T08:30:35.048574+00:00",
+ "updated": "2026-12-17T09:00:44.465994+00:00",
  "posts": [
+  {
+   "id": "4476b30d3e839887",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Costco's Earnings Jumped 26%. Is the Stock a Buy Before 2027?",
+   "excerpt": "Costco delivered a strong report, but the stock fell despite the news.",
+   "url": "https://www.fool.com/investing/2026/12/17/costcos-earnings-jumped-26-is-the-stock-a-buy-before-2027/?.tsrc=rss",
+   "published": "2026-12-17T08:38:02+00:00",
+   "tickers": [
+    "COST"
+   ],
+   "summary_ko": [
+    "코스트코는 26% 증가한 실적을 발표했으나 주가는 하락했다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "62bb90b9328138f8",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "PLTR Stock Rises Overnight: Alex Karp Says Products Of Companies Copying Palantir’s Sovereign AI ‘Will Not Work’",
+   "excerpt": "Palantir CEO said CEO Alex Karp said sovereign AI is gaining wider acceptance, with rivals copying its model.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/pltr-stock-alex-karp-palantir-sovereign-ai-defense-open-model/cNdcBa2Racy?.tsrc=rss",
+   "published": "2026-12-17T08:37:45+00:00",
+   "tickers": [
+    "PLTR"
+   ],
+   "summary_ko": [
+    "팔란티어 CEO 알렉스 카프는 모방 기업들의 주권 AI 제품이 작동하지 않을 것이라고 주장했다.",
+    "주권 AI가 폭넓은 수용을 얻고 있으며 경쟁사들이 모델을 모방하고 있다고 언급했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "1fe370820b59e8c8",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Dell Is Down 49%. Is It a Buy for 2027?",
+   "excerpt": "Dell's AI server backlog and customer base suggest the sell-off may be overdone.",
+   "url": "https://www.fool.com/investing/2026/12/17/dell-is-down-49-is-it-a-buy-for-2027/?.tsrc=rss",
+   "published": "2026-12-17T08:37:01+00:00",
+   "tickers": [
+    "DELL"
+   ],
+   "summary_ko": [
+    "델의 주가가 49% 하락했다고 다뤘다.",
+    "AI 서버 백로그와 고객 기반을 근거로 매도세가 과도했을 수 있음을 시사했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "de01360542e7cf76",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "NVDA, Memory Stocks Face Risk As Banks Grow Cautious of AI Financing — NAND Prices ‘Cracking Extremely Quickly,’ Says SemiAnalysis",
+   "excerpt": "Investors are beginning to price in a traditional semiconductor cycle, SemiAnalysis President Doug O'Laughlin said, suggesting that a downturn could be coming.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/nvda-memory-stocks-face-risk-as-banks-grow-cautious-of-ai-financing-nand-prices-cracking-extremely-quickly-says-semi-analysis/cNdcJzQRacM?.tsrc=rss",
+   "published": "2026-12-17T08:24:59+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "은행들이 AI 자금 조달에 신중해지면서 NVDA와 메모리 주식이 위험에 직면했다고 다뤘다.",
+    "NAND 가격이 매우 빠르게 하락하고 있으며 반도체 사이클 다운턴 가능성을 시사했다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "20f4d9acc8ea970e",
    "kind": "news",
@@ -17,6 +88,30 @@
     "알파벳과 앤스로픽 등이 안전 우려로 주 정부로부터 소송을 당했다고 전했다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "6ce7d4bad5574e9f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Anthropic PBC (ANT) Raises $26 Billion In Post IPO Private Placement",
+   "excerpt": "Anthropic PBC (NasdaqGS:ANT) arranged an approximately US$26b private placement with a group of leading chipmakers after its Nasdaq IPO. Participants in the funding include AMD, Broadcom, Micron, Microsoft, NVIDIA and TSMC, tying Anthropic more closely to core semiconductor suppliers. Rivian plans to integrate Anthropic's Claude AI platform, pointing to broader commercial uses alongside the new chipmaker partnerships. The US$26b post IPO private placement and new Claude integration plans...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-pbc-ant-raises-26-081020250.html?.tsrc=rss",
+   "published": "2026-12-17T08:10:20+00:00",
+   "tickers": [
+    "NVDA",
+    "MSFT",
+    "AMD",
+    "AVGO",
+    "TSM",
+    "MU",
+    "RIVN"
+   ],
+   "summary_ko": [
+    "앤스로픽은 IPO 이후 주요 반도체 기업들과 함께 약 26억 달러 규모의 사모 발행을 마련했다고 다뤘다.",
+    "리비안은 앤스로픽의 클로드 AI 플랫폼을 통합할 계획이라고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "2c6405d1dee69061",
@@ -75422,94 +75517,6 @@
     "오픈AI 프로젝트와 개발자 비즈니스 성장 기회를 강조했다고 다뤘다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "6ee18e4dfb150d7c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "BearingPoint strengthens Microsoft capabilities with acquisition of UK consultancy Crimson",
-   "excerpt": "AMSTERDAM, December 10, 2026--Management and technology consultancy BearingPoint has acquired Crimson, a UK-based specialist Microsoft consultancy headquartered in Birmingham, from Nash Squared. The acquisition significantly strengthens BearingPoint’s Microsoft business in the UK and across Europe, adding specialist delivery capabilities and established expertise in key public-impact sectors.",
-   "url": "https://finance.yahoo.com/technology/articles/bearingpoint-strengthens-microsoft-capabilities-acquisition-090000204.html?.tsrc=rss",
-   "published": "2026-12-10T09:00:00+00:00",
-   "tickers": [
-    "MSFT"
-   ],
-   "summary_ko": [
-    "베어링포인트가 영국의 마이크로소프트 전문 컨설팅사인 크림슨을 인수했다고 전했다.",
-    "이번 인수로 영국과 유럽 내 마이크로소프트 사업 역량이 강화될 것이라고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "fc0663c2f80f2374",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Are Tesla, Rivian, and Lucid Chasing an Opportunity Detroit Was Smart to Abandon?",
-   "excerpt": "Investors might wonder \"what if\" GM hadn't walked away from robotaxis, but here's some evidence it was the right decision.",
-   "url": "https://www.fool.com/investing/2026/12/10/are-tesla-rivian-and-lucid-chasing-an-opportunity-detroit-was-smart-to-abandon/?.tsrc=rss",
-   "published": "2026-12-10T08:53:01+00:00",
-   "tickers": [
-    "TSLA",
-    "RIVN"
-   ],
-   "summary_ko": [
-    "테슬라, 리비안, 루시드가 로보택시 기회를 쫓는 것을 다뤘다.",
-    "GM이 로보택시 사업에서 철수한 것이 현명한 결정이었을 수 있다는 증거를 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "3b4b7d9be0695ea2",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "European shares slip as hawkish Fed and Nvidia risk sour mood",
-   "excerpt": "Investing.com - European equities retreated on Thursday, swiftly surrendering the prior session’s hard-won rebound as a hawkish interest rate roadmap from the U.S. Federal Reserve and fresh governance disclosures from artificial intelligence bellwether Nvidia dampened risk appetite ahead of a pivotal U.S. inflation reading.",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slip-hawkish-fed-084944151.html?.tsrc=rss",
-   "published": "2026-12-10T08:49:44+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "연준의 매파적 금리 전망과 엔비디아의 지배구조 공시가 위험 선호 심리를 위축시켰다고 보도했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "6c9579dd1a15c954",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Is Buying Amazon Stock Now a Brilliant Move or a Disaster Waiting to Happen?",
-   "excerpt": "Investors should weigh Amazon's strength in e-commerce and the cloud against its massive capital expenditures.",
-   "url": "https://www.fool.com/investing/2026/12/10/is-buying-amazon-stock-now-a-brilliant-move-or-a-disaster-waiting-to-happen/?.tsrc=rss",
-   "published": "2026-12-10T08:35:02+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "아마존의 전자상거래 및 클라우드 강점과 막대한 자본 지출을 저울질해 봐야 한다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "5789fc21a4cd5155",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Apple And GTA 6 Maker Take-Two Are Among This Analyst’s December Stocks To Sell — Here’s Why",
-   "excerpt": "Apple's stock price has risen faster than its earnings, while investors may have already factored GTA 6's expected success into Take-Two's share price.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/apple-and-gta-6-maker-take-two-analyst-december-stocks-to-sell/cN5ZD4YR9xb?.tsrc=rss",
-   "published": "2026-12-10T08:34:25+00:00",
-   "tickers": [
-    "AAPL"
-   ],
-   "summary_ko": [
-    "애플 주가가 실적보다 빠르게 상승했고, 테이크투는 GTA 6 기대감이 이미 주가에 반영되었을 수 있다고 분석했다."
-   ],
-   "tone": "neg"
   }
  ]
 }
