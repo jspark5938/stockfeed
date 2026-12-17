@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-17T00:00:43.051604+00:00",
+ "updated": "2026-12-17T00:30:35.673957+00:00",
  "posts": [
+  {
+   "id": "9f5b89b5a98d6307",
+   "kind": "youtube",
+   "source": "The Motley Fool",
+   "author": "The Motley Fool",
+   "title": "How the Stock Market Works in 2027 (Explained in 10 Minutes)",
+   "excerpt": "Podcast: Learn how the stock market works—from how a company launches an IPO to placing your first trade on Fidelity, Charles Schwab, or Robinhood. In this episode of The Motley Fool, we strip away the Wall Street jargon using simple everyday analogies—like a neighborhood coffee shop, two pizzas, and an airport currency exchange booth—to show you what actually moves stock prices and how everyday investors can build long-term wealth. 00:00 The Stock Market as a Digital Farmers Market 02:19 What Owning a Share Actually Gives You 04:35 Secondary Market, Supply & Demand, and Orders 06:56 Market Makers, Institutions & Stock Indexes 09:12 SEC Oversight, Circuit Breakers & How to Start Investing ------------------------------------------------------------------------ This video is brought to you ",
+   "url": "https://www.youtube.com/watch?v=ElCP-EufUww",
+   "published": "2026-12-17T00:30:18+00:00",
+   "tickers": [
+    "HOOD"
+   ],
+   "summary_ko": [
+    "팟캐스트 방송에서 기업의 IPO부터 첫 거래까지 주식 시장의 작동 원리를 다뤘다.",
+    "일상적인 비유를 통해 주가 변동 요인과 개인 투자자의 장기 자산 형성 방법을 설명했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "b9e4d4367f3e0d48",
+   "kind": "youtube",
+   "source": "Schwab Network",
+   "author": "Schwab Network",
+   "title": "Stock Market Today: MU & AAPL Expand Partnership, JBL Surges, CRM 6-Month Low #shorts",
+   "excerpt": "Micron (MU) will get another $8.5 billion from Apple (AAPL) after both companies agreed to expand a memory partnership. Jabil (JBL) rallied strong on the back of an earnings beat. Salesforce (CRM) shares slid to June lows after receiving a downgrade. Marley Kayden takes investors through busy Wednesday on Wall Street. ======== Schwab Network ======== Empowering every investor and trader, every market day. Subscribe to the Market Minute newsletter - Download the iOS app - Download the Amazon Fire Tv App - Watch on Sling - Watch on Vizio - Watch on DistroTV - Follow us on X – Follow us on Facebook – Follow us on LinkedIn - About Schwab Network: #micron #apple #jabil #economy #finance #investing #marketnews #stock #stockmarket #stockmarkettoday #trading #live #schwabnetwork #mu #aapl #jbl #sa",
+   "url": "https://www.youtube.com/watch?v=2NKBMzU0L1c",
+   "published": "2026-12-17T00:00:09+00:00",
+   "tickers": [
+    "AAPL",
+    "AMZN",
+    "MU",
+    "CRM"
+   ],
+   "summary_ko": [
+    "마이크론과 애플이 메모리 파트너십을 확대하기로 했다고 전했다.",
+    "실적 호조를 보인 제이빌이 급등하고, 등급 하향 조정을 받은 세일즈포스는 주가가 하락했다고 보도했다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "5cd5d410cf7ed115",
    "kind": "news",
@@ -33,6 +72,41 @@
    "summary_ko": [
     "덴버 리글먼 전 의원은 엔비디아와 메가스피드 관련 통신 및 정보 기록을 조사해야 한다고 주장했다.",
     "책임이 도널드 트럼프 대통령에게까지 미칠 수 있으며 탄핵 절차의 근거가 될 수 있다고 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "90ad0a1b719e16c1",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Taiwan Semiconductor Is 35% Below Its High. Cathie Wood Just Bought $11 Million More",
+   "excerpt": "Key TakeawaysCathie Wood’s ARK Invest bought 33,515 shares of Taiwan Semiconductor in its ARK Innovation ETF on Tuesday, about $11 million at that day’s close. The stock is 35% below its 52-week high, while analysts expect its normalized earnings per share to nearly triple from fiscal 2025 to fiscal 2028.",
+   "url": "https://www.tikr.com/blog/cathie-wood-just-bought-11-million-of-taiwan-semiconductor?ref=yahoofinance&tlnk=yf-261216-3m2f5mp3&.tsrc=rss",
+   "published": "2026-12-16T23:51:04+00:00",
+   "tickers": [
+    "TSM"
+   ],
+   "summary_ko": [
+    "캐시 우드의 ARK 인베스트가 대만 반도체 주식을 추가 매수했다고 다뤘다.",
+    "해당 주식은 최고가보다 낮지만, 애널리스트들은 향후 실적 개선을 예상한다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "8066546eda52ef38",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Anthropic in talks to raise $17B in debt financing to buy Nvidia chips in wake of Jensen Huang scandal: report",
+   "excerpt": "It would be the first deal as part of a $500 billion financing agreement that Nvidia CEO Jensen Huang announced earlier this year.",
+   "url": "https://nypost.com/2026/12/16/business/anthropic-in-talks-to-raise-17b-to-buy-nvidia-chips/?.tsrc=rss",
+   "published": "2026-12-16T23:50:05+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "앤스로픽이 엔비디아 칩 구매를 위한 부채 조달을 논의 중이라고 보도했다."
    ],
    "tone": "neu"
   },
@@ -3879,6 +3953,24 @@
     "애플이 출시 후 3년이 채 되지 않아 비전 프로 헤드셋의 판매를 축소하고 있다고 전했다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "caff4eebbe8e4d04",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Michael Burry Says Anthropic Is ‘Eating Palantir’s Lunch.’ Alex Karp Just Made the Case Against Anthropic. What It Means for PLTR Stock.",
+   "excerpt": "Karp is pushing companies to own their AI rather than rely on Anthropic. Palantir needs contract growth to pick up in order to prove it can hold off the competition.",
+   "url": "https://www.barchart.com/story/news/9314870/michael-burry-says-anthropic-is-eating-palantirs-lunch-alex-karp-just-made-the-case-against-anthropic-what-it-means-for-pltr-stock?.tsrc=rss",
+   "published": "2026-12-16T17:53:52+00:00",
+   "tickers": [
+    "PLTR"
+   ],
+   "summary_ko": [
+    "마이클 베리는 앤스로픽이 팔란티어의 영역을 잠식하고 있다고 언급했다.",
+    "알렉스 카프는 기업들이 AI를 직접 소유해야 한다고 주장하며 경쟁에 대응하고 있다고 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "ab76d84f864636e3",
@@ -75466,250 +75558,6 @@
     "코인베이스가 솔라나 등과 협력하여 보안 업그레이드를 진행한 후 주가가 상승했다고 전했다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "d4321e39e62c1b1f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "‘Another Debunked Nvidia Hoax’: Uber Co-Founder Travis Kalanick Pushes Back on Mellanox China Deal Claims, Says US Chip Export Controls Came in 2022",
-   "excerpt": "Quick Read Uber co-founder Travis Kalanick disputed claims that Nvidia made a secret 2020 agreement with China that helped companies circumvent U.S. chip export controls, arguing that the sweeping restrictions did not take effect until 2022. The agreement was tied...",
-   "url": "https://finance.yahoo.com/technology/articles/another-debunked-nvidia-hoax-uber-003007748.html?.tsrc=rss",
-   "published": "2026-12-10T00:30:07+00:00",
-   "tickers": [
-    "NVDA",
-    "UBER"
-   ],
-   "summary_ko": [
-    "우버 공동 창업자 트래비스 칼라닉이 엔비디아의 중국 관련 거래 의혹에 대해 반박했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "1c0d4ad1901a44d9",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "This Dividend Stock Yielding Nearly 5% Is a ‘Buy’ After Crashing 12% in a Month",
-   "excerpt": "Nike stock has lost 12% over the last month. With a dividend yield approaching 5%, the stock now looks like a good buy.",
-   "url": "https://www.barchart.com/story/news/9216004/this-dividend-stock-yielding-nearly-5-is-a-buy-after-crashing-12-in-a-month?.tsrc=rss",
-   "published": "2026-12-10T00:30:02+00:00",
-   "tickers": [
-    "NKE"
-   ],
-   "summary_ko": [
-    "나이키 주가가 한 달간 12% 하락했으며 배당수익률이 5%에 육박한다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "ecb2f381cf732179",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Here's What $5,000 in SpaceX and $5,000 in Tesla Could Be Worth by 2035",
-   "excerpt": "SpaceX is growing revenue fast while Tesla pushes into robotaxis and energy storage. See how an equal stake in each could grow by the mid-2030s.",
-   "url": "https://www.fool.com/investing/2026/12/09/heres-what-5000-in-spacex-and-5000-in-tesla-could-be-worth-by-2035/?.tsrc=rss",
-   "published": "2026-12-10T00:25:01+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "스페이스X의 매출 성장에 대해 다뤘다.",
-    "테슬라의 로보택시와 에너지 저장 장치 추진을 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "86a1ff4ac1159edb",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Prediction: A $5,000 Investment in Costco Will Be Worth This Much by the End of 2031",
-   "excerpt": "Investors could see their investment grow by at least 50%.",
-   "url": "https://www.fool.com/investing/2026/12/09/prediction-a-usd5-000-investment-in-costco-will-be-worth-this-much-by-the-end-of-2031/?.tsrc=rss",
-   "published": "2026-12-10T00:25:01+00:00",
-   "tickers": [
-    "COST"
-   ],
-   "summary_ko": [
-    "코스트코 투자금이 50% 이상 성장할 수 있다는 전망을 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "ed495031cd244e7b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Is Dell Technologies (DELL) Becoming A Bigger Force In AI Infrastructure?",
-   "excerpt": "Dell Technologies (NYSE:DELL) is a core technology partner in TerraFlow Energy's new AI Infrastructure Center of Excellence announced in 2026. The TerraFlow initiative brings together Dell, NVIDIA and WWT to combine AI computing, power systems and data center infrastructure in one integrated setup. The center plans to use Dell's AI Factory framework with NVIDIA acceleration to show how large scale AI workloads can align with energy management. The TerraFlow Energy AI Infrastructure Center of...",
-   "url": "https://finance.yahoo.com/technology/ai/articles/dell-technologies-dell-becoming-bigger-002137278.html?.tsrc=rss",
-   "published": "2026-12-10T00:21:37+00:00",
-   "tickers": [
-    "NVDA",
-    "DELL"
-   ],
-   "summary_ko": [
-    "델 테크놀로지는 테라플로우 에너지의 새로운 AI 인프라 센터에서 핵심 파트너로 참여한다고 밝혔다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "96679a1dd11cdc8d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Broadcom Inc (AVGO) Q4 2026 Earnings Call Highlights: Record $35. ...",
-   "excerpt": "AI-generated: Broadcom Inc (AVGO) capped a record fiscal 2026 with blowout fourth-quarter results, a dividend hike, a new $20 billion buyback, and sharply higher AI revenue guidance for fiscal 2027.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-avgo-q4-2026-002025492.html?.tsrc=rss",
-   "published": "2026-12-10T00:20:25+00:00",
-   "tickers": [
-    "AVGO"
-   ],
-   "summary_ko": [
-    "브로드컴은 4분기 실적과 함께 배당금 인상 및 자사주 매입 계획을 발표했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "572c5ac6254c5481",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Adobe Inc (ADBE) (Q4 2026) Earnings Call Highlights: Record Revenue and Surging AI-First ...",
-   "excerpt": "AI-generated: Adobe Inc (ADBE) beat Q4 revenue and EPS targets with $6.87 billion in sales and $450 million-plus in AI-first revenue, yet ending ARR growth of 9.5% missed its 10.2% target as Creative subscription",
-   "url": "https://finance.yahoo.com/technology/ai/articles/adobe-inc-adbe-q4-2026-002025955.html?.tsrc=rss",
-   "published": "2026-12-10T00:20:25+00:00",
-   "tickers": [
-    "ADBE"
-   ],
-   "summary_ko": [
-    "어도비는 4분기 매출과 주당순이익 목표를 달성했으나 ARR 성장률은 예상치를 밑돌았다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "de77de89126ace8d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "BofA spots trouble ahead for Vera Therapeutics",
-   "excerpt": "Kidney doctors surveyed by Bank of America expect Vera’s new drug to face tough competition.",
-   "url": "https://www.thestreet.com/investing/stocks/bofa-spots-trouble-ahead-for-vera-therapeutics?.tsrc=rss",
-   "published": "2026-12-10T00:17:00+00:00",
-   "tickers": [
-    "BAC"
-   ],
-   "summary_ko": [
-    "뱅크오브아메리카가 베라 테라퓨틱스의 신약이 치열한 경쟁에 직면할 것으로 전망했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "1182a18172e435b4",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "What Is Broadcom (AVGO) Telling Investors With Its AI Infrastructure Push?",
-   "excerpt": "Broadcom (NasdaqGS:AVGO) is a leading supplier in custom AI accelerators and AI-driven network operations infrastructure. Industry forecasts estimate the custom AI accelerator market at $15.7b in 2025, reaching $233b in projected size by 2030. The firm has launched the Symantec AI Network Insights platform, targeting AI-led monitoring and security for complex network operations. Recent sector consolidation places Broadcom alongside larger peers that are expanding AI infrastructure portfolios...",
-   "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-telling-investors-ai-001558709.html?.tsrc=rss",
-   "published": "2026-12-10T00:15:58+00:00",
-   "tickers": [
-    "AVGO"
-   ],
-   "summary_ko": [
-    "브로드컴은 맞춤형 AI 가속기와 AI 네트워크 운영 인프라 공급사로서 관련 플랫폼을 선보였다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "63069ebb3969b75c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock",
-   "excerpt": "Embattled Nvidia chief Jensen Huang forfeited $189 million in unvested stock awards when he resigned last month, then agreed to take an annual base salary of $1 when he returned less than two weeks later, the company said Wednesday.Huang resigned on November 11, 2026, over violations of the company's code of conduct, forfeiting all unvested equity awards valued at approximately $189 million, based on the company's closing stock price that day, Nvidia said in a filing.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-boss-jensen-huang-agrees-001448351.html?.tsrc=rss",
-   "published": "2026-12-10T00:14:48+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 젠슨 황이 사임 당시 미가행 주식을 포기했다고 밝혔다.",
-    "복귀 후 연봉 1만 달러를 받기로 했다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "e097b4304e827e39",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Microsoft Says Large Copilot Deployments Rose Eightfold as Companies Embrace AI",
-   "excerpt": "Microsoft (NASDAQ:MSFT) has seen a sharp increase in large Copilot deployments as companies move beyond experimentation with artificial intelligence, according to Kirk Koenigsbauer, corporate vice president and chief operating officer of its Experiences and Devices Group. The number of deployments",
-   "url": "https://www.marketbeat.com/instant-alerts/event-microsoft-says-large-copilot-deployments-rose-eightfold-as-companies-embrace-ai-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-   "published": "2026-12-10T00:13:39+00:00",
-   "tickers": [
-    "MSFT"
-   ],
-   "summary_ko": [
-    "마이크로소프트는 기업들의 AI 수용으로 대규모 코파일럿 배포가 급증했다고 밝혔다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "657858f18e859a82",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Opinion: Sandisk Is 68% Below Its High. 8x Fiscal 2028 Earnings Would Take It Back to $292",
-   "excerpt": "Key TakeawaysSandisk trades 68% below its June high, even after Goldman Sachs ranked it first among memory stocks this week, ahead of Micron. At 8.",
-   "url": "https://www.tikr.com/blog/opinion-sandisk-is-65-below-its-high-8x-fiscal-2028-earnings-would-take-it-back-to-292?ref=yahoofinance&tlnk=yf-261209-x3wcmfr7&.tsrc=rss",
-   "published": "2026-12-10T00:06:08+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "샌디스크 주가가 고점 대비 하락한 상태라고 다뤘다.",
-    "골드만삭스가 메모리 종목 중 순위를 매긴 내용을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "206ce3d1ba34416a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "AVGO Stock Gains After-Hours: Broadcom Tops Q4 Estimates As AI Silicon Surge Fuels Record Quarter",
-   "excerpt": "Broadcom posted fourth-quarter results and first-quarter revenue guidance above Wall Street forecasts on strong demand for artificial intelligence chips and data center networking gear.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/avgo-stock-gains-after-hours-broadcom-tops-q4-estimates-as-ai-silicon-surge-fuels-record-quarter/cN5ZknRR9D7?.tsrc=rss",
-   "published": "2026-12-10T00:05:52+00:00",
-   "tickers": [
-    "AVGO"
-   ],
-   "summary_ko": [
-    "브로드컴은 AI 반도체 수요 덕분에 4분기 실적과 1분기 가이던스가 월가 예상치를 상회했다고 발표했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "36e212ad3a5c05fe",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia Files Delayed 10-Q, Warns ‘Material’ Fines ‘Reasonably Possible’ On Taiwan Chip Export Review",
-   "excerpt": "Nvidia faces possible export control penalties tied to Taiwan chip deliveries to a single customer.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-files-delayed-10-q-warns-material-fines-reasonably-possible-on-taiwan-chip-export-review/cN5Zkj8R9De?.tsrc=rss",
-   "published": "2026-12-10T00:01:57+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아가 지연된 10-Q 보고서를 제출했다고 다뤘다.",
-    "대만 칩 수출 검토와 관련해 중대한 벌금 부과 가능성을 경고했다고 전했다."
-   ],
-   "tone": "neg"
   }
  ]
 }
