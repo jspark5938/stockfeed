@@ -1,6 +1,110 @@
 {
- "updated": "2026-12-17T09:00:44.465994+00:00",
+ "updated": "2026-12-17T09:30:33.828464+00:00",
  "posts": [
+  {
+   "id": "38e8f553a3490d74",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck",
+   "excerpt": "Tech stocks continued to attempt a comeback as the Dow remained slightly in the red for the year.",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html?.tsrc=rss",
+   "published": "2026-12-17T09:15:48+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "루트닉 청문회와 마이크론 실적 발표를 앞두고 증시가 움직였다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "9a52866f5054a5bc",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Market Chatter: Apollo, Goldman Sachs Explore New Structure to Finance Nvidia AI Chip Purchases",
+   "excerpt": "Apollo Global Management (APO) and Goldman Sachs (GS) are discussing a financing structure to help A",
+   "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-apollo-goldman-sachs-091345063.html?.tsrc=rss",
+   "published": "2026-12-17T09:13:45+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "아폴로와 골드만삭스가 엔비디아 AI 칩 구매 자금 조달을 위한 새로운 구조를 논의 중이라고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "fdcbe30805383f58",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Here's What I Think of Apple Stock for 2027",
+   "excerpt": "The iPhone maker's stock gained about 20% this year without getting any more expensive relative to its earnings.",
+   "url": "https://www.fool.com/investing/2026/12/17/here-s-what-i-think-of-apple-stock-for-2027/?.tsrc=rss",
+   "published": "2026-12-17T09:01:02+00:00",
+   "tickers": [
+    "AAPL"
+   ],
+   "summary_ko": [
+    "애플 주가가 올해 수익 대비 밸류에이션 상승 없이 약 20% 상승했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "642c2fdc44a25b62",
+   "kind": "youtube",
+   "source": "Fox Business",
+   "author": "Fox Business",
+   "title": "Lutnick set to face Senate GRILLING over Nvidia chip exports",
+   "excerpt": "Fox News contributors Ben Domenech and Ari Fleischer discuss Commerce Secretary Howard Lutnick’s upcoming Senate testimony as lawmakers demand answers about alleged exports of advanced Nvidia chips to China on ‘Kudlow.’ #business #nvidia Subscribe to Fox Business: Watch more Fox Business Video: Watch Fox Business Network Live: FOX Business Network (FBN) is a financial news channel delivering real-time information across all platforms that impact both Main Street and Wall Street. Headquartered in New York — the business capital of the world — FBN launched in October 2007 and is one of the leading business networks on television. In 2025 it opened the year posting double-digit advantages across business day, market hours and total day viewers in January. Additionally, the network continued t",
+   "url": "https://www.youtube.com/watch?v=uIv5hkREifE",
+   "published": "2026-12-17T09:00:20+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "하워드 루트닉 상무장관 내정자가 엔비디아의 대중국 반도체 수출 관련 청문회에 직면할 것이라고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "e54a0ba05ff47e74",
+   "kind": "youtube",
+   "source": "Bloomberg Television",
+   "author": "Bloomberg Television",
+   "title": "The Turbulent Road Ahead for Nvidia and Jensen Huang",
+   "excerpt": "",
+   "url": "https://www.youtube.com/watch?v=24bNIEKXZE4",
+   "published": "2026-12-17T09:00:05+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아와 젠슨 황 CEO가 마주할 험난한 여정에 대해 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "7c7313a579ba2dc9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "AMZN, GOOGL, NVDA, MU In Focus: AI Capex Growth To Slow Substantially Next Year, Morningstar Says",
+   "excerpt": "AI capex will grow 30% to $1.2 trillion next year, with the pace slowing for the first time since 2023.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/amzn-googl-nvda-mu-in-focus-ai-capex-growth-to-slow-substantially-next-year-morningstar-says/cNdcBM2Racz?.tsrc=rss",
+   "published": "2026-12-17T08:57:29+00:00",
+   "tickers": [
+    "NVDA",
+    "GOOGL",
+    "AMZN"
+   ],
+   "summary_ko": [
+    "모닝스타는 내년 AI 설비투자 증가율이 둔화될 것이라고 전망했다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "4476b30d3e839887",
    "kind": "news",
@@ -804,6 +908,23 @@
    ],
    "summary_ko": [
     "브로드컴이 트루소스 데이터 서비스 플랫폼의 보안 기능을 강화했다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "b85f384f7c452f3f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "90% Upside for Micron? Baird Thinks So, and Here’s How",
+   "excerpt": "Key TakeawaysBaird reiterated its Outperform rating and $1,520 price target on Micron this week, 90% above the Dec. 16 close.",
+   "url": "https://www.tikr.com/blog/90-upside-for-micron-baird-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261217-fmr96j2w&.tsrc=rss",
+   "published": "2026-12-17T03:11:12+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "베어드는 마이크론에 대해 매수 의견과 높은 목표주가를 유지했다고 밝혔다."
    ],
    "tone": "pos"
   },
@@ -75446,77 +75567,6 @@
     "엔비디아는 중대한 벌금 가능성을 경고하고 CEO 급여를 삭감했으며, 브로드컴은 AI 칩 수요를 예측했다고 다뤘다."
    ],
    "tone": "neg"
-  },
-  {
-   "id": "9f3a5434a6c13e08",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Amazon widens same-day grocery delivery to 3,000-plus US cities and towns",
-   "excerpt": "Prime members receive free same-day delivery on grocery orders above $25, and non-Prime customers can use the service for an additional fee.",
-   "url": "https://www.retail-insight-network.com/news/amazon-widens-same-day-grocery-delivery/?.tsrc=rss",
-   "published": "2026-12-10T09:29:56+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "아마존이 미국 내 3천 개 이상의 도시에서 당일 식료품 배송 서비스를 확대했다고 다뤘다.",
-    "프라임 회원은 일정 금액 이상 주문 시 무료로 당일 배송을 받을 수 있다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "06b31c55118d9ab4",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Could Robinhood Actually Climb 48%? Or Is Piper Sandler Totally Wrong?",
-   "excerpt": "Key TakeawaysPiper Sandler cut its Robinhood price target to $110 from $145 on Dec. 9 but kept its Overweight rating, a call for 48% upside even after the stock jumped 7% that day.",
-   "url": "https://www.tikr.com/blog/could-robinhood-actually-climb-48-or-is-piper-sandler-totally-wrong?ref=yahoofinance&tlnk=yf-261210-5rf69j92&.tsrc=rss",
-   "published": "2026-12-10T09:16:07+00:00",
-   "tickers": [
-    "HOOD"
-   ],
-   "summary_ko": [
-    "파이퍼 샌들러가 로빈후드의 목표주가를 하향 조정했으나 오버웨이트 등급을 유지했다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "3080ec870e4b80ea",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Buy the Nvidia Dip: Jensen Huang Congressional Hearing Noise and Delayed Filing Doesn't Change the AI Bull Case",
-   "excerpt": "Nvidia shares sank after CEO Jensen Huang testified before Congress and reports the company may delay its 10-Q filing.",
-   "url": "https://www.fool.com/investing/2026/12/10/buy-nvidia-dip-jensen-huang-congressional-hearing-noise-delayed-filing-change-ai-bull-case/?.tsrc=rss",
-   "published": "2026-12-10T09:15:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 CEO의 의회 청문회와 10-Q 지연 보고 보도로 주가가 하락했다고 전했다.",
-    "이러한 노이즈가 AI 강세론을 바꾸지 않는다고 주장했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "53e50b9eacd32d17",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Cloudflare CFO Dismisses Breach Rumors, Highlights OpenAI Project and Developer Growth",
-   "excerpt": "Cloudflare (NYSE:NET) Chief Financial Officer Thomas Seifert dismissed rumors that the company had been breached, saying its network was operating normally as he outlined growth in its developer business and opportunities tied to artificial intelligence traffic. Speaking at the Barclays Tech Confer",
-   "url": "https://www.marketbeat.com/instant-alerts/event-cloudflare-cfo-dismisses-breach-rumors-highlights-openai-project-and-developer-growth-2026-12-10/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-   "published": "2026-12-10T09:12:08+00:00",
-   "tickers": [
-    "NET"
-   ],
-   "summary_ko": [
-    "클라우드플레어 CFO가 해킹 루머를 일축하고 네트워크가 정상 작동 중이라고 밝혔다.",
-    "오픈AI 프로젝트와 개발자 비즈니스 성장 기회를 강조했다고 다뤘다."
-   ],
-   "tone": "pos"
   }
  ]
 }
