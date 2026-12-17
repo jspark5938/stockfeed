@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-17T07:30:30.354816+00:00",
+ "updated": "2026-12-17T08:00:37.622614+00:00",
  "posts": [
+  {
+   "id": "fbab49dfea44ce39",
+   "kind": "youtube",
+   "source": "Bloomberg Television",
+   "author": "Bloomberg Television",
+   "title": "Oil Extends Gains as Iran Says Four Tankers Burn in Strait of Hormuz, New Shipping Controls Begin",
+   "excerpt": "Oil extends gains as fresh tanker attacks around the Strait of Hormuz keep supply risks elevated. Iran says four tankers are on fire and announces a new phase of maritime control, even as Gulf oil flows remain relatively resilient. OPEC’s chief also pushes back against forecasts of a major global oil surplus. Karen Young of Columbia University’s Center on Global Energy Policy discusses why expectations of an oil glut are shaping sentiment heading into the new year — and why the outlook remains unusually difficult to predict. AI financing stays in focus as Anthropic seeks about $17 billion in debt to fund Nvidia chip purchases, with Apollo, Blackstone and Goldman Sachs among firms discussing financing. China is also experimenting with new chip designs to work around US technology restrictio",
+   "url": "https://www.youtube.com/watch?v=Vz0KjFfJC6w",
+   "published": "2026-12-17T07:53:10+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "호르무즈 해협의 유조선 화재와 공급 위험으로 유가가 상승했다고 다뤘다.",
+    "엔비디아 칩 구매를 위한 앤트로픽의 부채 조달과 AI 자금줄 이슈를 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "6fedb737472ea714",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Is Novo Nordisk the Cheapest Way to Own the Obesity Boom? Here's My Honest Take",
+   "excerpt": "Novo Nordisk is cheap, but investors need to understand the risks before investing.",
+   "url": "https://www.fool.com/investing/2026/12/17/is-novo-nordisk-the-cheapest-way-to-own-the-obesity-boom-heres-my-honest-take/?.tsrc=rss",
+   "published": "2026-12-17T07:35:01+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "summary_ko": [
+    "노보 노디스크가 저렴하지만 투자 전 위험을 이해해야 한다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "55271c38924762db",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Avengers: Doomsday box office outlook and the implications for Disney shares",
+   "excerpt": "Investing.com -- Avengers: Doomsday opens in the U.S. on Friday, Dec 18, coming as a long-awaited follow-up to Disney’s behemoth Marvel media franchise.",
+   "url": "https://finance.yahoo.com/media-advertising/articles/avengers-doomsday-box-office-outlook-072230176.html?.tsrc=rss",
+   "published": "2026-12-17T07:22:30+00:00",
+   "tickers": [
+    "DIS"
+   ],
+   "summary_ko": [
+    "디즈니의 마블 프랜차이즈 영화 어벤져스: 둠스데이의 미국 개봉 일정을 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "2a0c8abcc1076ce3",
    "kind": "news",
@@ -288,6 +340,40 @@
     "이로 인해 보험사의 수십억 달러 규모 법적 불확실성이 해소되었다고 전했다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "4f44d787624ca343",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "AP Top Financial News at 2:54 a.m. EST",
+   "excerpt": "Google says it will let schools turn off its AI features following a $1B settlement",
+   "url": "https://finance.yahoo.com/technology/ai/articles/ap-top-financial-news-12-050000863.html?.tsrc=rss",
+   "published": "2026-12-17T05:00:00+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "구글이 10억 달러의 합의 이후 학교에서 AI 기능을 끌 수 있도록 할 것이라고 밝혔다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "30ec48a5bdd20926",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "AP Top Extended Financial Headlines at 2:54 a.m. EST",
+   "excerpt": "Google said Wednesday it will let schools turn off artificial intelligence features in its search engine following a $1 billion settlement with the Federal Trade Commission,",
+   "url": "https://finance.yahoo.com/technology/ai/articles/ap-top-extended-financial-headlines-050000520.html?.tsrc=rss",
+   "published": "2026-12-17T05:00:00+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "구글이 연방거래위원회와의 10억 달러 합의에 따라 학교에서 검색 엔진의 인공지능 기능을 끄도록 허용할 것이라고 밝혔다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "528890c4adcf423e",
@@ -75494,59 +75580,6 @@
     "미국 의회는 엔비디아와 ASML의 대중국 판매 규제 강화를 추진 중이다."
    ],
    "tone": "neg"
-  },
-  {
-   "id": "9471f256f36cfa74",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Morgan Stanley Says SpaceX May Need $1T Lead For Tesla Merger Talks — Gary Black Sees ‘No Chance’ Musk Gives Up Shares",
-   "excerpt": "Jonas said rebuilding the lead could take years, though just over half the clients he spoke with saw a possible deal within 12 months.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/morgan-stanley-spacex-lead-tesla-merger-talks-gary-black-no-chance-musk-shares/cN5ZHt1R9DU?.tsrc=rss",
-   "published": "2026-12-10T07:42:36+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "모건스탠리는 테슬라와 스페이스X 합병 가능성을 언급했다.",
-    "개리 블랙은 머스크가 주식을 포기할 확률은 없다고 보았다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "41b2ada290207925",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Broadcom CEO Hock Tan Is Only Counting on 60% of AI Data Centers Coming Online in 2028: Here's Why AI Demand Will Get a 'Haircut'",
-   "excerpt": "View more earnings on AVGO Broadcom Inc. (NASDAQ:AVGO) raised its artificial intelligence revenue guidance for the year ahead, but it applies a haircut to its 2028 outlook, expecting only about 60% of the data center sites it tracks to come online. A More Cautious View of 2028 On Wednesday’s fourth-quarter earnings call, CEO Hock Tan was asked about what gives Broadcom confidence in 2028, given political, financing, land, power and shell risks. He said Broadcom tracks about 40 data center sites",
-   "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-ceo-hock-tan-only-074134865.html?.tsrc=rss",
-   "published": "2026-12-10T07:41:34+00:00",
-   "tickers": [
-    "AVGO"
-   ],
-   "summary_ko": [
-    "브로드컴은 향후 AI 매출 전망을 상향했으나 2028년 전망에는 보수적인 시각을 적용했다고 전했다.",
-    "추적 중인 데이터 센터 중 약 60%만 가동될 것으로 예상했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "0de786c34269db76",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: ‘Communication-Services And Technology Most Undervalued’",
-   "excerpt": "Technology and communication services stocks appear to offer the best value, but uncertainty over AI investments looms.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/morningstar-sees-value-in-avgo-mrvl-amat-stocks-communication-services-and-technology-most-undervalued/cN5ZHoVR9Dx?.tsrc=rss",
-   "published": "2026-12-10T07:38:10+00:00",
-   "tickers": [
-    "AVGO"
-   ],
-   "summary_ko": [
-    "모닝스타는 통신서비스와 기술주가 가장 저평가되었다고 보았다."
-   ],
-   "tone": "pos"
   }
  ]
 }
