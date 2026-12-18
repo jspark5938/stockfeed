@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-18T10:00:39.357659+00:00",
+ "updated": "2026-12-18T10:30:33.006614+00:00",
  "posts": [
+  {
+   "id": "da4ac3ee739c612d",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Investors are having a risky love affair with Nvidia",
+   "excerpt": "Many investors hold too much of one stock, risking their retirement plans. Here is how to check your exposure.",
+   "url": "https://www.usatoday.com/story/money/personal-finance/2026/12/18/investment-portfolio-diversification-risk/93281112007/?.tsrc=rss",
+   "published": "2026-12-18T10:07:44+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "많은 투자자가 하나의 주식에 과도하게 투자해 은퇴 계획을 위협받고 있다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "8099871deb08ca64",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Oracle Stock Is Down by 38% in 2026. Is It a Buy for 2027?",
+   "excerpt": "Demand for Oracle's cloud capacity is stronger than ever.",
+   "url": "https://www.fool.com/investing/2026/12/18/oracle-stock-is-down-by-38-in-2026-is-it-a-buy-for-2027/?.tsrc=rss",
+   "published": "2026-12-18T10:06:01+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "summary_ko": [
+    "오라클의 클라우드 용량 수요가 그 어느 때보다 강하다고 언급했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "2d3cc4933ace8af3",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "‘I bet £7,000 on the Nvidia honeypot scandal’",
+   "excerpt": "Allegations that Jensen Huang, Nvidia’s chief executive, had been entangled in a Chinese spy honeypot sent shockwaves through markets last November, triggering a sell-off that pushed the chipmaker’s shares to their lowest point in more than a year.",
+   "url": "https://uk.finance.yahoo.com/news/bet-7-000-nvidia-honeypot-100000613.html?.tsrc=rss",
+   "published": "2026-12-18T10:00:00+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아 최고경영자를 둘러싼 중국 스파이 연루 의혹이 시장에 충격을 주었다고 다뤘다.",
+    "이로 인해 매도세가 촉발되며 칩 제조업체의 주가가 1년여 만에 최저치로 하락했다고 전했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "1c1dc695ee0a3161",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&P, Nasdaq, Wall Street",
+   "excerpt": "US stock index futures moved lower on Friday as investors assessed quarterly results and revenue guidance from semiconductor manufacturer Micron Technology, alongside the Bank of Japan’s latest interest rate increase and a potentially record options expiration event. At 07:59 GMT, Nasdaq 100 futures were down 219 points, or 0.",
+   "url": "https://investorshub.advfn.com/market-news/article/42148/us-stock-futures-decline-as-micron-revenue-guidance-falls-short-of-some-estimates-and-bank-of-japan-raises-rates-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
+   "published": "2026-12-18T09:59:39+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "마이크론의 매출 가이던스가 일부 예상에 미치지 못했다고 전했다.",
+    "일본 은행의 금리 인상 등과 함께 미국 주가지수 선물이 하락했다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "30c79dd480cde595",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Anthropic Has “Lost Nine Points of Market Share” in Six Months, per Ramp. Its Premium Valuation Assumes the Opposite",
+   "excerpt": "Key TakeawaysRamp’s lead economist Ara Kharazian said Anthropic lost nine points of business AI spending share in six months, while OpenAI and Alphabet’s Google gained. Anthropic trades at 16x forward sales, its highest since listing.",
+   "url": "https://www.tikr.com/blog/anthropic-has-lost-nine-points-of-market-share-in-six-months-per-ramp-its-premium-valuation-assumes-the-opposite?ref=yahoofinance&tlnk=yf-261218-9gm9gqvv&.tsrc=rss",
+   "published": "2026-12-18T09:51:40+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "램프 조사에 따르면 앤스로픽이 6개월간 비즈니스 AI 지출 점유율을 잃었다고 다뤘다.",
+    "반면 오픈AI와 알파벳의 구글은 점유율을 얻었다고 전했다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "3386de2b0aa27660",
    "kind": "news",
@@ -18,6 +106,58 @@
     "2027년 성공을 위해 로보택시 확대가 핵심이라고 언급했다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "47406a5e54cad980",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Micron Unveils $25 Billion AI Memory Project With Wolfspeed",
+   "excerpt": "The investment expands Micron's domestic chipmaking capabilities while helping Wolfspeed reduce its debt burden.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/micron-unveils-25-billion-ai-094134042.html?.tsrc=rss",
+   "published": "2026-12-18T09:41:34+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "마이크론이 울프스피드와 함께 25억 달러 규모의 AI 메모리 프로젝트를 공개했다고 다뤘다.",
+    "이번 투자는 칩 제조 역량을 확대하고 울프스피드의 부채를 줄이는 데 도움을 준다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "3d4598a5f920684b",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Trump Says Jensen Huang Can “Create Another $5 Trillion in Value” at Nvidia. Here’s What That Would Take",
+   "excerpt": "Key TakeawaysPresident Donald Trump said Jensen Huang should be allowed to “create another $5 trillion in value” at Nvidia (NVDA). Another $5 trillion from Nvidia’s current valuation would take its market capitalization to approximately $8.",
+   "url": "https://www.tikr.com/blog/trump-says-jensen-huang-can-create-another-5-trillion-in-value-at-nvidia-heres-what-that-would-take?ref=yahoofinance&tlnk=yf-261218-h6vfcxqm&.tsrc=rss",
+   "published": "2026-12-18T09:41:17+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "도널드 트럼프 대통령이 엔비디아의 가치를 추가로 5조 달러 창출할 수 있다고 언급했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "d5df5af6b71b1c6f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Wells Fargo Just Cut Its Intel Target From $80 to $50",
+   "excerpt": "Key TakeawaysWells Fargo cut its Intel price target to $50 from $80 and kept its Equal Weight rating. The new target is 15% below the stock’s Dec.",
+   "url": "https://www.tikr.com/blog/wells-fargo-just-cut-its-intel-target-from-80-to-50?ref=yahoofinance&tlnk=yf-261218-2pfp43jg&.tsrc=rss",
+   "published": "2026-12-18T09:40:58+00:00",
+   "tickers": [
+    "INTC"
+   ],
+   "summary_ko": [
+    "웰스파고가 인텔의 목표주가를 80달러에서 50달러로 하향 조정했다고 다뤘다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "eb7a0cae43c2945d",
@@ -501,6 +641,23 @@
     "중국 관련 수요 약세 우려 등으로 인해 주가는 실적 발표 이후의 상승분을 반납하며 하락했다고 보도했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "d7d6983b060bde85",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "AWS Will End Up “Over $1 Trillion in Annual Revenue,” Says Amazon CEO Andy Jassy. That’s More Than 5x Today",
+   "excerpt": "Key TakeawaysAmazon CEO Andy Jassy said he thinks AWS will reach more than $1 trillion of annual revenue within 10 to 20 years. That’s over 5x its $184 billion run rate.",
+   "url": "https://www.tikr.com/blog/aws-will-end-up-over-1-trillion-in-annual-revenue-says-amazon-ceo-andy-jassy-thats-more-than-5x-today?ref=yahoofinance&tlnk=yf-261218-4mrh9x38&.tsrc=rss",
+   "published": "2026-12-18T06:39:03+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "summary_ko": [
+    "아마존 CEO 앤디 재시가 AWS가 연간 매출 1조 달러를 넘길 것으로 전망했다고 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "a669d8b071957da1",
@@ -76642,132 +76799,6 @@
     "테슬라 에너지가 메가팩 주문 등을 통해 수혜를 얻을 것이라고 다뤘다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "883df7b441aebec0",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "ChatGPT’s Token Cost per User Is “About $2” a Year, Down From $300, per Emad Mostaque. AI Margins Win",
-   "excerpt": "Key TakeawaysEmad Mostaque says the token cost of serving the average ChatGPT user has fallen to about $2 a year, from $300 a few years ago. Cheaper tokens help the margins of Microsoft and Meta Platforms, which put AI inside products people already pay for or see ads in.",
-   "url": "https://www.tikr.com/blog/chatgpts-token-cost-per-user-is-about-2-a-year-down-from-300-per-emad-mostaque-ai-margins-win?ref=yahoofinance&tlnk=yf-261211-pqwwj4m3&.tsrc=rss",
-   "published": "2026-12-11T10:27:58+00:00",
-   "tickers": [
-    "MSFT",
-    "META"
-   ],
-   "summary_ko": [
-    "챗GPT의 사용자당 토큰 비용이 크게 하락하면서 마이크로소프트와 메타의 마진에 도움이 되고 있다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "e4c5c3b3db157efe",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Elon Musk Is Saving Tesla's Best Chip for Optimus. Here's the Supplier That Wins.",
-   "excerpt": "Taiwan Semiconductor will soon benefit from a burgeoning robotics chip industry.",
-   "url": "https://www.fool.com/investing/2026/12/11/elon-musk-is-saving-teslas-best-chip-for-optimus-heres-the-supplier-that-wins/?.tsrc=rss",
-   "published": "2026-12-11T10:26:01+00:00",
-   "tickers": [
-    "TSLA",
-    "TSM"
-   ],
-   "summary_ko": [
-    "일론 머스크가 테슬라의 최상급 칩을 옵티머스용으로 아끼고 있다고 전했다.",
-    "대만 반도체가 신흥 로봇 칩 산업의 수혜를 입을 것이라고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "1699388adb9d10d7",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Is JPMorgan Diversified Return Emerging Markets Equity ETF (JPEM) a Strong ETF Right Now?",
-   "excerpt": "Smart Beta ETF report for JPEM",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-diversified-return-emerging-markets-102002830.html?.tsrc=rss",
-   "published": "2026-12-11T10:20:02+00:00",
-   "tickers": [
-    "JPM"
-   ],
-   "summary_ko": [
-    "신흥국 이머징마켓 주식 ETF인 JPEM의 상태를 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "b0be260e4422dde4",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Amazon Wants to Challenge Nvidia With Its AI Chip. Is This a Winning Strategy?",
-   "excerpt": "Amazon's rapidly growing chip business is encouraging, but what ultimately matters to shareholders is the financial value it creates.",
-   "url": "https://www.fool.com/investing/2026/12/11/amazon-wants-to-challenge-nvidia-with-its-ai-chip-is-this-a-winning-strategy/?.tsrc=rss",
-   "published": "2026-12-11T10:06:01+00:00",
-   "tickers": [
-    "NVDA",
-    "AMZN"
-   ],
-   "summary_ko": [
-    "아마존이 AI 칩으로 엔비디아에 도전하려는 전략을 다뤘다.",
-    "주주에게 중요한 것은 칩 사업이 창출하는 재무적 가치라고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "db12952d3aa4d7a3",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Buying a Car That Can’t Drive Itself Will Feel Like Buying One “Without a Steering Wheel,” Says Rivian’s CEO",
-   "excerpt": "Key TakeawaysRivian CEO RJ Scaringe says a car that can’t drive itself will soon feel like one without a steering wheel. Rivian is right to keep spending on self-driving, but Tesla’s lead means it’s paying to catch up while burning cash.",
-   "url": "https://www.tikr.com/blog/buying-a-car-that-cant-drive-itself-will-feel-like-buying-one-without-a-steering-wheel-says-rivians-ceo?ref=yahoofinance&tlnk=yf-261211-frc8x22x&.tsrc=rss",
-   "published": "2026-12-11T10:05:23+00:00",
-   "tickers": [
-    "TSLA",
-    "RIVN"
-   ],
-   "summary_ko": [
-    "리비안 CEO는 자율주행이 안 되는 차가 스티어링 휠 없는 차처럼 느껴질 것이라고 주장했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "d55537d3eeb077ac",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Lam Research Lost 16% in a Week. Citi Still Sees 88% Upside From Here",
-   "excerpt": "Key TakeawaysLam Research fell 16% in a week, along with Applied Materials and TSMC, after an OpenAI report, a Micron downgrade and a Fed hike. TSMC’s CEO wants more tools, but Micron, Lam’s largest customer, is shifting spending to buildings.",
-   "url": "https://www.tikr.com/blog/lam-research-lost-16-in-a-week-citi-still-sees-88-upside-from-here?ref=yahoofinance&tlnk=yf-261211-9m92r2fm&.tsrc=rss",
-   "published": "2026-12-11T10:05:20+00:00",
-   "tickers": [
-    "TSM",
-    "MU"
-   ],
-   "summary_ko": [
-    "램 리서치는 일주일간 하락했으나 시티는 상승 여력이 있다고 전망했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "9950d0aa0e42f16e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Market Chatter: Nvidia-Linked Megaspeed Carried Out Business Dealings With Shuwei Shao Despite Rejecting Involvement",
-   "excerpt": "Nvidia-linked (NVDA) Megaspeed denied any business connection with Chinese businessman Shuwei Shao,",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-nvidia-linked-megaspeed-100040167.html?.tsrc=rss",
-   "published": "2026-12-11T10:00:40+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아와 연계된 메가스피드가 슈웨이 샤오와의 사업 거래를 부인했다고 전했다."
-   ],
-   "tone": "neu"
   }
  ]
 }
