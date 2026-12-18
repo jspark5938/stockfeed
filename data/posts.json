@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:16:33.486043+00:00",
+ "updated": "2026-12-18T05:30:32.060023+00:00",
  "posts": [
   {
    "id": "397e1fde3dc29178",
@@ -20,6 +20,41 @@
     "마이크론은 자사주 매입 프로그램을 360억 달러 확대했다고 밝혔다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "1ced731a53da5742",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Claude HR AI Link Could Be A Game Changer For Paychex (PAYX)",
+   "excerpt": "Paychex recently made its WISE workforce intelligence engine available as a connector for Claude, allowing clients to query HCM data in natural language, generate reports and communications, and automate recurring HR and payroll workflows while keeping existing role based permissions in place. The move signals Paychex pushing its AI tools into everyday productivity platforms like Claude, Microsoft 365 CoPilot, and Teams, which could reshape how its payroll and HR customers handle routine...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/claude-hr-ai-could-game-051413865.html?.tsrc=rss",
+   "published": "2026-12-18T05:14:13+00:00",
+   "tickers": [
+    "MSFT"
+   ],
+   "summary_ko": [
+    "페이첵스가 자사의 WISE 인력 지능 엔진을 클로드의 커넥터로 제공하기 시작했다고 다뤘다.",
+    "자연어로 HCM 데이터를 조회하고 업무를 자동화하는 기능이 일상적인 생산성 플랫폼으로 확장될 수 있다고 보았다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "6d9033994906e028",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "What The Bulls Got Wrong Before Coinbase Global Fell 61%",
+   "excerpt": "A year that included a headline-grabbing US$6.3b Binance hack, a company-wide \"Code Red\" at Coinbase Global over AI driven encryption fears, and a series of regulatory wins and setbacks left a simple question. What did all that noise amount to for someone who just held Coinbase Global and waited. For Coinbase Global shareholders, the loss over the past year was 61.2%, including dividends. If you were deciding on 17 December 2025 whether to buy, what exactly was on the table that might have...",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/bulls-got-wrong-coinbase-global-051348479.html?.tsrc=rss",
+   "published": "2026-12-18T05:13:48+00:00",
+   "tickers": [
+    "COIN"
+   ],
+   "summary_ko": [
+    "코인베이스 글로벌이 바이낸스 해킹, AI 암호화 우려, 규제 이슈 등을 거치며 1년간 61% 하락했다고 다뤘다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "3c455bad75702c69",
@@ -76727,59 +76762,6 @@
     "부채로 자금 조달한 AI 인프라 구축이 금리 인상에 민감하다고 다뤘다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "4503a890022889fc",
-   "kind": "youtube",
-   "source": "Fox Business",
-   "author": "Fox Business",
-   "title": "This is the 'NEW COLD WAR': Ben Ferguson",
-   "excerpt": "Former Trump official Katie Miller and podcast host Ben Ferguson discuss the Nvidia chip scandal and the future of superintelligence in China on 'Kudlow.'",
-   "url": "https://www.youtube.com/watch?v=NClMoErCvZQ",
-   "published": "2026-12-11T05:30:07+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "벤 퍼거슨과 케이티 밀러가 쿠들로우 방송에 출연했다.",
-    "엔비디아 칩 스캔들과 중국의 초지능 미래를 논의했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "146d1afcc43f33a4",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Tesla Trades at 164x Forward Earnings, SpaceX at 45x. No Wonder the Merger Died",
-   "excerpt": "Key TakeawaysTesla and SpaceX ended their merger talks on Dec. 7 after their special committees couldn’t agree on terms.",
-   "url": "https://www.tikr.com/blog/tesla-trades-at-164x-forward-earnings-spacex-at-45x-no-wonder-the-merger-died?ref=yahoofinance&tlnk=yf-261211-p7cm65r5&.tsrc=rss",
-   "published": "2026-12-11T05:25:42+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라와 스페이스X가 조건 합의 실패로 합병 협상을 종료했다고 밝혔다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "272351bdf7782bab",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Passport Portfolio: US Markets Tumble Amid Tech Selloff, Asian Stocks Trail Wall Street Losses",
-   "excerpt": "U.S. market narratives were dominated by Nvidia’s fallout and the Federal Reserve’s decision to hike interest rates, with all three benchmark indexes on track to close the week lower.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/spy-qqq-dia-asian-markets-tech-selloff-china-holds/cN5FzBhR9Up?.tsrc=rss",
-   "published": "2026-12-11T05:24:05+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "미국 증시가 엔비디아 여파와 연준 금리 인상 결정의 영향을 받았다.",
-    "기술주 매도세 속에 주요 지수들이 주간 하락세를 기록 중이라고 다뤘다."
-   ],
-   "tone": "neg"
   }
  ]
 }
