@@ -1,6 +1,79 @@
 {
- "updated": "2026-12-18T09:00:41.181780+00:00",
+ "updated": "2026-12-18T09:30:34.501629+00:00",
  "posts": [
+  {
+   "id": "4912c18f01b32722",
+   "kind": "youtube",
+   "source": "Bloomberg Television",
+   "author": "Bloomberg Television",
+   "title": "BOJ Hikes Rate to Highest Since 1995; Micron Disappoints | Daybreak Europe 12/18/2026",
+   "excerpt": "Bloomberg Daybreak Europe is your essential morning viewing to stay ahead. Live from Brussels, we set the agenda for your day, catching you up with overnight markets news from the US and Asia. And we'll tell you what matters for investors in Europe, giving you insight before trading begins. On today's show, the Bank of Japan raised its benchmark interest rate for the third time this year to 1.5%, the highest since 1995. Governor Kazuo Ueda says the BOJ will continue to make appropriate decisions based on conditions including wages. Micron shares slumped more than 7% in overnight US trading, after the company's revenue outlook failed to impress investors. US futures retreated after a strong rally on Wall Street on Thursday. And US Commerce Secretary Howard Lutnick has repeatedly blamed othe",
+   "url": "https://www.youtube.com/watch?v=u88ELRDQy70",
+   "published": "2026-12-18T09:18:56+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "일본은행이 기준금리를 1.5%로 인상했다고 다뤘다.",
+    "마이크론은 실적 전망이 투자자들을 실망시키며 주가가 하락했다고 전했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "3c311d18d3e05100",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall after Micron earnings",
+   "excerpt": "Stocks pulled back on Friday after a blistering rally as investors likely took some profits.",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html?.tsrc=rss",
+   "published": "2026-12-18T09:15:24+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "마이크론 실적 발표 이후 증시가 하락세를 보였다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "f7b8429ef7d67e55",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Oracle, Micron Results Boost AI Sentiment — Nvidia Still Under Scanner As More CEO Affairs Come To Light",
+   "excerpt": "Commerce Secretary Howard Lutnick’s Senate testimony produced no new damaging revelations about Nvidia, helping calm traders’ anxiety.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/oracle-micron-results-boost-ai-sentiment-nvidia-still-under-scanner-as-more-ceo-affairs-come-to-light/cNdd17kRaPq?.tsrc=rss",
+   "published": "2026-12-18T09:06:53+00:00",
+   "tickers": [
+    "NVDA",
+    "MU",
+    "ORCL"
+   ],
+   "summary_ko": [
+    "오라클과 마이크론의 실적이 AI 투자 심리를 끌어올렸다고 다뤘다.",
+    "상무장관의 증언으로 엔비디아에 대한 투자자들의 불안이 진정되었다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "05ff424fadd3c805",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Palo Alto Networks announces plans to buy Clutch Security",
+   "excerpt": "Clutch Security's identity mapping technology will join Prisma AIRS to help enterprises discover and govern AI agent identities.",
+   "url": "https://www.verdict.co.uk/palo-alto-networks-to-buy-clutch-security/?.tsrc=rss",
+   "published": "2026-12-18T08:52:01+00:00",
+   "tickers": [
+    "PANW"
+   ],
+   "summary_ko": [
+    "팔로알토 네트워크가 클러치 보안 인수를 발표했다고 다뤘다.",
+    "인수 기술은 기업들의 AI 에이전트 식별 관리를 돕는다고 전했다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "e84444e15b05f609",
    "kind": "news",
@@ -391,6 +464,24 @@
    "tone": "neu"
   },
   {
+   "id": "2ce5cbfd34786660",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "48% Upside for Microsoft? Morgan Stanley Thinks So, and Here’s How",
+   "excerpt": "Key TakeawaysOn Dec. 17, Morgan Stanley called Microsoft its top large-cap software stock, with an Overweight rating and a $650 price target, 48% above that day’s close.",
+   "url": "https://www.tikr.com/blog/48-upside-for-microsoft-morgan-stanley-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261218-qxr78rgp&.tsrc=rss",
+   "published": "2026-12-18T05:20:32+00:00",
+   "tickers": [
+    "MSFT"
+   ],
+   "summary_ko": [
+    "모건스탠리가 마이크로소프트를 대형 소프트웨어 종목 최우선으로 꼽았다고 다뤘다.",
+    "비중 확대 등급과 함께 목표주가 650달러를 제시했다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
    "id": "397e1fde3dc29178",
    "kind": "youtube",
    "source": "Bloomberg Television",
@@ -444,6 +535,24 @@
     "코인베이스 글로벌이 바이낸스 해킹, AI 암호화 우려, 규제 이슈 등을 거치며 1년간 61% 하락했다고 다뤘다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "a2831553a50bacfc",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "JPMorgan Just Upgraded Wells Fargo but Kept Its $92 Target. Here’s What Changed",
+   "excerpt": "Key TakeawaysJPMorgan upgraded Wells Fargo to Overweight from Neutral on Dec. 17 and kept its $92 price target, about 20% above that day’s close.",
+   "url": "https://www.tikr.com/blog/jpmorgan-just-upgraded-wells-fargo-but-kept-its-92-target-heres-what-changed?ref=yahoofinance&tlnk=yf-261218-4rw9q6xh&.tsrc=rss",
+   "published": "2026-12-18T05:11:13+00:00",
+   "tickers": [
+    "JPM"
+   ],
+   "summary_ko": [
+    "제이피모간이 웰스파고의 투자의견을 상향 조정했다고 다뤘다.",
+    "목표주가는 92달러를 유지했다고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "bca96878d9827b47",
@@ -76583,93 +76692,6 @@
    ],
    "summary_ko": [
     "러트닉 장관과 스튜비 의원이 바이든 행정부의 엔비디아 대중국 수출 통제 정책을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "e9d3e3048b107d6e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Market Chatter: Europeans Split on Tesla's Self-Driving Software Ahead of EU Vote",
-   "excerpt": "About 52% of Europeans surveyed support allowing Tesla's (TSLA) full self-driving software across Eu",
-   "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-europeans-split-tesla-093017301.html?.tsrc=rss",
-   "published": "2026-12-11T09:30:17+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "유럽연합 투표를 앞두고 테슬라의 완전 자율주행 소프트웨어에 대한 유럽인들의 의견이 엇갈린다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "8651092ac2578e10",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Federal Staking Rule Sinks Washington’s $4 Million Case Against Coinbase",
-   "excerpt": "Citing a state law that ties Washington’s securities act to federal regulation, a judge leaned on the SEC’s staking rule to set aside the 2023 charges in an initial order that is not yet final.",
-   "url": "https://unchainedcrypto.com/federal-staking-rule-sinks-washingtons-4-million-case-against-coinbase/?.tsrc=rss",
-   "published": "2026-12-11T09:30:12+00:00",
-   "tickers": [
-    "COIN"
-   ],
-   "summary_ko": [
-    "판사가 연방 스테이킹 규칙을 인용하며 워싱턴주가 코인베이스를 상대로 제기한 소송을 기각했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "3d0a39d868250025",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "SpaceX and Tesla Call Off Merger. This is the Stock I'd Want to Own Now (the Answer Might Surprise You)",
-   "excerpt": "In a securities filing, Tesla reported that the special committees of both Tesla and SpaceX were unable to come to terms.",
-   "url": "https://www.fool.com/investing/2026/12/11/spacex-tesla-call-off-merger-stock-want-own-now-answer-might-surprise/?.tsrc=rss",
-   "published": "2026-12-11T09:26:01+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라는 증권 신고서를 통해 테슬라와 스페이스X의 특별위원회들이 합의에 이르지 못해 합병을 철회했다고 밝혔다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "6b676db4a5069498",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia’s 10-Q Filing With No Retrospective Change, Strong Broadcom Report Soothed AI Investors This Week",
-   "excerpt": "Nvidia kept its previously reported figures intact, according to the 10-Q filed after a delay on Wednesday, providing some relief to investors.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-10-q-filing-with-no-retrospective-change-strong-broadcom-report-soothed-ai-investors-this-week/cN5858CR9yb?.tsrc=rss",
-   "published": "2026-12-11T09:24:30+00:00",
-   "tickers": [
-    "NVDA",
-    "AVGO"
-   ],
-   "summary_ko": [
-    "엔비디아의 10-Q 보고서와 브로드컴의 실적이 이번 주 AI 투자자들을 안심시켰다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "55682b4042e18667",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "How Risky Is Nvidia Stock Right Now?",
-   "excerpt": "One key risk just disappeared.",
-   "url": "https://www.fool.com/investing/2026/12/11/how-risky-is-nvidia-stock-right-now/?.tsrc=rss",
-   "published": "2026-12-11T09:05:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 주식의 위험성에 대해 다뤘다.",
-    "핵심 위험 중 하나가 사라졌다고 언급했다."
    ],
    "tone": "neu"
   }
