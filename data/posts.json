@@ -1,6 +1,93 @@
 {
- "updated": "2026-12-18T04:00:38.631083+00:00",
+ "updated": "2026-12-18T04:30:33.266225+00:00",
  "posts": [
+  {
+   "id": "8cbf9cfef4d13f23",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher",
+   "excerpt": "TOKYO (AP) — Asian shares were mostly higher Friday following a sharp rally on Wall Street as prices for stock in Nvidia and other companies tied to the artificial intelligence boom surged.Japan's benchmark Nikkei 225 jumped 1.",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-benchmarks-mostly-rise-ai-042327101.html?.tsrc=rss",
+   "published": "2026-12-18T04:23:27+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아 등 AI 관련 종목의 상승으로 월스트리트가 강세를 보였다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "906f4f3c138bfddb",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Morgan Stanley rethinks Nvidia stock after key filing",
+   "excerpt": "Here is what Morgan Stanley says could happen to Nvidia shares next.",
+   "url": "https://www.thestreet.com/investing/stocks/morgan-stanley-rethinks-nvidia-stock-after-key-filing?.tsrc=rss",
+   "published": "2026-12-18T04:17:00+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "모건스탠리가 핵심 서류 제출 이후 엔비디아 주가 향방을 재검토했다고 밝혔다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "bcc0f04a00c38a4a",
+   "kind": "youtube",
+   "source": "Solving The Money Problem",
+   "author": "Solving The Money Problem",
+   "title": "Jim Cramer Shocks On Tesla & SpaceX",
+   "excerpt": "► AG1 (FREE Welcome Kit: Vitamin D3+K2 & Travel Packs) ► My 20-year Tesla & SpaceX Valuation: ► Browse NEW Merch! ► Join Patreon: ► Subscribe on X (early access): ► UNLOCK 350+ Exclusive Videos: Want More Content? Early Access? My 20-year Tesla & SpaceX Valuation Model? Check the pinned comment! AFFILIATE DISCLOSURE: I earn a commission on every purchase made through my links. 🚀 SUPPORT THE CHANNEL ON PATREON ◆ Patreon BECOME A MEMBER OF THE CHANNEL ◆ Join CHANNEL MERCH ◆ Merch Store ◆ Don’t Bet Against Elon Mug ◆ Don’t Bet Against Elon Hat ◆ Don’t Bet Against Elon Tee ◆ Don’t Bet Against Elon Premium Hoodie AFFILIATES - Health/Wellness/Peak Performance ◆ AG1 (Comprehensive and Convenient Daily Nutrition) FREE Welcome Kit including Vitamin D3+K2 and AG1 Travel Packs AFFILIATE DISCLOSURE: I",
+   "url": "https://www.youtube.com/watch?v=QJXoKrf9PKs",
+   "published": "2026-12-18T04:15:33+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "테슬라와 스페이스엑스 관련 내용을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "43c44db4a18998d3",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Foxconn cooperating with probe after report of Nvidia chip theft",
+   "excerpt": "Taiwanese tech giant Foxconn has said it is cooperating with an investigation following a media report its employees stole advanced Nvidia chips and diverted them to China.In response to the media report, Foxconn said it \"reported the case to the police immediately upon discovering the anomaly\" and \"has cooperated fully with the investigation.\"",
+   "url": "https://finance.yahoo.com/technology/ai/articles/foxconn-cooperating-probe-report-nvidia-040237510.html?.tsrc=rss",
+   "published": "2026-12-18T04:02:37+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "폭스콘은 엔비디아 칩 절도 의혹 보도와 관련해 조사에 협조하고 있다고 밝혔다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "09a1ae0bf56e5930",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Rich TV: Four stocks to watch heading into 2027",
+   "excerpt": "Key highlights Year-end market weakness across equities, Bitcoin and precious metals could present potential buying opportunities heading into 2027. Disney, Bank of America, Arm and Oracle feature among Rich TV’s final stocks to watch in 2026.",
+   "url": "https://investorshub.advfn.com/market-news/article/42144/rich-tv-four-stocks-to-watch-heading-into-2027?.tsrc=rss",
+   "published": "2026-12-18T04:00:00+00:00",
+   "tickers": [
+    "ORCL",
+    "DIS",
+    "BAC"
+   ],
+   "summary_ko": [
+    "디즈니, 뱅크오브아메리카, 암, 오라클 등이 관심 종목으로 언급됐다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "e576c4b7ee2cbf78",
    "kind": "news",
@@ -49,6 +136,23 @@
    ],
    "summary_ko": [
     "CGC 랜드란이 인텔 인도와 협력하여 에이전틱 AI 연구소를 개소했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "a0eb52f2fa943143",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Cramer Says Jensen Huang Is Home Free After Lutnick Hearing, but Senators Want More",
+   "excerpt": "Jim Cramer says Jensen Huang is in the clear after Lutnick's Senate hearing, but senators still want Nvidia answers.",
+   "url": "https://beincrypto.com/cramer-nvidia-jensen-huang-lutnick-hearing/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "published": "2026-12-18T03:30:00+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "짐 크레이머는 청문회 이후 젠슨 황이 안심할 수 있는 상황이라고 주장했다."
    ],
    "tone": "pos"
   },
@@ -76531,94 +76635,6 @@
     "이 플랫폼은 산불 탐지 및 초해상도 이미징 등의 실시간 작업에 활용될 계획이라고 언급했다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "163ac40e9ab2bc2c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Uber (UBER) Stock Gets Fair Value Trim As Analysts Weigh Growth And AV Risks",
-   "excerpt": "Uber Technologies has seen its assessed fair value trimmed from US$99.16 to US$96.97, a small adjustment that still matters if you are tracking valuation closely. Analysts link this move to a mixed research backdrop, with enthusiasm around product expansion and embedded finance set against concerns about U.S. rideshare trends, delivery competition, and long term autonomous vehicle risks. As you read on, you will see how these cross currents shape the evolving Uber Technologies narrative and...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/uber-uber-stock-gets-fair-042656839.html?.tsrc=rss",
-   "published": "2026-12-11T04:26:56+00:00",
-   "tickers": [
-    "UBER"
-   ],
-   "summary_ko": [
-    "우버의 적정 가치가 소폭 하향 조정된 배경을 분석가들의 전망과 함께 다뤘다.",
-    "제품 확장 기대감과 함께 자율주행차 리스크 및 경쟁 심화 우려가 공존한다고 설명했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "791cf3089c1579f2",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Costco Says Its $30 Special Dividend to Workers’ 401(k)s Cut Its Taxes by $153 Million. A 61-Year-Old With 220 Costco Shares in Her 401(k) Got $6,600",
-   "excerpt": "Costco said Thursday its $30 special dividend cut its taxes by $153 million because so much went to workers' 401(k)s. A 61-year-old with 220 Costco shares in hers got $6,600, and Costco stock is now 48% of her account.",
-   "url": "https://247wallst.com/investing/2026/12/10/costco-says-its-30-special-dividend-to-workers-401ks-cut-its-taxes-by-153-million-a-61-year-old-with-220-costco-shares-in-her-401k-got-6600/?.tsrc=rss",
-   "published": "2026-12-11T04:23:00+00:00",
-   "tickers": [
-    "COST"
-   ],
-   "summary_ko": [
-    "코스트코는 직원 401(k)에 대한 특별 배당으로 1억 5,300만 달러의 세금을 절감했다고 밝혔다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "81fef615d43858cd",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take The Shine Off PL’s Rally",
-   "excerpt": "SpaceX won a permit for a $50 billion AI campus, while Planet Labs announced its biggest contract yet and still gave back its lead after earnings.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/spcx-tesla-merger-fallout-outrun-rklb-vsat-asts-slide-earnings-shine-off-pl-rally/cN5Fx1nR9UF?.tsrc=rss",
-   "published": "2026-12-11T04:17:55+00:00",
-   "tickers": [
-    "TSLA",
-    "RKLB"
-   ],
-   "summary_ko": [
-    "스페이스X가 500억 달러 규모의 AI 캠퍼스 허가를 받았다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "c84dd55554879f74",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Bank of America warns Nike stock has 30% more downside",
-   "excerpt": "Nike’s running shoes are winning again. But Bank of America says that won’t offset China, classics, and a Street that’s still too optimistic.",
-   "url": "https://www.thestreet.com/investing/stocks/bank-of-america-warns-nike-stock-has-30-more-downside?.tsrc=rss",
-   "published": "2026-12-11T04:17:00+00:00",
-   "tickers": [
-    "NKE",
-    "BAC"
-   ],
-   "summary_ko": [
-    "뱅크오브아메리카는 나이키 주가에 30%의 추가 하락 여지가 있다고 경고했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "2acd6bead1f5003f",
-   "kind": "youtube",
-   "source": "Solving The Money Problem",
-   "author": "Solving The Money Problem",
-   "title": "I Sold Tesla Stock",
-   "excerpt": "► AG1 (FREE Welcome Kit: Vitamin D3+K2 & Travel Packs) ► My 20-year Tesla & SpaceX Valuation: ► Browse NEW Merch! ► Join Patreon: ► Subscribe on X (early access): ► UNLOCK 350+ Exclusive Videos: Want More Content? Early Access? My 20-year Tesla & SpaceX Valuation Model? Check the pinned comment! AFFILIATE DISCLOSURE: I earn a commission on every purchase made through my links. 🚀 SUPPORT THE CHANNEL ON PATREON ◆ Patreon BECOME A MEMBER OF THE CHANNEL ◆ Join CHANNEL MERCH ◆ Merch Store ◆ Don’t Bet Against Elon Mug ◆ Don’t Bet Against Elon Hat ◆ Don’t Bet Against Elon Tee ◆ Don’t Bet Against Elon Premium Hoodie AFFILIATES - Health/Wellness/Peak Performance ◆ AG1 (Comprehensive and Convenient Daily Nutrition) FREE Welcome Kit including Vitamin D3+K2 and AG1 Travel Packs AFFILIATE DISCLOSURE: I",
-   "url": "https://www.youtube.com/watch?v=a69hZvIzw5w",
-   "published": "2026-12-11T04:15:35+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "작성자가 테슬라 주식을 매도했다고 밝혔다."
-   ],
-   "tone": "neu"
   }
  ]
 }
