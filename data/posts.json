@@ -1,6 +1,117 @@
 {
- "updated": "2026-12-18T00:30:47.700520+00:00",
+ "updated": "2026-12-18T01:00:34.028658+00:00",
  "posts": [
+  {
+   "id": "7d2cd086e215b538",
+   "kind": "youtube",
+   "source": "CNBC Television",
+   "author": "CNBC Television",
+   "title": "Cramer on Nvidia, Amazon's Breakout Potential, & the Challenges Facing Rideshare Companies 12/17/26",
+   "excerpt": "Jim Cramer shares his thoughts on Nvidia following Commerce Secretary Howard Lutnick's testimony to the Senate Banking Committee. Then, he discusses why he believes Amazon's AI investments could set the stock up for a breakout. Plus, Cramer explains what's weighing on shares of Uber and Lyft. For access to live and exclusive video from CNBC subscribe to CNBC PRO: » Subscribe to CNBC TV: » Subscribe to CNBC: » Watch CNBC on the go with CNBC+: Turn to CNBC TV for the latest stock market news and analysis. From market futures to live price updates CNBC is the leader in business news worldwide. Connect with CNBC News Online Get the latest news: Follow CNBC on LinkedIn: Follow CNBC News on Instagram: Follow CNBC News on Facebook: Follow CNBC on Threads: Follow CNBC News on X: Follow CNBC on Wha",
+   "url": "https://www.youtube.com/watch?v=E9R6GNsYujg",
+   "published": "2026-12-18T00:44:38+00:00",
+   "tickers": [
+    "NVDA",
+    "AMZN",
+    "UBER"
+   ],
+   "summary_ko": [
+    "짐 크레이머는 엔비디아와 아마존의 AI 투자 등에 대해 언급했다.",
+    "아마존의 AI 투자가 주가 상승을 이끌 수 있다고 주장했다.",
+    "우버와 리프트의 주가 하락 요인도 함께 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "61b06ccc33e25d21",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "One Mistaken Assumption Could Signal an Opportunity in Oracle Stock",
+   "excerpt": "The OpenAI deal is a significant part of Oracle's cloud AI strategy, but how important is it really?",
+   "url": "https://www.fool.com/investing/2026/12/17/one-mistaken-assumption-could-signal-an-opportunity-in-oracle-stock/?.tsrc=rss",
+   "published": "2026-12-18T00:39:38+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "summary_ko": [
+    "오라클의 클라우드 AI 전략에서 OpenAI 거래가 차지하는 비중을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "f24eafbfc698459f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus",
+   "excerpt": "Micron Technologies’ revenue forecasts for the upcoming second quarter failed to meet the higher end of Wall Street expectations.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-ease-after-micron-earnings-fail-to-impress-following-strong-ai-bounce-nvda-mu-mrna-goog-in-focus/cNdd5hjRa26?.tsrc=rss",
+   "published": "2026-12-18T00:29:22+00:00",
+   "tickers": [
+    "NVDA",
+    "GOOGL",
+    "MU"
+   ],
+   "summary_ko": [
+    "마이크론의 매출 전망이 월스트리트의 높은 기대치에 미치지 못했다.",
+    "이로 인해 나스닥 선물 지수가 하락세를 보였다고 전했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "ef70cafe5ec82967",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "NKE Stock Drops After-Hours: ‘We Are Not Where We Want To Be,’ Says CFO After Q2 Earnings Disappoint",
+   "excerpt": "The stock, already down nearly 47% year-to-date, reacted to deep declines in Greater China and lifestyle categories that outweighed modest margin gains.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/nke-stock-drops-after-hours-we-are-not-where-we-want-to-be-says-cfo-after-q2-earnings-disappoint/cNdd5XmRa2C?.tsrc=rss",
+   "published": "2026-12-18T00:27:39+00:00",
+   "tickers": [
+    "NKE"
+   ],
+   "summary_ko": [
+    "나이키의 2분기 실적이 실망스러움을 보였다고 밝혔다.",
+    "중화권과 라이프스타일 부문의 급감 등이 마진 개선을 상쇄했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "edd6b06aefad8475",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Micron CEO Sanjay Mehrotra Just Delivered Fantastic News to Shareholders. But the Stock Is Down Anyway.",
+   "excerpt": "Micron delivered strong results in the first quarter of its fiscal year 2027, beating Wall Street consensus estimates.",
+   "url": "https://www.fool.com/investing/2026/12/17/micron-ceo-sanjay-mehrotra-just-delivered-fantastic-news-to-shareholders-but-the-stock-is-down-anyway/?.tsrc=rss",
+   "published": "2026-12-18T00:26:58+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "마이크론은 회계연도 2027년 1분기에 월스트리트 예상치를 웃도는 실적을 기록했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "a479f161dbf600af",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here’s Which One I’d Buy.",
+   "excerpt": "Nvidia sold Intel stock at the right time.",
+   "url": "https://www.fool.com/investing/2026/12/17/nvidia-sold-about-usd6-5-billion-of-intel-and-bought-more-spacex-here-s-which-one-i-d-buy/?.tsrc=rss",
+   "published": "2026-12-18T00:26:01+00:00",
+   "tickers": [
+    "NVDA",
+    "INTC"
+   ],
+   "summary_ko": [
+    "엔비디아가 인텔 주식을 매각하고 스페이스X 주식을 매수했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "545e0b3c51e3b847",
    "kind": "youtube",
@@ -17,6 +128,60 @@
     "루벤 갈레고 상원의원은 상무장관의 증언과 엔비디아 관련 수출 통제 문제를 다뤘다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "588960d28b5fae2f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Micron (MU) Q1 2027 Call: 87% Margin, $36B Free Cash Flow",
+   "excerpt": "AI-generated: Micron Technology Inc (MU) guided fiscal Q2 2027 gross margin flat at 87% for a third straight quarter while reporting $36 billion in free cash flow and over 80% of fiscal 2027 volume locked under",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-q1-2027-call-002029694.html?.tsrc=rss",
+   "published": "2026-12-18T00:20:29+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "마이크론은 2027 회계연도 2분기 총마진을 평탄하게 전망했다.",
+    "막대한 자유현금흐름과 계약 물량 비중을 언급했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "58a64f97b1facd77",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Micron (MU) Q1 2027 Revenue Jumps 366% to Record $63.6B",
+   "excerpt": "AI-generated: Micron Technology Inc (MU) posted record fiscal Q1 2027 revenue of $63.6 billion and EPS of $39.93, and guided fiscal Q2 revenue to a record $68 billion on tight DRAM supply and AI-driven demand.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-q1-2027-revenue-002026807.html?.tsrc=rss",
+   "published": "2026-12-18T00:20:26+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "마이크론은 1분기 사상 최대 매출과 주당순이익을 기록했다.",
+    "AI 수요와 타이트한 공급으로 2분기 매출도 최고치를 예상했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "8dff535b360b35d1",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Could Cerebras Systems (CBRS) Change Its AI Positioning With This New Partnership?",
+   "excerpt": "Cerebras Systems (NasdaqGS:CBRS) announced a multi-year partnership with Nvidia to combine their technologies for accelerated AI workloads. The joint offerings are planned to be available on Cerebras Cloud by the end of 2026, with deeper integrations targeted for 2027. The collaboration is aimed at enterprise customers that want faster AI inference across data center and cloud environments. The new Cerebras Systems and Nvidia partnership for integrated AI infrastructure is worth weighing...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/could-cerebras-systems-cbrs-change-001453126.html?.tsrc=rss",
+   "published": "2026-12-18T00:14:53+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "세레브라스 시스템즈는 엔비디아와 다년간의 파트너십을 발표했다.",
+    "AI 워크로드 가속화를 위한 기술 결합을 추진할 예정이다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "4d797a52800ae208",
@@ -3884,6 +4049,24 @@
     "테슬라 주가는 AI 랠리의 영향으로 상승세를 기록했다고 전했다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "656b1aefb87ed631",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Michael Burry Bet Against Oracle. Larry Ellison Just Delivered a $1 Billion Revenue Beat, but 2 Red Flags Remain.",
+   "excerpt": "Oracle beat estimates on booming AI cloud demand, but its shrinking backlog and heavy cash burn keep Michael Burry's bear case alive.",
+   "url": "https://www.barchart.com/story/news/9335449/michael-burry-bet-against-oracle-larry-ellison-just-delivered-a-1-billion-revenue-beat-but-2-red-flags-remain?.tsrc=rss",
+   "published": "2026-12-17T18:30:12+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "summary_ko": [
+    "오라클은 AI 클라우드 수요로 예상치를 웃도는 매출을 기록했다.",
+    "다만 줄어든 백로그와 현금 소모가 우려 요인으로 꼽혔다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "8a9d4b04ae2a8cf6",
@@ -76549,109 +76732,6 @@
    ],
    "summary_ko": [
     "마이크로소프트 주가가 1년 동안 하락했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "54cb8afae722c85b",
-   "kind": "youtube",
-   "source": "Schwab Network",
-   "author": "Schwab Network",
-   "title": "LaChappelle: Fed Rate Hike to Have Weaker Stock Market Impact Than Expected",
-   "excerpt": "Curt LaChappelle highlights Thursday morning's market weakness following the FOMC's outlook, suggesting the possibility of three rate hikes in 2027. Curt argues that Fed rate hikes are having less of an impact on the market than expected as investors rotate into fixed income. He also discusses Americans' growing reliance on the U.S. stock market as more retirement savings are tied to equities, making market performance increasingly influential in how people perceive the state of the economy. ======== Schwab Network ======== Empowering every investor and trader, every market day. Subscribe to the Market Minute newsletter - Download the iOS app - Download the Amazon Fire Tv App - Watch on Sling - Watch on Vizio - Watch on DistroTV - Follow us on X – Follow us on Facebook – Follow us on Linke",
-   "url": "https://www.youtube.com/watch?v=HyVqJLhvOj0",
-   "published": "2026-12-11T01:00:12+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "커트 라샤펠은 연준의 금리 인상이 예상보다 시장에 미치는 영향이 적을 것이라고 주장했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "9ea82983f615addd",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Invesco QQQ Is Set to Add Anthropic on Dec. 21. I Don't Think That's a Reason to Buy the Fund.",
-   "excerpt": "Billions of dollars of forced buying could still leave the Claude maker under 2% of the fund.",
-   "url": "https://www.fool.com/investing/2026/12/10/invesco-qqq-is-set-to-add-anthropic-on-dec-21-i-don-t-think-that-s-a-reason-to-buy-the-fund/?.tsrc=rss",
-   "published": "2026-12-11T00:58:02+00:00",
-   "tickers": [
-    "QQQ"
-   ],
-   "summary_ko": [
-    "인베스코 QQQ의 앤스로픽 편입이 펀드 매수 이유는 되지 않는다는 주장을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "84e5a55d76659891",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia’s stock gives back its Huang bump entirely",
-   "excerpt": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-gives-back-huang-005542582.html?.tsrc=rss",
-   "published": "2026-12-11T00:55:42+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 주가가 젠슨 황 관련 호재로 얻었던 상승분을 대부분 반납했다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "8eac932ce47e5434",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Constellation Energy vs. GE Vernova: Which Energy Stock Comes Out Ahead?",
-   "excerpt": "Constellation's nuclear deals with Microsoft and Meta stand against GE Vernova's turbines and grid gear, which help generate about 25% of the world's electricity.",
-   "url": "https://www.fool.com/coverage/better-buy/2026/12/10/constellation-energy-vs-ge-vernova-which-energy-stock-comes-out-ahead/?.tsrc=rss",
-   "published": "2026-12-11T00:54:32+00:00",
-   "tickers": [
-    "MSFT"
-   ],
-   "summary_ko": [
-    "콘스텔레이션 에너지와 GE 버노바의 사업 및 주식 관련 내용을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "30ecc89c3436b6cb",
-   "kind": "youtube",
-   "source": "CNBC Television",
-   "author": "CNBC Television",
-   "title": "Mad Money: Cramer’s Exclusives with Lowe’s, Costco & Helen of Troy 12/10/26 - Audio Only",
-   "excerpt": "Jim Cramer sits down with the CEO of Lowe’s to discuss how a challenging housing market is impacting the business. Then, the CEO of Costco shares his thoughts on the company's latest quarter. Plus, Cramer gets the latest from Helen of Troy’s CEO on Empower Brands’ acquisition proposal. For access to live and exclusive video from CNBC subscribe to CNBC PRO: » Subscribe to CNBC TV: » Subscribe to CNBC: » Watch CNBC on the go with CNBC+: Turn to CNBC TV for the latest stock market news and analysis. From market futures to live price updates CNBC is the leader in business news worldwide. Connect with CNBC News Online Get the latest news: Follow CNBC on LinkedIn: Follow CNBC News on Instagram: Follow CNBC News on Facebook: Follow CNBC on Threads: Follow CNBC News on X: Follow CNBC on WhatsApp: ",
-   "url": "https://www.youtube.com/watch?v=jHv9LpdK0-s",
-   "published": "2026-12-11T00:42:40+00:00",
-   "tickers": [
-    "COST"
-   ],
-   "summary_ko": [
-    "짐 크레이머가 진행하는 프로그램에서 로우스, 코스트코, 헬렌오브트로이 CEO들과의 인터뷰를 다뤘다.",
-    "코스트코 CEO는 최근 분기에 대한 생각을 공유했다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "9fadb3f08e2d0000",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Strategy sold $320 MSTR to buy back STRC. Was that a mistake?",
-   "excerpt": "Strategy sold $320M of its common stock MSTR and prioritized repurchases of its Stretch (STRC) preferred stock over bitcoin acquisitions. On the latest Blockspace Live, Lygos Finance CEO Jay Patel…",
-   "url": "https://blockspace.media/short/strategy-sold-320-mstr-to-buy-back-strc-was-that-a-mistake/?.tsrc=rss",
-   "published": "2026-12-11T00:34:14+00:00",
-   "tickers": [
-    "MSTR"
-   ],
-   "summary_ko": [
-    "스트래티지가 MSTR 주식을 매각하고 STRC 우선주 재매입을 우선시했다고 다뤘다."
    ],
    "tone": "neu"
   }
