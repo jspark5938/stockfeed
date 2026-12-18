@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:00:56.507391+00:00",
+ "updated": "2026-12-18T21:08:33.735662+00:00",
  "trends": [
   {
    "ticker": "NVO",
@@ -12,8 +12,8 @@
    "ticker": "NKE",
    "name_ko": "나이키",
    "mentions_24h": 68,
-   "mentions_prev_24h": 11,
-   "ratio": 6.18
+   "mentions_prev_24h": 10,
+   "ratio": 6.8
   },
   {
    "ticker": "CRWD",
@@ -30,18 +30,18 @@
    "ratio": 4.0
   },
   {
-   "ticker": "TSLA",
-   "name_ko": "테슬라",
-   "mentions_24h": 114,
-   "mentions_prev_24h": 41,
-   "ratio": 2.78
-  },
-  {
    "ticker": "QCOM",
    "name_ko": "퀄컴",
    "mentions_24h": 11,
    "mentions_prev_24h": 4,
    "ratio": 2.75
+  },
+  {
+   "ticker": "TSLA",
+   "name_ko": "테슬라",
+   "mentions_24h": 113,
+   "mentions_prev_24h": 42,
+   "ratio": 2.69
   },
   {
    "ticker": "SOFI",
@@ -65,13 +65,6 @@
    "ratio": 2.0
   },
   {
-   "ticker": "LLY",
-   "name_ko": "일라이릴리",
-   "mentions_24h": 9,
-   "mentions_prev_24h": 5,
-   "ratio": 1.8
-  },
-  {
    "ticker": "INTC",
    "name_ko": "인텔",
    "mentions_24h": 15,
@@ -82,7 +75,14 @@
    "ticker": "MU",
    "name_ko": "마이크론",
    "mentions_24h": 188,
-   "mentions_prev_24h": 116,
+   "mentions_prev_24h": 115,
+   "ratio": 1.63
+  },
+  {
+   "ticker": "COIN",
+   "name_ko": "코인베이스",
+   "mentions_24h": 13,
+   "mentions_prev_24h": 8,
    "ratio": 1.62
   },
   {
@@ -114,10 +114,10 @@
    "ratio": 1.4
   },
   {
-   "ticker": "COIN",
-   "name_ko": "코인베이스",
-   "mentions_24h": 12,
-   "mentions_prev_24h": 9,
+   "ticker": "LLY",
+   "name_ko": "일라이릴리",
+   "mentions_24h": 8,
+   "mentions_prev_24h": 6,
    "ratio": 1.33
   },
   {
@@ -142,18 +142,18 @@
    "ratio": 1.25
   },
   {
-   "ticker": "AMZN",
-   "name_ko": "아마존",
-   "mentions_24h": 66,
-   "mentions_prev_24h": 63,
-   "ratio": 1.05
-  },
-  {
    "ticker": "PANW",
    "name_ko": "팔로알토",
    "mentions_24h": 8,
-   "mentions_prev_24h": 8,
-   "ratio": 1.0
+   "mentions_prev_24h": 7,
+   "ratio": 1.14
+  },
+  {
+   "ticker": "AMZN",
+   "name_ko": "아마존",
+   "mentions_24h": 69,
+   "mentions_prev_24h": 62,
+   "ratio": 1.11
   },
   {
    "ticker": "COST",
@@ -268,18 +268,25 @@
    "ratio": 0.67
   },
   {
+   "ticker": "RGTI",
+   "name_ko": "리게티",
+   "mentions_24h": 2,
+   "mentions_prev_24h": 3,
+   "ratio": 0.67
+  },
+  {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 156,
-   "mentions_prev_24h": 243,
+   "mentions_24h": 155,
+   "mentions_prev_24h": 242,
    "ratio": 0.64
   },
   {
    "ticker": "ORCL",
    "name_ko": "오라클",
-   "mentions_24h": 26,
+   "mentions_24h": 27,
    "mentions_prev_24h": 42,
-   "ratio": 0.62
+   "ratio": 0.64
   },
   {
    "ticker": "RKLB",
@@ -296,6 +303,13 @@
    "ratio": 0.6
   },
   {
+   "ticker": "MSFT",
+   "name_ko": "마이크로소프트",
+   "mentions_24h": 29,
+   "mentions_prev_24h": 50,
+   "ratio": 0.58
+  },
+  {
    "ticker": "IONQ",
    "name_ko": "아이온큐",
    "mentions_24h": 4,
@@ -303,18 +317,11 @@
    "ratio": 0.57
   },
   {
-   "ticker": "MSFT",
-   "name_ko": "마이크로소프트",
-   "mentions_24h": 28,
-   "mentions_prev_24h": 50,
-   "ratio": 0.56
-  },
-  {
    "ticker": "HOOD",
    "name_ko": "로빈후드",
    "mentions_24h": 6,
-   "mentions_prev_24h": 12,
-   "ratio": 0.5
+   "mentions_prev_24h": 11,
+   "ratio": 0.55
   },
   {
    "ticker": "SMCI",
@@ -338,6 +345,20 @@
    "ratio": 0.44
   },
   {
+   "ticker": "GOOGL",
+   "name_ko": "알파벳(구글)",
+   "mentions_24h": 40,
+   "mentions_prev_24h": 97,
+   "ratio": 0.41
+  },
+  {
+   "ticker": "AAPL",
+   "name_ko": "애플",
+   "mentions_24h": 18,
+   "mentions_prev_24h": 44,
+   "ratio": 0.41
+  },
+  {
    "ticker": "SBUX",
    "name_ko": "스타벅스",
    "mentions_24h": 4,
@@ -359,20 +380,6 @@
    "ratio": 0.4
   },
   {
-   "ticker": "GOOGL",
-   "name_ko": "알파벳(구글)",
-   "mentions_24h": 39,
-   "mentions_prev_24h": 99,
-   "ratio": 0.39
-  },
-  {
-   "ticker": "AAPL",
-   "name_ko": "애플",
-   "mentions_24h": 18,
-   "mentions_prev_24h": 46,
-   "ratio": 0.39
-  },
-  {
    "ticker": "ASML",
    "name_ko": "ASML",
    "mentions_24h": 3,
@@ -390,8 +397,8 @@
    "ticker": "TSM",
    "name_ko": "TSMC",
    "mentions_24h": 6,
-   "mentions_prev_24h": 18,
-   "ratio": 0.33
+   "mentions_prev_24h": 17,
+   "ratio": 0.35
   }
  ]
 }
