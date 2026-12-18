@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-18T05:30:32.060023+00:00",
+ "updated": "2026-12-18T06:00:38.340900+00:00",
  "posts": [
+  {
+   "id": "95eddd9b6337b3bf",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Ed Yardeni Sticks To S&P 500 Target Of 7,500 As Santa Rally Hopes Return — NVDA And CRWV Bears Profit From AI Rout, Says S3 Founder",
+   "excerpt": "S3 Partners founder Bob Sloan believes short covering could fuel further rallies as bearish investors buy back shares to lock in profits.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/ed-yardeni-sp500-target-7500-santa-rally-nvda-crwv-bears-profit-ai-rout-s3-founder/cNddfpdRaPg?.tsrc=rss",
+   "published": "2026-12-18T05:40:48+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "Ed Yardeni는 S&P 500 목표치를 7,500으로 유지했다.",
+    "S3 Partners 창립자는 숏 커버링이 추가 상승을 견인할 수 있다고 언급했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "ae9e687fa8e48622",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Is Nvidia Stock Worth Selling for a Tax Loss Before the Year Ends?",
+   "excerpt": "Claiming the loss means going a month without a stock that jumped 31% in one day in November.",
+   "url": "https://www.fool.com/investing/2026/12/18/is-nvidia-stock-worth-selling-for-a-tax-loss-before-the-year-ends/?.tsrc=rss",
+   "published": "2026-12-18T05:24:01+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "연말 세금 손실 실현을 위해 엔비디아 주식을 매도하는 것이 타당한지 다뤘다.",
+    "손실을 확정할 경우 11월에 하루 만에 31% 급등한 주식을 한 달간 보유하지 못하게 된다고 언급했다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "397e1fde3dc29178",
    "kind": "youtube",
@@ -164,6 +200,24 @@
    "tone": "neu"
   },
   {
+   "id": "2ef2bce7f6e75155",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nvidia Options Went Wild During Howard Lutnick’s Senate Grilling and One Seller Collected $13 Million: Report",
+   "excerpt": "Nvidia Corp. (NASDAQ:NVDA) options volume reportedly jumped during Commerce Secretary Howard Lutnick‘s Senate testimony on Thursday, well above the subdued session when CEO Jensen Huang testified. A Tale of Two Hearings About 3.5 million Nvidia options traded during Lutnick’s testimony, compared with about 2 million during Huang’s, CNBC reported, citing Cboe data. Nvidia options volume was 50% above its 30-day average, while the stock climbed nearly 12% in regular trading. No single trade topped",
+   "url": "https://finance.yahoo.com/markets/options/articles/nvidia-options-went-wild-during-043546698.html?.tsrc=rss",
+   "published": "2026-12-18T04:35:46+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "하워드 루트닉의 상원 청문회 당시 엔비디아 옵션 거래량이 급증했다고 보도했다.",
+    "이날 엔비디아 옵션 거래량은 30일 평균치를 웃돌았고 주가는 정규장에서 약 12% 올랐다."
+   ],
+   "tone": "pos"
+  },
+  {
    "id": "54f10da226b421e8",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -179,6 +233,24 @@
     "일론 머스크의 짧은 답변이 스페이스X와 브로드컴의 관계에 새로운 이야기를 더했다고 다뤘다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "10d50092d26f9d4c",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Exclusive: Coinbase Prediction Markets Chief Says Losing Sports Would Hurt Rivals More Than Coinbase",
+   "excerpt": "Quick Read Coinbase says it is better positioned than rivals to withstand a potential crackdown on sports-related prediction markets because its business has a stronger focus on cryptocurrency contracts. Sports generated roughly half of Coinbase’s prediction market revenue in the...",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/exclusive-coinbase-prediction-markets-chief-043005111.html?.tsrc=rss",
+   "published": "2026-12-18T04:30:05+00:00",
+   "tickers": [
+    "COIN"
+   ],
+   "summary_ko": [
+    "코인베이스 예측 시장 책임자는 스포츠 관련 규제가 경쟁사에 더 큰 타격을 줄 것이라고 주장했다.",
+    "코인베이스는 암호화폐 계약에 더 강한 초점을 맞추어 규제에 유리하다고 언급했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "0491a4e07326d923",
@@ -76725,41 +76797,6 @@
    "summary_ko": [
     "중국 증시 하락세와 관련해 정책 공약보다 매도세가 시장을 압도했다고 다뤘다.",
     "엔비디아의 젠슨 황이 칩 제어를 강화하겠다고 약속했다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "eea802f170ad1fd1",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Supermicro Unifies DCBBS Proactive Services with SuperCloud Software Suite and AI-Driven Operations to Deliver Guaranteed 99.9% GPU and AI Infrastructure Uptime",
-   "excerpt": "Super Micro Computer, Inc. (NASDAQ: SMCI), an AI, Enterprise, Storage, and 5G/Edge Total IT Solution Provider featuring Data Center Building Block Solutions® (DCBBS), today announced that it is unifying its DCBBS Mission Critical Managed Services with SuperCloud Software Suite and AI-driven analytics to deliver 99.9% guaranteed AI infrastructure uptime.* By combining experienced engineering teams, optimized processes, intelligent spare-parts management, and AI-driven predictive analytics with th",
-   "url": "https://finance.yahoo.com/technology/ai/articles/supermicro-unifies-dcbbs-proactive-services-054700044.html?.tsrc=rss",
-   "published": "2026-12-11T05:47:00+00:00",
-   "tickers": [
-    "SMCI"
-   ],
-   "summary_ko": [
-    "슈퍼마이크로가 DCBBS 서비스와 소프트웨어를 통합했다고 밝혔다.",
-    "AI 인프라 가동률 99.9% 보장을 제공한다고 발표했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "b9c9343b3bc45386",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Debt-Funded AI Build-Out Is “Much More Sensitive to Interest Rate Hikes,” per Diane Swonk. Oracle and CoreWeave Feel It First",
-   "excerpt": "Key TakeawaysThe Fed raised rates a quarter point to 4% to 4. 25% on Dec.",
-   "url": "https://www.tikr.com/blog/debt-funded-ai-build-out-is-much-more-sensitive-to-interest-rate-hikes-per-diane-swonk-oracle-and-coreweave-feel-it-first?ref=yahoofinance&tlnk=yf-261211-mq6qx35v&.tsrc=rss",
-   "published": "2026-12-11T05:43:38+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "부채로 자금 조달한 AI 인프라 구축이 금리 인상에 민감하다고 다뤘다."
    ],
    "tone": "neu"
   }
