@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-19T05:00:53.500992+00:00",
+ "updated": "2026-12-19T05:30:31.883915+00:00",
  "posts": [
+  {
+   "id": "e4e8a1e223f55c59",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Walt Disney (DIS) Expands Shanghai Disney Resort Digital Push With New China Partnership",
+   "excerpt": "Walt Disney (NYSE:DIS) and Ant Group agreed a multi-year partnership focused on digital services at Shanghai Disney Resort. The alliance involves Walt Disney Company China, Shanghai Disney Resort and Ant Group’s Alipay platform to integrate payments and technology. Disney and Ant Group plan to apply new digital tools to on site experiences and to services used before and after park visits. The Disney Ant Group collaboration on Shanghai Disney Resort’s digital experience feeds into a broader...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-expands-shanghai-051256352.html?.tsrc=rss",
+   "published": "2026-12-19T05:12:56+00:00",
+   "tickers": [
+    "DIS"
+   ],
+   "summary_ko": [
+    "월트 디즈니와 앤트 그룹이 상하이 디즈니 리조트의 디지털 서비스 강화를 위한 다년간의 파트너십을 체결했다.",
+    "알리페이 플랫폼을 활용해 결제와 기술을 통합하고 파크 방문 전후 및 현장 경험에 디지털 도구를 적용할 계획이다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "a7c018cb001d052e",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Palantir Technologies (PLTR) Alumni Built AI Firm Acquired To Scale Federal Projects",
+   "excerpt": "Palantir Technologies (NasdaqGS:PLTR) alumni founded Foxtrot Professional Services, which has been acquired by Washington Harbour Partners. The deal centers on Foxtrot's AI engineering services used in commercial and federal projects built by former Palantir engineers. Washington Harbour Partners plans to scale Foxtrot's deployment capabilities for complex, mission driven data and AI programs. The Foxtrot acquisition by Washington Harbour Partners is only one piece of the wider Palantir...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/palantir-technologies-pltr-alumni-built-051223070.html?.tsrc=rss",
+   "published": "2026-12-19T05:12:23+00:00",
+   "tickers": [
+    "PLTR"
+   ],
+   "summary_ko": [
+    "팔란티어 출신들이 설립한 인공지능 기업 폭스트로가 워싱턴 하버 파트너스에 인수됐다.",
+    "이번 인수를 통해 상업 및 연방 프로젝트를 위한 AI 엔지니어링 서비스의 배포 역량이 확장될 예정이다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "cec60d026014cef4",
    "kind": "news",
@@ -481,6 +517,24 @@
     "AI가 전통 소프트웨어 기업에 미치는 위협과 은행주 폭락 등을 다뤘다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "eccfb5627defc0df",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy",
+   "excerpt": "Long before CEO Jensen Huang 's extramarital affair with a suspected Chinese spy put him in the spotlight on both Capitol Hill and “Saturday Night Live,” his tech firm, Nvidia, emerged as one of the country's most important companies. The computer chips designed by the Santa Clara, California-based company are powering leaps in artificial intelligence, and its rapid growth has helped to propel the stock market.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/why-does-nvidia-matter-pillar-002933011.html?.tsrc=rss",
+   "published": "2026-12-19T00:29:33+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아가 인공지능 산업과 월스트리트, 미국 경제에서 핵심적인 역할을 하는 기업으로 자리 잡았다고 다뤘다.",
+    "엔비디아의 컴퓨터 칩이 인공지능의 발전을 이끌고 있으며 빠른 성장이 주식시장 상승에 기여했다고 설명했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "9b1e85e8c3563753",
@@ -78084,23 +78138,6 @@
     "엔비디아 관련 우려와 자금 조달 문제 등이 AI 주식에 변동성을 만들었다고 언급했다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "d3e900f9b6aa1ecb",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Circle Internet Group (CRCL) Becomes First Design Partner In Digital Asset Compliance Project",
-   "excerpt": "Circle Internet Group (NYSE:CRCL) has joined a new collaboration between Palantir Technologies and Quicknode as the first design partner. The trio is working on real-time fraud detection and compliance workflows for digital assets that blend onchain and off chain data. Circle is contributing its stablecoin issuer perspective to shape auditability tools aimed at institutional digital asset operations. This new role as Palantir and Quicknode's first design partner on fraud and compliance tools...",
-   "url": "https://finance.yahoo.com/markets/crypto/articles/circle-internet-group-crcl-becomes-051716789.html?.tsrc=rss",
-   "published": "2026-12-12T05:17:16+00:00",
-   "tickers": [
-    "PLTR"
-   ],
-   "summary_ko": [
-    "써클 인터넷 그룹이 팔란티어와 퀵노드의 디지털 자산 규정 준수 프로젝트에 합류했다고 다뤘다."
-   ],
-   "tone": "neu"
   }
  ]
 }
