@@ -1,6 +1,43 @@
 {
- "updated": "2026-12-19T10:00:37.774540+00:00",
+ "updated": "2026-12-19T10:30:32.285195+00:00",
  "posts": [
+  {
+   "id": "c00b9ad83fbccf10",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Palantir Billionaire Peter Thiel Has 62% of His Portfolio Split Between a Mega-Cap AI Stock and an AI Index Fund",
+   "excerpt": "Amazon provides computing power to AI developers, and the iShares Semiconductor ETF owns companies that make the chips behind its data centers.",
+   "url": "https://www.fool.com/investing/2026/12/19/peter-thiel-portfolio-split-mega-cap-ai-stock-index-fund/?.tsrc=rss",
+   "published": "2026-12-19T10:17:01+00:00",
+   "tickers": [
+    "AMZN",
+    "PLTR"
+   ],
+   "summary_ko": [
+    "피터 틸의 포트폴리오 상당 부분이 아마존과 반도체 ETF에 나뉘어 있다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "1d2067bb1c45a9c3",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "OpenAI’s IPO Plans Are Good News for AMD. Here’s the Number That Matters",
+   "excerpt": "Key TakeawaysAdvanced Micro Devices (AMD) could benefit from OpenAI’s potential spring 2027 IPO, which could help fund its agreement to deploy up to 6 gigawatts of AMD GPUs. Microsoft (MSFT), Oracle (ORCL), and CoreWeave (CRWV) could also benefit from OpenAI’s improved access to capital.",
+   "url": "https://www.tikr.com/blog/openais-ipo-plans-are-good-news-for-amd-heres-the-number-that-matters?ref=yahoofinance&tlnk=yf-261219-6gcg5hgw&.tsrc=rss",
+   "published": "2026-12-19T09:59:35+00:00",
+   "tickers": [
+    "MSFT",
+    "AMD",
+    "ORCL"
+   ],
+   "summary_ko": [
+    "오픈AI의 기업공개 계획이 AMD 등에 수혜가 될 수 있다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "37aae11a7fbaaf69",
    "kind": "news",
@@ -35,6 +72,23 @@
     "오라클의 남은 계약 의무액 중 오픈AI가 절반 정도를 차지한다고 짐 크레이머가 추정했다고 다뤘다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "a4749677d77ba075",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "9 Big Funds Bought Uber. It’s 32% Below Its High. Bargain or Trap?",
+   "excerpt": "Key TakeawaysNine big funds bought Uber or added to their stakes in the third quarter, and the stock is now 32% below its 52-week high. The selloff looks like a bargain to me, since analysts’ earnings estimates for Uber have barely moved while the stock has fallen.",
+   "url": "https://www.tikr.com/blog/9-big-funds-bought-uber-its-32-below-its-high-bargain-or-trap?ref=yahoofinance&tlnk=yf-261219-33cf9g65&.tsrc=rss",
+   "published": "2026-12-19T09:11:14+00:00",
+   "tickers": [
+    "UBER"
+   ],
+   "summary_ko": [
+    "대형 펀드들이 우버 지분을 매수한 가운데 주가는 고점 대비 낮아진 상태라고 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "b354ddce5064c4e9",
@@ -157,6 +211,40 @@
     "엔비디아 이사회가 코리 부커 상원의원에게 보낸 서한에서 젠슨 황의 CEO 복직 전 트럼프 행정부 관계자와 협의했다고 밝혔음을 다뤘다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "f8b3b19c1061257c",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "“The Bigger the Party, the Longer the Digestion,” and This Was Chips’ Biggest Cycle. Micron’s CEO Sees No Hangover",
+   "excerpt": "Key TakeawaysSemiAnalysis President Doug O’Laughlin says the bigger a chip boom, the longer the digestion after it, and he calls this the biggest semiconductor cycle yet. Micron’s CEO sees memory supply constrained through 2027 and 2028, and with more than 80% of fiscal 2027 volume already committed, the near-term numbers side with him.",
+   "url": "https://www.tikr.com/blog/the-bigger-the-party-the-longer-the-digestion-and-this-was-chips-biggest-cycle-microns-ceo-sees-no-hangover?ref=yahoofinance&tlnk=yf-261219-hmfcrqgj&.tsrc=rss",
+   "published": "2026-12-19T06:16:46+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "반도체 호황 이후의 후유증 우려와 달리 마이크론 CEO는 공급 제약이 이어질 것으로 전망했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "e125e7b8d669112e",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Wells Fargo Raises Its Palo Alto Networks Target to $540. Is It Still Too Low?",
+   "excerpt": "Key TakeawaysWells Fargo kept its Overweight rating on Palo Alto Networks and raised its target to $540 from $510 on Dec. 18, 11% above that day’s close.",
+   "url": "https://www.tikr.com/blog/wells-fargo-raises-its-palo-alto-networks-target-to-540-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261219-465rc232&.tsrc=rss",
+   "published": "2026-12-19T05:52:14+00:00",
+   "tickers": [
+    "PANW"
+   ],
+   "summary_ko": [
+    "웰스파고가 팔로알토 네트웍스의 목표주가를 상향 조정했다고 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "1f258153e55b5020",
@@ -78046,92 +78134,6 @@
     "엔비디아가 10월 이후 가치의 절반 가까이를 잃었다고 다뤘다."
    ],
    "tone": "neg"
-  },
-  {
-   "id": "6019509554def712",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "There’s No Derailing the AI Revolution - Here’s Why",
-   "excerpt": "The stock market sold off hard in November amid fears that the Blue Wave in Congress would halt the AI and data center revolution.Following the midterm elections, the scandal at NVIDIA Corporation (NVDA), the death of Berkshire Hathaway’s Warren Buffett, and concerns about the Federal Reserve raising interest rates in December slowed the recent rebound in AI and data center stocks. But, as I’ve stated before, you cannot keep good stocks down for long.",
-   "url": "https://finance.yahoo.com/technology/ai/articles/no-derailing-ai-revolution-why-101440486.html?.tsrc=rss",
-   "published": "2026-12-12T10:14:40+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "11월 증시가 하락했으나 우수한 종목은 오래 하락하지 않는다고 주장했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "bce92f2e7fd067f5",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Bitcoin Drop Has The Bull Case Changed For Strategy Stock (MSTR)?",
-   "excerpt": "Strategy Inc has been hit by a combination of weaker bitcoin prices and a Federal Reserve rate hike, exposing the pressure that a bitcoin heavy balance sheet, preferred stock payouts and looming convertible note obligations can place on liquidity and financial flexibility. The business continues to add bitcoin despite about US$24b of unrealized losses, while also prioritizing heavy trading and buybacks in its STRC preferred stock, which concentrates risk around both crypto pricing and...",
-   "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-drop-bull-case-changed-101316523.html?.tsrc=rss",
-   "published": "2026-12-12T10:13:16+00:00",
-   "tickers": [
-    "MSTR"
-   ],
-   "summary_ko": [
-    "비트코인 하락과 연준 금리 인상으로 전략 주식의 유동성이 압박받고 있다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "89cf787e7f5397aa",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Lucid Group (LCID) Stock Fair Value Falls As Analysts Cut Growth And Margin Views",
-   "excerpt": "The recent reset to Lucid Group’s Fair Value Estimate from US$5.55 to US$4.05 has pushed the stock further into the spotlight for investors tracking electric vehicle valuations. Analysts link this shift to an evolving mix of views on execution, liquidity, and demand, with bullish and bearish camps interpreting the same developments very differently. In the sections that follow, you will see how these changing targets fit into the broader Lucid Group story and what to watch to keep up with the...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/lucid-group-lcid-stock-fair-100941797.html?.tsrc=rss",
-   "published": "2026-12-12T10:09:41+00:00",
-   "tickers": [
-    "LCID"
-   ],
-   "summary_ko": [
-    "분석가들이 루시드 그룹의 공정가치 추정치를 하향 조정했다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "b2157c286519d690",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "“Look Who’s Laughing Now,” Says Broadcom’s Chip Chief. Custom Chips Now Give Broadcom Pricing Power",
-   "excerpt": "Key TakeawaysBroadcom’s fourth-quarter revenue jumped 97% to $35. 4 billion, led by its custom AI chips, whose revenue rose 270%.",
-   "url": "https://www.tikr.com/blog/look-whos-laughing-now-says-broadcoms-chip-chief-custom-chips-now-give-broadcom-pricing-power?ref=yahoofinance&tlnk=yf-261212-23qvcmhj&.tsrc=rss",
-   "published": "2026-12-12T10:05:39+00:00",
-   "tickers": [
-    "AVGO"
-   ],
-   "summary_ko": [
-    "브로드컴의 4분기 매출이 맞춤형 AI 칩에 힘입어 크게 증가했다고 전했다.",
-    "맞춤형 칩이 브로드컴에 가격 결정력을 부여하고 있다고 밝혔다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "139a1fc57f0e94ea",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Shopify Stock Just Rallied More Than 20% in Under 3 Weeks. History Says What Its Other Fast Rallies Led To.",
-   "excerpt": "This is the fifth time in 2026 that the e-commerce stock has climbed more than 20% in a matter of weeks.",
-   "url": "https://www.fool.com/investing/2026/12/12/shopify-stock-just-rallied-more-than-20-in-under-3-weeks-history-says-what-its-other-fast-rallies-led-to/?.tsrc=rss",
-   "published": "2026-12-12T10:03:02+00:00",
-   "tickers": [
-    "SHOP"
-   ],
-   "summary_ko": [
-    "이커머스 주식이 몇 주 만에 20% 이상 상승했다고 다뤘다."
-   ],
-   "tone": "pos"
   }
  ]
 }
