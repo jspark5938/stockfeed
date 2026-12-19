@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:44:42.579574+00:00",
+ "updated": "2026-12-19T06:00:52.310841+00:00",
  "trends": [
   {
    "ticker": "ADBE",
@@ -121,13 +121,6 @@
    "ratio": 1.29
   },
   {
-   "ticker": "QQQ",
-   "name_ko": "나스닥100 ETF",
-   "mentions_24h": 5,
-   "mentions_prev_24h": 4,
-   "ratio": 1.25
-  },
-  {
    "ticker": "MU",
    "name_ko": "마이크론",
    "mentions_24h": 158,
@@ -205,6 +198,13 @@
    "ratio": 0.82
   },
   {
+   "ticker": "QQQ",
+   "name_ko": "나스닥100 ETF",
+   "mentions_24h": 4,
+   "mentions_prev_24h": 5,
+   "ratio": 0.8
+  },
+  {
    "ticker": "DIS",
    "name_ko": "디즈니",
    "mentions_24h": 11,
@@ -222,7 +222,14 @@
    "ticker": "AMZN",
    "name_ko": "아마존",
    "mentions_24h": 53,
-   "mentions_prev_24h": 71,
+   "mentions_prev_24h": 70,
+   "ratio": 0.76
+  },
+  {
+   "ticker": "TSM",
+   "name_ko": "TSMC",
+   "mentions_24h": 9,
+   "mentions_prev_24h": 12,
    "ratio": 0.75
   },
   {
@@ -238,13 +245,6 @@
    "mentions_24h": 8,
    "mentions_prev_24h": 11,
    "ratio": 0.73
-  },
-  {
-   "ticker": "TSM",
-   "name_ko": "TSMC",
-   "mentions_24h": 9,
-   "mentions_prev_24h": 13,
-   "ratio": 0.69
   },
   {
    "ticker": "UNH",
@@ -334,7 +334,7 @@
    "ticker": "NVDA",
    "name_ko": "엔비디아",
    "mentions_24h": 126,
-   "mentions_prev_24h": 253,
+   "mentions_prev_24h": 250,
    "ratio": 0.5
   },
   {
