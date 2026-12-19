@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-19T08:00:51.521194+00:00",
+ "updated": "2026-12-19T08:30:34.418264+00:00",
  "posts": [
+  {
+   "id": "3ca709e3723962db",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Prediction: $10,000 Invested in Apple Stock Today Will Be Worth This Much in 2031",
+   "excerpt": "It's outperforming the market this year, as usual.",
+   "url": "https://www.fool.com/investing/2026/12/19/prediction-usd10-000-invested-in-apple-stock-today-will-be-worth-this-much-in-2031/?.tsrc=rss",
+   "published": "2026-12-19T08:20:01+00:00",
+   "tickers": [
+    "AAPL"
+   ],
+   "summary_ko": [
+    "애플 주식이 올해도 평소처럼 시장보다 우수한 성과를 내고 있다는 점을 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "92fbab1443894ed6",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "SpaceX's $32 Billion in New Debt Comes With a Costly Surprise",
+   "excerpt": "SpaceX pledged Nvidia chips as collateral and still paid a yield near junk-bond levels. Its older bonds have slid to match.",
+   "url": "https://www.fool.com/investing/2026/12/19/spacex-32-billion-in-new-debt-comes-with-a-costly-surprise/?.tsrc=rss",
+   "published": "2026-12-19T07:50:02+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "스페이스X가 엔비디아 칩을 담보로 제공하고 정크본드 수준의 금리를 부담했다고 다뤘다.",
+    "기존 채권 가격도 이에 맞춰 하락했다고 언급했다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "b8a98ddc4b95b5c3",
    "kind": "news",
@@ -78136,41 +78171,6 @@
     "AI 거래의 가장 좋은 날들은 지나갔다는 분석을 다뤘다."
    ],
    "tone": "neg"
-  },
-  {
-   "id": "225d00fbf047236e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Will AI Agents Ever Pay in Bitcoin? Brian Armstrong's Case vs. Coinbase's Data",
-   "excerpt": "Brian Armstrong says AI will pick crypto as money. Coinbase's AI agents pay in USDC, a dollar token that earns Coinbase millions.",
-   "url": "https://beincrypto.com/armstrong-ai-crypto-coinbase-bots-dollars/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-   "published": "2026-12-12T08:16:15+00:00",
-   "tickers": [
-    "COIN"
-   ],
-   "summary_ko": [
-    "브라이언 암스트롱은 AI가 화폐로 암호화폐를 선택할 것이라고 주장했다.",
-    "코인베이스의 AI 에이전트는 달러 토큰인 USDC로 결제하고 있다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "abf5d9227273cb28",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Amazon-backed X-energy is eager to build its first next-gen nuclear plant—and it would go next to a Texas petrochemical complex",
-   "excerpt": "X-energy aims to build the next wave of nuclear from Texas to Washington and even in England.",
-   "url": "https://finance.yahoo.com/energy/articles/amazon-backed-x-energy-eager-080700712.html?.tsrc=rss",
-   "published": "2026-12-12T08:07:00+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "아마존이 지원하는 엑스에너지가 차세대 원자력 발전소 건설을 추진하고 있다고 다뤘다."
-   ],
-   "tone": "pos"
   }
  ]
 }
