@@ -1,6 +1,79 @@
 {
- "updated": "2026-12-19T02:30:32.434096+00:00",
+ "updated": "2026-12-19T03:00:41.501242+00:00",
  "posts": [
+  {
+   "id": "fbf5098389d75528",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+   "excerpt": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones.",
+   "url": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures%3A-market-has.html?.tsrc=rss",
+   "published": "2026-12-19T02:49:45+00:00",
+   "tickers": [
+    "TSLA",
+    "CRWD"
+   ],
+   "summary_ko": [
+    "최근 시장이 3일 동안 강세를 보였다고 전했다.",
+    "크라우드스트라이크와 테슬라 등이 매수 구간에 포함되었다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "5022e487b3f004d8",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Rivian Is Down 40% This Year. Here's What $5,000 Could Be Worth by 2030 if the R2 Keeps Selling.",
+   "excerpt": "Rivian is living up to its promises, which could easily lead to a much higher stock price by 2030 if the R2 remains popular.",
+   "url": "https://www.fool.com/investing/2026/12/18/rivian-is-down-40-this-year-here-s-what-usd5-000-could-be-worth-by-2030-if-the-r2-keeps-selling/?.tsrc=rss",
+   "published": "2026-12-19T02:20:01+00:00",
+   "tickers": [
+    "RIVN"
+   ],
+   "summary_ko": [
+    "리비안의 주가가 올해 40% 하락했다고 언급했다.",
+    "R2 모델의 지속적인 인기가 2030년 주가 상승으로 이어질 수 있다고 전망했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "e221ce466b2af793",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "What Is Darden Restaurants (DRI) Changing With Its Exclusive Delivery Deal?",
+   "excerpt": "Darden Restaurants (NYSE:DRI) has entered an exclusive, long-term partnership with Uber Technologies to support its delivery and in-restaurant services. Uber Eats will become the sole on-demand delivery marketplace for Darden brands such as Olive Garden under the new agreement. The collaboration represents Darden's first company-wide rollout of on-demand delivery through a third-party marketplace across its restaurant portfolio. The Uber Eats exclusivity deal and new digital integrations are...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/darden-restaurants-dri-changing-exclusive-021521094.html?.tsrc=rss",
+   "published": "2026-12-19T02:15:21+00:00",
+   "tickers": [
+    "UBER"
+   ],
+   "summary_ko": [
+    "다든 레스토랑이 우버 테크놀로지와 독점 배달 제휴를 맺었다고 다뤘다.",
+    "우버이츠가 올리브가든 등 다든 브랜드의 단독 배달 플랫폼이 될 것이라고 설명했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "24369bdc3e641fc7",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Alibaba (BABA) Stock Could Be Below Fair Value Following AI Revenue Milestone",
+   "excerpt": "Alibaba Group Holding has had a difficult year in the market, and the slide in the share price now puts a sharper spotlight on whether the current valuation is still aligned with its earnings power. With the stock moving while the business pursues ambitious plans in artificial intelligence and e commerce, the central question is how much of that story is already reflected in today's price. The share price is down 46.3% year to date, which puts recent market pessimism front and center when...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/alibaba-baba-stock-could-below-021108268.html?.tsrc=rss",
+   "published": "2026-12-19T02:11:08+00:00",
+   "tickers": [
+    "BABA"
+   ],
+   "summary_ko": [
+    "알리바바 주가가 올해 크게 하락했다고 전했다.",
+    "AI 매출 성과 이후 현재 주가가 적정 가치보다 낮을 수 있다는 점을 다뤘다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "6b64e3e47274acec",
    "kind": "news",
@@ -1813,6 +1886,24 @@
     "AI 투자 붐 속에서 메타와 마이크로소프트의 지출 계획에 자금 출처가 빠져 있다는 지적을 다뤘다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "83fc7f56f4367b43",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Alphabet Stock: Google’s Powerful New Gemini AI Agent Could Unlock Billions in Revenue",
+   "excerpt": "Google is turning Gemini into an AI agent that can manage everyday tasks, potentially giving Alphabet a new way to monetize its vast consumer ecosystem.",
+   "url": "https://www.barchart.com/story/news/9355690/alphabet-stock-googles-powerful-new-gemini-ai-agent-could-unlock-billions-in-revenue?.tsrc=rss",
+   "published": "2026-12-18T20:42:32+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "구글이 일상 업무를 관리하는 제미나이 AI 에이전트를 도입한다고 다뤘다.",
+    "이를 통해 수십억 달러의 수익을 창출할 수 있을 것이라고 전망했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "d2f9affef15c0328",
@@ -78048,57 +78139,6 @@
     "엔비디아의 NVLink에 대한 경고를 다뤘다고 언급했다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "fe6285061138f60d",
-   "kind": "youtube",
-   "source": "Fox Business",
-   "author": "Fox Business",
-   "title": "Why NYC real estate stars DUMPED Netflix to escape Hollywood ‘red tape'",
-   "excerpt": "Subscribe to Fox Business: Watch more Fox Business Video: Watch Fox Business Network Live: FOX Business Network (FBN) is a financial news channel delivering real-time information across all platforms that impact both Main Street and Wall Street. Headquartered in New York — the business capital of the world — FBN launched in October 2007 and is one of the leading business networks on television. In 2025 it opened the year posting double-digit advantages across business day, market hours and total day viewers in January. Additionally, the network continued to lead business news programming, with each business day program placing among the top 15 shows, while FBN delivered its highest-rated month since April 2023 with market hours. Follow Fox Business on Facebook: Follow Fox Business on Twitt",
-   "url": "https://www.youtube.com/watch?v=fvbwuXsZ0C8",
-   "published": "2026-12-12T03:00:14+00:00",
-   "tickers": [
-    "NFLX"
-   ],
-   "summary_ko": [
-    "뉴욕 부동산 주요 인사들이 넷플릭스를 매각한 배경을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "ef781360c21a6252",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Broadcom (AVGO) Shares Soar. Investors Cheer Over 3 Reasons",
-   "excerpt": "Broadcom Inc. (NASDAQ:AVGO) is one of the 10 Stocks Showing Resilience in a Weak Market. Broadcom extended its winning streak to a 4th consecutive session on Friday, surging 8.72 percent to close at $350.80 apiece as investors resumed buying positions supported by a stellar earnings performance, a bullish outlook, and a looming dividend payment. During […]",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-shares-soar-investors-023705008.html?.tsrc=rss",
-   "published": "2026-12-12T02:37:05+00:00",
-   "tickers": [
-    "AVGO"
-   ],
-   "summary_ko": [
-    "브로드컴 주가가 호실적과 긍정적 전망 등에 힘입어 상승했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "d6fd6169214baa8e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Rivian Automotive (RIVN) Gets Double Win From Analysts, Investors",
-   "excerpt": "Rivian Automotive Inc. (NASDAQ:RIVN) is one of the 10 Stocks Showing Resilience in a Weak Market. Rivian Automotive grew its share price by 8.81 percent on Friday to close at $11.98 apiece, as investors followed Stifel’s buy recommendation for its stock. This followed the unveiling of a prototype for its purpose-built D2 robotaxi on Wednesday […]",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/rivian-automotive-rivn-gets-double-023248169.html?.tsrc=rss",
-   "published": "2026-12-12T02:32:48+00:00",
-   "tickers": [
-    "RIVN"
-   ],
-   "summary_ko": [
-    "리비안 주가가 분석가의 매수 추천과 로보택시 시제품 공개에 힘입어 상승했다고 전했다."
-   ],
-   "tone": "pos"
   }
  ]
 }
