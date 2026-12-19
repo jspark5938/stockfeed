@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-19T05:30:31.883915+00:00",
+ "updated": "2026-12-19T05:44:42.579574+00:00",
  "posts": [
+  {
+   "id": "9739703d579a42aa",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "OpenAI, Oracle’s Natural Gas Pipeline For Project Jupiter Data Center In New Mexico Delayed Again",
+   "excerpt": "The Green Chile pipeline, being developed by Energy Transfer, now has a targeted in-service date of May 17, 2027.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/openai-oracle-natural-gas-pipeline-for-project-jupiter-new-mexico-delayed/cNdIjjXRa5y?.tsrc=rss",
+   "published": "2026-12-19T05:27:58+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "summary_ko": [
+    "오픈AI와 오라클의 뉴멕시코 데이터센터용 천연가스 파이프라인 가동이 다시 연기됐다.",
+    "에너지 트랜스퍼가 개발 중인 파이프라인의 목표 가동 시기는 2027년 5월 17일이다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "e979d707a78deb34",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Jensen Huang Isn’t the Only Problem For Nvidia Right Now. Here’s the Bigger Risk to Its 2027 Financial Results.",
+   "excerpt": "Nvidia could see some big customers slow their spending next year.",
+   "url": "https://www.fool.com/investing/2026/12/19/jensen-huang-isnt-the-only-problem-for-nvidia-right-now-here-s-the-bigger-risk-to-its-2027-financial-results/?.tsrc=rss",
+   "published": "2026-12-19T05:20:02+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아의 2027년 재무 실적에 영향을 미칠 수 있는 더 큰 위험 요인을 다뤘다.",
+    "일부 대형 고객사들이 내년에 지출을 늦출 수 있다고 언급했다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "e4e8a1e223f55c59",
    "kind": "news",
@@ -89,6 +125,25 @@
     "테슬라와 스페이스X의 밸류에이션 모델 등을 다뤘다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "5b4a82dbaebbfeb2",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "‘Not True’: Elon Musk Shuts Down Report of SpaceX-Broadcom AI Chip Deal",
+   "excerpt": "Quick Read Elon Musk publicly rejected a Reuters report that SpaceX was working with Broadcom to develop a custom AI chip, responding simply: \"Not true.\" Reuters had reported that the potential chip could reduce SpaceX’s reliance on Nvidia, with manufacturing...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/not-true-elon-musk-shuts-043004049.html?.tsrc=rss",
+   "published": "2026-12-19T04:30:04+00:00",
+   "tickers": [
+    "NVDA",
+    "AVGO"
+   ],
+   "summary_ko": [
+    "일론 머스크는 스페이스X와 브로드컴의 AI 칩 개발 협력설을 부인했다.",
+    "로이터 보도와 달리 사실이 아니라고 직접 입장을 밝혔다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "cc6cd9c3054aa6c1",

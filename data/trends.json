@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:30:31.883915+00:00",
+ "updated": "2026-12-19T05:44:42.579574+00:00",
  "trends": [
   {
    "ticker": "ADBE",
@@ -131,7 +131,7 @@
    "ticker": "MU",
    "name_ko": "마이크론",
    "mentions_24h": 158,
-   "mentions_prev_24h": 139,
+   "mentions_prev_24h": 138,
    "ratio": 1.14
   },
   {
@@ -177,18 +177,18 @@
    "ratio": 1.0
   },
   {
+   "ticker": "BAC",
+   "name_ko": "뱅크오브아메리카",
+   "mentions_24h": 10,
+   "mentions_prev_24h": 11,
+   "ratio": 0.91
+  },
+  {
    "ticker": "INTC",
    "name_ko": "인텔",
    "mentions_24h": 11,
    "mentions_prev_24h": 13,
    "ratio": 0.85
-  },
-  {
-   "ticker": "BAC",
-   "name_ko": "뱅크오브아메리카",
-   "mentions_24h": 10,
-   "mentions_prev_24h": 12,
-   "ratio": 0.83
   },
   {
    "ticker": "IONQ",
@@ -212,6 +212,13 @@
    "ratio": 0.79
   },
   {
+   "ticker": "ORCL",
+   "name_ko": "오라클",
+   "mentions_24h": 30,
+   "mentions_prev_24h": 39,
+   "ratio": 0.77
+  },
+  {
    "ticker": "AMZN",
    "name_ko": "아마존",
    "mentions_24h": 53,
@@ -224,13 +231,6 @@
    "mentions_24h": 6,
    "mentions_prev_24h": 8,
    "ratio": 0.75
-  },
-  {
-   "ticker": "ORCL",
-   "name_ko": "오라클",
-   "mentions_24h": 29,
-   "mentions_prev_24h": 39,
-   "ratio": 0.74
   },
   {
    "ticker": "RKLB",
@@ -289,18 +289,18 @@
    "ratio": 0.62
   },
   {
+   "ticker": "AVGO",
+   "name_ko": "브로드컴",
+   "mentions_24h": 21,
+   "mentions_prev_24h": 35,
+   "ratio": 0.6
+  },
+  {
    "ticker": "SNOW",
    "name_ko": "스노우플레이크",
    "mentions_24h": 3,
    "mentions_prev_24h": 5,
    "ratio": 0.6
-  },
-  {
-   "ticker": "AVGO",
-   "name_ko": "브로드컴",
-   "mentions_24h": 20,
-   "mentions_prev_24h": 35,
-   "ratio": 0.57
   },
   {
    "ticker": "META",
@@ -331,6 +331,13 @@
    "ratio": 0.54
   },
   {
+   "ticker": "NVDA",
+   "name_ko": "엔비디아",
+   "mentions_24h": 126,
+   "mentions_prev_24h": 253,
+   "ratio": 0.5
+  },
+  {
    "ticker": "SBUX",
    "name_ko": "스타벅스",
    "mentions_24h": 4,
@@ -350,13 +357,6 @@
    "mentions_24h": 2,
    "mentions_prev_24h": 4,
    "ratio": 0.5
-  },
-  {
-   "ticker": "NVDA",
-   "name_ko": "엔비디아",
-   "mentions_24h": 125,
-   "mentions_prev_24h": 253,
-   "ratio": 0.49
   },
   {
    "ticker": "GOOGL",
