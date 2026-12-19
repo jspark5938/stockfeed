@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:00:39.688570+00:00",
+ "updated": "2026-12-19T09:30:33.320458+00:00",
  "posts": [
   {
    "id": "b354ddce5064c4e9",
@@ -13,9 +13,10 @@
    "tickers": [
     "PFE"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "화이자가 부진한 2027년 전망을 발표했음에도 장기 투자 논거는 여전히 유효하다고 주장했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "3ca709e3723962db",
@@ -174,6 +175,23 @@
     "일부 대형 고객사들이 내년에 지출을 늦출 수 있다고 언급했다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "0a995defd8acb02b",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Citi Cut Its Microsoft Target, but Still Sees 44% Upside. Here’s How",
+   "excerpt": "Key TakeawaysCiti cut its Microsoft price target to $650 from $680 on Dec. 18 and kept its Buy rating, a target 44% above the Dec.",
+   "url": "https://www.tikr.com/blog/citi-cut-its-microsoft-target-but-still-sees-44-upside-heres-how?ref=yahoofinance&tlnk=yf-261219-hpx46fxr&.tsrc=rss",
+   "published": "2026-12-19T05:19:17+00:00",
+   "tickers": [
+    "MSFT"
+   ],
+   "summary_ko": [
+    "씨티는 마이크로소프트의 목표주가를 하향 조정했으나 여전히 상승 여력이 있다고 전망했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "e4e8a1e223f55c59",
@@ -78116,42 +78134,6 @@
     "애플이 현명한 행보를 보이고 있으나 주가가 비싸 보인다고 언급했다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "55cec08a426ed063",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Southwest Is About to Get Its First 737 MAX 7 After Years of Delays. Here's Why That 1 Delivery Matters So Much for Boeing Stock.",
-   "excerpt": "Boeing is finally delivering a 737 MAX 7 to Southwest, but the industrial stock continues losing altitude.",
-   "url": "https://www.fool.com/investing/2026/12/12/southwest-is-about-to-get-its-first-737-max-7-after-years-of-delays-heres-why-that-1-delivery-matters-so-much-for-boeing-stock/?.tsrc=rss",
-   "published": "2026-12-12T09:26:01+00:00",
-   "tickers": [
-    "BA"
-   ],
-   "summary_ko": [
-    "보잉이 수년의 지연 끝에 사우스웨스트에 첫 737 MAX 7을 인도할 예정이라고 다뤘다.",
-    "해당 인도 건이 보잉 주식에 중요한 이유를 다뤘다고 언급했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "c0d3d60dd82247eb",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Intel Stock Has Moved 7% or More in a Day 40 Times in 2026. Here's How Big a Position I Think Makes Sense.",
-   "excerpt": "On its worst day this year, the chip stock opened 26% lower and kept falling.",
-   "url": "https://www.fool.com/investing/2026/12/12/intel-stock-has-moved-7-or-more-in-a-day-40-times-in-2026-here-s-how-big-a-position-i-think-makes-sense/?.tsrc=rss",
-   "published": "2026-12-12T09:01:02+00:00",
-   "tickers": [
-    "INTC"
-   ],
-   "summary_ko": [
-    "인텔 주식이 2026년에 하루 7% 이상 변동한 적이 40번 있었다고 다뤘다.",
-    "올해 최악의 날에는 26% 하락하며 개장해 계속 떨어졌다고 언급했다."
-   ],
-   "tone": "neg"
   }
  ]
 }
