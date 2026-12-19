@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-19T03:30:44.691942+00:00",
+ "updated": "2026-12-19T04:00:36.232212+00:00",
  "posts": [
+  {
+   "id": "fd2af4bcf9ccb32c",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Wall Street raises alarm over Disney's $400 million Marvel bet",
+   "excerpt": "Despite a record-breaking preview night, disappointing reviews for “Avengers: Doomsday” have sparked concerns about Marvel’s future.",
+   "url": "https://www.thestreet.com/entertainment/wall-street-raises-alarm-over-disneys-400-million-marvel-bet?.tsrc=rss",
+   "published": "2026-12-19T03:47:00+00:00",
+   "tickers": [
+    "DIS"
+   ],
+   "summary_ko": [
+    "월스트리트는 디즈니의 4억 달러 규모 마블 투자에 우려를 제기했다.",
+    "어벤져스: 둠스데이의 실망스러운 평론이 마블의 미래에 대한 우려를 촉발했다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "136d023f2a5486ce",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Not Robotaxis. Not Energy. The Business Elon Musk Says Will Be 80% of Tesla's Revenue Doesn't Have a Single Paying Customer Yet.",
+   "excerpt": "Elon Musk is a polarizing figure who makes bold statements, but sometimes he falls short of his goals.",
+   "url": "https://www.fool.com/investing/2026/12/18/not-robotaxis-not-energy-the-business-elon-musk-says-will-be-80-of-teslas-revenue-doesnt-have-a-single-paying-customer-yet/?.tsrc=rss",
+   "published": "2026-12-19T03:35:02+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "일론 머스크는 테슬라 매출의 80%를 차지할 사업을 언급했다.",
+    "해당 사업은 아직 유료 고객이 전혀 없다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "020c0c29161a5770",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Alibaba (BABA) Faces Four State Lawsuit Over Advanced AI Models",
+   "excerpt": "Alibaba Group Holding (NYSE:BABA) has been sued by four US states seeking to pause advanced AI model development pending new safeguards. The state attorneys general are asking a US federal court to require independent safety verification before Alibaba trains or deploys large AI systems. The complaint also requests whistleblower protections and expanded disclosure of AI training data sources across the defendants' model pipelines. The lawsuit targeting Alibaba's advanced AI models only...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-baba-faces-four-state-032125018.html?.tsrc=rss",
+   "published": "2026-12-19T03:21:25+00:00",
+   "tickers": [
+    "BABA"
+   ],
+   "summary_ko": [
+    "알리바바는 첨단 AI 모델과 관련해 4개 미국 주의 소송에 직면했다고 다뤘다.",
+    "주 검찰은 AI 모델 개발 중단과 독립적인 안전 검증 등을 요구했다고 전했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "a19b0b1ca72d2c1c",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Novavax (NVAX) Stock May Be Fully Priced Despite Its 96% Fall",
+   "excerpt": "Novavax has had a turbulent ride over the past few years, and the question now is whether the current US$7.19 share price can be explained by the sales the business is generating. After such a bruising long term return profile, investors are increasingly focused on what the revenue line alone can justify. Over the past 5 years the stock has fallen 95.9%, which puts the spotlight squarely on whether today's valuation can be anchored to its sales base. Pfizer's move to expand its license for...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/novavax-nvax-stock-may-fully-032047799.html?.tsrc=rss",
+   "published": "2026-12-19T03:20:47+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "summary_ko": [
+    "노바백스 주가가 96% 하락한 가운데 현재 주가가 완전히 반영되었을지 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "93f71bca57866482",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "BWX Technologies vs. Oklo: Which Nuclear Stock Is the Better Buy After NuScale's Setback?",
+   "excerpt": "A potential setback for NuScale highlights the difference between early-stage companies and more mature operators.",
+   "url": "https://www.fool.com/investing/2026/12/18/bwx-technologies-vs-oklo-which-nuclear-stock-is-the-better-buy-after-nuscales-setback/?.tsrc=rss",
+   "published": "2026-12-19T03:20:02+00:00",
+   "tickers": [
+    "OKLO"
+   ],
+   "summary_ko": [
+    "뉴스케일의 차질 이후 초기 기업과 성숙한 운영사 간의 차이가 부각되었다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "26cc6d0ff5db198e",
    "kind": "news",
@@ -1418,6 +1506,23 @@
    "summary_ko": [
     "4K UHD AI 웹캠 시장이 2026년 10억 8천만 달러에서 2032년 24억 8천만 달러로 성장할 것이라고 전망했다.",
     "마이크로소프트 등이 주요 기업으로 포함되었다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "e56a0383a79966ae",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Why Wall Street Analysts Still Can’t Get Enough of CrowdStrike Stock",
+   "excerpt": "CrowdStrike received bullish research notes from Wells Fargo and Wedbush. Here’s why analysts recommend owning the cybersecurity stock heading into 2027.",
+   "url": "https://www.barchart.com/story/news/9356352/why-wall-street-analysts-still-cant-get-enough-of-crowdstrike-stock?.tsrc=rss",
+   "published": "2026-12-18T21:27:12+00:00",
+   "tickers": [
+    "CRWD"
+   ],
+   "summary_ko": [
+    "크라우드스트라이크는 월가 애널리스트들로부터 긍정적인 연구 노트를 받았다고 다뤘다."
    ],
    "tone": "pos"
   },
@@ -78047,42 +78152,6 @@
     "조지 노블은 엔비디아가 크게 하락할 수 있다고 주장했다고 다뤘다."
    ],
    "tone": "neg"
-  },
-  {
-   "id": "239c4b965089762b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Shopify Is Up 14% in a Week. Is Meta’s Muse Really That Good?",
-   "excerpt": "Key TakeawaysShopify stock rose 14% in a week as the market fell, after Meta brought its Muse shopping agent, which checks out with Shop Pay, to Europe. Muse looks like a real new storefront for Shopify, but it isn’t in the numbers yet.",
-   "url": "https://www.tikr.com/blog/shopify-is-up-14-in-a-week-is-metas-muse-really-that-good?ref=yahoofinance&tlnk=yf-261212-2jvpwgjf&.tsrc=rss",
-   "published": "2026-12-12T03:48:16+00:00",
-   "tickers": [
-    "SHOP"
-   ],
-   "summary_ko": [
-    "메타의 쇼핑 에이전트 뮤즈가 유럽에 도입된 후 쇼피파이 주가가 일주일간 14% 상승했다고 다뤘다.",
-    "뮤즈가 쇼피파이에 새로운 매장 역할을 할 것으로 보이지만 아직 실적에는 반영되지 않았다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "90347ea5ff48faed",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
-   "excerpt": "The drama has certainly been entertaining to watch, but investors of both companies have a lot to ponder.",
-   "url": "https://www.fool.com/investing/2026/12/11/elon-musk-broke-his-silence-on-the-failed-tesla-spacex-merger-with-a-9-word-joke-shareholders-of-both-stocks-shouldn-t-laugh-it-off/?.tsrc=rss",
-   "published": "2026-12-12T03:35:02+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "일론 머스크가 테슬라와 스페이스X의 무산된 합병에 대해 농담을 언급했다고 다뤘다.",
-    "두 기업의 주주들이 이번 사안을 가볍게 넘겨서는 안 된다고 전했다."
-   ],
-   "tone": "neu"
   }
  ]
 }
