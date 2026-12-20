@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-20T20:00:39.524051+00:00",
+ "updated": "2026-12-20T20:30:37.840933+00:00",
  "trends": [
-  {
-   "ticker": "NFLX",
-   "name_ko": "넷플릭스",
-   "mentions_24h": 4,
-   "mentions_prev_24h": 1,
-   "ratio": 4.0
-  },
   {
    "ticker": "ABNB",
    "name_ko": "에어비앤비",
@@ -37,6 +30,13 @@
    "ratio": 2.0
   },
   {
+   "ticker": "RKLB",
+   "name_ko": "로켓랩",
+   "mentions_24h": 2,
+   "mentions_prev_24h": 1,
+   "ratio": 2.0
+  },
+  {
    "ticker": "SMCI",
    "name_ko": "슈퍼마이크로",
    "mentions_24h": 2,
@@ -49,6 +49,13 @@
    "mentions_24h": 2,
    "mentions_prev_24h": 1,
    "ratio": 2.0
+  },
+  {
+   "ticker": "NFLX",
+   "name_ko": "넷플릭스",
+   "mentions_24h": 3,
+   "mentions_prev_24h": 2,
+   "ratio": 1.5
   },
   {
    "ticker": "BAC",
@@ -79,6 +86,13 @@
    "ratio": 1.0
   },
   {
+   "ticker": "NET",
+   "name_ko": "클라우드플레어",
+   "mentions_24h": 2,
+   "mentions_prev_24h": 2,
+   "ratio": 1.0
+  },
+  {
    "ticker": "NVO",
    "name_ko": "노보노디스크",
    "mentions_24h": 2,
@@ -93,11 +107,11 @@
    "ratio": 1.0
   },
   {
-   "ticker": "RKLB",
-   "name_ko": "로켓랩",
-   "mentions_24h": 2,
-   "mentions_prev_24h": 2,
-   "ratio": 1.0
+   "ticker": "GOOGL",
+   "name_ko": "알파벳(구글)",
+   "mentions_24h": 12,
+   "mentions_prev_24h": 15,
+   "ratio": 0.8
   },
   {
    "ticker": "LLY",
@@ -107,25 +121,39 @@
    "ratio": 0.8
   },
   {
-   "ticker": "TSLA",
-   "name_ko": "테슬라",
-   "mentions_24h": 18,
-   "mentions_prev_24h": 25,
-   "ratio": 0.72
-  },
-  {
    "ticker": "PLTR",
    "name_ko": "팔란티어",
    "mentions_24h": 4,
-   "mentions_prev_24h": 6,
-   "ratio": 0.67
+   "mentions_prev_24h": 5,
+   "ratio": 0.8
   },
   {
-   "ticker": "NET",
-   "name_ko": "클라우드플레어",
-   "mentions_24h": 2,
-   "mentions_prev_24h": 3,
-   "ratio": 0.67
+   "ticker": "TSM",
+   "name_ko": "TSMC",
+   "mentions_24h": 3,
+   "mentions_prev_24h": 4,
+   "ratio": 0.75
+  },
+  {
+   "ticker": "TSLA",
+   "name_ko": "테슬라",
+   "mentions_24h": 17,
+   "mentions_prev_24h": 23,
+   "ratio": 0.74
+  },
+  {
+   "ticker": "NVDA",
+   "name_ko": "엔비디아",
+   "mentions_24h": 43,
+   "mentions_prev_24h": 61,
+   "ratio": 0.7
+  },
+  {
+   "ticker": "MU",
+   "name_ko": "마이크론",
+   "mentions_24h": 25,
+   "mentions_prev_24h": 36,
+   "ratio": 0.69
   },
   {
    "ticker": "OKLO",
@@ -142,36 +170,8 @@
    "ratio": 0.67
   },
   {
-   "ticker": "NVDA",
-   "name_ko": "엔비디아",
-   "mentions_24h": 42,
-   "mentions_prev_24h": 64,
-   "ratio": 0.66
-  },
-  {
-   "ticker": "GOOGL",
-   "name_ko": "알파벳(구글)",
-   "mentions_24h": 12,
-   "mentions_prev_24h": 19,
-   "ratio": 0.63
-  },
-  {
-   "ticker": "MU",
-   "name_ko": "마이크론",
-   "mentions_24h": 25,
-   "mentions_prev_24h": 40,
-   "ratio": 0.62
-  },
-  {
    "ticker": "JPM",
    "name_ko": "JP모건",
-   "mentions_24h": 5,
-   "mentions_prev_24h": 8,
-   "ratio": 0.62
-  },
-  {
-   "ticker": "UBER",
-   "name_ko": "우버",
    "mentions_24h": 5,
    "mentions_prev_24h": 8,
    "ratio": 0.62
@@ -184,29 +184,15 @@
    "ratio": 0.6
   },
   {
-   "ticker": "TSM",
-   "name_ko": "TSMC",
-   "mentions_24h": 3,
-   "mentions_prev_24h": 5,
-   "ratio": 0.6
+   "ticker": "NKE",
+   "name_ko": "나이키",
+   "mentions_24h": 7,
+   "mentions_prev_24h": 14,
+   "ratio": 0.5
   },
   {
-   "ticker": "MSFT",
-   "name_ko": "마이크로소프트",
-   "mentions_24h": 9,
-   "mentions_prev_24h": 16,
-   "ratio": 0.56
-  },
-  {
-   "ticker": "AMZN",
-   "name_ko": "아마존",
-   "mentions_24h": 11,
-   "mentions_prev_24h": 20,
-   "ratio": 0.55
-  },
-  {
-   "ticker": "AAPL",
-   "name_ko": "애플",
+   "ticker": "UBER",
+   "name_ko": "우버",
    "mentions_24h": 4,
    "mentions_prev_24h": 8,
    "ratio": 0.5
@@ -219,11 +205,18 @@
    "ratio": 0.5
   },
   {
-   "ticker": "NKE",
-   "name_ko": "나이키",
-   "mentions_24h": 7,
-   "mentions_prev_24h": 16,
-   "ratio": 0.44
+   "ticker": "AMZN",
+   "name_ko": "아마존",
+   "mentions_24h": 10,
+   "mentions_prev_24h": 21,
+   "ratio": 0.48
+  },
+  {
+   "ticker": "MSFT",
+   "name_ko": "마이크로소프트",
+   "mentions_24h": 8,
+   "mentions_prev_24h": 17,
+   "ratio": 0.47
   },
   {
    "ticker": "CRWD",
@@ -240,6 +233,13 @@
    "ratio": 0.38
   },
   {
+   "ticker": "AAPL",
+   "name_ko": "애플",
+   "mentions_24h": 3,
+   "mentions_prev_24h": 9,
+   "ratio": 0.33
+  },
+  {
    "ticker": "AMD",
    "name_ko": "AMD",
    "mentions_24h": 2,
@@ -250,8 +250,8 @@
    "ticker": "AVGO",
    "name_ko": "브로드컴",
    "mentions_24h": 2,
-   "mentions_prev_24h": 9,
-   "ratio": 0.22
+   "mentions_prev_24h": 8,
+   "ratio": 0.25
   }
  ]
 }
