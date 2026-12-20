@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-20T18:30:34.259691+00:00",
+ "updated": "2026-12-20T18:50:07.533839+00:00",
  "posts": [
+  {
+   "id": "6c290a8a3126959e",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
+   "excerpt": "Wall Street strategists are optimistic about a year-end stock market rally as investors look past Nvidia's drama and Micron's forecast, which failed to impress investors.",
+   "url": "https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html?.tsrc=rss",
+   "published": "2026-12-20T18:29:42+00:00",
+   "tickers": [
+    "NVDA",
+    "MU"
+   ],
+   "summary_ko": [
+    "월스트리트 전략가들은 연말 증시 랠리 가능성을 낙관적으로 전망했다.",
+    "투자자들은 엔비디아와 마이크론의 실망스러운 실적 전망 등 최근의 불안 요소를 지나쳐가고 있다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "282a2890e3d44160",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points",
+   "excerpt": "BitGo leads Coinbase, which holds BlackRock's Bitcoin, by 0.8 points among 21 crypto custodians on the BeInCrypto Live Index.",
+   "url": "https://beincrypto.com/bitgo-beats-coinbase-top-crypto-custodian/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "published": "2026-12-20T18:26:00+00:00",
+   "tickers": [
+    "COIN"
+   ],
+   "summary_ko": [
+    "비트고가 BeInCrypto 라이브 지수에서 21개 암호화폐 커스디언 중 코인베이스를 0.8점 차이로 앞질렀다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "48133b910eaf0f81",
    "kind": "news",
@@ -69,6 +105,23 @@
    ],
    "summary_ko": [
     "엔비디아와 슈퍼마이크로컴퓨터가 수출 규제 문제와 연관된 이슈를 겪고 있다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "74e3718352988f3e",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Better Dividend Stock for Retirees: Bank of America vs. RLI",
+   "excerpt": "Key TakeawaysRLI paid a $3. 00-a-share special dividend on Dec.",
+   "url": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-bank-of-america-vs-rli?ref=yahoofinancedividend&tlnk=yf-261220-rjcf2j69&.tsrc=rss",
+   "published": "2026-12-20T17:37:37+00:00",
+   "tickers": [
+    "BAC"
+   ],
+   "summary_ko": [
+    "RLI가 12월에 주당 3.00달러의 특별 배당금을 지급했다고 다뤘다."
    ],
    "tone": "neu"
   },
@@ -1950,6 +2003,23 @@
    "summary_ko": [
     "마이크로소프트와 내셔널 그리드가 영국의 데이터 센터 규정 문제를 두고 갈등을 빚고 있다고 다뤘다.",
     "영국 전력망 대기열 해소를 위해 데이터 센터 기업에 선불 연결 수수료를 부과하는 방안이 논란이 되고 있다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "a5700b9cea41ce8f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Microsoft and National Grid at odds over UK data centre rules",
+   "excerpt": "Microsoft and National Grid are at odds over plans to clear Britain’s congested grid queue by requiring data centre companies to pay new connection fees up front.",
+   "url": "https://www.telegraph.co.uk/business/2026/12/20/microsoft-national-grid-at-odds-over-uk-data-centre-rules/?.tsrc=rss",
+   "published": "2026-12-20T06:30:00+00:00",
+   "tickers": [
+    "MSFT"
+   ],
+   "summary_ko": [
+    "마이크로소프트와 내셔널 그리드가 영국 데이터센터 규정 문제를 두고 의견 차이를 보이고 있다고 전했다."
    ],
    "tone": "neu"
   },
@@ -77844,24 +77914,6 @@
    "summary_ko": [
     "조지 노블은 중국 시장 상실만으로도 엔비디아 수익성이 40~50% 하락할 수 있다고 주장했다.",
     "다만 엔비디아의 가이던스는 이미 중국 내 데이터센터 매출을 상정하지 않고 있다고 덧붙였다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "7298c05a4aaf8fd2",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nscale’s Pause Shows “the Era of Cheap Money Is Over,” Says Steve Eisman. Microsoft’s Nscale Deals Look Shakier",
-   "excerpt": "Key TakeawaysNscale paused construction of the West Virginia campus where Anthropic agreed to spend $45 billion, and Steve Eisman said it shows “the era of cheap money is over. ”Microsoft’s Nscale contracts pay only once capacity is delivered, so Microsoft can walk away from a project that slips, as it already has.",
-   "url": "https://www.tikr.com/blog/nscales-pause-shows-the-era-of-cheap-money-is-over-says-steve-eisman-microsofts-nscale-deals-look-shakier?ref=yahoofinance&tlnk=yf-261213-f39v9294&.tsrc=rss",
-   "published": "2026-12-13T18:36:29+00:00",
-   "tickers": [
-    "MSFT"
-   ],
-   "summary_ko": [
-    "스티브 아이스먼은 엔스케일의 공사 중단이 저금리 시대의 종말을 보여준다고 주장했다.",
-    "마이크로소프트는 용량이 공급될 때만 비용을 지불하므로 지연된 프로젝트에서 철수할 수 있다고 언급했다."
    ],
    "tone": "neg"
   }
