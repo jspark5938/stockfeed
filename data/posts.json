@@ -1,6 +1,95 @@
 {
- "updated": "2026-12-20T17:00:40.664835+00:00",
+ "updated": "2026-12-20T17:30:32.996543+00:00",
  "posts": [
+  {
+   "id": "39f54a0ab7dadf88",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Chip Stocks Are the Cheapest vs. the Market in 30 Years",
+   "excerpt": "A Nomura strategist says the selloff has gone too far and sees a buying opportunity, while Bank of America warns of more pain. The fund data tells a messier story, and one catch could matter more than the bounce.",
+   "url": "https://247wallst.com/investing/2026/12/20/chip-stocks-are-the-cheapest-vs-the-market-in-30-years/?.tsrc=rss",
+   "published": "2026-12-20T17:13:13+00:00",
+   "tickers": [
+    "BAC"
+   ],
+   "summary_ko": [
+    "노무라 전략가는 최근 매도가 과도하여 매수 기회라고 주장했다.",
+    "반면 뱅크오브아메리카는 추가 하락 가능성을 경고했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "6785f993ee804516",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Cloudflare CFO Says Its Network Will Have Post-Quantum Encryption by March 2027. AI Is Accelerating the Race Against the Clock.",
+   "excerpt": "Cloudflare tore up its 2029 encryption plan after a federal warning about AI-assisted math research. Its CEO expects two years of disruption, and the financial payoff is far less direct than investors might assume.",
+   "url": "https://247wallst.com/investing/2026/12/20/cloudflare-cfo-says-its-network-will-have-post-quantum-encryption-by-march-2027-ai-is-accelerating-the-race-against-the-clock/?.tsrc=rss",
+   "published": "2026-12-20T17:13:12+00:00",
+   "tickers": [
+    "NET"
+   ],
+   "summary_ko": [
+    "클라우드플레어 CFO는 2027년 3월까지 양자 암호화를 도입하겠다고 밝혔다.",
+    "CEO는 향후 2년간의 혼란을 예상했으며 재정적 보상은 간접적일 것이라고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "ec2660ead11fa6a2",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Palantir CEO has a blunt message for AI copycats",
+   "excerpt": "Alex Karp says rivals selling Palantir’s sovereign AI pitch don’t understand what they’re copying.",
+   "url": "https://www.thestreet.com/investing/stocks/palantir-ceo-has-a-blunt-message-for-ai-copycats?.tsrc=rss",
+   "published": "2026-12-20T17:03:00+00:00",
+   "tickers": [
+    "PLTR"
+   ],
+   "summary_ko": [
+    "팔란티어 CEO는 자사의 소버린 AI 전략을 모방하는 경쟁사들이 본질을 이해하지 못한다고 비판했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "532b832299d4b726",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Micron Stock Is Down 34% From Its Record. Time to Buy the Dip?",
+   "excerpt": "Micron just posted the biggest quarter in its history, yet the stock tumbled toward the price its own buyback has been paying. Is Wall Street spotting a cycle about to turn, or misreading a business locked in by contracts?",
+   "url": "https://247wallst.com/investing/2026/12/20/micron-stock-is-down-34-from-its-record-time-to-buy-the-dip/?.tsrc=rss",
+   "published": "2026-12-20T16:57:25+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "마이크론 주가가 최고점 대비 하락한 가운데 월가가 업황 주기를 오인하고 있는지 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "681aa376361978c9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "HBM in Data Centers Is “So Constrained” AI Designers Are Working Around It. Micron’s Scarcity Cuts Both Ways",
+   "excerpt": "Key TakeawaysMicron says its HBM is sold out for calendar 2027, with pricing and volumes already finalized. Link Ventures’ Dave Blundin says HBM is so scarce that AI labs now loop a model’s layers to squeeze more out of each Nvidia rack.",
+   "url": "https://www.tikr.com/blog/hbm-in-data-centers-is-so-constrained-ai-designers-are-working-around-it-microns-scarcity-cuts-both-ways?ref=yahoofinance&tlnk=yf-261220-mg56jpjv&.tsrc=rss",
+   "published": "2026-12-20T16:51:04+00:00",
+   "tickers": [
+    "NVDA",
+    "MU"
+   ],
+   "summary_ko": [
+    "마이크론은 HBM 공급이 2027년까지 완전히 매진되었다고 밝혔다.",
+    "전문가는 HBM 부족으로 AI 연구소가 엔비디아 랙을 우회해 활용하고 있다고 언급했다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "1de0cfdf6c541499",
    "kind": "news",
@@ -171,6 +260,23 @@
    "summary_ko": [
     "최근 주가 상승 이후 에어비앤비의 가치 평가에 대해 투자자들의 관심이 다시 집중되고 있다고 다뤘다.",
     "지난 한 달 및 분기 동안의 주가 상승 모멘텀이 투자자들 사이에서 플랫폼 가치에 대한 의문을 제기하게 만들었다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "51c97ba1a4b369e9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Centrus Energy Is Down 67% in 2026: Dead Money, or Due for a Bounce?",
+   "excerpt": "Key TakeawaysCentrus Energy stock is down 67% in 2026, falling along with its customer Oklo, while Cameco fell far less. Centrus’s business kept winning: Oklo signed definitive HALEU contracts with prepayments, and Centrus raised its 2026 revenue guidance 10% to $500-550 million.",
+   "url": "https://www.tikr.com/blog/centrus-energy-is-down-69-in-2026-dead-money-or-due-for-a-bounce?ref=yahoofinance&tlnk=yf-261220-f3w9238p&.tsrc=rss",
+   "published": "2026-12-20T16:07:16+00:00",
+   "tickers": [
+    "OKLO"
+   ],
+   "summary_ko": [
+    "센트러스 에너지 주가는 하락했으나 2026년 매출 전망을 상향 조정했다고 다뤘다."
    ],
    "tone": "neu"
   },
@@ -77765,95 +77871,6 @@
     "특화 모델의 운영 비용 감소로 GPU 여유분이 생겨 판매가 가능하다고 설명했다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "61c5249ebf28831a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays",
-   "excerpt": "Key TakeawaysBlackRock’s Rick Rieder said on Bloomberg Surveillance that 92% of the stock market’s earnings growth comes through 20 companies. Nvidia’s adjusted net income rose $33.",
-   "url": "https://www.tikr.com/blog/92-of-the-earnings-growth-comes-through-20-names-per-rick-rieder-nvidia-carries-the-index-microsoft-pays?ref=yahoofinance&tlnk=yf-261213-q46p386x&.tsrc=rss",
-   "published": "2026-12-13T17:20:49+00:00",
-   "tickers": [
-    "NVDA",
-    "MSFT"
-   ],
-   "summary_ko": [
-    "블랙록의 릭 리더는 증시 이익 성장의 92%가 20개 기업에서 나온다고 블룸버그에서 언급했다.",
-    "엔비디아가 지수를 이끌고 마이크로소프트가 비용을 지불하는 구조를 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "8f440751358fd6c2",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Lowe's and Walmart just fixed one of the worst parts of appliance shopping for consumers",
-   "excerpt": "Nobody wants a 250-pound fridge left in their driveway.",
-   "url": "https://www.thestreet.com/retail/lowes-and-walmart-just-fixed-one-of-the-worst-parts-of-appliance-shopping-for-consumers?.tsrc=rss",
-   "published": "2026-12-13T17:17:00+00:00",
-   "tickers": [
-    "WMT"
-   ],
-   "summary_ko": [
-    "로우스와 월마트가 가전제품 쇼핑의 불편함을 개선했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "f7d1d24f4b147215",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Sandisk’s CEO Reports “1,700% Year-Over-Year Growth” in Data Center. Memory Peak? Not Here",
-   "excerpt": "Key TakeawaysSandisk (SNDK) CEO David Goeckeler reported 1,700% year-over-year data center growth, even as Wall Street warns that memory prices could peak within a year. Micron Technology (MU) generated $18 billion in quarterly Core Data Center revenue, while Seagate Technology (STX) and Western Digital (WDC) reported total revenue growth of 61% and 55%, respectively.",
-   "url": "https://www.tikr.com/blog/sandisks-ceo-reports-1700-year-over-year-growth-in-data-center-memory-peak-not-here?ref=yahoofinance&tlnk=yf-261213-mjg682gm&.tsrc=rss",
-   "published": "2026-12-13T17:10:56+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "샌디스크 CEO가 데이터 센터 부문의 높은 성장세를 보고했다고 전했다.",
-    "마이크론과 시게이트 등의 실적 성장을 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "42869a1bba5fe6ee",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Amazon.com (AMZN) Eyes 2027 AI Gadgets While Pushing Back On New AI Rules",
-   "excerpt": "Amazon.com (NasdaqGS:AMZN) plans to launch a line of portable AI gadgets in 2027 as a new hardware push. The retailer is joining other large US tech groups in lobbying against potential new US rules on open-weight AI models. Management is positioning these planned AI devices alongside Amazon's wider artificial intelligence services and consumer electronics efforts. Both the 2027 portable AI devices plan and Amazon's push on open-weight AI rules deserve weighing against the rest of our work...",
-   "url": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-eyes-2027-170925808.html?.tsrc=rss",
-   "published": "2026-12-13T17:09:25+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "아마존이 2027년 휴대용 AI 기기 출시를 계획하고 있다고 전했다.",
-    "오픈웨이트 AI 관련 규제에 반대 로비에 참여하고 있음을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "653a0eb837e983f0",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Sam Altman Pitches GPT-6.3 Astra: “Give It Something Hard!” Microsoft Needs It to Restart OpenAI’s Revenue",
-   "excerpt": "Key TakeawaysOpenAI released GPT-6. 3 Astra on Dec.",
-   "url": "https://www.tikr.com/blog/sam-altman-pitches-gpt-6-3-astra-give-it-something-hard-microsoft-needs-it-to-restart-openais-revenue?ref=yahoofinance&tlnk=yf-261214-6xc94j2x&.tsrc=rss",
-   "published": "2026-12-13T17:09:10+00:00",
-   "tickers": [
-    "MSFT"
-   ],
-   "summary_ko": [
-    "오픈아이가 GPT-6.3 아스트라를 발표했으며 마이크로소프트가 이를 필요로 한다고 다뤘다."
-   ],
-   "tone": "neu"
   }
  ]
 }
