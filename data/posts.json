@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-20T11:30:33.012253+00:00",
+ "updated": "2026-12-20T12:00:48.260870+00:00",
  "posts": [
+  {
+   "id": "832ef12a514e6b98",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Oracle Has Just Delivered Incredible News for Nvidia Investors, Making the AI Stock a No-Brainer Buy",
+   "excerpt": "Oracle management says that the demand for GPUs in AI data centers remains robust.",
+   "url": "https://www.fool.com/investing/2026/12/20/oracle-has-just-delivered-incredible-news-for-nvidia-investors-making-the-ai-stock-a-no-brainer-buy/?.tsrc=rss",
+   "published": "2026-12-20T11:56:01+00:00",
+   "tickers": [
+    "NVDA",
+    "ORCL"
+   ],
+   "summary_ko": [
+    "오라클 경영진은 AI 데이터 센터의 GPU 수요가 여전히 탄탄하다고 언급했다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "e510eba4a2ad5cff",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Prediction: A $10,000 Investment in AMD Made Now Will Be Worth This Much by the End of 2027",
+   "excerpt": "AMD's stock is still expensive despite the AI sell-off.",
+   "url": "https://www.fool.com/investing/2026/12/20/prediction-a-usd10-000-investment-in-amd-made-now-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
+   "published": "2026-12-20T11:41:01+00:00",
+   "tickers": [
+    "AMD"
+   ],
+   "summary_ko": [
+    "AI 관련 매도세에도 불구하고 AMD 주가가 여전히 비싼 상태라고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "02c0885fe5cf7656",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Boeing Trades Within a Few Dollars of Its 52-Week Low With a $745 Billion Backlog. Here's the Price That Would Get Me to Buy.",
+   "excerpt": "Boeing stock costs only $150? Sounds cheap to me.",
+   "url": "https://www.fool.com/investing/2026/12/20/boeing-trades-within-a-few-dollars-of-its-52-week-low-with-a-745-billion-backlog-heres-the-price-that-would-get-me-to-buy/?.tsrc=rss",
+   "published": "2026-12-20T11:32:02+00:00",
+   "tickers": [
+    "BA"
+   ],
+   "summary_ko": [
+    "보잉 주가가 52주 신저가 근처에서 거래되고 있으며 막대한 수주잔고를 가지고 있다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "b3e564d71060ac26",
    "kind": "news",
@@ -15,6 +67,40 @@
    ],
    "summary_ko": [
     "구글의 모기업이 2027년에 반등할 것으로 예상된다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "28b99647928278ba",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "What Does Snowflake (SNOW) Gain From New Private Markets Data Workflows?",
+   "excerpt": "Snowflake (NYSE:SNOW) is expanding access to S&P Global private markets data within its cloud platform for institutional clients. S&P Global is adding Xpressfeed content to Snowflake, supporting more integrated workflows for private equity and hedge fund users. The partnership also brings With Intelligence datasets into Snowflake to support AI driven research and decision tools for enterprises. The expanded S&P Global private markets data on Snowflake matters, but investors should weigh it...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/does-snowflake-snow-gain-private-110835923.html?.tsrc=rss",
+   "published": "2026-12-20T11:08:35+00:00",
+   "tickers": [
+    "SNOW"
+   ],
+   "summary_ko": [
+    "스노우플레이크가 클라우드 플랫폼에서 S&P글로벌의 사모시장 데이터 접근성을 확대하고 있다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "1ea058287a94c1eb",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "D-Wave Quantum (QBTS) Lands A First Gate Model Customer, Is It Fully Priced?",
+   "excerpt": "QuantumCT deal puts D-Wave’s gate-model hardware in the spotlight D-Wave Quantum (QBTS) just landed its first customer for a 17-qubit gate-model quantum computer, with QuantumCT agreeing to a US$15 million purchase and long-term deployment in New Haven, Connecticut. The arrangement also gives QuantumCT access to D-Wave’s annealing systems, with scope to share both technologies across its academic partners, industry members, startups, and training programs focused on research, application...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/d-wave-quantum-qbts-lands-110834576.html?.tsrc=rss",
+   "published": "2026-12-20T11:08:34+00:00",
+   "tickers": [
+    "QBTS"
+   ],
+   "summary_ko": [
+    "디웨이브 퀀텀이 17큐비트 게이트 모델 양자 컴퓨터에 대한 첫 고객을 확보했다고 다뤘다."
    ],
    "tone": "pos"
   },
@@ -70,6 +156,23 @@
    "tone": "neu"
   },
   {
+   "id": "409c7095fd351fa2",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Warning for Nvidia: “40 Out of 41 Data Center Projects Got Canceled,” Says Trump’s Former AI Czar David Sacks",
+   "excerpt": "Key TakeawaysTrump adviser David Sacks, the former White House AI czar, said 40 of 41 data center projects got canceled. He was pointing to the midterms, where voters backed limits on data centers in 40 of 41 local ballot measures.",
+   "url": "https://www.tikr.com/blog/warning-for-nvidia-40-out-of-41-data-center-projects-got-canceled-says-trumps-former-ai-czar-david-sacks?ref=yahoofinance&tlnk=yf-261220-5f4rp8hr&.tsrc=rss",
+   "published": "2026-12-20T10:55:08+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "트럼프 전 AI 차관인 데이비드 삭스가 데이터 센터 프로젝트가 취소되었다고 경고했다고 전했다."
+   ],
+   "tone": "neg"
+  },
+  {
    "id": "a28c25dbd62b0481",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -85,6 +188,23 @@
     "FDA의 승인 이후 노보 노디스크의 주가가 하락했다고 다뤘다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "8a9615bbaffd8386",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "SpaceX-Tesla Merger Has a “Strong Likelihood” of Returning in 2027, per Gary Black. SpaceX Holders Would Foot the Bill",
+   "excerpt": "Key TakeawaysGary Black expects SpaceX to propose an all-stock merger with Tesla again in 2027, after talks ended on Dec. 7.",
+   "url": "https://www.tikr.com/blog/spacex-tesla-merger-has-a-strong-likelihood-of-returning-in-2027-per-gary-black-spacex-holders-would-foot-the-bill?ref=yahoofinance&tlnk=yf-261220-vjh5fwhr&.tsrc=rss",
+   "published": "2026-12-20T10:50:30+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "개리 블랙은 2027년에 스페이스X와 테슬라의 합병이 재추진될 가능성이 높다고 전망했다고 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "5c015f188a059556",
@@ -77896,110 +78016,6 @@
     "스페이스X와 테슬라가 합병 논의를 중단했다고 다뤘다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "acb4a094cfc942cf",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Forget the SpaceX deal. Tesla's real jackpot could be robotaxis and humanoid robots.",
-   "excerpt": "The failed SpaceX deal leaves Tesla investors with a tough question: What exactly are they paying for?",
-   "url": "https://finance.yahoo.com/markets/stocks/article/forget-the-spacex-deal-teslas-real-jackpot-could-be-robotaxis-and-humanoid-robots-120000987.html?.tsrc=rss",
-   "published": "2026-12-13T12:00:00+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "스페이스X 합병 무산 이후 테슬라 투자자들이 무엇에 비용을 지불하는지 의문을 갖게 된다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "2521c9c7d2523d1d",
-   "kind": "youtube",
-   "source": "Bloomberg Television",
-   "author": "Bloomberg Television",
-   "title": "G20 Summit Begins in Miami; Netanyahu Vows to Fight On | Bloomberg This Weekend: Dec 13, 2026",
-   "excerpt": "Listen to Bloomberg This Weekend for unique conversations spanning news, politics, lifestyle and culture. Christina Ruffini, David Gura, Lisa Mateo and Alexis Christoforous bring you unique discussions and in-depth conversations with lawmakers, business leaders and cultural icons. Bloomberg This Weekend gives you insight to make sense of the world. Stories on today's show includes: - Netanyahu Vows to Fight On as Right-Wing Protest Rocks Tel Aviv - Trump Says Putin Will ‘Zoom’ Into G20, Sidelining Zelenskyy - Disney Fortnite Deal Leads Kids Into Gaming’s Addiction Economy - AI Bust Threat Gets Xi’s Attention as China Faces Off Against US Today's show includes conversations with: - Dan Tannebaum, Oliver Wyman, Global Head of Geostrategy Practice - Michelle Meyer, MasterCard Economics Instit",
-   "url": "https://www.youtube.com/watch?v=gvKws24bQtw",
-   "published": "2026-12-13T11:59:24+00:00",
-   "tickers": [
-    "DIS"
-   ],
-   "summary_ko": [
-    "디즈니와 포트나이트의 계약이 아동들을 게임 중독 경제로 이끈다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "bfcdc99b66fa98f1",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40%",
-   "excerpt": "BlackRock's IBIT formed its second-ever death cross as US holders sit near 40% losses and the Fed keeps hiking rates.",
-   "url": "https://beincrypto.com/blackrock-bitcoin-etf-ibit-death-cross/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-   "published": "2026-12-13T11:48:14+00:00",
-   "tickers": [
-    "IBIT"
-   ],
-   "summary_ko": [
-    "블랙록의 비트코인 ETF가 두 번째 데스크로스를 형성했다고 전했다.",
-    "미국 투자자들이 40%에 가까운 손실을 겪고 있다고 언급했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "5317d8aec47769ce",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "‘Big Short’ Investor Steve Eisman Warns Jensen Huang Will ‘Double Down’ On Nvidia’s Circular Financing — Says LLMs Have ‘No Moats’",
-   "excerpt": "Quick Read \"Big Short\" investor Steve Eisman expects Nvidia CEO Jensen Huang to expand the company’s circular-financing strategy, which supports an ecosystem of AI labs, neocloud providers and other businesses buying Nvidia chips. Eisman says the AI industry still faces...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/big-short-investor-steve-eisman-114506636.html?.tsrc=rss",
-   "published": "2026-12-13T11:45:06+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "스티브 아이스먼은 젠슨 황이 엔비디아의 순환 출자 전략을 확대할 것으로 예상했다.",
-    "LLM에는 해자가 없다고 경고했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "1c6066181d202b42",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "3 Stocks I'm Never Selling",
-   "excerpt": "Visa, Amazon, and SpaceX each give me a different reason to be a long-term owner.",
-   "url": "https://www.fool.com/investing/2026/12/13/3-stocks-i-m-never-selling/?.tsrc=rss",
-   "published": "2026-12-13T11:43:02+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "비자, 아마존, 스페이스X를 장기 보유하려는 이유를 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "69e2c7382afad6fb",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia Looks “a Little Bit Less Generous” With Financial Support, per a Closing Bell Guest. CoreWeave Feels It First",
-   "excerpt": "Key TakeawaysNvidia (NVDA) disclosed up to $118 billion in financial guarantees, with $105 billion tied to an OpenAI infrastructure project. CoreWeave (CRWV) is raising billions in equity as analysts expect negative free cash flow of $25.",
-   "url": "https://www.tikr.com/blog/nvidia-looks-a-little-bit-less-generous-with-financial-support-per-a-closing-bell-guest-coreweave-feels-it-first?ref=yahoofinance&tlnk=yf-261213-gf3jjc29&.tsrc=rss",
-   "published": "2026-12-13T11:33:01+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아가 재정적 지원에 대해 덜 관대해 보인다는 주장을 다뤘다."
-   ],
-   "tone": "neg"
   }
  ]
 }
