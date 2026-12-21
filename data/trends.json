@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:30:34.861101+00:00",
+ "updated": "2026-12-21T23:00:41.681353+00:00",
  "trends": [
   {
    "ticker": "ASML",
@@ -46,9 +46,9 @@
   {
    "ticker": "AMZN",
    "name_ko": "아마존",
-   "mentions_24h": 65,
+   "mentions_24h": 66,
    "mentions_prev_24h": 9,
-   "ratio": 7.22
+   "ratio": 7.33
   },
   {
    "ticker": "COIN",
@@ -121,6 +121,13 @@
    "ratio": 5.0
   },
   {
+   "ticker": "NVO",
+   "name_ko": "노보노디스크",
+   "mentions_24h": 9,
+   "mentions_prev_24h": 2,
+   "ratio": 4.5
+  },
+  {
    "ticker": "PLTR",
    "name_ko": "팔란티어",
    "mentions_24h": 17,
@@ -137,9 +144,9 @@
   {
    "ticker": "GOOGL",
    "name_ko": "알파벳(구글)",
-   "mentions_24h": 44,
+   "mentions_24h": 45,
    "mentions_prev_24h": 12,
-   "ratio": 3.67
+   "ratio": 3.75
   },
   {
    "ticker": "TSM",
@@ -147,13 +154,6 @@
    "mentions_24h": 7,
    "mentions_prev_24h": 2,
    "ratio": 3.5
-  },
-  {
-   "ticker": "NVO",
-   "name_ko": "노보노디스크",
-   "mentions_24h": 9,
-   "mentions_prev_24h": 3,
-   "ratio": 3.0
   },
   {
    "ticker": "RIVN",
@@ -198,18 +198,18 @@
    "ratio": 3.0
   },
   {
+   "ticker": "NKE",
+   "name_ko": "나이키",
+   "mentions_24h": 23,
+   "mentions_prev_24h": 8,
+   "ratio": 2.88
+  },
+  {
    "ticker": "JPM",
    "name_ko": "JP모건",
    "mentions_24h": 14,
    "mentions_prev_24h": 5,
    "ratio": 2.8
-  },
-  {
-   "ticker": "NKE",
-   "name_ko": "나이키",
-   "mentions_24h": 22,
-   "mentions_prev_24h": 8,
-   "ratio": 2.75
   },
   {
    "ticker": "NVDA",
@@ -296,18 +296,18 @@
    "ratio": 2.0
   },
   {
-   "ticker": "TSLA",
-   "name_ko": "테슬라",
-   "mentions_24h": 33,
-   "mentions_prev_24h": 17,
-   "ratio": 1.94
-  },
-  {
    "ticker": "LLY",
    "name_ko": "일라이릴리",
    "mentions_24h": 11,
    "mentions_prev_24h": 6,
    "ratio": 1.83
+  },
+  {
+   "ticker": "TSLA",
+   "name_ko": "테슬라",
+   "mentions_24h": 32,
+   "mentions_prev_24h": 18,
+   "ratio": 1.78
   },
   {
    "ticker": "UBER",
@@ -326,9 +326,9 @@
   {
    "ticker": "MU",
    "name_ko": "마이크론",
-   "mentions_24h": 42,
+   "mentions_24h": 44,
    "mentions_prev_24h": 27,
-   "ratio": 1.56
+   "ratio": 1.63
   },
   {
    "ticker": "SMCI",
