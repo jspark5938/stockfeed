@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T06:30:44.776060+00:00",
+ "updated": "2026-12-21T07:00:39.766287+00:00",
  "posts": [
   {
    "id": "c178585945ad9dc2",
@@ -87,6 +87,24 @@
     "온라인 주문이 손익분기점에 도달했고 샘스클럽이 빠르게 성장하고 있다고 언급했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "c109840e5d48662a",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "'Trying to Restrict Research Confuses Us': Nvidia Slams Anthropic's Decision to Restrict AI Research Using Claude, Wins Elon Musk's Backing",
+   "excerpt": "Nvidia Corp. (NASDAQ:NVDA) has backed the growing backlash against Anthropic PBC’s (NASDAQ:ANT) decision to restrict external research access to future Claude models, joining Elon Musk and other technology leaders in defending open AI development. Nvidia Takes Jab At Anthropic Over Claude Research Restrictions On Saturday, Nvidia took a swipe at Anthropic, posting a clip of Huang discussing the importance of open-source AI during a March interview with podcaster Lex Fridman. “Trying to restrict",
+   "url": "https://finance.yahoo.com/technology/ai/articles/trying-restrict-research-confuses-us-053455166.html?.tsrc=rss",
+   "published": "2026-12-21T05:34:55+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아는 외부 AI 연구 접근을 제한한 앤스로픽의 결정을 비판했다고 전했다.",
+    "일론 머스크 등 기술 지도자들과 함께 개방형 AI 개발을 지지하고 나섰다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "29da1100e925c84e",
@@ -76885,59 +76903,6 @@
     "뱅크오브아메리카가 유럽 보청기 부문의 최선호 종목을 선정했다고 밝혔다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "cf8f8f7adf19c260",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Google Reportedly Keeps Next-Gen AI Chips In-House — Cathie Wood Says AI Agents Put Google Search In Harm’s Way",
-   "excerpt": "Google plans to reserve its next-generation TPU V9 AI chips for internal use.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/google-reportedly-keeps-next-gen-ai-chips-in-house-cathie-wood-says-ai-agents-put-google-search-in-harm-s-way/cN5vN34R9Cl?.tsrc=rss",
-   "published": "2026-12-14T06:56:53+00:00",
-   "tickers": [
-    "GOOGL"
-   ],
-   "summary_ko": [
-    "구글이 차세대 TPU V9 AI 칩을 내부용으로만 유지할 계획이라고 보도했다.",
-    "캐시 우드는 AI 에이전트가 구글 검색에 위협이 될 수 있다고 언급했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "baf4b803ef0e58dd",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Tom Lee Reveals 7 Picks For 2027 — Sees An AI ‘Demand Shock Ahead’ Amid CoreWeave And Oracle Funding Concerns",
-   "excerpt": "Tom Lee picked technology stocks outside the Magnificent Seven, financials, Bitcoin, long-term bonds, software, private credit and Ether for his 2027 portfolio.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/tom-lee-7-picks-2027-ai-demand-shock-coreweave-oracle-funding-concerns/cN5vNdZR9Ck?.tsrc=rss",
-   "published": "2026-12-14T06:56:16+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "톰 리가 2027년 포트폴리오를 위한 7가지 투자처를 공개했다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "7d0da48bccb7733a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Cloud Capex Was “a Fraction” of Cash Flow. AI’s Isn’t, per Jim Chanos. Amazon Has the Most to Lose",
-   "excerpt": "Key TakeawaysJim Chanos says cloud capex in 2013 was a fraction of operating cash flow, and that the AI build-out dwarfs it. Amazon’s capex has outrun its operating cash flow, and it has borrowed heavily to cover the gap.",
-   "url": "https://www.tikr.com/blog/cloud-capex-was-a-fraction-of-cash-flow-ais-isnt-per-jim-chanos-amazon-has-the-most-to-lose?ref=yahoofinance&tlnk=yf-261214-p2hg5vj5&.tsrc=rss",
-   "published": "2026-12-14T06:39:36+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "짐 차노스는 AI 구축 비용이 과거 클라우드 지출보다 훨씬 크다고 지적했다.",
-    "아마존의 자본 지출이 영업현금흐름을 넘어섰다고 다뤘다."
-   ],
-   "tone": "neg"
   }
  ]
 }
