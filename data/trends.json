@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:30:32.263855+00:00",
+ "updated": "2026-12-21T06:00:38.813111+00:00",
  "trends": [
   {
    "ticker": "COST",
@@ -11,9 +11,9 @@
   {
    "ticker": "WMT",
    "name_ko": "월마트",
-   "mentions_24h": 4,
+   "mentions_24h": 5,
    "mentions_prev_24h": 1,
-   "ratio": 4.0
+   "ratio": 5.0
   },
   {
    "ticker": "LLY",
@@ -46,9 +46,9 @@
   {
    "ticker": "NKE",
    "name_ko": "나이키",
-   "mentions_24h": 9,
+   "mentions_24h": 10,
    "mentions_prev_24h": 4,
-   "ratio": 2.25
+   "ratio": 2.5
   },
   {
    "ticker": "NFLX",
@@ -117,8 +117,8 @@
    "ticker": "TSLA",
    "name_ko": "테슬라",
    "mentions_24h": 19,
-   "mentions_prev_24h": 18,
-   "ratio": 1.06
+   "mentions_prev_24h": 19,
+   "ratio": 1.0
   },
   {
    "ticker": "UBER",
@@ -156,6 +156,13 @@
    "ratio": 0.85
   },
   {
+   "ticker": "NVDA",
+   "name_ko": "엔비디아",
+   "mentions_24h": 35,
+   "mentions_prev_24h": 46,
+   "ratio": 0.76
+  },
+  {
    "ticker": "AMD",
    "name_ko": "AMD",
    "mentions_24h": 3,
@@ -168,13 +175,6 @@
    "mentions_24h": 3,
    "mentions_prev_24h": 4,
    "ratio": 0.75
-  },
-  {
-   "ticker": "NVDA",
-   "name_ko": "엔비디아",
-   "mentions_24h": 35,
-   "mentions_prev_24h": 47,
-   "ratio": 0.74
   },
   {
    "ticker": "MSFT",
