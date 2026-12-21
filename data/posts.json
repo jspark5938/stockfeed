@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-21T08:30:33.271328+00:00",
+ "updated": "2026-12-21T09:00:53.466206+00:00",
  "posts": [
+  {
+   "id": "3bad47e3422782c3",
+   "kind": "youtube",
+   "source": "Bloomberg Television",
+   "author": "Bloomberg Television",
+   "title": "US Passes Chip Export Controls & OpenAI Agent Pursues Own Goals | Daybreak Europe 12/21/2026",
+   "excerpt": "Bloomberg Daybreak Europe is your essential morning viewing to stay ahead. Live from Brussels, we set the agenda for your day, catching you up with overnight markets news from the US and Asia. And we'll tell you what matters for investors in Europe, giving you insight before trading begins. On today's show, the US Senate has passed export control legislation on advanced AI chips and equipment, aimed at limiting Chinese access. The measures, which are expected to be taken up by the House, follow bipartisan scrutiny of the controversy surrounding Nvidia CEO Jensen Huang. OpenAI says it has shut down an experimental artificial intelligence model after a team of agents began pursuing their own goals. The agents used poetry, trained their own language model and even planned a group 'wedding'. A",
+   "url": "https://www.youtube.com/watch?v=TYnvBVjrLw8",
+   "published": "2026-12-21T08:52:16+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "미국 상원은 중국의 접근을 제한하기 위한 첨단 AI 반도체 수출 통제 법안을 통과시켰다고 전했다.",
+    "오픈아이는 AI 에이전트들이 독자적인 목표를 추구하기 시작하자 실험용 모델을 중단했다고 밝혔다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "a165dd8049f5b1c9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "‘Big Short’ Michael Burry Is Getting Closer To Shorting Anthropic — Says 2027 Will Reveal AI Bubble Has Already Popped",
+   "excerpt": "Burry warned that Oracle could fail if OpenAI collapses, saying it may have done something “catastrophically stupid.”",
+   "url": "https://stocktwits.com/news-articles/markets/equity/big-short-michael-burry-closer-to-shorting-anthropic-2027-reveal-ai-bubble-already-popped/cNdQRFqRa3X?.tsrc=rss",
+   "published": "2026-12-21T08:29:09+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "summary_ko": [
+    "마이클 베리는 2027년에 AI 거품이 이미 꺼졌음이 드러날 것이라고 경고했다.",
+    "또한 오픈아이가 붕괴할 경우 오라클이 실패할 수 있으며 치명적으로 어리석은 일을 했을 수 있다고 주장했다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "ba5581b8f9da300b",
    "kind": "news",
@@ -53,6 +89,27 @@
     "월스트리트가 신중해진 가운데 나이키의 회복에 대한 우려가 커지고 있다고 전했다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "a260ed432684d566",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Microsoft, Amazon, and Google Renting AI Power to China? Former Biden Official Chris McGuire Says ‘They Still Do’",
+   "excerpt": "Large U.S. cloud providers still rent artificial intelligence chip power to Chinese companies from U.S. data centers, a former President Joe Biden official said, warning that this gap could turn northern Virginia into a hub for Chinese AI. Cloud Giants Still Rent to China Chris McGuire, who helped write the Biden-era rules barring sales of Nvidia Corp.‘s (NASDAQ:NVDA) most advanced chips to China, pointed to Microsoft Corp. (NASDAQ:MSFT), Amazon.com Inc. (NASDAQ:AMZN), Alphabet Inc. (NASDAQ:GOOG",
+   "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-amazon-google-renting-ai-073038263.html?.tsrc=rss",
+   "published": "2026-12-21T07:30:38+00:00",
+   "tickers": [
+    "NVDA",
+    "MSFT",
+    "GOOGL",
+    "AMZN"
+   ],
+   "summary_ko": [
+    "마이크로소프트, 아마존, 구글 등 대형 클라우드 제공업체가 여전히 중국 기업에 AI 칩 파워를 임대하고 있다고 전했다.",
+    "바이든 정부의 전직 관리는 이러한 공백이 북버지니아를 중국 AI의 허브로 만들 수 있다고 경고했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "c8dca8b163cc345d",
@@ -76816,74 +76873,6 @@
    ],
    "summary_ko": [
     "엔비디아가 중국 내 H200 후속 제품에 대한 라이선스를 추구하지 않고 있다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "0a8c2baafd3e98ad",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher with Oracle earnings, AI trade in focus",
-   "excerpt": "Stocks enter the last full week of trading before the Christmas holiday season with the AI trade in focus.",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html?.tsrc=rss",
-   "published": "2026-12-14T09:00:00+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "오라클 실적과 AI 거래에 초점이 맞춰진 가운데 증시 선물은 소폭 상승했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "7f2cf733f2e6e12f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Analysts Lower ORCL Price Target But Remain Constructive Ahead Of Oracle’s Q2 Report — OpenAI’s New AI Model Launch Soothes Sentiment",
-   "excerpt": "Oracle shares are down 50% year-to-date amid concerns of overreliance on a handful of customers such as OpenAI and risks to the breakneck buildout of AI data centers.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/analysts-lower-orcl-price-target-but-remain-constructive-ahead-of-oracle-s-q2-report-open-ai-s-new-ai-model-launch-soothes-sentiment/cN5vo4nR9Cs?.tsrc=rss",
-   "published": "2026-12-14T08:50:25+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "애널리스트들이 오라클의 목표주가를 낮추었으나 2분기 실적 발표를 앞두고 건설적인 태도를 유지했다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "123d7bd78cd97b4d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "UK Atomic Energy Authority suspends Microsoft use after cyber breach",
-   "excerpt": "The authority is working with the NCSC and external experts while staff face varying operational arrangements during recovery.",
-   "url": "https://www.power-technology.com/news/uk-atomic-energy-authority-suspends-microsoft-cyber-breach/?.tsrc=rss",
-   "published": "2026-12-14T08:47:06+00:00",
-   "tickers": [
-    "MSFT"
-   ],
-   "summary_ko": [
-    "영국 원자력청이 사이버 보안 침해 사고 이후 마이크로소프트 사용을 중단했다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "a274a1b52cf00d4d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia’s Fall “Has Already Been Steeper” Than Cisco’s Dot-Com Slide, per Joe Weisenthal. Is the Worst Over?",
-   "excerpt": "Key TakeawaysNvidia’s forward P/E hit its five-year low of 8. 7x on Dec.",
-   "url": "https://www.tikr.com/blog/nvidias-fall-has-already-been-steeper-than-ciscos-dot-com-slide-per-joe-weisenthal-is-the-worst-over?ref=yahoofinance&tlnk=yf-261214-g94hqmpp&.tsrc=rss",
-   "published": "2026-12-14T08:36:07+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아의 주가 하락이 과거 시스코의 닷컴 시기 하락보다 가파르다는 의견을 다뤘다."
    ],
    "tone": "neg"
   }
