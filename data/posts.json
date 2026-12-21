@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-21T01:33:57.396509+00:00",
+ "updated": "2026-12-21T02:00:39.698586+00:00",
  "posts": [
+  {
+   "id": "6b0cdb8af0b898a1",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nike says you'll see its fix in stores. Check the sale rack",
+   "excerpt": "Nike’s finance chief told Wall Street where to look for proof of a turnaround. Nike’s own holiday sale tells a different story.",
+   "url": "https://www.thestreet.com/investing/nike-stores-discounts-morgan-stanley?.tsrc=rss",
+   "published": "2026-12-21T01:37:00+00:00",
+   "tickers": [
+    "NKE"
+   ],
+   "summary_ko": [
+    "나이키의 최고재무책임자는 월스트리트에 실적 개선의 증거를 찾아볼 곳을 언급했다.",
+    "하지만 나이키의 자체 홀리데이 세일은 이와 다른 이야기를 보여준다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "7abe3509560c462c",
    "kind": "news",
@@ -304,6 +322,25 @@
     "일론 머스크의 새로운 Grok 로드맵과 모델 출시 일정에 대해 다뤘다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "c15a1455e9ef18d9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Why Eli Lilly Stock Looks Risky and a Tough Competitor Seems to Be a Better Choice",
+   "excerpt": "Novo Nordisk's shares seem to be better positioned than LLY stock.",
+   "url": "https://www.barchart.com/story/news/9372598/why-eli-lilly-stock-looks-risky-and-a-tough-competitor-seems-to-be-a-better-choice?.tsrc=rss",
+   "published": "2026-12-20T19:30:03+00:00",
+   "tickers": [
+    "LLY",
+    "NVO"
+   ],
+   "summary_ko": [
+    "일라이릴리 주식이 위험해 보이는 이유와 경쟁사가 더 나은 선택으로 보인다는 점을 다뤘다.",
+    "노보노디스크의 주식이 일라이릴리보다 더 나은 위치에 있는 것으로 보인다고 전했다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "4b3da29b4afd3126",
@@ -77435,41 +77472,6 @@
    ],
    "summary_ko": [
     "JP모간은 메모리 주식에 대해 낙관하면서도 2027년 칩 가격 정점을 반영하기 시작했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "82aa45579b66f8e7",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia Is “More Important to the Market Now Than Apple.” That’s a Big Problem as Investigations Ramp Up",
-   "excerpt": "Key TakeawaysNvidia earned $183. 3 billion of GAAP net income in the first three quarters of its current fiscal year, more than Apple earned in all of fiscal 2026.",
-   "url": "https://www.tikr.com/blog/nvidia-is-more-important-to-the-market-now-than-apple-thats-a-big-problem-as-investigations-ramp-up?ref=yahoofinance&tlnk=yf-261213-j8gjwhxq&.tsrc=rss",
-   "published": "2026-12-14T01:50:54+00:00",
-   "tickers": [
-    "NVDA",
-    "AAPL"
-   ],
-   "summary_ko": [
-    "엔비디아가 애플보다 시장에서 더 중요해졌으며 조사가 강화되는 가운데 이것이 큰 문제라고 언급했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "f7ea99f5002c4103",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Sellas’ Second Leukemia Bet And Pfizer’s 2027 Outlook Lead This Week’s Biotech Watchlist As 2 FDA Deadlines Loom",
-   "excerpt": "Pfizer will outline its 2027 financial outlook on Tuesday as fresh trial data support earlier use of its blood cancer drug Elrexfio.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/sellas-second-leukemia-bet-pfizer-2027-outlook-biotech-watchlist-2-fda-deadlines/cN5vg6bR9CT?.tsrc=rss",
-   "published": "2026-12-14T01:50:51+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "summary_ko": [
-    "화이자가 2027년 재무 전망을 제시할 예정이라고 다뤘다."
    ],
    "tone": "neu"
   }
