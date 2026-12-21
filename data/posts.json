@@ -1,6 +1,59 @@
 {
- "updated": "2026-12-21T11:00:42.597262+00:00",
+ "updated": "2026-12-21T11:30:31.905443+00:00",
  "posts": [
+  {
+   "id": "b4db0176b45fe171",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nvidia (NVDA) Stock Looks Like A Bargain On Earnings",
+   "excerpt": "NVIDIA has been through a wild few years on the market, with sharp swings in sentiment around AI, export controls and its leadership, which leaves a straightforward question for investors today. Is the current share price, at US$141.22 at the last close, adequately supported by the earnings the business is generating? Over the past 5 years the stock has returned about 359.0%, putting a lot of accumulated optimism about NVIDIA’s profit power under the microscope. Recent headlines around...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-stock-looks-bargain-110605757.html?.tsrc=rss",
+   "published": "2026-12-21T11:06:05+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아의 최근 주가가 실적에 의해 적절히 뒷받침되는지 살펴봤다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "16edaa3ef5cef6b3",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Cantor Fitzgerald’s Top 3 Chip Stocks for 2027 -- and the 1 Stock on the List I’d Dump",
+   "excerpt": "Cantor Fitzgerald named AMD, Broadcom, and Micron its top semiconductor stocks for 2027, but I'd avoid one of them.",
+   "url": "https://www.fool.com/investing/2026/12/21/cantor-fitzgerald-s-top-3-chip-stocks-for-2027-and-the-1-stock-on-the-list-i-d-dump/?.tsrc=rss",
+   "published": "2026-12-21T11:01:02+00:00",
+   "tickers": [
+    "AMD",
+    "AVGO",
+    "MU"
+   ],
+   "summary_ko": [
+    "캔터 피츠제럴드가 2027년 유망 반도체 주로 AMD, 브로드컴, 마이크론을 꼽았다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "ecb3a5c365b49ebf",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "InterDigital awarded another injunction by Brazilian court",
+   "excerpt": "WILMINGTON, Del., Dec. 21, 2026 (GLOBE NEWSWIRE) -- InterDigital, Inc. (Nasdaq: IDCC), a wireless, video, and AI technology research and development company, today announced that a court in Brazil has granted it another injunction against Disney. The 6th Business Court of Rio de Janeiro found that Disney, “engaged in conduct manifestly contrary to objective good faith” and that its streaming service infringes the patent-in-suit which relates to high dynamic range (HDR) video. The injunction cove",
+   "url": "https://finance.yahoo.com/technology/articles/interdigital-awarded-another-injunction-brazilian-110000320.html?.tsrc=rss",
+   "published": "2026-12-21T11:00:00+00:00",
+   "tickers": [
+    "DIS"
+   ],
+   "summary_ko": [
+    "브라질 법원이 디즈니를 상대로 인터디지털의 가처분 신청을 인용했다고 밝혔다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "be6bc8add1574305",
    "kind": "news",
@@ -13,9 +66,47 @@
    "tickers": [
     "NVDA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "엔비디아 주가가 6일 동안 700억 달러 급등하며 강세론자들의 새로운 주장이 제기됐다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "4ea13b233bb3e20f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "‘Bull Markets Die From Too Much Supply,’ Jim Cramer Warned. Anthropic Joins the Nasdaq-100 Today With About 1 Billion More Shares Free to Sell by Feb. 2",
+   "excerpt": "Anthropic joins the Nasdaq-100 today after a record close. The index funds' $19 billion of buying is done, and up to 1 billion more shares unlock by Feb. 2. What Tesla and SpaceX did after joining, and the tax math for a holder.",
+   "url": "https://247wallst.com/investing/2026/12/21/bull-markets-die-from-too-much-supply-jim-cramer-warned-anthropic-joins-the-nasdaq-100-today-with-about-1-billion-more-shares-free-to-sell-by-feb-2/?.tsrc=rss",
+   "published": "2026-12-21T10:43:00+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "앤스로픽이 나스닥-100에 편입되었으며, 대규모 주식 매각 가능성을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "2dbabdabe5550324",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Micron Is “Two and a Half Full Percentage Points” of S&P Earnings Growth, Talkington Says. Index Funds Ride Memory Prices",
+   "excerpt": "Key TakeawaysBryn Talkington says Micron alone will add 2. 5 points to the S&P 500’s expected 16% earnings growth next year, and eight points together with Nvidia, Broadcom and Microsoft.",
+   "url": "https://www.tikr.com/blog/micron-is-two-and-a-half-full-percentage-points-of-sp-earnings-growth-talkington-says-index-funds-ride-memory-prices?ref=yahoofinance&tlnk=yf-261221-3j96fgr7&.tsrc=rss",
+   "published": "2026-12-21T10:42:29+00:00",
+   "tickers": [
+    "NVDA",
+    "MSFT",
+    "AVGO",
+    "MU"
+   ],
+   "summary_ko": [
+    "마이크론이 내년 S&P 500 이익 성장에 크게 기여할 것이라고 언급했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "9b2f19277f5e7285",
@@ -29,9 +120,10 @@
    "tickers": [
     "COIN"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "코인베이스 CEO가 대부분의 암호화폐 토큰은 소음과 투기였다고 언급했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "2d5acefa3a65ef54",
@@ -51,6 +143,23 @@
    "tone": "pos"
   },
   {
+   "id": "3503f2657ef9ce62",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Trump: The Fed Has “the Inflation Yips.” Bank of America’s Slide Shows Who’s Paying",
+   "excerpt": "Key TakeawaysPresident Trump said the Federal Reserve has “the inflation yips” and that he’s disappointed so far with Fed Chair Kevin Warsh. He said it days after the Fed raised rates to 4% to 4.",
+   "url": "https://www.tikr.com/blog/trump-the-fed-has-the-inflation-yips-bank-of-americas-slide-shows-whos-paying?ref=yahoofinance&tlnk=yf-261221-m98mvq73&.tsrc=rss",
+   "published": "2026-12-21T10:11:08+00:00",
+   "tickers": [
+    "BAC"
+   ],
+   "summary_ko": [
+    "트럼프 대통령이 연준이 인플레이션 우려를 겪고 있다고 비판했다."
+   ],
+   "tone": "neg"
+  },
+  {
    "id": "58f7d486441114d8",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -62,9 +171,10 @@
    "tickers": [
     "MU"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "마이크론이 향후 몇 년간 공급 부족을 유지하며 시장을 지탱할 수 있다고 전망했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "49f0fde4b426bbde",
@@ -382,6 +492,40 @@
    "tone": "neu"
   },
   {
+   "id": "fff5cf8599afd7a9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Avengers: Doomsday Got Marvel’s Worst Reviews and Hollywood’s Biggest Opening Weekend Ever. Time to Buy Disney?",
+   "excerpt": "Key TakeawaysAvengers: Doomsday opened to an estimated $365 million in the US and Canada over the weekend. That’s a record, even though it got the worst reviews of any Marvel Studios movie.",
+   "url": "https://www.tikr.com/blog/avengers-doomsday-got-marvels-worst-reviews-and-hollywoods-biggest-opening-weekend-ever-time-to-buy-disney?ref=yahoofinance&tlnk=yf-261221-5mfjmm46&.tsrc=rss",
+   "published": "2026-12-21T08:46:57+00:00",
+   "tickers": [
+    "DIS"
+   ],
+   "summary_ko": [
+    "어벤져스:둠스데이가 최악의 평에도 불구하고 역대 최대 오프닝 주말 흥행을 기록했다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "fa676956cc1d8d12",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "ClickHouse Just Raised at a $25 Billion Valuation. Is Nebius’s Stake Now Worth a Fifth of Nebius?",
+   "excerpt": "Key TakeawaysClickHouse, a Snowflake rival in analytics databases, raised $500 million at a $25 billion valuation, up from $15 billion in January. Nebius owns about a quarter of ClickHouse.",
+   "url": "https://www.tikr.com/blog/clickhouse-just-raised-at-a-25-billion-valuation-is-nebiuss-stake-now-worth-a-fifth-of-nebius?ref=yahoofinance&tlnk=yf-261221-m33p2r42&.tsrc=rss",
+   "published": "2026-12-21T08:44:48+00:00",
+   "tickers": [
+    "SNOW"
+   ],
+   "summary_ko": [
+    "클릭하우스가 250억 달러 가치로 투자금을 유치했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
    "id": "1d56f6d53f70faa2",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -431,6 +575,23 @@
    "summary_ko": [
     "마이클 베리는 2027년에 AI 거품이 이미 꺼졌음이 드러날 것이라고 경고했다.",
     "또한 오픈아이가 붕괴할 경우 오라클이 실패할 수 있으며 치명적으로 어리석은 일을 했을 수 있다고 주장했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "9d6681099ef7c767",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Coinbase drops identity vendor AU10TIX after breach exposes some customer data",
+   "excerpt": "Coinbase has stopped sending customer data to AU10TIX, the identity verification provider it used to check users, after a breach at the vendor exposed information on a small group of Coinbase customers. “The incident was limited to Au10tix’s systems and involved some Coinbase customer data, as well as data associated ...",
+   "url": "https://www.coinspeaker.com/coinbase-drops-au10tix-vendor-breach/?.tsrc=rss",
+   "published": "2026-12-21T08:28:32+00:00",
+   "tickers": [
+    "COIN"
+   ],
+   "summary_ko": [
+    "코인베이스가 고객 데이터 유출 사고 발생 후 신원 인증 협력사와 거래를 중단했다."
    ],
    "tone": "neg"
   },
@@ -525,6 +686,23 @@
     "바이든 정부의 전직 관리는 이러한 공백이 북버지니아를 중국 AI의 허브로 만들 수 있다고 경고했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "dcdba7274a08afd3",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Trump’s Attorney General Won’t Rule Out Nvidia Charges: “I Haven’t Said There Is No National Security Problem”",
+   "excerpt": "Key TakeawaysNvidia added nearly $350 billion of market value on Dec. 17 as Commerce Secretary Howard Lutnick’s testimony seemed to clear Jensen Huang.",
+   "url": "https://www.tikr.com/blog/trumps-attorney-general-wont-rule-out-nvidia-charges-i-havent-said-there-is-no-national-security-problem?ref=yahoofinance&tlnk=yf-261221-9p5hgrv6&.tsrc=rss",
+   "published": "2026-12-21T07:18:46+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "트럼프 행정부의 법무장관이 엔비디아에 대한 조사를 배제하지 않았다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "3e00a0e9dd8f4f3a",
@@ -634,6 +812,24 @@
    "tone": "neg"
   },
   {
+   "id": "2680d5f0b7a8aac0",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "A $78 Billion Hedge Fund Bought These 3 Stocks Last Quarter",
+   "excerpt": "Key TakeawaysA hedge fund with $78. 2 billion in regulatory assets added to Taiwan Semiconductor, MSCI and Tesla in the third quarter, its latest 13F shows.",
+   "url": "https://www.tikr.com/blog/a-78-billion-hedge-fund-bought-these-3-stocks-last-quarter?ref=yahoofinance&tlnk=yf-261221-56hf47rq&.tsrc=rss",
+   "published": "2026-12-21T06:42:49+00:00",
+   "tickers": [
+    "TSLA",
+    "TSM"
+   ],
+   "summary_ko": [
+    "한 대형 헤지펀드가 지난 분기 대만반도체, MSCI, 테슬라 지분을 매입했다고 밝혔다."
+   ],
+   "tone": "pos"
+  },
+  {
    "id": "01cdaad56c2afa5a",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -648,9 +844,10 @@
     "AVGO",
     "MU"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "엔비디아, 브로드컴, 마이크로소프트, 마이크론이 S&P 예상 이익 성장의 절반을 견인할 것이라고 언급했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "c178585945ad9dc2",
@@ -1044,9 +1241,11 @@
    "tickers": [
     "ORCL"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "OpenAI의 대출자들이 더 짧은 대출 기간과 전액 상환을 요구하고 있다고 전했다.",
+    "오라클이 주로 주목받는 가운데 코어위브가 224억 달러 규모와 관련되어 있음을 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "2c3a47a922613991",
@@ -1078,9 +1277,12 @@
    "tickers": [
     "MSFT"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "깃허브가 올해 180억 건의 코드 푸시를 기록했다고 밝혔다.",
+    "2027년에는 360~400억 건 이상으로 증가할 것으로 전망했다.",
+    "이러한 성장이 소유주인 마이크로소프트에 좋은 소식이라고 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "87b10f5d0c92d106",
@@ -76575,370 +76777,6 @@
    ],
    "summary_ko": [
     "일라이 릴리와 노보 노디스크의 2027년 비만 치료제 시장 경쟁을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "ec468374d57fceef",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "US Equity Investors to Focus on Oracle, Micron Technology's Earnings, Secretary Lutnick's Testimony on Nvidia This Week",
-   "excerpt": "US equity investors will focus this week on Oracle (ORCL) and Micron Technology's (MU) quarterly ear",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-investors-focus-oracle-112621095.html?.tsrc=rss",
-   "published": "2026-12-14T11:26:21+00:00",
-   "tickers": [
-    "NVDA",
-    "MU",
-    "ORCL"
-   ],
-   "summary_ko": [
-    "미국 주식 투자자들이 오라클과 마이크론의 실적 발표 등에 주목할 것이라고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "8390e4c7c190a539",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Is Uber Stock A Buy Now, Cheap On Cash?",
-   "excerpt": "Is Uber Technologies stock a smart buy at today's price? It is a hard call because the business is sending two signals at once. Uber is producing more cash than it did a year ago, but its revenue growth has slowed in each of the last four quarters. So what exactly are you paying for when you buy the stock now.",
-   "url": "https://www.trefis.com/stock/uber/articles/634473/is-uber-stock-a-buy-now-cheap-on-cash/2026-12-14?.tsrc=rss",
-   "published": "2026-12-14T11:24:16+00:00",
-   "tickers": [
-    "UBER"
-   ],
-   "summary_ko": [
-    "우버의 현금 창출력은 좋아졌으나 매출 성장세는 둔화되었다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "9bac9e248e113ff8",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Did The Market Read Nvidia Stock Right?",
-   "excerpt": "Nvidia stock lost more than 40% over the 64 trading days since mid-September, while the S&P 500 fell about 7%. In those weeks, Nvidia's board announced on November 12 that its founder and chief executive had resigned, and the company reported its quarter that ended in October.",
-   "url": "https://www.trefis.com/stock/nvda/articles/634465/did-the-market-read-nvidia-stock-right/2026-12-14?.tsrc=rss",
-   "published": "2026-12-14T11:22:10+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 주가가 하락세를 보인 가운데 최고경영자 사임 소식 등이 있었다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "6a3081e937e607db",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "AMD Stock Nearly Doubled in 2026. Its New Leadership Move Could Give Nvidia a Bigger Fight.",
-   "excerpt": "AMD is reorganizing its leadership and AI operations as it looks to strengthen its position against Nvidia",
-   "url": "https://www.barchart.com/story/news/9270399/amd-stock-nearly-doubled-in-2026-its-new-leadership-move-could-give-nvidia-a-bigger-fight?.tsrc=rss",
-   "published": "2026-12-14T11:21:31+00:00",
-   "tickers": [
-    "NVDA",
-    "AMD"
-   ],
-   "summary_ko": [
-    "AMD가 엔비디아에 대응하기 위해 리더십과 AI 운영을 재편하고 있다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "26572a122133c903",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Tesla and SpaceX Couldn't Agree on a Price. Here's What That Says About Each Stock's Valuation.",
-   "excerpt": "Elon Musk wanted his two biggest companies under one roof, and the deal still fell apart over price.",
-   "url": "https://www.fool.com/investing/2026/12/14/tesla-and-spacex-couldn-t-agree-on-a-price-here-s-what-that-says-about-each-stock-s-valuation/?.tsrc=rss",
-   "published": "2026-12-14T11:20:02+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "일론 머스크가 두 회사를 합치려 했으나 가격 합의에 실패했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "c5f5e9e134d53915",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "SoFi Has Had a Bank Charter Since 2022. Here's What That Means for the Stock.",
-   "excerpt": "SoFi has seen rapid growth since it got its bank charter, but the stock remains volatile.",
-   "url": "https://www.fool.com/investing/2026/12/14/sofi-has-had-a-bank-charter-since-2022-here-s-what-that-means-for-the-stock/?.tsrc=rss",
-   "published": "2026-12-14T11:20:02+00:00",
-   "tickers": [
-    "SOFI"
-   ],
-   "summary_ko": [
-    "소파이가 은행 인가 이후 빠른 성장을 보였으나 주가는 변동성이 크다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "d64a30c5e3d32e63",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Lucid vs. Rivian Automotive: Which EV Stock Has More Upside?",
-   "excerpt": "Each company may now have greater overlap as they target a similar clientele, but one stands out as a better investment.",
-   "url": "https://www.fool.com/coverage/better-buy/2026/12/14/lucid-vs-rivian-automotive-which-ev-stock-has-more-upside/?.tsrc=rss",
-   "published": "2026-12-14T11:20:02+00:00",
-   "tickers": [
-    "RIVN"
-   ],
-   "summary_ko": [
-    "루시드와 리비안이 유사한 고객층을 겨냥하며 겹치는 부분이 커졌다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "dde675ca77b8d0ad",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Is Rivian Stock A Buy While It Loses Money?",
-   "excerpt": "Rivian Automotive stock has lost about a third of its value over the past year, while the S&P 500 returned about 4%. A lower price can make a growing company tempting, and Rivian's sales are growing fast. But the company still loses a lot of money, and whether buying makes sense depends on whether its newer, cheaper R2 can change that.",
-   "url": "https://www.trefis.com/stock/rivn/articles/634459/is-rivian-stock-a-buy-while-it-loses-money/2026-12-14?.tsrc=rss",
-   "published": "2026-12-14T11:17:53+00:00",
-   "tickers": [
-    "RIVN"
-   ],
-   "summary_ko": [
-    "리비안의 매출은 빠르게 늘고 있으나 여전히 큰 손실을 내고 있다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "e4f19d0d70321978",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "How Much More Could You Lose In Robinhood Stock?",
-   "excerpt": "If you own Robinhood Markets or have been waiting to buy it, you've watched the stock lose about half its value over the past year, while the S&P 500 gained about 4%. That drop is Robinhood's own rather than part of a market-wide sell-off, so a market-wide fall would come on top of the loss you've already taken. So how far has Robinhood fallen when the market sold off before, and how long did it take to come back.",
-   "url": "https://www.trefis.com/stock/hood/articles/634451/how-much-more-could-you-lose-in-robinhood-stock/2026-12-14?.tsrc=rss",
-   "published": "2026-12-14T11:15:40+00:00",
-   "tickers": [
-    "HOOD"
-   ],
-   "summary_ko": [
-    "로빈후드 주가가 지난 1년간 하락세를 보였다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "87c5eaad53bd02ea",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "How Hard Could A Sell-Off Hit Rocket Lab Stock?",
-   "excerpt": "If you own Rocket Lab or are thinking of buying it, you know the shares have had a hard year. They closed on Friday, December 11, about 63% below their highest close of the past twelve months. That drop is not one of the market-wide sell-offs the stock has been through, and a new sell-off would come on top of it. So it helps to know how hard past sell-offs hit Rocket Lab, and how long it took to get back.",
-   "url": "https://www.trefis.com/stock/rklb/articles/634450/how-hard-could-a-sell-off-hit-rocket-lab-stock/2026-12-14?.tsrc=rss",
-   "published": "2026-12-14T11:13:34+00:00",
-   "tickers": [
-    "RKLB"
-   ],
-   "summary_ko": [
-    "로켓랩 주가가 지난 한 해 동안 최고가 대비 큰 폭으로 하락했다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "1b6ef766edceafbd",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Trade Officials Probe Battery Imports. Tesla’s Megapack Business Has a Big Problem",
-   "excerpt": "Key TakeawaysU. S. trade officials disclosed a national security investigation into battery imports on Dec.",
-   "url": "https://www.tikr.com/blog/trade-officials-probe-battery-imports-teslas-megapack-business-has-a-big-problem?ref=yahoofinance&tlnk=yf-261214-62cc6hg4&.tsrc=rss",
-   "published": "2026-12-14T11:12:47+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "무역 당국이 배터리 수입에 대한 국가 안보 조사에 착수했다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "5e43a2c3c5c16257",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "How Low Can AMD Stock Go From Here?",
-   "excerpt": "Advanced Micro Devices stock closed at about $420 on Friday, December 11, about a third below its October 6 high. It lost about 24% over the past month, slightly less than Nvidia. That slide is not one of the broad market sell-offs AMD has lived through, and one of those would come on top of it. So how far has AMD fallen when the whole market turned.",
-   "url": "https://www.trefis.com/stock/amd/articles/634455/how-low-can-amd-stock-go-from-here/2026-12-14?.tsrc=rss",
-   "published": "2026-12-14T11:11:28+00:00",
-   "tickers": [
-    "NVDA",
-    "AMD"
-   ],
-   "summary_ko": [
-    "AMD 주가가 최근 고점 대비 하락 흐름을 보였다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "dba0a6f6ae726287",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia’s Washington Blame Game Is Just Beginning",
-   "excerpt": "Nvidia stock has steadied but testimony by Commerce Secretary Howard Lutnick represents a new test.",
-   "url": "https://finance.yahoo.com/m/1684efef-b78b-3c3f-b75c-b67dce5690c1/nvidia%E2%80%99s-washington-blame.html?.tsrc=rss",
-   "published": "2026-12-14T11:06:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 주가가 안정세를 보인 가운데 상무장관의 증언이 새로운 시험대가 될 것이라고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "60b18b92c14fcaac",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "SpaceX’s Edge Is How Fast It Can “Bring Power Online.” Jefferies Sees 21% of AI Capacity Outside China in 2027",
-   "excerpt": "Key TakeawaysJefferies expects SpaceX to account for about 21% of AI data center capacity outside China in 2027, mostly because of how fast it brings power online. Speed is SpaceX’s edge: xAI, now part of SpaceX, brought 100,000 Nvidia H100s online in 122 days.",
-   "url": "https://www.tikr.com/blog/spacexs-edge-is-how-fast-it-can-bring-power-online-jefferies-sees-21-of-ai-capacity-outside-china-in-2027?ref=yahoofinance&tlnk=yf-261214-vmp3mgp7&.tsrc=rss",
-   "published": "2026-12-14T11:05:23+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "제프리스는 스페이스엑스가 2027년 중국 외 AI 데이터센터 용량의 21%를 차지할 것으로 전망했다.",
-    "스페이스엑스의 강점은 전력 공급 속도에 있으며 xAI는 엔비디아 칩을 빠르게 가동한 바 있다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "8adeac32c77a3270",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "AI Chips “Outgrew Their Own Packaging,” per SemiAnalysis. It Sees Intel’s EMIB-T at 17% of 2.5D Demand by 2030",
-   "excerpt": "Key TakeawaysSemiAnalysis sees TSMC’s CoWoS-L at 77% of 2. 5D packaging demand by 2030 and Intel’s EMIB-T at 17%.",
-   "url": "https://www.tikr.com/blog/ai-chips-outgrew-their-own-packaging-per-semianalysis-it-sees-intels-emib-t-at-17-of-2-5d-demand-by-2030?ref=yahoofinance&tlnk=yf-261214-q397c45c&.tsrc=rss",
-   "published": "2026-12-14T11:05:21+00:00",
-   "tickers": [
-    "TSM",
-    "INTC"
-   ],
-   "summary_ko": [
-    "세미애널리시스는 2030년까지 TSMC의 CoWoS-L이 2.5D 패키징 수요의 77%를 차지할 것으로 보았다.",
-    "같은 기간 인텔의 EMIB-T는 17%의 수요를 차지할 것으로 전망했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "14c179da0fcac334",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "The Data Center Build-Out Is “Poised to Slow Down” Next Year, per Torsten Slok. Bad News for Nvidia",
-   "excerpt": "Key TakeawaysApollo chief economist Torsten Slok said the data center build-out is set to slow next year, right after the Fed raised rates on Dec. 9.",
-   "url": "https://www.tikr.com/blog/the-data-center-build-out-is-poised-to-slow-down-next-year-per-torsten-slok-bad-news-for-nvidia?ref=yahoofinance&tlnk=yf-261214-6mgr9224&.tsrc=rss",
-   "published": "2026-12-14T11:05:19+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "아폴로의 수석 이코노미스트 토스텐 슬록은 내년 데이터센터 구축 속도가 둔화할 것이라고 주장했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "efc7b0a1f2d7e9cc",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Is Palantir Stock Really Safe As Tech Falls?",
-   "excerpt": "If you own Palantir Technologies, the past month may look like proof that it can ride out the tech sell-off. The stock rose about 4% while the Nasdaq-100 fund lost about 7%. But that gain is a bounce back from a deeper fall. Palantir's record in past Nasdaq falls says that holding up early has never spared it a deeper fall.",
-   "url": "https://www.trefis.com/stock/pltr/articles/634561/is-palantir-stock-really-safe-as-tech-falls/2026-12-14?.tsrc=rss",
-   "published": "2026-12-14T11:05:08+00:00",
-   "tickers": [
-    "PLTR"
-   ],
-   "summary_ko": [
-    "팔란티어 주가가 기술주 매도세 속에서 반등했으나 과거 하락기 추세를 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "e051f3883bd71f9d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Is ExxonMobil Stock's Dividend Safe After Oil's Drop?",
-   "excerpt": "Exxon Mobil stock fell about 5% on Friday, Dec 11, to $152.54. On the same day, a fund that tracks oil futures dropped about 5.5%. Exxon's shares follow oil because its cash does, so if you own the stock for the dividend, the question is whether that cash still pays the bills at lower oil prices. It still covers the dividend with room to spare. The part that sits right at the edge is the company's $20 billion yearly buyback.",
-   "url": "https://www.trefis.com/stock/xom/articles/634557/is-exxonmobil-stock-s-dividend-safe-after-oil-s-drop/2026-12-14?.tsrc=rss",
-   "published": "2026-12-14T11:05:08+00:00",
-   "tickers": [
-    "XOM"
-   ],
-   "summary_ko": [
-    "유가 하락 속에서 엑슨모빌의 현금 흐름이 배당금을 충당하고 있다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "64b9204fab3bb3e0",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "How Far Can APP Stock Fall Next Year?",
-   "excerpt": "AppLovin has only partly rolled out its new generation of ad-picking models, and management said on its November 4 call that it can't commit to when the full rollout will come. Management credits those models with speeding up its gaming ad business, so their timing makes the next year harder to call for the stock. If you own the shares, how far could they fall over the next twelve months.",
-   "url": "https://www.trefis.com/stock/app/articles/634529/how-far-can-app-stock-fall-next-year/2026-12-14?.tsrc=rss",
-   "published": "2026-12-14T11:02:58+00:00",
-   "tickers": [
-    "APP"
-   ],
-   "summary_ko": [
-    "앱러빈이 신규 광고 모델을 부분적으로 도입했으며 향후 일정이 불확실하다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "af1b50186824c17f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Calling iPhone owners. Apple settlement claim deadline is days away",
-   "excerpt": "iPhone owners, you may be eligible for money from an Apple class action lawsuit settlement. But you only have days to act.",
-   "url": "https://www.usatoday.com/story/money/personal-finance/income/2026/12/14/apple-iphone-settlement-claim-deadline-payout/93193428007/?.tsrc=rss",
-   "published": "2026-12-14T11:01:59+00:00",
-   "tickers": [
-    "AAPL"
-   ],
-   "summary_ko": [
-    "아이폰 소유자를 위한 애플 집단소송 합의금 청구 마감이 임박했다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "1f4c63e7525b1237",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Is Nvidia Stock a Once-in-a-Decade Buying Opportunity Heading Into 2027?",
-   "excerpt": "The stock looks cheap, but that does not guarantee it is a slam-dunk buy.",
-   "url": "https://www.fool.com/investing/2026/12/14/is-nvidia-stock-a-once-in-a-decade-buying-opportunity-heading-into-2027/?.tsrc=rss",
-   "published": "2026-12-14T11:01:01+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 주가가 저렴해 보이지만 매수가 확실한 성공을 보장하진 않는다고 다뤘다."
    ],
    "tone": "neu"
   }
