@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:00:52.581280+00:00",
+ "updated": "2026-12-22T03:30:42.145061+00:00",
  "posts": [
   {
    "id": "2fbad72f40c73957",
@@ -36,6 +36,22 @@
     "의회를 통과한 법안이 적대국 시장에 대한 장비 판매를 제한한다고 언급했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "822ee5388411656a",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Moonshot Unveils New AI Model With Focus on Speed, Affordability",
+   "excerpt": "China’s Moonshot AI unveiled a new flash artificial intelligence model, the company’s first release following US moves to further limit China’s AI development by restricting the country’s remote access to Nvidia Corp. chips.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/moonshot-unveils-ai-model-focus-022130728.html?.tsrc=rss",
+   "published": "2026-12-22T02:21:30+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": null,
+   "tone": null,
+   "summary_tries": 1
   },
   {
    "id": "288c759ebeab97f1",
@@ -1202,6 +1218,22 @@
    "tone": "neu"
   },
   {
+   "id": "8246c689954600aa",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "A $40 Million Reason to Buy Tesla Stock Today",
+   "excerpt": "Tesla stock in focus as Texas announced a $40 million grant for the company to support its plans to expand chip development capabilities. Deutsche Bank issued a bullish note on TSLA shares.",
+   "url": "https://www.barchart.com/story/news/9385144/a-40-million-reason-to-buy-tesla-stock-today?.tsrc=rss",
+   "published": "2026-12-21T21:07:19+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": null,
+   "tone": null,
+   "summary_tries": 1
+  },
+  {
    "id": "ef8f5032596c9fe6",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -1377,6 +1409,22 @@
     "코인베이스 CEO는 암호화폐와 비트코인의 투기적 시기가 마침내 끝났다고 언급했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "7d1f054007b99c67",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Why Cloudflare’s Huge Compute Deal Does Not Make NET Stock Attractive",
+   "excerpt": "It's important to look beneath the surface of Cloudflare's compute deal.",
+   "url": "https://www.barchart.com/story/news/9384911/why-cloudflares-huge-compute-deal-does-not-make-net-stock-attractive?.tsrc=rss",
+   "published": "2026-12-21T20:56:47+00:00",
+   "tickers": [
+    "NET"
+   ],
+   "summary_ko": null,
+   "tone": null,
+   "summary_tries": 1
   },
   {
    "id": "7044b8aabb94e0b2",
@@ -75687,164 +75735,6 @@
     "오라클의 호실적에도 불구하고 AI 우려가 지속되면서 아시아 증시가 하락했다고 전했다."
    ],
    "tone": "neg"
-  },
-  {
-   "id": "0de1606f49c22d78",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Cathie Wood’s ARK Invest Trims NVDA Stock For Second Week, Doubles Down On This Gene-Editing Company",
-   "excerpt": "ARK Investment Management sold 42,518 Nvidia shares worth $5.3 million, while buying 333,808 shares in Crispr Therapeutics AG worth $13.2 million on Monday.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-trims-nvda-stock-for-second-week-doubles-down-on-this-gene-editing-company/cN5UF8lRaG4?.tsrc=rss",
-   "published": "2026-12-15T03:25:04+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "캐시 우드의 아크 인베스트가 엔비디아 주식을 매도했다고 다뤘다.",
-    "크리스퍼 테라퓨틱스 주식은 추가로 매수했다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "6f4dcf16b16e4c00",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "‘Bank of Nvidia’ is closed and top analysts are finally noticing",
-   "excerpt": "Wall Street is also having trouble digesting another major headwind for Nvidia stock.",
-   "url": "https://www.thestreet.com/investing/stocks/bank-of-nvidia-is-closed-and-top-analysts-are-finally-noticing?.tsrc=rss",
-   "published": "2026-12-15T03:17:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "월스트리트가 엔비디아 주가의 또 다른 주요 역풍을 소화하는 데 어려움을 겪고 있다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "9e15a1d1c00aa92f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "3 Stocks Retail Investors Are Watching for AI Data Center Power Demand",
-   "excerpt": "AI data centers are turning into the new power grid for the digital world, and the Nvidia scandal is throwing a spotlight on who supplies the brains and plumbing behind that build out. When leadership at a giant like Nvidia is under pressure and power hungry chips hit real world limits, the door opens for other businesses tied to servers, cooling and energy efficient infrastructure. This article walks through 3 stocks from our screener that appear especially exposed to these shifts, and why...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-retail-investors-watching-031410817.html?.tsrc=rss",
-   "published": "2026-12-15T03:14:10+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "AI 데이터센터의 전력 수요 증가와 관련된 3개 종목을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "fcef9854c7ea61d9",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "What Is Eli Lilly (LLY) Really Gaining From Its New Myelofibrosis Trial Data?",
-   "excerpt": "Eli Lilly (NYSE:LLY) reported positive Phase 1 data for LY5830966, a type II JAK2 inhibitor in myelofibrosis patients. The early trial in previously treated, type I JAK2 inhibitor resistant myelofibrosis patients showed reductions in spleen volume and symptom burden. Investigators also reported reductions in mutant disease burden and a favorable safety profile, and Lilly plans to advance LY5830966 into Phase 3 testing. The LY5830966 Phase 1 readout for resistant myelofibrosis patients sits...",
-   "url": "https://finance.yahoo.com/healthcare/articles/eli-lilly-lly-really-gaining-031339261.html?.tsrc=rss",
-   "published": "2026-12-15T03:13:39+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "summary_ko": [
-    "일라이 릴리가 긍정적인 골수섬유증 치료제 임상 1상 데이터를 발표했다고 다뤘다.",
-    "3상 임상 시험으로 진전시킬 계획이라고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "bdefce37bed3ef74",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "JPMorgan Chase (JPM) Faces New Defamation Claim Over Trump Account Closures",
-   "excerpt": "JPMorgan Chase (NYSE:JPM) now faces a new defamation claim from Donald Trump linked to prior account closures at the bank. The new allegation adds to existing legal friction between Trump and the lender over how his personal and business banking ties were handled. Trump’s filing questions JPMorgan Chase’s communications around the account closures and argues those statements harmed his public reputation. The added defamation claim over JPMorgan Chase’s handling of Trump account closures is...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-jpm-faces-defamation-031302373.html?.tsrc=rss",
-   "published": "2026-12-15T03:13:02+00:00",
-   "tickers": [
-    "JPM"
-   ],
-   "summary_ko": [
-    "도널드 트럼프가 계좌 폐쇄와 관련해 JP모건 체이스를 상대로 명예훼손 소송을 제기했다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "85ebc833458679fe",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "‘Someone’s Gonna Get Hurt,’ Jamie Dimon Just Warned About AI Data Center Debt. Here’s What His 2006 Subprime Call Did to a 62-Year-Old With $100,000 in Bank Stocks",
-   "excerpt": "Jamie Dimon told CNBC that JPMorgan has \"walked away from a lot of data center deals\" and that \"someone's gonna get hurt.\" The last lending boom he walked away from was subprime in 2006. Here is what $100,000 in each of four big bank stocks became.",
-   "url": "https://247wallst.com/investing/2026/12/14/someones-gonna-get-hurt-jamie-dimon-just-warned-about-ai-data-center-debt-heres-what-his-2006-subprime-call-did-to-a-62-year-old-with-100000-in-bank-stocks/?.tsrc=rss",
-   "published": "2026-12-15T03:13:00+00:00",
-   "tickers": [
-    "JPM"
-   ],
-   "summary_ko": [
-    "제이미 다이먼은 AI 데이터센터 부채와 관련해 누군가 다칠 것이라고 경고했다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "e554e3ea57a1454d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Palantir Technologies (PLTR) Wins Pentagon Drone Fleet AI Prize Challenge",
-   "excerpt": "Palantir Technologies (NasdaqGS:PLTR) was selected by the U.S. Department of Defense as a winner in the Autonomous Vehicle Orchestrator prize challenge for drone fleet AI software. The Pentagon award highlights Palantir's role in software for coordinating low cost, multi domain autonomous systems across military operations. The AVO prize challenge win underscores Palantir's push into sovereign AI tools tailored for defense decision making and mission planning. Palantir's AVO prize challenge...",
-   "url": "https://finance.yahoo.com/technology/ai/articles/palantir-technologies-pltr-wins-pentagon-031258815.html?.tsrc=rss",
-   "published": "2026-12-15T03:12:58+00:00",
-   "tickers": [
-    "PLTR"
-   ],
-   "summary_ko": [
-    "팔란티어 테크놀로지가 미 국방부의 드론 함대 AI 소프트웨어 경진대회에서 수상했다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "af5a215897167777",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Google and Meta Still Need Oracle’s GPUs: Oracle Co-CEO Says ‘Sharing That Kind of Buffer’ Beats Building for Peak Demand",
-   "excerpt": "View more earnings on ORCL Oracle Corp. (NYSE:ORCL) said Monday artificial intelligence demand is higher than it has ever seen, with Alphabet Inc.‘s (NASDAQ:GOOG) (NASDAQ:GOOGL) Google and Meta Platforms Inc. (NASDAQ:META) among key customers behind $42 billion of new cloud infrastructure contracts signed. Sharing the Buffer Asked on the second-quarter earnings call why Google and Meta keep signing large contracts with Oracle when both have capacity buildouts of their own, co-CEO Clay Magouyrk s",
-   "url": "https://finance.yahoo.com/technology/ai/articles/google-meta-still-oracle-gpus-030505017.html?.tsrc=rss",
-   "published": "2026-12-15T03:05:05+00:00",
-   "tickers": [
-    "GOOGL",
-    "META",
-    "ORCL"
-   ],
-   "summary_ko": [
-    "오라클 공동 CEO는 AI 수요가 역대 최고 수준이라고 언급했다.",
-    "구글과 메타 등이 대규모 클라우드 계약의 주요 고객이라고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "210a635c1ad45a9c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Oracle's next move could rattle more than its own stock",
-   "excerpt": "Oracle’s results after the close of Dec. 14 could move chip stocks, bond funds and the 401(k)s that hold them.",
-   "url": "https://www.thestreet.com/investing/stocks/oracles-next-move-could-rattle-more-than-its-own-stock?.tsrc=rss",
-   "published": "2026-12-15T03:03:00+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "오라클의 실적 발표가 반도체주와 채권펀드 등에 영향을 미칠 수 있다고 다뤘다."
-   ],
-   "tone": "neu"
   }
  ]
 }
