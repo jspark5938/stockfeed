@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-22T07:02:51.234898+00:00",
+ "updated": "2026-12-22T07:30:32.097016+00:00",
  "posts": [
+  {
+   "id": "57c98f696be6a806",
+   "kind": "youtube",
+   "source": "Bloomberg Television",
+   "author": "Bloomberg Television",
+   "title": "Eisenkot To Meet Trump on Iran, US Congress Passes China Chip Curbs",
+   "excerpt": "US lawmakers tighten controls on advanced AI-chip exports following the Nvidia scandal, prompting warnings from China about a widening “silicon curtain.” The EU is also seeking relief from the new restrictions as concerns grow over their impact on global technology supply chains. Asian chip stocks remain under pressure as doubts around the AI trade persist. Anthropic falls as investors take profits following its Nasdaq 100 inclusion rally, while China’s Moonshot unveils a new AI model focused on speed and affordability. Oil holds gains as attacks on Middle East shipping threaten otherwise resilient supplies. Tanker attacks around the region keep markets focused on disruption risks and the outlook for oil and LNG. Gadi Eisenkot is to meet Donald Trump in Florida with Iran expected to domina",
+   "url": "https://www.youtube.com/watch?v=cf1rjVw8dsU",
+   "published": "2026-12-22T07:17:07+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "미국 의회가 엔비디아 스캔들 이후 첨단 AI 반도체 수출 통제를 강화했다고 다뤘다.",
+    "중국은 실리콘 커튼 확장에 대해 경고했고 EU도 공급망 우려로 완화를 모색하고 있다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "610e75e1c1d2ef2a",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Cognizant introduces agentic AI offering for Oracle enterprise finance",
+   "excerpt": "The service combines Oracle applications and marketplace AI models for finance workflows, with configurable human oversight and governance controls.",
+   "url": "https://www.verdict.co.uk/cognizant-introduces-agentic-ai-oracle/?.tsrc=rss",
+   "published": "2026-12-22T07:15:01+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "summary_ko": [
+    "코그니전트가 오라클 기업 재무를 위한 에이전틱 AI 서비스를 도입했다고 밝혔다.",
+    "이 서비스는 오라클 애플리케이션과 AI 모델을 결합해 재무 워크플로우를 지원한다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "02991e5c2616921a",
    "kind": "news",
@@ -92,6 +128,23 @@
     "두 투자자는 2026년 마이크론, 엔비디아, 애플에 대해 서로 다른 투자 입장을 보였다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "b4707f6c84b06fc8",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Zacks.com featured highlights include Super Micro Computer, Versant Media, Gray Media, Arrow Electronics and Shinhan Financial",
+   "excerpt": "SMCI, VSNT, GTN, ARW and SHG stand out as low price-to-book stocks with favorable Zacks Ranks and long-term earnings growth potential.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-super-061300788.html?.tsrc=rss",
+   "published": "2026-12-22T06:13:00+00:00",
+   "tickers": [
+    "SMCI"
+   ],
+   "summary_ko": [
+    "잭스닷컴은 슈퍼마이크로컴퓨터 등을 낮은 주가순자산비율과 유리한 순위 등을 가진 종목으로 꼽았다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "e3130ec8c2247db2",
@@ -75583,40 +75636,6 @@
    ],
    "summary_ko": [
     "오라클이 AI 지출에 대한 우려를 해소하지 못하면서 아시아 증시가 하락했다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "db969f746abe7244",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Xinjiang Today: Starbucks debuts in Urumqi",
-   "excerpt": "A news report from Xinjiang Today magazine:",
-   "url": "https://finance.yahoo.com/small-business/articles/xinjiang-today-starbucks-debuts-urumqi-072800176.html?.tsrc=rss",
-   "published": "2026-12-15T07:28:00+00:00",
-   "tickers": [
-    "SBUX"
-   ],
-   "summary_ko": [
-    "스타벅스가 우루무치에서 처음으로 매장을 선보였다는 소식을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "ffec75edba20f59d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "UnitedHealth Group's Rebound Has Suddenly Stalled. What's Going On?",
-   "excerpt": "Regulatory concerns have sent UnitedHealth and other insurers' stocks sharply lower in recent weeks.",
-   "url": "https://www.fool.com/investing/2026/12/15/unitedhealth-group-s-rebound-has-suddenly-stalled-what-s-going-on/?.tsrc=rss",
-   "published": "2026-12-15T07:20:02+00:00",
-   "tickers": [
-    "UNH"
-   ],
-   "summary_ko": [
-    "최근 규제 우려로 인해 유나이티드헬스와 다른 보험사들의 주가가 급락했다고 다뤘다."
    ],
    "tone": "neg"
   }
