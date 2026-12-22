@@ -1,6 +1,109 @@
 {
- "updated": "2026-12-22T00:30:34.870545+00:00",
+ "updated": "2026-12-22T01:00:53.256511+00:00",
  "posts": [
+  {
+   "id": "84577101dd924277",
+   "kind": "youtube",
+   "source": "CNBC Television",
+   "author": "CNBC Television",
+   "title": "Most market participants weren't fooled by the negative Oracle rhetoric, says Jim Cramer",
+   "excerpt": "'Mad Money' host Jim Cramer makes sense of last week's major market swings.",
+   "url": "https://www.youtube.com/watch?v=A3FKOgKoMqA",
+   "published": "2026-12-22T00:56:33+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "summary_ko": [
+    "짐 크레이머는 시장 참여자들이 오라클에 대한 부정적 발언에 속지 않았다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "3f3ecb382cf27dbc",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "The Biggest Risk to Nvidia Stock in 2027 Isn't AI Demand. It's Jensen Huang.",
+   "excerpt": "Headlines coming from Huang's actions hurt Nvidia's stock weekly.",
+   "url": "https://www.fool.com/investing/2026/12/21/the-biggest-risk-to-nvidia-stock-in-2027-isn-t-ai-demand-it-s-jensen-huang/?.tsrc=rss",
+   "published": "2026-12-22T00:50:02+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "젠슨 황의 행동에서 비롯된 헤드라인이 엔비디아 주가에 매주 타격을 준다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "c8abc7a8273983f9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Prediction: A $10,000 Investment in SoFi Stock Will Be Worth This Much in 2031",
+   "excerpt": "It's lost more than half its value this year.",
+   "url": "https://www.fool.com/investing/2026/12/21/prediction-10000-investment-sofi-stock-will-be-worth-this-much-2031/?.tsrc=rss",
+   "published": "2026-12-22T00:50:02+00:00",
+   "tickers": [
+    "SOFI"
+   ],
+   "summary_ko": [
+    "소파이 주식은 올해 가치가 절반 이상 하락했다고 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "eef6ca60a80eba11",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "The detail missing from data-center builder's $45B pause",
+   "excerpt": "A December statement from Nvidia-backed AI infrastructure company Nscale cited incomplete funding. But Anthropic may have been told more than the public.",
+   "url": "https://www.thestreet.com/investing/nscale-missing-detail-anthropic-monarch-ai-data-center-pause?.tsrc=rss",
+   "published": "2026-12-22T00:34:59+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아가 지원하는 Nscale의 자금 부족 관련 발표와 앤트로픽의 상황을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "0fb62f02813649fc",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Coinbase swaps ID verification vendor after another data breach",
+   "excerpt": "Coinbase hasn’t said how many customers were hit, but other clients of the same firm say passports and selfies were exposed.",
+   "url": "https://www.thestreet.com/crypto/innovation/coinbase-swaps-id-verification-vendor-after-another-data-breach?.tsrc=rss",
+   "published": "2026-12-22T00:30:00+00:00",
+   "tickers": [
+    "COIN"
+   ],
+   "summary_ko": [
+    "코인베이스가 데이터 유출 사고 이후 신원 확인 업체를 교체했다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "955fbe584bfb5fc4",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Coinbase vs. SoFi: Why One of These Fintech Stocks Looks Like a Better Bet on the Future of Finance",
+   "excerpt": "Coinbase and SoFi are taking different approaches to reshaping financial services, but emerging opportunities in digital assets and a striking valuation gap could give one an advantage heading into 2027.",
+   "url": "https://www.fool.com/coverage/better-buy/2026/12/21/coinbase-vs-sofi-why-one-of-these-fintech-stocks-looks-like-a-better-bet-on-the-future-of-finance/?.tsrc=rss",
+   "published": "2026-12-22T00:27:31+00:00",
+   "tickers": [
+    "COIN",
+    "SOFI"
+   ],
+   "summary_ko": [
+    "코인베이스와 소파이가 금융 서비스 혁신을 위해 서로 다른 접근을 취하고 있다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "9acf416f385ff973",
    "kind": "youtube",
@@ -33,6 +136,25 @@
    ],
    "summary_ko": [
     "삼성과 TSMC가 반도체 종목과 관련한 소식을 전했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "041cf61e5e908cc6",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally — NVDA, ANT, DKNG, AMZN, UBER In Focus",
+   "excerpt": "U.S. Senators approved and sent a bipartisan package of artificial intelligence export restrictions to President Donald Trump on Monday.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-jumps-for-fourth-session-amid-a-resurgence-in-ai-rally-nvda-ant-dkng-amzn-uber-in-focus/cNdWDooRaEV?.tsrc=rss",
+   "published": "2026-12-22T00:17:46+00:00",
+   "tickers": [
+    "NVDA",
+    "AMZN",
+    "UBER"
+   ],
+   "summary_ko": [
+    "미국 상원이 AI 수출 제한 법안을 통과시켜 트럼프 대통령에게 보냈다고 전했다."
    ],
    "tone": "pos"
   },
@@ -2243,6 +2365,23 @@
     "코스트코 은화 구매 경험과 관련된 내용을 다루었다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "b3511e7ae4d64852",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Pfizer Has Huge, Unusual Call Options Activity - Is PFE Too Cheap?",
+   "excerpt": "Pfizer showed unusually heavy call option volume on Friday at an at-the-money strike price expiring in about a month. The market has absorbed its disappointing 2027 guidance. PFE may be too cheap here.",
+   "url": "https://www.barchart.com/story/news/9383422/pfizer-has-huge-unusual-call-options-activity-is-pfe-too-cheap?.tsrc=rss",
+   "published": "2026-12-21T18:30:03+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "summary_ko": [
+    "화이자는 금요일에 이례적으로 많은 콜옵션 거래량을 기록했다고 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "47fce25dd11117f9",
@@ -75850,96 +75989,6 @@
     "SK하이닉스가 오하이오주에 칩 공장을 건립할 계획이라는 보도와 마이크론 주식에 대한 견해를 다뤘다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "2fe8b3035b559336",
-   "kind": "youtube",
-   "source": "Schwab Network",
-   "author": "Schwab Network",
-   "title": "No \"On and Off\" Switch for AI: Jayme Colosimo Says Buildout Will Not Stop",
-   "excerpt": "\"It's complicated\" to be in the AI trade right now, says Jayme Colosimo, who tells investors to stay diversified given all the recent volatility. She expresses caution for companies relying on debt financing in their AI buildout plans. However, Jayme says the AI race does not have an \"on and off switch,\" noting that infrastructure can slow but ultimately won't stop. Testimony to Congress from Nvidia (NVDA) CEO Jensen Huang is something Jayme points to as a sign the U.S. sees AI as a national security importance. ======== Schwab Network ======== Empowering every investor and trader, every market day. Subscribe to the Market Minute newsletter - Download the iOS app - Download the Amazon Fire Tv App - Watch on Sling - Watch on Vizio - Watch on DistroTV - Follow us on X – Follow us on Facebook",
-   "url": "https://www.youtube.com/watch?v=WJt5eKFe1aY",
-   "published": "2026-12-15T01:00:32+00:00",
-   "tickers": [
-    "NVDA",
-    "AMZN"
-   ],
-   "summary_ko": [
-    "AI 구축 인프라가 쉽게 멈추지 않을 것이라는 전망을 다뤘다.",
-    "부채 금융에 의존하는 기업들에 대해서는 신중한 입장을 보였다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "68ad5a29e765fa7a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "U.S. stock futures advance after tech losses dent Wall St; Oracle rises",
-   "excerpt": "Investing.com-- U.S. stock index futures rose slightly on Monday evening as upbeat earnings from Oracle helped spur some buying into battered technology and artificial intelligence stocks.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-advance-tech-005018842.html?.tsrc=rss",
-   "published": "2026-12-15T00:50:18+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "오라클의 긍정적인 실적이 기술주와 인공지능 관련주의 매수세를 자극했다고 전했다.",
-    "월스트리트의 기술주 하락 이후 미국 주가지수 선물은 소폭 상승했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "9a64e7521cfb85b2",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
-   "excerpt": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-   "url": "https://finance.yahoo.com/technology/ai/articles/oracle-thumbs-nose-ai-bears-004647914.html?.tsrc=rss",
-   "published": "2026-12-15T00:46:47+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "오라클은 AI 구축을 위해 2030년까지 자금이 완전히 마련되어 있다고 밝혔다.",
-    "다만 남은 계약 의무는 자본 지출과 매출 사이의 간극을 보여준다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "74e0c933c8055bd2",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Could Meta Actually Climb 37%? Or Is Wells Fargo Totally Wrong?",
-   "excerpt": "Key TakeawaysWells Fargo cut its Meta Platforms price target to $900 from $995 on Dec. 14 and kept its Overweight rating, which leaves 37% upside from that day’s close.",
-   "url": "https://www.tikr.com/blog/could-meta-actually-climb-37-or-is-wells-fargo-totally-wrong?ref=yahoofinance&tlnk=yf-261215-hwc2m92v&.tsrc=rss",
-   "published": "2026-12-15T00:35:42+00:00",
-   "tickers": [
-    "META"
-   ],
-   "summary_ko": [
-    "웰스파고는 메타 플랫폼스의 목표주가를 995달러에서 900달러로 하향 조정했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "3d5ff57e23a9dc16",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Oracle jumps 1.5% as cloud revenue surges 80%, positive cash flow forecast",
-   "excerpt": "Oracle shares jumped 1.5% Monday after the tech giant reported better-than-expected earnings, including an 80% rise in cloud revenue, and predicted a return to positive cash flow soon.",
-   "url": "https://nypost.com/2026/12/14/business/oracle-jumps-1-5-as-cloud-revenue-surges-80-positive-cash-flow-forecast/?.tsrc=rss",
-   "published": "2026-12-15T00:30:50+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "오라클은 클라우드 매출 급증을 포함한 예상을 웃도는 실적을 발표했다고 다뤘다.",
-    "이로 인해 주가가 상승했으며, 긍정적인 현금 흐름 전환을 전망했다고 전했다."
-   ],
-   "tone": "pos"
   }
  ]
 }
