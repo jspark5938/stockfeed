@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-22T23:00:43.007748+00:00",
+ "updated": "2026-12-22T23:30:31.738301+00:00",
  "posts": [
+  {
+   "id": "eb6dfd72017cbb28",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Bank of America flips bullish on a fallen tech stock for 2027",
+   "excerpt": "Coherent’s record revenue and nearly full order book changed the outlook.",
+   "url": "https://www.thestreet.com/investing/bank-of-america-coherent-upgrade?.tsrc=rss",
+   "published": "2026-12-22T23:07:00+00:00",
+   "tickers": [
+    "BAC"
+   ],
+   "summary_ko": [
+    "코어런트의 기록적인 매출과 주문 잔고가 전망을 바꾸었다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "47e35df963d6cb76",
+   "kind": "youtube",
+   "source": "Schwab Network",
+   "author": "Schwab Network",
+   "title": "Where NVDA Stands in Shift from \"AI CapEx to AI Economics\"",
+   "excerpt": "\"Separate the stock from the business\" when it comes to Nvidia (NVDA), says James Comblo. While he believes geopolitical risks matter for the Mag 7 stock, James argues that earnings already don't count Chinese revenue and forward momentum in the AI trade remains strong. S&P Global downgrading Nvidia's credit rating to AA- adds financing risk for the chipmaker but he does not expect it to serve as a long-term drag. James then discusses the shift from \"AI CapEx to AI economics\" and where he anticipates ROI to appear in tech. ======== Schwab Network ======== Empowering every investor and trader, every market day. Subscribe to the Market Minute newsletter - Download the iOS app - Download the Amazon Fire Tv App - Watch on Sling - Watch on Vizio - Watch on DistroTV - Follow us on X – Follow us ",
+   "url": "https://www.youtube.com/watch?v=Mo57vTdFdjk",
+   "published": "2026-12-22T23:00:31+00:00",
+   "tickers": [
+    "NVDA",
+    "AMZN"
+   ],
+   "summary_ko": [
+    "제임스 콤블로는 엔비디아의 주가와 사업을 분리해서 봐야 한다고 주장했다.",
+    "S&P의 신용등급 하향에도 장기적 걸림돌이 되지는 않을 것으로 전망했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "2ea636c90fc8816e",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "AI Shopping Agents “Pose a Huge Threat” to Amazon’s Ad Windfall, per Gary Vaynerchuk. Its Instinct Deal Is the Answer",
+   "excerpt": "Key TakeawaysAmazon (AMZN) partnered with AI assistant Instinct on Dec. 21, allowing outside product recommendations while retaining checkout on its own platform.",
+   "url": "https://www.tikr.com/blog/ai-shopping-agents-pose-a-huge-threat-to-amazons-ad-windfall-per-gary-vaynerchuk-its-instinct-deal-is-the-answer?ref=yahoofinance&tlnk=yf-261222-9j2h3x73&.tsrc=rss",
+   "published": "2026-12-22T22:52:20+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "summary_ko": [
+    "개리 바이너척은 AI 쇼핑 에이전트가 아마존의 광고에 위협이 된다고 주장했다.",
+    "아마존은 AI 어시스턴트 인스팅트와 제휴해 대응에 나섰다고 전했다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "49bb2fc228122ea5",
    "kind": "news",
@@ -136,6 +190,23 @@
     "지출은 증가하는 반면 12월 소비자 신뢰도는 급락하는 거시경제적 모순을 다뤘다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "b678b3ab37122fb5",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Cloudflare (NET) Falls More Steeply Than Broader Market: What Investors Need to Know",
+   "excerpt": "Cloudflare (NET) closed at $388.59 in the latest trading session, marking a -2.36% move from the prior day.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-net-falls-more-steeply-220004643.html?.tsrc=rss",
+   "published": "2026-12-22T22:00:04+00:00",
+   "tickers": [
+    "NET"
+   ],
+   "summary_ko": [
+    "클라우드플레어가 전 거래일 대비 하락 마감했다고 다뤘다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "e82256af9c3ed887",
@@ -879,6 +950,23 @@
     "미국의 대형 암호화폐 주식들이 올해 가치의 거의 절반을 잃었다고 전했다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "96324e72fcdc812a",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Costco cutting prices on popular items after receiving tariff refunds",
+   "excerpt": "Costco is turning $489 million in IEEPA tariff refunds into lower prices on ribeye steaks, Kirkland coffee, Christmas trees and more, Ron Vachris says.",
+   "url": "https://www.foxbusiness.com/markets/costco-cutting-prices-popular-items-after-receiving-tariff-refunds?.tsrc=rss",
+   "published": "2026-12-22T20:59:54+00:00",
+   "tickers": [
+    "COST"
+   ],
+   "summary_ko": [
+    "코스트코는 관세 환급금을 받아 주요 인기 품목의 가격을 인하하고 있다고 밝혔다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "a046d49022673227",
@@ -72976,163 +73064,6 @@
     "엔비디아 투자자들이 주가 하락을 단순한 기회로 오인하고 있을 수 있다고 다뤘다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "54bc4783fe2c18bb",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Marc Benioff Says AI Is Taking Off at Salesforce. So Why Is Revenue Growth About to Slow?",
-   "excerpt": "Quick Read Salesforce customers are spending more on AI-powered services and upgrading to premium software to improve employee productivity. Despite raising its full-year revenue forecast, Salesforce anticipates slower quarterly growth as a stronger U.S. dollar weighs on its outlook. Sponsored:...",
-   "url": "https://finance.yahoo.com/technology/ai/articles/marc-benioff-says-ai-taking-233008123.html?.tsrc=rss",
-   "published": "2026-12-15T23:30:08+00:00",
-   "tickers": [
-    "CRM"
-   ],
-   "summary_ko": [
-    "세일즈포스 고객들이 AI 서비스에 지출을 늘리고 있다고 다뤘다.",
-    "다만 미 달러화 강세 영향 등으로 분기 성장세는 둔화될 것으로 예상했다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "c33c1458504f35c0",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "UnitedHealth sets 2027 earnings floor above consensus, revenue view trails Street",
-   "excerpt": "Investing.com -- Unitedhealth Group (NYSE:UNH) outlined a 2027 adjusted earnings floor just ahead of Wall Street expectations on Tuesday, signaling gradual stabilization as the healthcare giant works to recover from last year’s steep profit contraction. Shares were flat in after-hours trading, however, as top-line projections came in below consensus forecasts ahead of the company’s annual investor summit.",
-   "url": "https://finance.yahoo.com/healthcare/articles/unitedhealth-sets-2027-earnings-floor-232618414.html?.tsrc=rss",
-   "published": "2026-12-15T23:26:18+00:00",
-   "tickers": [
-    "UNH"
-   ],
-   "summary_ko": [
-    "유나이티드헬스는 2027년 조정 주당순이익 하한선을 월가 예상치를 웃도는 수준으로 제시했다고 다뤘다.",
-    "다만 매출 전망치는 컨센서스를 밑돌았다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "eb6af0c36fff2d92",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Oracle Just Proved Its AI Cloud Is Booming. Here's the Problem Wall Street Can't Ignore.",
-   "excerpt": "Oracle's AI cloud sales more than doubled last quarter.",
-   "url": "https://www.fool.com/investing/2026/12/15/oracle-just-proved-its-ai-cloud-is-booming-here-s-the-problem-wall-street-can-t-ignore/?.tsrc=rss",
-   "published": "2026-12-15T23:26:02+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "오라클의 AI 클라우드 매출이 지난 분기에 두 배 이상 급증했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "4098244b17b908af",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Novo Nordisk (CPSE:NOVO B) Stock Looks Like A Bargain As Shares Fell 56%",
-   "excerpt": "Novo Nordisk has seen its share price slide in recent years, which naturally puts the spotlight on whether the current valuation still lines up with the earnings the business is generating. With the stock now trading at DKK 274.35, the key issue for investors is how that price squares with what Novo Nordisk actually earns today and is expected to earn over time. Over the past 3 years, Novo Nordisk shares have declined 56.2%. This raises the question of whether earnings have kept pace with...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/novo-nordisk-cpse-novo-b-232052849.html?.tsrc=rss",
-   "published": "2026-12-15T23:20:52+00:00",
-   "tickers": [
-    "NVO"
-   ],
-   "summary_ko": [
-    "노보 노디스크의 주가가 최근 수년간 큰 폭으로 하락하면서 현재 밸류에이션에 대한 의문이 제기되고 있다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "0f3bb606fdd62d7d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Oracle (ORCL) Stock Jumps As Q2 Results Clash With CapEx Risk",
-   "excerpt": "Oracle stock ripped almost 10% higher to close at US$108.32, a sharp reversal after a weak three month stretch that left shares down about 24% over 90 days. The spark was Q2 FY2027 results that put cloud infrastructure and total revenue firmly ahead of guidance, giving investors a cleaner story on demand. The real tension now sits on a different axis. You have a software giant trading on a P/E of 19.3x, sitting well below both its peers and a discounted cash flow estimate of US$210.89. At the...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-orcl-stock-jumps-q2-231610580.html?.tsrc=rss",
-   "published": "2026-12-15T23:16:10+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "오라클은 2회계연도 실적이 가이던스를 웃돌며 주가가 큰 폭으로 상승했다고 다뤘다.",
-    "다만 자본 지출 리스크와 관련된 긴장감도 존재한다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "864f999fb12b9a69",
-   "kind": "youtube",
-   "source": "Bloomberg Television",
-   "author": "Bloomberg Television",
-   "title": "Trump Says Nvidia's Board Was Right to Bring Back Huang as CEO",
-   "excerpt": "President Donald Trump says Nvidia CEO Jensen Huang is a \"genius with a chip,\" but maybe not other things. He says Nvidia's board was right to bring Huang back after he resigned for having multiple extramarital affairs. Trump answers a question from Bloomberg's Annmarie Hordern at a press conference wrapping up the G20 summit in Florida. -------- More on Bloomberg Television and Markets Like this video? Subscribe and turn on notifications so you don't miss any videos from Bloomberg Markets & Finance: Visit for business news & analysis, up-to-the-minute market data, features, profiles and more. Connect with Bloomberg Television on: X: Facebook: Instagram: Connect with Bloomberg Business on: X: Facebook: Instagram: TikTok: Reddit: LinkedIn: More from Bloomberg: Bloomberg Radio: Bloomberg Sur",
-   "url": "https://www.youtube.com/watch?v=nhi0WH7y_1g",
-   "published": "2026-12-15T23:09:49+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "도널드 트럼프 대통령은 엔비디아의 젠슨 황을 평가하며 이사회의 복귀 결정을 지지했다고 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "9953a2bf79702866",
-   "kind": "youtube",
-   "source": "The Compound",
-   "author": "The Compound",
-   "title": "Carl Icahn’s Fall-Off Must Be Studied | WAYT?",
-   "excerpt": "On this episode of What Are Your Thoughts, Josh Brown and Michael Batnick are joined by Willie Delwiche to discuss the latest market charts, the absence of a Santa Claus rally, takeaways from The Compound and Friends live on Broadway, whether hyperscaler stocks have finally bottomed, Oracle’s massive cash burn, and the bull case for big tech heading into 2027. Plus, whether we’re approaching peak AI spending, the dramatic downfall of Carl Icahn, how Nvidia has become the bank of the AI ecosystem, whether Nvidia is too big to fail, and why stock exchanges and trading platforms are benefiting from the financialization of everything. This episode is sponsored by Betterment Advisor Solutions. Get started at 👕 Check out The Compound shop: ►00:00 - Intro ►03:14 - The Charts (with Willie Delwiche",
-   "url": "https://www.youtube.com/watch?v=UooDNcbBXhw",
-   "published": "2026-12-15T23:08:45+00:00",
-   "tickers": [
-    "NVDA",
-    "ORCL"
-   ],
-   "summary_ko": [
-    "최근 시장 차트와 빅테크 주가 전망, AI 지출 정점 여부 등을 논의했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "a54294dc2bf66b26",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "TEAMSTERS TO RALLY AT NEW YORK CITY HALL AHEAD OF DELIVERY PROTECTION ACT VOTE",
-   "excerpt": "Teamsters General President Sean M. O'Brien, New York City Council Speaker Julie Menin, and Councilmember Tiffany Cabán will be joined by Amazon Teamsters and their allies on the steps of New York City Hall ahead of a floor vote to pass the landmark Delivery Protection Act.",
-   "url": "https://finance.yahoo.com/economy/policy/articles/teamsters-rally-york-city-hall-230800686.html?.tsrc=rss",
-   "published": "2026-12-15T23:08:00+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "배달 보호법 표결을 앞두고 뉴욕 시청 앞에서 아마존 노동자와 연대 단체들의 집회가 열릴 예정이다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "ba28264a4567f471",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Amazon’s 30-Minute Delivery Service Spreads to 300+ US Cities",
-   "excerpt": "Amazon Now uses small neighborhood facilities to host and ship essentials, betting speed will make Prime members shop more often.",
-   "url": "https://wwd.com/sourcing-journal/logistics/amazon-now-30-minute-delivery-300-us-cities-same-day-shipping-1239500813/?.tsrc=rss",
-   "published": "2026-12-15T23:07:05+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "아마존은 프라임 회원의 쇼핑 빈도를 높이기 위해 30분 배송 서비스를 300개 이상의 미국 도시로 확대했다."
-   ],
-   "tone": "pos"
   }
  ]
 }
