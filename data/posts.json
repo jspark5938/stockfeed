@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-22T03:30:42.145061+00:00",
+ "updated": "2026-12-22T04:00:38.544546+00:00",
  "posts": [
+  {
+   "id": "62b90f4b530a3d78",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight As Markets Hope For Santa Claus Rally — SPCX, PLTR, GLD, SKHY In Focus",
+   "excerpt": "Technology stocks led Wall Street on Monday, extending gains from last week after steep losses and tax-related selloffs earlier in the month.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-futures-climb-nasdaq-futures-slip-overnight-as-markets-hope-for-santa-claus-rally-spcx-pltr-gld-skhy-in-focus/cNdhRTCRaEH?.tsrc=rss",
+   "published": "2026-12-22T03:39:42+00:00",
+   "tickers": [
+    "PLTR"
+   ],
+   "summary_ko": [
+    "산타 렐리에 대한 기대로 다우와 S&P 500 선물은 상승하고 나스닥 선물은 하락했다.",
+    "월스트리트에서는 기술주가 상승세를 주도했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "637269e13cd50a83",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nike Reportedly Cuts Ties With NBA Legend Kevin — Oppenheimer Warns Of An Increasingly ‘Onerous’ Business",
+   "excerpt": "Nike ended Kevin Durant’s lifetime deal reportedly over a contract breach involving a youth basketball league.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/nike-ends-kevin-durant-lifetime-deal-oppenheimer-nke-onerous-business/cNdhbuORaEu?.tsrc=rss",
+   "published": "2026-12-22T03:30:33+00:00",
+   "tickers": [
+    "NKE"
+   ],
+   "summary_ko": [
+    "나이키가 계약 위반을 이유로 케빈 듀란트와의 평생 계약을 종료했다고 보도됐다.",
+    "오펜하이머는 사업 환경이 점차 부담스러워지고 있다고 경고했다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "2fbad72f40c73957",
    "kind": "news",
@@ -49,9 +85,10 @@
    "tickers": [
     "NVDA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "중국의 문샷 AI가 속도와 경제성에 초점을 맞춘 새로운 플래시 AI 모델을 공개했다고 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "288c759ebeab97f1",
@@ -1229,9 +1266,11 @@
    "tickers": [
     "TSLA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "텍사스주가 테슬라의 칩 개발 확장을 지원하기 위해 4,000만 달러의 보조금을 발표했다고 다뤘다.",
+    "도이체방크는 테슬라 주식에 대해 낙관적인 입장을 냈다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "ef8f5032596c9fe6",
@@ -1422,9 +1461,10 @@
    "tickers": [
     "NET"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "클라우드플레어의 대규모 컴퓨팅 계약 이면을 살펴볼 필요가 있다고 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "7044b8aabb94e0b2",
@@ -75699,40 +75739,6 @@
    ],
    "summary_ko": [
     "텍사스 민주당이 일론 머스크의 테슬라와 스페이스X가 받은 세제 혜택과 특권을 검토할 예정이라고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "6e1d42d2687ed033",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Boeing lands $19.5 billion aircraft deal, but there's a catch",
-   "excerpt": "The American aircraft manufacturer has another reason for optimism heading into a pivotal year for its recovery.",
-   "url": "https://www.thestreet.com/investing/boeing-lands-19-5-billion-aircraft-deal-but-theres-a-catch?.tsrc=rss",
-   "published": "2026-12-15T03:33:00+00:00",
-   "tickers": [
-    "BA"
-   ],
-   "summary_ko": [
-    "보잉이 195억 달러 규모의 항공기 계약을 체결했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "a52efd37b1727b55",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Asia stocks fall as chipmakers slide, AI concerns outweigh Oracle beat",
-   "excerpt": "Investing.com-- Asian share markets fell on Tuesday with semiconductor stocks leading declines, as persistent concerns over artificial intelligence valuations and spending weighed on investor sentiment, offsetting a positive earnings surprise from Oracle on Wall Street.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-fall-chipmakers-slide-033148654.html?.tsrc=rss",
-   "published": "2026-12-15T03:31:48+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "오라클의 호실적에도 불구하고 AI 우려가 지속되면서 아시아 증시가 하락했다고 전했다."
    ],
    "tone": "neg"
   }
