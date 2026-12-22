@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:30:32.541969+00:00",
+ "updated": "2026-12-22T03:00:52.581280+00:00",
  "trends": [
   {
    "ticker": "AVGO",
@@ -16,6 +16,13 @@
    "ratio": 16.0
   },
   {
+   "ticker": "ASML",
+   "name_ko": "ASML",
+   "mentions_24h": 11,
+   "mentions_prev_24h": 1,
+   "ratio": 11.0
+  },
+  {
    "ticker": "DIS",
    "name_ko": "디즈니",
    "mentions_24h": 11,
@@ -28,13 +35,6 @@
    "mentions_24h": 71,
    "mentions_prev_24h": 7,
    "ratio": 10.14
-  },
-  {
-   "ticker": "ASML",
-   "name_ko": "ASML",
-   "mentions_24h": 10,
-   "mentions_prev_24h": 1,
-   "ratio": 10.0
   },
   {
    "ticker": "PANW",
@@ -58,18 +58,18 @@
    "ratio": 7.0
   },
   {
+   "ticker": "RKLB",
+   "name_ko": "로켓랩",
+   "mentions_24h": 13,
+   "mentions_prev_24h": 2,
+   "ratio": 6.5
+  },
+  {
    "ticker": "PLTR",
    "name_ko": "팔란티어",
    "mentions_24h": 19,
    "mentions_prev_24h": 3,
    "ratio": 6.33
-  },
-  {
-   "ticker": "RKLB",
-   "name_ko": "로켓랩",
-   "mentions_24h": 12,
-   "mentions_prev_24h": 2,
-   "ratio": 6.0
   },
   {
    "ticker": "AMD",
@@ -103,7 +103,7 @@
    "ticker": "IONQ",
    "name_ko": "아이온큐",
    "mentions_24h": 5,
-   "mentions_prev_24h": 1,
+   "mentions_prev_24h": 0,
    "ratio": 5.0
   },
   {
@@ -214,9 +214,9 @@
   {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 113,
-   "mentions_prev_24h": 39,
-   "ratio": 2.9
+   "mentions_24h": 112,
+   "mentions_prev_24h": 38,
+   "ratio": 2.95
   },
   {
    "ticker": "OKLO",
@@ -317,6 +317,13 @@
    "ratio": 1.83
   },
   {
+   "ticker": "NFLX",
+   "name_ko": "넷플릭스",
+   "mentions_24h": 6,
+   "mentions_prev_24h": 4,
+   "ratio": 1.5
+  },
+  {
    "ticker": "PFE",
    "name_ko": "화이자",
    "mentions_24h": 3,
@@ -343,13 +350,6 @@
    "mentions_24h": 4,
    "mentions_prev_24h": 3,
    "ratio": 1.33
-  },
-  {
-   "ticker": "NFLX",
-   "name_ko": "넷플릭스",
-   "mentions_24h": 5,
-   "mentions_prev_24h": 4,
-   "ratio": 1.25
   },
   {
    "ticker": "NET",
