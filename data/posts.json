@@ -1,6 +1,93 @@
 {
- "updated": "2026-12-22T09:30:43.519292+00:00",
+ "updated": "2026-12-22T10:00:40.245165+00:00",
  "posts": [
+  {
+   "id": "d4f1d79279408fd3",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Market Chatter: Nvidia Supplier Ibiden's AI Chip-Related Capacity Nearly Fully Booked Through 2035",
+   "excerpt": "Nvidia (NVDA) supplier Ibiden's existing and planned production capacity is almost fully booked thro",
+   "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-nvidia-supplier-ibiden-094302217.html?.tsrc=rss",
+   "published": "2026-12-22T09:43:02+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아의 공급사인 이비덴의 AI 칩 관련 생산 능력이 2035년까지 거의 마감되었다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "d8524f0375e26135",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nvidia Stock Is Down 41%. Should You Buy the Dip, or Run for the Hills?",
+   "excerpt": "Nvidia's chips will remain in high demand next year, despite the company's recent leadership crisis.",
+   "url": "https://www.fool.com/investing/2026/12/22/nvidia-stock-down-41-should-buy-dip-run-for-the-hills/?.tsrc=rss",
+   "published": "2026-12-22T09:39:02+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아 주가가 41% 하락한 가운데 리더십 위기에도 내년까지 칩 수요가 높을 것이라고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "226a81bf1b228f2f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Better Buy for 2027: Amazon vs Costco",
+   "excerpt": "Their valuations have declined in recent years.",
+   "url": "https://www.fool.com/investing/2026/12/22/better-buy-for-2027-amazon-vs-costco/?.tsrc=rss",
+   "published": "2026-12-22T09:30:02+00:00",
+   "tickers": [
+    "AMZN",
+    "COST"
+   ],
+   "summary_ko": [
+    "아마존과 코스트코의 최근 몇 년간 밸류에이션 하락에 대해 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "17eeb672ac686b30",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Market Chatter: Intel Secures Major China AI Chip Commitments From Tech Giants",
+   "excerpt": "Intel (INTC) secured commitments for more than 2 million Crescent Island AI chips from Chinese tech",
+   "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-intel-secures-major-092857615.html?.tsrc=rss",
+   "published": "2026-12-22T09:28:57+00:00",
+   "tickers": [
+    "INTC"
+   ],
+   "summary_ko": [
+    "인텔이 중국 기술 기업들로부터 크레센트 아일랜드 AI 칩 2백만 개 이상의 약정을 확보했다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "671363e05ea0a99e",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "INTC, NVDA Stocks In Focus: Nvidia’s China Setback Reportedly Opens A $20B Door For Intel",
+   "excerpt": "Intel is gaining potential traction with Chinese tech giants amid Nvidia’s regulatory woes.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/intc-nvda-stocks-in-focus-nvidia-china-setback-opens-20-billion-door-for-intel/cNdh9X2Ra4g?.tsrc=rss",
+   "published": "2026-12-22T09:27:25+00:00",
+   "tickers": [
+    "NVDA",
+    "INTC"
+   ],
+   "summary_ko": [
+    "엔비디아의 중국 내 규제 차질 속에서 인텔이 200억 달러 규모의 기회를 얻고 있다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "970a623e58707803",
    "kind": "news",
@@ -131,6 +218,24 @@
    "tone": "pos"
   },
   {
+   "id": "7c652aac2f13bc07",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "The Zacks Analyst Blog Highlights NVIDIA, Walmart, Merck, Precipio and SOAR AI",
+   "excerpt": "NVDA, WMT and MRK headline the latest research coverage, alongside micro-cap opportunities PRPO and SOAR, with growth drivers and risks in focus.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-nvidia-083800634.html?.tsrc=rss",
+   "published": "2026-12-22T08:38:00+00:00",
+   "tickers": [
+    "NVDA",
+    "WMT"
+   ],
+   "summary_ko": [
+    "잭스 분석가 블로그는 엔비디아, 월마트, 머크 등의 연구 커버리지와 성장 동인 및 위험을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
    "id": "df66d1ad6084f037",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -144,6 +249,23 @@
    ],
    "summary_ko": [
     "토큰이지가 주요 AI 모델에 대한 종량제 접근을 제공하는 통합 AI API 플랫폼을 출시했다고 밝혔다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "d2e5deb60d7db252",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "The Zacks Analyst Blog Highlights Okta, CrowdStrike, SentinelOne and Zscaler",
+   "excerpt": "OKTA, CRWD, S and ZS gain from rising cybersecurity demand, but Okta???s slowing growth, margin pressures and premium valuation warrant caution.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-okta-083100958.html?.tsrc=rss",
+   "published": "2026-12-22T08:31:00+00:00",
+   "tickers": [
+    "CRWD"
+   ],
+   "summary_ko": [
+    "사이버 보안 수요 증가로 수혜를 보는 기업들과 옥타의 성장 둔화 및 마진 압박을 다뤘다."
    ],
    "tone": "neu"
   },
@@ -403,6 +525,23 @@
    "tone": "pos"
   },
   {
+   "id": "ec63d041e8a49b40",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "SpaceX Just Flew 24 Amazon Leo Satellites on a 30th-Flight Booster. Amazon’s Starlink Rival Still Can’t Do Without It",
+   "excerpt": "Key TakeawaysSpaceX launched 24 Amazon Leo satellites on Dec. 19 on a booster flying its 30th mission, the fourth of 13 launches Amazon has booked with SpaceX.",
+   "url": "https://www.tikr.com/blog/spacex-just-flew-24-amazon-leo-satellites-on-a-30th-flight-booster-amazons-starlink-rival-still-cant-do-without-it?ref=yahoofinance&tlnk=yf-261222-w46j68mj&.tsrc=rss",
+   "published": "2026-12-22T06:21:30+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "summary_ko": [
+    "스페이스X가 아마존의 레오 위성 24기를 발사했으며, 아마존이 스페이스X에 13회의 발사를 예약했다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
    "id": "48209cfb440947b6",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -598,6 +737,23 @@
    "summary_ko": [
     "미국 의회가 대중국 반도체 규제 법안을 통과시켰다고 다뤘다.",
     "방송에서는 넷플릭스의 성장 과제 등 글로벌 시장 주요 이슈를 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "271aaa49a3c6adc7",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Satya Nadella Echoes Jamie Dimon: Paying AI Labs for Cyber Defense Is “Buying a Fire Extinguisher From the Arsonists”",
+   "excerpt": "Key TakeawaysSatya Nadella borrowed Jamie Dimon’s line about AI labs to call for cyber defense priced at the cost of compute. Customer pressure alone won’t make Anthropic or Alphabet cut prices, because banks keep paying.",
+   "url": "https://www.tikr.com/blog/satya-nadella-echoes-jamie-dimon-paying-ai-labs-for-cyber-defense-is-buying-a-fire-extinguisher-from-the-arsonists?ref=yahoofinance&tlnk=yf-261222-cc4fxpc2&.tsrc=rss",
+   "published": "2026-12-22T05:15:19+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "사티아 나델라가 AI 랩스에 사이버 방어 비용을 지불하는 것에 대해 언급한 내용을 다뤘다."
    ],
    "tone": "neu"
   },
@@ -75454,129 +75610,6 @@
    ],
    "summary_ko": [
     "오라클의 양호한 실적 발표 이후 미국 주가지수 선물이 상승했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "1eff922ceb39ebd6",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "FAA drone noise complaints hit 449 in 2026 as Amazon's 750,000 drones spark 'flying lawn mower' backlash",
-   "excerpt": "Retailers are counting on the tech to cut delivery prices, but not all consumers are on board.",
-   "url": "https://finance.yahoo.com/technology/articles/faa-drone-noise-complaints-hit-100000002.html?.tsrc=rss",
-   "published": "2026-12-15T10:00:00+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "아마존의 드론 배송으로 인한 소음 불만 사례를 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "619c8742d688be44",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Oracle Introduces Oracle Cloud Universal Credits to Help Customers Accelerate AI Adoption",
-   "excerpt": "Oracle has introduced Oracle Cloud Universal Credits, a new purchasing model across its AI and cloud portfolio to help customers accelerate AI adoption, simplify procurement, and adapt their technology investments as business priorities change. Oracle Cloud Universal Credits brings eligible Oracle Cloud Infrastructure (OCI), including, Oracle AI Database, and Oracle Fusion Cloud and Oracle Industry applications into one purchasing model. With a single contract and pricing agreed up front, custom",
-   "url": "https://finance.yahoo.com/technology/ai/articles/oracle-introduces-oracle-cloud-universal-100000816.html?.tsrc=rss",
-   "published": "2026-12-15T10:00:00+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "오라클이 AI 채택을 돕기 위해 클라우드 유니버설 크레딧을 도입했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "6c1eb5a6603811f8",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Urban Transit Riders Are “Not Likely CyberCab Customers,” Warns Jim Chanos. Tesla’s Valuation Needs Them Anyway",
-   "excerpt": "Key TakeawaysTesla (TSLA) launched Cybercab rides in Miami on December 10, with trips initially priced at a flat $5. General Motors (GM) could benefit if suburban households continue purchasing multiple vehicles rather than replacing them with robotaxis.",
-   "url": "https://www.tikr.com/blog/urban-transit-riders-are-not-likely-cybercab-customers-warns-jim-chanos-teslas-valuation-needs-them-anyway?ref=yahoofinance&tlnk=yf-261215-vr9vc44g&.tsrc=rss",
-   "published": "2026-12-15T09:55:01+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라의 사이버캡 출시와 관련된 시장의 평가를 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "7c0dc380121ef890",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Stocks Set to Rebound After Oracle Eases AI Jitters",
-   "excerpt": "Could this be the start of an artificial-intelligence comeback?",
-   "url": "https://finance.yahoo.com/m/ca321f8d-3d4c-37df-96e1-f18661f964b7/stocks-set-to-rebound-after.html?.tsrc=rss",
-   "published": "2026-12-15T09:51:31+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "오라클의 실적으로 AI 우려가 완화되면서 증시 반등이 예상된다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "3000c1558ae568a5",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Oracle’s Credit Rating to Fall Below Investment-Grade? Crypto Bettors Wager Even as ORCL Beats Wall Street Expectations in Q2",
-   "excerpt": "Prediction markets are betting it’s less likely Oracle Corp.‘s (NYSE:ORCL) credit rating will be downgraded to “junk” as the tech giant beat second-quarter earnings expectations. Crypto Punters Weigh the Odds Polygon (CRYPTO: POL)-based Polymarket currently prices in only a 5%...",
-   "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64150726/oracles-credit-rating-to-fall-below-investment-grade-crypto-bettors-wager-even-as-orcl-beats-wall-street-expectations-in-q2?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-   "published": "2026-12-15T09:50:12+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "오라클이 실적 호조를 보인 가운데 신용등급 하락 가능성에 대한 예측 시장의 반응을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "b829112329d37a8c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Market Chatter: Alibaba Executive's Firm Accessed Restricted Nvidia Hopper Chips",
-   "excerpt": "Alibaba (BABA) had an executive-linked company that was a major customer of businesses affiliated wi",
-   "url": "https://finance.yahoo.com/technology/articles/market-chatter-alibaba-executive-apos-094445271.html?.tsrc=rss",
-   "published": "2026-12-15T09:44:45+00:00",
-   "tickers": [
-    "NVDA",
-    "BABA"
-   ],
-   "summary_ko": [
-    "알리바바 임원과 연계된 기업이 규제 대상인 엔비디아 호퍼 칩에 접근했다고 보도됐다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "af7572aedea5443c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Oracle cloud sales jump; PPI ahead; Bitcoin drops - what’s moving markets",
-   "excerpt": "Investing.com - U.S. stock futures tick higher on Tuesday, buoyed by quarterly results from Oracle that exceeded expectations thanks largely to surging demand for artificial intelligence work. Nvidia offers Amazon a one-year payment window for AI chips, while a reading of U.S. producer prices is set to offer a fresh look at inflation in the world’s largest economy and Bitcoin tumbles.",
-   "url": "https://finance.yahoo.com/markets/articles/oracle-cloud-sales-jump-ppi-093200714.html?.tsrc=rss",
-   "published": "2026-12-15T09:32:00+00:00",
-   "tickers": [
-    "NVDA",
-    "AMZN",
-    "ORCL"
-   ],
-   "summary_ko": [
-    "인공지능 수요에 힘입어 오라클의 분기 실적이 예상을 웃돌았다고 다뤘다.",
-    "엔비디아가 아마존에 AI 칩 대금 납부 유예 기간을 제공했다고 전했다."
    ],
    "tone": "pos"
   }
