@@ -1,6 +1,115 @@
 {
- "updated": "2026-12-22T18:30:36.243528+00:00",
+ "updated": "2026-12-22T19:00:41.718849+00:00",
  "posts": [
+  {
+   "id": "15f84dbc70b235a5",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Update: Equities Fall Intraday as Nvidia, Other Chip Makers Drive Tech Sell-Off",
+   "excerpt": "US benchmark equity indexes dropped intraday Tuesday as potential chip export restrictions weighed o",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/equities-fall-intraday-nvidia-other-184247992.html?.tsrc=rss",
+   "published": "2026-12-22T18:42:47+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아를 비롯한 반도체주 하락으로 장중 미 증시가 하락했다고 다뤘다.",
+    "잠재적인 반도체 수출 제한 조치가 부담으로 작용했다고 전했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "cf4a8746a14fcbae",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Jensen Huang's Controversy Has Put Pressure on Nvidia. The Company's Credit Rating Sees a Downgrade.",
+   "excerpt": "S&P Global kept a negative outlook on Nvidia, warning that further investigation findings could lead to additional downgrades and higher borrowing costs.",
+   "url": "https://www.ibtimes.com/sp-global-downgrades-nvidia-credit-rating-3811211?.tsrc=rss",
+   "published": "2026-12-22T18:42:26+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "젠슨 황 관련 논란과 신용등급 하향 조정이 엔비디아에 압박을 주었다고 다뤘다.",
+    "S&P글로벌은 추가 조사 결과에 따라 등급이 더 낮아질 수 있다고 경고했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "f40d61ebb370a208",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Michael Burry Says He Used No Indicators To Exit Nvidia, ‘Though Sometimes I Cannot Help But Read The Room’",
+   "excerpt": "From December 16, when Burry bought his Nvidia calls, to Monday, when he sold them, the stock gained nearly 15%.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-says-he-used-no-indicators-to-exit-nvidia-though-sometimes-i-cannot-help-but-read-the-room/cNdh85xRaIO?.tsrc=rss",
+   "published": "2026-12-22T18:41:02+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "마이클 버리가 지표 없이 엔비디아 콜옵션을 매도했다고 언급한 내용을 다뤘다.",
+    "매수 시점부터 매도 시점까지 주가는 약 15% 상승했다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "c512c445e5ce11ac",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nvidia Falls 4% as Congress Passes Chip Export Curbs: Schumer Warns of “The First Step of Many”",
+   "excerpt": "Key TakeawaysNvidia fell 4%, with two toolmakers lower, after the House passed a chip export-control package 331-0. The China AI-chip ban takes little from Nvidia, whose outlook already assumes no China data center compute revenue.",
+   "url": "https://www.tikr.com/blog/nvidia-falls-4-as-congress-passes-chip-export-curbs-schumer-warns-of-the-first-step-of-many?ref=yahoofinance&tlnk=yf-261222-vr7c9r4v&.tsrc=rss",
+   "published": "2026-12-22T18:40:33+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "미 의회의 대중국 반도체 수출 통제 법안 통과로 엔비디아가 하락했다고 다뤘다.",
+    "중국 데이터센터 매출을 이미 가정하지 않은 엔비디아에 영향은 적다고 보도했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "00caa4b838f035af",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Netflix stock looks cheap, but there's a catch",
+   "excerpt": "Netflix shares now cost less than Disney’s for each dollar of expected profit, but its own sales keep growing more slowly.",
+   "url": "https://www.thestreet.com/investing/stocks/netflix-stock-looks-cheap-but-theres-a-catch?.tsrc=rss",
+   "published": "2026-12-22T18:33:00+00:00",
+   "tickers": [
+    "NFLX",
+    "DIS"
+   ],
+   "summary_ko": [
+    "넷플릭스 주가가 예상 이익 대비 디즈니보다 저렴해 보이지만 함정이 있다고 다뤘다.",
+    "넷플릭스의 매출 성장세는 여전히 더디게 이어지고 있다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "b8e6e763c87e0701",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Where Could Pfizer's Next Growth Come From?",
+   "excerpt": "Pfizer stock has slipped about 15% from its highest close of the past year, and the company's total sales were close to flat over that time. Yet one group of its medicines is growing quickly, and management is putting money behind it to make up for older drugs that are losing patent protection. So which medicines are these, and is the plan working yet.",
+   "url": "https://www.trefis.com/stock/pfe/articles/637534/where-could-pfizer-s-next-growth-come-from/2026-12-22?.tsrc=rss",
+   "published": "2026-12-22T18:30:04+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "summary_ko": [
+    "화이자의 주가가 하락한 가운데 경영진이 특정 의약품 성장에 투자하고 있다고 다뤘다.",
+    "특허 만료를 앞둔 기존 약품의 공백을 메우기 위한 계획이라고 전했다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "523834779a8b35e6",
    "kind": "news",
@@ -18,6 +127,24 @@
     "엔비디아 CEO가 신뢰를 회복하기까지 긴 과정이 남았다고 다뤘다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "58bd17daf7a98bdb",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Shopify Stock Is Back Near Its Record High. Here's What I Think of It Now.",
+   "excerpt": "The e-commerce company's profits have grown considerably faster than its stock price this year.",
+   "url": "https://www.fool.com/investing/2026/12/22/shopify-stock-is-back-near-its-record-high-here-s-what-i-think-of-it-now/?.tsrc=rss",
+   "published": "2026-12-22T18:27:02+00:00",
+   "tickers": [
+    "SHOP"
+   ],
+   "summary_ko": [
+    "쇼피파이 주가가 최고가 근처에 도달한 상황을 다뤘다.",
+    "올해 이익이 주가보다 훨씬 빠르게 성장했다고 언급했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "72b1282d722af0f7",
@@ -38,6 +165,23 @@
    "tone": "neg"
   },
   {
+   "id": "ced6c6253044b071",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Marvell Sinks 9% as Congress Sends Trump the “Strongest Package of Export Controls”",
+   "excerpt": "Key TakeawaysMarvell shares fell 9% after the House voted 331-0 to send President Trump a chip export-control package aimed at China. The bill’s toughest limits cover the most powerful AI chips and US-made chipmaking tools, so KLA and ASML are more exposed than Marvell and Arm.",
+   "url": "https://www.tikr.com/blog/marvell-sinks-9-as-congress-sends-trump-the-strongest-package-of-export-controls?ref=yahoofinance&tlnk=yf-261222-g27mr97r&.tsrc=rss",
+   "published": "2026-12-22T18:23:08+00:00",
+   "tickers": [
+    "ASML"
+   ],
+   "summary_ko": [
+    "의회의 대중국 수출 통제 패키지 가동으로 마블 주가가 9% 하락했다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
    "id": "87de1c96c1f717e2",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -53,6 +197,24 @@
     "미국 의회의 AI 칩 수출 통제 법안 통과로 아이온큐 주가가 하락했다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "6629d339c5a5623b",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "In 2026, Elon Musk Made More Than Anyone In The World",
+   "excerpt": "Tesla is slumping and SpaceX shares are slipping, yet one billionaire still outpaced every rival on the Forbes list this year. The real story is the string of reckless bets behind it, and what he is wagering on next.",
+   "url": "https://247wallst.com/investing/2026/12/22/in-2026-elon-musk-made-more-than-anyone-in-the-world/?.tsrc=rss",
+   "published": "2026-12-22T18:13:52+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "테슬라와 스페이스X 주가가 부진한 상황을 언급했다.",
+    "그럼에도 일론 머스크가 포브스 기준 세계에서 가장 큰 수익을 올렸다고 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "0fd06ec8f17da39f",
@@ -73370,580 +73532,6 @@
     "JP모건은 월가가 마이크론과 관련된 주요 재무적 위험을 과대평가하고 있을 수 있다고 주장했다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "54923ac79e55b3cc",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nike Fiscal Second-Quarter Results Could Miss Street Views, Oppenheimer Says",
-   "excerpt": "Nike's (NKE) fiscal second-quarter results could fall short of Wall Street's expectations amid ongoi",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nike-fiscal-second-quarter-results-190028249.html?.tsrc=rss",
-   "published": "2026-12-15T19:00:28+00:00",
-   "tickers": [
-    "NKE"
-   ],
-   "summary_ko": [
-    "오펜하이머는 나이키의 2분기 실적이 월가 기대치에 못 미칠 수 있다고 전망했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "1a620581bd5ffd48",
-   "kind": "youtube",
-   "source": "Schwab Network",
-   "author": "Schwab Network",
-   "title": "ORCL Bargain or Value Trap? Earnings Grow, Questions Linger on AI Buildout",
-   "excerpt": "Oracle (ORCL) has rallied more than 10% after earnings despite noting a pullback in RPO. Futurum's Dave Nicholson says the company can build out its AI infrastructure but argues he needs to see how it will generate revenue. OpenAI's share of Oracle's customer base remains a key point of concern for Dave moving forward. HyperFRAME Research's Stephanie Walter points to $42 billion in new contracts, which include Alphabet (GOOGL) and Meta Platforms (META), as a sign of improving customer concentration. She sees its cloud business as more durable than renting out GPUs. ======== Schwab Network ======== Empowering every investor and trader, every market day. Subscribe to the Market Minute newsletter - Download the iOS app - Download the Amazon Fire Tv App - Watch on Sling - Watch on Vizio - Watc",
-   "url": "https://www.youtube.com/watch?v=u_2Ifwunl2s",
-   "published": "2026-12-15T19:00:23+00:00",
-   "tickers": [
-    "GOOGL",
-    "AMZN",
-    "META",
-    "ORCL"
-   ],
-   "summary_ko": [
-    "오라클이 실적 발표 후 상승했으나 AI 인프라의 수익 창출에 대한 우려가 제기됐다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "a86802d8ca5c09b9",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "2 AI Stocks That Could Be the Next NVIDIA by 2027",
-   "excerpt": "With NVIDIA facing headwinds, Micron and Sandisk offer compelling AI memory growth opportunities heading into 2027.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/2-ai-stocks-could-next-190000198.html?.tsrc=rss",
-   "published": "2026-12-15T19:00:00+00:00",
-   "tickers": [
-    "NVDA",
-    "MU"
-   ],
-   "summary_ko": [
-    "마이크론과 샌디스크가 AI 메모리 성장 기회를 제공할 수 있다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "d151ef033274a298",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "3 Quantum Computing Stocks for 2027: Can Revenues Catch Up With Hype?",
-   "excerpt": "IonQ, D-Wave and Rigetti are advancing quantum computing, but can revenue growth, stronger orders and improving margins justify the hype in 2027?",
-   "url": "https://finance.yahoo.com/technology/articles/3-quantum-computing-stocks-2027-190000870.html?.tsrc=rss",
-   "published": "2026-12-15T19:00:00+00:00",
-   "tickers": [
-    "IONQ",
-    "RGTI",
-    "QBTS"
-   ],
-   "summary_ko": [
-    "양자 컴퓨팅 기업들의 매출 성장이 기대감을 정당화할 수 있는지 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "90568391e1b7152c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Quantinuum Soars 9% as BofA Stays Bullish: Analyst Calls It “The Current Performance Leader”",
-   "excerpt": "Key TakeawaysQuantinuum stock jumped 9% after Bank of America reiterated its Buy rating and called the company “the current performance leader. ”Rigetti Computing and D-Wave Quantum rose too, without BofA’s backing.",
-   "url": "https://www.tikr.com/blog/quantinuum-soars-9-as-bofa-stays-bullish-analyst-calls-it-the-current-performance-leader?ref=yahoofinance&tlnk=yf-261215-p76jh4q8&.tsrc=rss",
-   "published": "2026-12-15T18:59:42+00:00",
-   "tickers": [
-    "BAC",
-    "RGTI",
-    "QBTS"
-   ],
-   "summary_ko": [
-    "뱅크오브아메리카가 매수 등급을 유지하며 콴티늄을 성과 리더라고 평가했다고 전했다.",
-    "이후 콴티늄 주가가 9% 급등했다고 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "12f968b7bd98ba37",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Pfizer Stocks Fall 3.25% After 2027 Guidance Points to Lower Revenue and Earnings",
-   "excerpt": "Pfizer guided 2027 revenue to $58.0 billion to $61.0 billion and adjusted EPS to $2.70 to $2.90, both below its 2026 ranges.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/pfizer-stocks-fall-3-25-185742977.html?.tsrc=rss",
-   "published": "2026-12-15T18:57:42+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "summary_ko": [
-    "화이자가 2027년 매출과 순이익 전망치를 낮게 제시했다고 밝혔다.",
-    "이로 인해 화이자 주가가 3.25% 하락했다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "97d0e688c53f4f95",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "TSMC Stocks Fall 1.21% as Nvidia China Shipment Report Hits Taiwan Chip Shares",
-   "excerpt": "Taiwan's benchmark lost 926 points on Tuesday even though TrendForce data show TSMC at a record 74% foundry share.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-1-21-185734818.html?.tsrc=rss",
-   "published": "2026-12-15T18:57:34+00:00",
-   "tickers": [
-    "NVDA",
-    "TSM"
-   ],
-   "summary_ko": [
-    "엔비디아의 중국 선적 관련 보도가 대만 반도체 주가에 영향을 줬다고 보도했다.",
-    "TSMC의 점유율 기록에도 대만 증시가 하락했다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "8f02b918f995739b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Cloudflare has an edge over Akamai on AI infrastructure costs, Jefferies says",
-   "excerpt": "Cloudflare’s (NYSE:NET) seven-year AI deal worth more than $8.6 billion requires less capital per dollar of contracted computing revenue than Akamai’s agreement, according to Jefferies. The US AI customer committed $7.9 billion to CPU infrastructure and increased its software and services...",
-   "url": "https://www.proactiveinvestors.com/companies/news/1103616/2-cloudflare-has-an-edge-over-akamai-on-ai-infrastructure-costs-jefferies-says-1103616.html?.tsrc=rss",
-   "published": "2026-12-15T18:57:00+00:00",
-   "tickers": [
-    "NET"
-   ],
-   "summary_ko": [
-    "제프리스는 클라우드플레어가 AI 인프라 비용 면에서 우위에 있다고 분석했다.",
-    "클라우드플레어의 계약이 아카마이보다 자본이 적게 든다고 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "7dedcc99e95a3d8f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Is Oracle Stock A Bargain Or A Margin Trap?",
-   "excerpt": "Oracle stock has fallen about 60% from its 2026 high in early June, and the results it released after Monday's close make buying it tempting. Sales are growing fast, and more of that growth is turning into profit. But a smaller overhead bill did much of that work, while each new sale earns less before overhead than it used to. We think the fall is an opportunity only if overhead stays down while that lower-margin business grows.",
-   "url": "https://www.trefis.com/stock/orcl/articles/634895/is-oracle-stock-a-bargain-or-a-margin-trap/2026-12-15?.tsrc=rss",
-   "published": "2026-12-15T18:56:50+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "오라클 주가가 고점 대비 크게 하락한 가운데 실적이 매력적으로 보인다고 다뤘다.",
-    "다만 간접비용 감소가 이익을 견인했으며 저마진 사업 성장이 변수라고 분석했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "ce591acd7014ed8c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Amazon Stocks Move Higher 0.22% After FT Reports Year-Long Payment Terms on Nvidia Chips",
-   "excerpt": "The reported 364-day window covers tens of billions of dollars of AI chips; neither company has confirmed it.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stocks-move-higher-0-185636219.html?.tsrc=rss",
-   "published": "2026-12-15T18:56:36+00:00",
-   "tickers": [
-    "NVDA",
-    "AMZN"
-   ],
-   "summary_ko": [
-    "언론 보도에 따르면 아마존이 엔비디아 칩에 대해 1년 결제 조건을 적용했다고 전했다.",
-    "해당 보도에 대해 양사는 아직 공식 확인을 하지 않았다고 밝혔다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "7b7bd2a8de3cd11b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Micron Stocks Rise 2.23% as Chipmakers Rebound Ahead of Thursday's Earnings Report",
-   "excerpt": "Baird kept its Outperform rating and $1,520 target two days before fiscal first-quarter results.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stocks-rise-2-23-185620098.html?.tsrc=rss",
-   "published": "2026-12-15T18:56:20+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "실적 발표를 앞두고 반도체주가 반등하며 마이크론 주가가 상승했다고 다뤘다.",
-    "배어드는 매수 의견과 목표주가를 유지했다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "29aef18903ecf5bc",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia Stocks Fall 2.69% After Reuters Reports Halt to China-Compliant AI Chip Shipments",
-   "excerpt": "The company has not commented, and its own outlook already assumed no data center compute revenue from China.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stocks-fall-2-69-185540339.html?.tsrc=rss",
-   "published": "2026-12-15T18:55:40+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "로이터는 엔비디아가 중국향 AI 칩 선적을 중단했다고 보도했다.",
-    "엔비디아는 별다른 논평을 내놓지 않았다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "a6b05b796c6faf08",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Bitcoin Buyers Stack Over $250M In Orders Near $40K, Glassnode Warns A Retest Of Crypto Crash Low Is 'A Real Risk'",
-   "excerpt": "More than $250 million in Bitcoin buy orders sit between $38,000 and $41,000 on Binance and Coinbase, just below the crash low, according to Glassnode.",
-   "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-faces-40-k-retest-risk-with-250-m-buy-wall-below-crash-low-glassnode-says/cN5yaKNRabu?.tsrc=rss",
-   "published": "2026-12-15T18:55:23+00:00",
-   "tickers": [
-    "COIN"
-   ],
-   "summary_ko": [
-    "글래스노드는 비트코인 저점 재테스트 위험이 있다고 경고했다고 전했다.",
-    "거래소에 대규모 매수 주문이 쌓여 있다고 언급했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "5c49cbf9457047a5",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Oracle Jumps 11% as Cloud Infrastructure Revenue Surges 146%, Even as the Market Falls. The Stock Is Still Down 43% This Year",
-   "excerpt": "Oracle's cloud business is booming, yet its backlog shrank, cash is pouring out, and analysts are slashing price targets in the same breath. What does the market see that the brokers are missing, and who else could benefit?",
-   "url": "https://247wallst.com/investing/2026/12/15/oracle-jumps-11-as-cloud-infrastructure-revenue-surges-146-even-as-the-market-falls-the-stock-is-still-down-43-this-year/?.tsrc=rss",
-   "published": "2026-12-15T18:54:44+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "오라클의 클라우드 인프라 매출이 급증하며 주가가 상승했다고 다뤘다.",
-    "일각에서는 수주잔고 감소와 현금 유출 등을 지적했다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "b38623f02975cabc",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "AMD Stocks Move Lower After Bank of America Cuts Target to $550",
-   "excerpt": "Rosenblatt still sees $700 and 80%-plus revenue growth by 2027, leaving a $150 gap between two Buy ratings.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stocks-move-lower-bank-185231725.html?.tsrc=rss",
-   "published": "2026-12-15T18:52:31+00:00",
-   "tickers": [
-    "AMD",
-    "BAC"
-   ],
-   "summary_ko": [
-    "뱅크오브아메리카가 AMD의 목표주가를 낮추면서 주가가 하락했다고 다뤘다.",
-    "로젠블랫은 여전히 높은 성장 전망을 유지하고 있다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "7a139dff6e711002",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Disney Stocks Edge Lower After Bank of America Lifts Target to $195",
-   "excerpt": "The bank added Disney to its US 1 best-ideas list, yet shares slipped after touching a 52-week high.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/disney-stocks-edge-lower-bank-185102599.html?.tsrc=rss",
-   "published": "2026-12-15T18:51:02+00:00",
-   "tickers": [
-    "DIS",
-    "BAC"
-   ],
-   "summary_ko": [
-    "뱅크오브아메리카가 디즈니의 목표주가를 상향했다고 밝혔다.",
-    "주가는 52주 최고가에 도달한 후 소폭 하락했다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "9453aac730faa34f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Bank of America Stocks Move Lower While India Clears Jio Credit Stake",
-   "excerpt": "India's competition regulator approved a Bank of America unit taking up to 49.9% of Jio Credit for about $1.9 billion.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-stocks-move-lower-185053851.html?.tsrc=rss",
-   "published": "2026-12-15T18:50:53+00:00",
-   "tickers": [
-    "BAC"
-   ],
-   "summary_ko": [
-    "인도 경쟁 규제 당국이 뱅크오브아메리카 계열사의 지분 인수를 승인했다고 밝혔다.",
-    "이 소식과 함께 뱅크오브아메리카 주가는 하락세를 보였다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "7abbc0043789ce77",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Intel Stock Could Have a Second Chance at Becoming a Wall Street Favorite",
-   "excerpt": "Intel just posted a record quarter, yet the stock has lost more than a third of its September value. Data center demand is outrunning supply, so why is Wall Street still treating the chipmaker like a turnaround gone wrong?",
-   "url": "https://247wallst.com/investing/2026/12/15/intel-stock-could-have-a-second-chance-at-becoming-a-wall-street-favorite/?.tsrc=rss",
-   "published": "2026-12-15T18:46:36+00:00",
-   "tickers": [
-    "INTC"
-   ],
-   "summary_ko": [
-    "인텔이 역대급 분기 실적을 기록했음에도 주가는 약세를 보였다고 다뤘다.",
-    "데이터센터 수요가 공급을 웃돌고 있으나 시장의 평가는 엇갈린다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "4e50a3284fa9afe2",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Investors weigh 2027 price targets, Nvidia buy-now- pay-later chips, tech leaders at G20",
-   "excerpt": "The host of Market Hang, Wall Street Veteran and \"The Buy Side\" Author Turney Duff, and his panel of experts weigh in on whether Wall Street strategists' year-end S&P 500 (^GSPC) forecasts have been too bearish. Plus, a deep dive into the latest Oracle earnings and what Nvidia (NVDA) has planned for some buyers of their chips. Today's panel includes TMX Wall Street Horizon Head of Corporate Event Research Christine Short; Gilman Hill Asset Management CEO and author of \"Investment Wisdom for Our Friends and Loved Ones\" Jenny Harrington; and HB Wealth Chief Market Strategist Gina Martin Adams.",
-   "url": "https://finance.yahoo.com/video/investors-weigh-2027-price-targets-nvidia-buy-now--pay-later-chips-tech-leaders-at-g20-184507048.html?.tsrc=rss",
-   "published": "2026-12-15T18:45:07+00:00",
-   "tickers": [
-    "NVDA",
-    "ORCL"
-   ],
-   "summary_ko": [
-    "전문가들이 S&P 500 전망과 오라클 실적 등을 논의했다고 전했다.",
-    "엔비디아의 칩 결제 조건과 관련한 내용을 다뤘다고 밝혔다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "1734460c4fd4ff47",
-   "kind": "youtube",
-   "source": "Brighter with Herbert",
-   "author": "Brighter with Herbert",
-   "title": "Europe Approved FSD. Tesla's Next Move Is Bigger",
-   "excerpt": "🚀 $TSLA or $SPCX investor? Check out my website: ━━━━━━━━━━━━━━ 🚨 Are you a serious $TSLA or $SPCX investor? I just launched BrighterFinance.com Keep close track of all Musk business posts, Tesla and SpaceX catalysts and prediction odds, deep research with charts and spreadsheets all in one place. Follow Robotaxi rollout, Optimus production, Starship, Starmind and more. 👉 ━━━━━━━━━━━━━━ Get better sleep with my Juxi amber blue-light blocker eye-glass clip-ons: Become a Patreon: Become a YouTube Channel Member: Your support means alot! ❤️ My website: 15+ modules of resources for the $TSLA and $SPCX Investor Let's get brighter! Website: X: @herbertong Disclaimer: All content on this channel is for discussion and illustrative purposes only and should not be construed as professional financial",
-   "url": "https://www.youtube.com/watch?v=kKYjqdw369Y",
-   "published": "2026-12-15T18:42:37+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "유럽의 FSD 승인 소식과 테슬라 투자자를 위한 리소스 제공 내용을 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "dfa26c45b525191d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Why Oracle Stock Is Up Today",
-   "excerpt": "Oracle stock surged Tuesday after explosive cloud infrastructure growth topped revenue expectations.",
-   "url": "https://www.fool.com/investing/2026/12/15/why-oracle-stock-is-up-today/?.tsrc=rss",
-   "published": "2026-12-15T18:40:02+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "오라클 주가가 클라우드 인프라의 급격한 성장에 힘입어 상승했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "c5ee330ca7d064e9",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nike set for earnings beat as Jefferies sees turnaround gaining traction",
-   "excerpt": "Nike Inc (NYSE:NKE, XETRA:NKE) fiscal second-quarter earnings will beat Wall Street’s estimate by $0.05 a share, Jefferies forecasts, with margins contributing to the expected beat. The broker projects earnings of $0.44 a share on revenue of $11.4 billion, compared with consensus estimates of...",
-   "url": "https://www.proactiveinvestors.com/companies/news/1103615/nike-set-for-earnings-beat-as-jefferies-sees-turnaround-gaining-traction-1103615.html?.tsrc=rss",
-   "published": "2026-12-15T18:40:00+00:00",
-   "tickers": [
-    "NKE"
-   ],
-   "summary_ko": [
-    "제프리스는 나이키의 2분기 실적이 예상치를 웃돌 것으로 전망했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "22b2e88625d92ddf",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Amazon's Investment Case Depends On AWS, Not Chip Share",
-   "excerpt": "Mark Gibbens, CIO of Gibbens Capital Management, sees opportunity in beaten-down AI stocks, though his choices carry different risks.",
-   "url": "https://cdn.jwplayer.com/previews/R9DsVDnN?.tsrc=rss",
-   "published": "2026-12-15T18:39:02+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "아마존의 투자 가치는 칩 점유율보다 AWS에 달려있다고 주장했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "774621dc156cfc69",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Coinbase Stocks Fall 3.96% as Bitcoin Slides Below $45,000",
-   "excerpt": "Bitcoin lost more than 7% in 24 hours, deepening pressure on an exchange whose trading revenue already fell 44%.",
-   "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-stocks-fall-3-96-183730969.html?.tsrc=rss",
-   "published": "2026-12-15T18:37:30+00:00",
-   "tickers": [
-    "COIN"
-   ],
-   "summary_ko": [
-    "비트코인 하락세와 맞물려 코인베이스 주가가 하락했다고 보도했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "c9d9f07f100aa67b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Micron At Four Times Earnings Is Still A Buy",
-   "excerpt": "Mark Gibbens, CIO of Gibbens Capital Management, sees opportunity in beaten-down AI stocks, though his choices carry different risks.",
-   "url": "https://cdn.jwplayer.com/previews/dl3umH6B?.tsrc=rss",
-   "published": "2026-12-15T18:37:17+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "Gibbens Capital Management의 CIO는 하락세를 보인 AI 관련 주식에서 기회를 보고 있다고 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "8ca9ace0f953c82f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Amazon contractors fret NYC’s Delivery Protection Act will devastate their business — despite last-minute changes: sources",
-   "excerpt": "Amazon contractors are raising alarms that the Delivery Protection Act could devastate their businesses as it nears a vote slated for Thursday — despite last-minute changes to the controversial bill...",
-   "url": "https://nypost.com/2026/12/15/business/amazon-weighs-lawsuit-against-nyc-as-city-council-nears-vote-on-delivery-protection-act-sources/?.tsrc=rss",
-   "published": "2026-12-15T18:35:50+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "아마존 계약업체들은 배송 보호법이 사업에 타격을 줄 것이라고 우려하고 있다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "a83278166717d437",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Rocket Lab Stocks Rise 3.14% as $591 Million Viasat Order Keeps Lifting Shares",
-   "excerpt": "The 160-satellite contract is Rocket Lab's first commercial constellation award for Flatellite, with options worth about $1 billion more",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-stocks-rise-3-183535947.html?.tsrc=rss",
-   "published": "2026-12-15T18:35:35+00:00",
-   "tickers": [
-    "RKLB"
-   ],
-   "summary_ko": [
-    "로켓랩은 대규모 계약 수주 소식과 함께 주가가 상승했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "62ffcd3c89dd1bad",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One.",
-   "excerpt": "While Nvidia and Broadcom battle for dominance in the artificial intelligence (AI) chip market, Taiwan Semiconductor is positioned to profit regardless of which company comes out on top.",
-   "url": "https://www.fool.com/investing/2026/12/15/not-nvidia-not-broadcom-if-i-could-buy-and-hold-only-1-artificial-intelligence-ai-chip-stock-through-2030-it-would-be-this-one/?.tsrc=rss",
-   "published": "2026-12-15T18:35:01+00:00",
-   "tickers": [
-    "NVDA",
-    "AVGO",
-    "TSM"
-   ],
-   "summary_ko": [
-    "대만 반도체 기업이 인공지능 칩 시장에서 수혜를 입을 것이라고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "d046c21a92a26ad3",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Boeing to Cut More Than 800 Jobs in Washington. Its Shares Are Tumbling Further.",
-   "excerpt": "The layoffs will affect employees across Boeing facilities in Everett and Renton, while a GE9X engine issue threatens to further delay the 777X program.",
-   "url": "https://www.ibtimes.com/boeing-cut-835-washington-jobs-777x-setback-3810913?.tsrc=rss",
-   "published": "2026-12-15T18:34:57+00:00",
-   "tickers": [
-    "BA"
-   ],
-   "summary_ko": [
-    "보잉은 일자리 감축 계획을 밝힌 가운데 주가가 하락세를 보였다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "b24b1503cdf8ce5e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Michael Burry doubles down on BYD as Tesla faces new questions",
-   "excerpt": "Burry has spent months questioning expensive stocks. His latest automotive call adds another dimension.",
-   "url": "https://www.thestreet.com/investing/stocks/michael-burry-doubles-down-on-byd-as-tesla-faces-new-questions?.tsrc=rss",
-   "published": "2026-12-15T18:33:00+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "마이클 베리가 BYD에 대한 투자 입장을 재확인했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "68393f170e20d37f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Broadcom Stocks Rise 1.17% as Bernstein Names Chipmaker Its Top Semiconductor Pick",
-   "excerpt": "Bernstein kept an Outperform rating and a $475 target, arguing AI lab spending will outlast peak-capex fears.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stocks-rise-1-17-183237094.html?.tsrc=rss",
-   "published": "2026-12-15T18:32:37+00:00",
-   "tickers": [
-    "AVGO"
-   ],
-   "summary_ko": [
-    "번스타인이 브로드컴을 반도체 최선호주로 꼽으며 주가가 상승했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "353d3f4a5952a155",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Pfizer leans on oncology, metabolic pipeline to offset $5bn+ revenue headwinds",
-   "excerpt": "Pfizer is homing in on R&D as several patent expiries cast a shadow over the company’s revenue predictions.",
-   "url": "https://www.pharmaceutical-technology.com/news/pfizer-5bn-2027-revenue-headwinds-oncology-metabolic-pipeline/?.tsrc=rss",
-   "published": "2026-12-15T18:32:03+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "summary_ko": [
-    "화이자는 특허 만료에 따른 매출 타격을 상쇄하기 위해 연구개발에 집중하고 있다고 전했다."
-   ],
-   "tone": "neu"
   }
  ]
 }
