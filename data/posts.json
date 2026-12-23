@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-23T15:30:38.246320+00:00",
+ "updated": "2026-12-23T15:46:17.832744+00:00",
  "posts": [
+  {
+   "id": "1d3a75213e3059bc",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "ASML sends blunt warning as Congress targets its China business",
+   "excerpt": "ASML’s most advanced machines were already off limits to China. Lawmakers just went after something far less obvious.",
+   "url": "https://www.thestreet.com/technology/asml-blunt-warning-congress-china-business?.tsrc=rss",
+   "published": "2026-12-23T15:37:00+00:00",
+   "tickers": [
+    "ASML"
+   ],
+   "summary_ko": [
+    "의회에서 ASML의 중국 사업을 겨냥한 움직임을 보였다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "f35feeacf738ac2c",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "NYC Mayor Mamdani takes on Big Tech, battling both Waymo and Amazon",
+   "excerpt": "Tusk Ventures Founder and CEO Bradley Tusk joins Yahoo Finance Executive Editor Brian Sozzi on Sozzi Unleashed to discuss New York City Mayor Zohran Mamdani's pushback against Waymo and Amazon (AMZN) and what it could mean for the future of business and technological innovation in the city.",
+   "url": "https://finance.yahoo.com/video/nyc-mayor-mamdani-takes-on-big-tech-battling-both-waymo-and-amazon-153537515.html?.tsrc=rss",
+   "published": "2026-12-23T15:35:37+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "summary_ko": [
+    "뉴욕시장의 Waymo 및 Amazon에 대한 반발과 도시 내 비즈니스 전망을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "25dda8fb0bebb6b0",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "59% of Fund Managers Now Expect a Soft Landing. Bank of America Thinks That’s a Reason to Worry.",
+   "excerpt": "Wall Street's money managers finally agree the economy will land softly, and Bank of America's top strategist sees that as a warning. The trouble lies in how crowded the trade has become, and who is left to buy.",
+   "url": "https://247wallst.com/investing/2026/12/23/59-of-fund-managers-now-expect-a-soft-landing-bank-of-america-thinks-thats-a-reason-to-worry/?.tsrc=rss",
+   "published": "2026-12-23T15:26:53+00:00",
+   "tickers": [
+    "BAC"
+   ],
+   "summary_ko": [
+    "펀드 매니저의 59%가 연착륙을 예상한다고 전했다.",
+    "뱅크오브아메리카는 이를 경고 신호로 보고 있다고 언급했다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "fc255c2d318a7037",
    "kind": "news",
@@ -15,6 +67,23 @@
    ],
    "summary_ko": [
     "과거 애플에 투자했을 때의 가상 수익률을 계산하며 버크셔 해서웨이의 핵심 보유 종목이 된 배경을 언급했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "760ddadbbe395185",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "“I Just Cannot Supply Enough”: Intel Is Up 52% in a Year. Take Profits, or Buy More?",
+   "excerpt": "Key TakeawaysIntel stock is up 54% in a year but 60% below its June 30 high. CEO Lip-Bu Tan says Intel can’t make enough chips, while a memory shortage is squeezing its PC business.",
+   "url": "https://www.tikr.com/blog/i-just-cannot-supply-enough-intel-is-up-54-in-a-year-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261223-p9vwjw8x&.tsrc=rss",
+   "published": "2026-12-23T15:21:48+00:00",
+   "tickers": [
+    "INTC"
+   ],
+   "summary_ko": [
+    "인텔 CEO는 칩을 충분히 공급하기 어렵다고 언급했다."
    ],
    "tone": "pos"
   },
@@ -68,6 +137,41 @@
    ],
    "summary_ko": [
     "향후 10년간 AI 클라우드 시장에서 알파벳이 입지를 넓히는 가운데 아마존의 반도체 전략이 변수가 될 수 있음을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "f2414861453bcc0a",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tesla Bulls Spread “the Myth” That Robotaxis Beat Uber on Cost, per Gary Black. Who’s Right?",
+   "excerpt": "Key TakeawaysGary Black shared an analysis that says the car is only about 23% of what a driverless ride costs. Black has the better argument for now: Uber’s network keeps cars busier, and that saves more per mile than a cheaper Cybercab does.",
+   "url": "https://www.tikr.com/blog/tesla-bulls-spread-the-myth-that-robotaxis-beat-uber-on-cost-per-gary-black-whos-right?ref=yahoofinance&tlnk=yf-261223-rpgmjqqg&.tsrc=rss",
+   "published": "2026-12-23T15:19:45+00:00",
+   "tickers": [
+    "TSLA",
+    "UBER"
+   ],
+   "summary_ko": [
+    "로보택시가 비용 면에서 우위에 있다는 주장에 대한 분석을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "28a18194169fb621",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Trump on Nvidia’s China Chips: “Sell Them Everything Else.” The House Passed the Curbs 331-0. Who Wins?",
+   "excerpt": "Key TakeawaysPresident Trump said only Nvidia’s Blackwell and newer chips should be kept from China, and warned that the export bill on his desk would likely start a trade war. The bill passed the House 331-0 and the Senate unanimously, so a veto would likely be overridden.",
+   "url": "https://www.tikr.com/blog/trump-on-nvidias-china-chips-sell-them-everything-else-the-house-passed-the-curbs-331-0-who-wins?ref=yahoofinance&tlnk=yf-261223-hvj69j45&.tsrc=rss",
+   "published": "2026-12-23T15:19:01+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "트럼프는 블랙웰 등 최신 칩만 중국에 판매를 금지해야 한다고 주장했다."
    ],
    "tone": "neu"
   },
@@ -186,9 +290,10 @@
     "MSFT",
     "PANW"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "엔터프라이즈 데이터 손실 방지 제품 시장의 성장 전망을 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "620add5d82f011d0",
@@ -202,9 +307,10 @@
    "tickers": [
     "NET"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "클라우드플레어의 주가가 AI 거래 이후 고평가되었을 가능성을 다뤘다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "5c59d67f5405aace",
@@ -218,9 +324,10 @@
    "tickers": [
     "META"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "메타 플랫폼스가 사기 광고 관련 소송에 직면했다고 다뤘다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "4d5ef6d003a18f46",
@@ -234,9 +341,10 @@
    "tickers": [
     "AVGO"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "브로드컴이 새로운 수출 제한과 오픈AI 관련 자금 조달 노출에 직면했다고 다뤘다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "40c1bb13bb6550a2",
@@ -252,9 +360,10 @@
     "GOOGL",
     "AMZN"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "빅테크의 자본 지출 증가에 따른 반도체 ETF 적합성을 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "f9b6108749ee73ef",
@@ -270,9 +379,10 @@
     "GOOGL",
     "AMZN"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "분석 응용프로그램 시장의 성장 전망을 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "44f0459bcafc87fd",
@@ -287,9 +397,10 @@
     "MSFT",
     "GOOGL"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "마이크로소프트와 알파벳의 클라우드 성장과 하락세 탈출 여부를 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "5f5f8d84caeb8490",
@@ -305,9 +416,10 @@
     "CRM",
     "SNOW"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "AI와 실시간 데이터 채택으로 분석 시장이 성장할 것이라고 전망했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "3b7fbecab02ba4fd",
@@ -321,9 +433,10 @@
    "tickers": [
     "SBUX"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "루킨 커피의 뉴욕 진출과 스타벅스와의 비교를 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "d81371604fc19155",
@@ -337,9 +450,11 @@
    "tickers": [
     "NVDA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "S&P 글로벌이 엔비디아의 신용등급을 AA에서 AA-로 하향 조정했다고 전했다.",
+    "경영진의 관리 소홀과 내부 통제 문제 등이 하향 조정의 배경으로 언급되었다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "88d5bcf62354d399",
@@ -353,9 +468,11 @@
    "tickers": [
     "MSFT"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "양자 암호화 마이그레이션 시장이 2030년까지 성장할 것으로 전망됐다.",
+    "마이크로소프트와 IBM 등이 주요 기업으로 언급되었다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "e7416477f02aa2f1",
@@ -369,9 +486,10 @@
    "tickers": [
     "HOOD"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "로빈후드 최고투자책임자가 2027년 내내 시장 변동성이 클 것으로 예상했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "5b4dd21b110f0948",
@@ -387,9 +505,10 @@
     "MSFT",
     "ORCL"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "투자자의 다수가 2028년경 AI 지출이 정점에 이를 것으로 예상하고 있음을 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "63410b11110fa2e7",
@@ -403,9 +522,10 @@
    "tickers": [
     "PLTR"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "팔란티어가 두 배에 가까운 매출 성장과 실질적 이익을 기록하고 있다고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "bbf6c80772b73f6f",
@@ -420,9 +540,11 @@
     "MSFT",
     "GOOGL"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "IT 인프라 유틸리티 서비스 시장이 2030년까지 성장할 것으로 전망됐다.",
+    "클라우드 도입 가속화가 성장을 뒷받침하고 있다고 언급되었다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "c241c97ea64eb0d7",
@@ -471,8 +593,10 @@
    "tickers": [
     "MSFT"
    ],
-   "summary_ko": null,
-   "tone": null
+   "summary_ko": [
+    "신옵텍이 마이크로소프트 에이전틱 비즈니스 솔루션 전문성을 획득했다고 밝혔다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "2b9fb9a2a0f750fc",
@@ -487,8 +611,11 @@
     "LLY",
     "NVO"
    ],
-   "summary_ko": null,
-   "tone": null
+   "summary_ko": [
+    "체중 감량 치료제 시장이 2030년까지 확대될 것으로 전망했다.",
+    "릴리와 노보 노디스크 등이 주요 기업으로 포함되었다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "d6111bcf3964ca80",
@@ -502,8 +629,10 @@
    "tickers": [
     "BA"
    ],
-   "summary_ko": null,
-   "tone": null
+   "summary_ko": [
+    "항공 상황 인식 시스템 시장이 방위 예산 증가 등에 힘입어 성장할 것으로 보았다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "e62b631e5eaf0ec8",
@@ -517,8 +646,10 @@
    "tickers": [
     "NVDA"
    ],
-   "summary_ko": null,
-   "tone": null
+   "summary_ko": [
+    "패션 분야의 AI 시장이 2032년까지 크게 성장할 것으로 전망되었다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "9ca0ded4063716ed",
@@ -532,9 +663,11 @@
    "tickers": [
     "NVDA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "S&P가 엔비디아의 신용등급을 하향 조정한 것을 가볍게 넘겨서는 안 된다고 다뤘다.",
+    "내부 통제와 미해결 조사 등이 신용등급 하향의 이유로 거론됐다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "b63f84b7f47fd180",
@@ -548,9 +681,11 @@
    "tickers": [
     "PLTR"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "첨단 전투 관리 시스템 시장이 2032년까지 확대될 것으로 전망했다.",
+    "록히드 마틴, 팰런티어 등이 주요 기업으로 언급되었다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "c866f27d94ce29bd",
@@ -565,8 +700,11 @@
     "NVDA",
     "AMD"
    ],
-   "summary_ko": null,
-   "tone": null
+   "summary_ko": [
+    "오픈AI가 하드웨어 주문을 위협하는 소프트웨어를 통해 엔비디아의 방어막을 약화시킬 수 있다고 분석했다.",
+    "이로 인해 AMD가 수혜를 볼 수 있다는 분석을 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "0991dd3154dd1a2f",
@@ -580,8 +718,10 @@
    "tickers": [
     "TSLA"
    ],
-   "summary_ko": null,
-   "tone": null
+   "summary_ko": [
+    "테슬라의 유럽 판매량이 급증했다고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "d01337e090af7846",
@@ -595,8 +735,10 @@
    "tickers": [
     "NVDA"
    ],
-   "summary_ko": null,
-   "tone": null
+   "summary_ko": [
+    "엔비디아 외에도 AI 인프라 구축과 자금 조달을 돕는 종목들이 존재한다고 언급했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "f770c5bdb5f0c22e",
@@ -611,7 +753,8 @@
     "GOOGL"
    ],
    "summary_ko": null,
-   "tone": null
+   "tone": null,
+   "summary_tries": 1
   },
   {
    "id": "10b7ae93326df546",
@@ -626,7 +769,8 @@
     "IONQ"
    ],
    "summary_ko": null,
-   "tone": null
+   "tone": null,
+   "summary_tries": 1
   },
   {
    "id": "b6443061afbcb3ac",
@@ -642,7 +786,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 1
+   "summary_tries": 2
   },
   {
    "id": "23df2c7363c4d2f4",
@@ -658,7 +802,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 1
+   "summary_tries": 2
   },
   {
    "id": "3eda5215fdf53a68",
@@ -674,7 +818,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 1
+   "summary_tries": 2
   },
   {
    "id": "202c472a53ab413b",
@@ -691,7 +835,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 1
+   "summary_tries": 2
   },
   {
    "id": "a96810185d0368d7",
@@ -709,7 +853,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 1
+   "summary_tries": 2
   },
   {
    "id": "0385c7728101f51b",
@@ -722,6 +866,22 @@
    "published": "2026-12-23T14:36:02+00:00",
    "tickers": [
     "GOOGL"
+   ],
+   "summary_ko": null,
+   "tone": null,
+   "summary_tries": 2
+  },
+  {
+   "id": "0d713ad109511802",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Boeing’s Dreamliner Gets $6.76 Billion Vote of Confidence From Taiwan’s EVA Air",
+   "excerpt": "Taiwan’s EVA Air disclosed plans Wednesday to spend up to $6.996 billion on 16 Boeing Co. (NYSE:BA) 787-9 Dreamliners and four GE Aerospace (NYSE:GE) spare engines as part of its fleet renewal program. The airline’s board approved the purchase of 16 Dreamliners for up to $6.757 billion on Dec. 23, according to a stock exchange filing. EVA Air negotiated the purchase price with Boeing using prevailing market prices as a benchmark. The airline did not disclose a delivery schedule. GE Aerospace Eng",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-dreamliner-gets-6-76-143253956.html?.tsrc=rss",
+   "published": "2026-12-23T14:32:53+00:00",
+   "tickers": [
+    "BA"
    ],
    "summary_ko": null,
    "tone": null,
@@ -798,6 +958,22 @@
    "tone": "pos"
   },
   {
+   "id": "ca01090c93e1f4ac",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nebius vs. Oracle: Which AI Cloud Stock Is the Better Buy?",
+   "excerpt": "NBIS and ORCL are riding the AI cloud infrastructure boom, but which stock offers the stronger growth and profitability prospects?",
+   "url": "https://finance.yahoo.com/technology/ai/articles/nebius-vs-oracle-ai-cloud-142500883.html?.tsrc=rss",
+   "published": "2026-12-23T14:25:00+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "summary_ko": null,
+   "tone": null,
+   "summary_tries": 1
+  },
+  {
    "id": "1af8cf7d6f530c1b",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -811,7 +987,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 1
+   "summary_tries": 2
   },
   {
    "id": "274d855f6f35ff49",
@@ -827,7 +1003,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 1
+   "summary_tries": 2
   },
   {
    "id": "dce833e8ea25d2e0",
@@ -862,7 +1038,7 @@
    ],
    "summary_ko": null,
    "tone": null,
-   "summary_tries": 1
+   "summary_tries": 2
   },
   {
    "id": "59d404c4833ead9a",
@@ -1049,7 +1225,8 @@
     "INTC"
    ],
    "summary_ko": null,
-   "tone": null
+   "tone": null,
+   "summary_tries": 1
   },
   {
    "id": "fa314858ac90548c",
@@ -1208,7 +1385,8 @@
     "AMD"
    ],
    "summary_ko": null,
-   "tone": null
+   "tone": null,
+   "summary_tries": 1
   },
   {
    "id": "861e6493d2b40a89",
@@ -70066,306 +70244,6 @@
     "기업들의 전통 소프트웨어 지출 축소 움직임 속에 키뱅크가 세일즈포스의 투자의견을 하향 조정했다고 다뤘다."
    ],
    "tone": "neg"
-  },
-  {
-   "id": "b43608784c630a98",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Micron and Apple Expand Memory Partnership With $8.5 Billion in Financial Commitments and Virginia Manufacturing Investment",
-   "excerpt": "Micron Technology, Inc. (NASDAQ:MU) and Apple (NASDAQ:AAPL) announced an expansion of their existing partnership through a series of strategic agreements encompassing approximately $8.",
-   "url": "https://investorshub.advfn.com/market-news/article/42025/micron-and-apple-expand-memory-partnership-with-8-5-billion-in-financial-commitments-and-virginia-manufacturing-investment?.tsrc=rss",
-   "published": "2026-12-16T15:45:48+00:00",
-   "tickers": [
-    "AAPL",
-    "MU"
-   ],
-   "summary_ko": [
-    "마이크론과 애플이 약 85억 달러 규모의 재정 약정과 버지니아 제조 투자를 통해 메모리 파트너십을 확대한다고 발표했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "5fb00063d69610d4",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Oracle Just Struck a Rare Chip-Swap Deal With Google—Why I Can’t Stop Buying Even After a 9% Jump",
-   "excerpt": "Google will run its own chips inside a rival's data centers, and the stock still trades far below where it started the year. One investor explains why he keeps buying, and the cash burn that could break his thesis.",
-   "url": "https://247wallst.com/investing/2026/12/16/oracle-just-struck-a-rare-chip-swap-deal-with-google-why-i-cant-stop-buying-even-after-a-9-jump/?.tsrc=rss",
-   "published": "2026-12-16T15:45:12+00:00",
-   "tickers": [
-    "GOOGL",
-    "ORCL"
-   ],
-   "summary_ko": [
-    "구글이 라이벌의 데이터센터에서 자사 칩을 구동하는 드문 칩 스왑 계약을 맺었다고 전했다.",
-    "한 투자자가 주가 상승에도 계속 매수하는 이유와 함께 현금 소모 위험성을 설명했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "77cf09a4ddfb7a3f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Broadcom Expands TrueSource Data Services With Continuous Security Features for Open Source Databases",
-   "excerpt": "Broadcom Inc. (NASDAQ:AVGO) announced new continuous security capabilities for its TrueSource Data Services platform, expanding its infrastructure software offering to help enterprises identify vulnerabilities, strengthen database security and automate software patching across hybrid computing environments.",
-   "url": "https://investorshub.advfn.com/market-news/article/42022/broadcom-expands-truesource-data-services-with-continuous-security-features-for-open-source-databases?.tsrc=rss",
-   "published": "2026-12-16T15:43:55+00:00",
-   "tickers": [
-    "AVGO"
-   ],
-   "summary_ko": [
-    "브로드컴이 오픈소스 데이터베이스를 위한 연속 보안 기능을 트루소스 데이터 서비스에 추가했다고 발표했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "e20cd3fecbb2f281",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nike Stock At $34: Buy Or Sell On China's 13%?",
-   "excerpt": "For questions about this article or underlying research, email help@trefis.com.",
-   "url": "https://www.trefis.com/stock/nke/articles/634319/nike-stock-at-34-buy-or-sell-on-china-s-13/2026-12-16?.tsrc=rss",
-   "published": "2026-12-16T15:43:23+00:00",
-   "tickers": [
-    "NKE"
-   ],
-   "summary_ko": [
-    "나이키 주가와 관련하여 중국 시장 실적을 바탕으로 매수 또는 매도 여부를 다루는 질문을 게시했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "859031bdbae669cc",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Oracle's Q2 Revenues Top Estimates on Cloud Demand: Hold the Stock Now?",
-   "excerpt": "ORCL's Q2 revenues beat and a $638 billion backlog strengthens its growth outlook, but heavy AI spending and negative free cash flow warrant caution.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/oracles-q2-revenues-top-estimates-154300953.html?.tsrc=rss",
-   "published": "2026-12-16T15:43:00+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "오라클의 2분기 매출이 클라우드 수요에 힘입어 예상치를 상회했다고 전했다.",
-    "막대한 AI 지출과 마이너스 잉여현금흐름으로 인해 주의가 필요하다고 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "91b7403cf2f919b5",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "PFE Down 5% on Soft 2027 Outlook, Expects $5B Hit From Patent Losses",
-   "excerpt": "Pfizer's 2027 outlook falls short of estimates as patent losses rise to $5 billion, with management expecting 2028 to mark the trough.",
-   "url": "https://finance.yahoo.com/healthcare/articles/pfe-down-5-soft-2027-154200897.html?.tsrc=rss",
-   "published": "2026-12-16T15:42:00+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "summary_ko": [
-    "화이자의 2027년 전망이 예상치를 밑돌았으며 특허 만료로 50억 달러의 타격이 예상된다고 밝혔다.",
-    "경영진은 2028년이 실적 저점이 될 것으로 전망했다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "ab6931f986b6d226",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "WWW or NKE: Which Is the Better Value Stock Right Now?",
-   "excerpt": "WWW vs. NKE: Which Stock Is the Better Value Option?",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nke-better-value-stock-now-154003268.html?.tsrc=rss",
-   "published": "2026-12-16T15:40:03+00:00",
-   "tickers": [
-    "NKE"
-   ],
-   "summary_ko": [
-    "WWW와 나이키 중 어느 종목이 더 나은 가치 주인지를 비교하는 내용을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "c8013febc81bc94e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "GTN vs. NFLX: Which Stock Is the Better Value Option?",
-   "excerpt": "GTN vs. NFLX: Which Stock Is the Better Value Option?",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/gtn-vs-nflx-stock-better-154002259.html?.tsrc=rss",
-   "published": "2026-12-16T15:40:02+00:00",
-   "tickers": [
-    "NFLX"
-   ],
-   "summary_ko": [
-    "GTN과 넷플릭스 중 어느 종목이 더 매력적인 가치 주인지 비교하는 내용을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "4bfa19627519c304",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "SoFi Stock Is Down 63% From Its Record. Time to Buy?",
-   "excerpt": "SoFi just raised its guidance and unveiled a bold 2027 outlook, yet the stock keeps sinking while Wall Street sees a huge upside. One hidden accounting quirk in its loan book may explain why investors refuse to believe the gap.",
-   "url": "https://247wallst.com/investing/2026/12/16/sofi-stock-is-down-63-from-its-record-time-to-buy/?.tsrc=rss",
-   "published": "2026-12-16T15:38:11+00:00",
-   "tickers": [
-    "SOFI"
-   ],
-   "summary_ko": [
-    "소파이가 가이던스를 상향하고 2027년 전망을 제시했음에도 주가는 하락세를 보이고 있다고 전했다.",
-    "대출 장부의 숨겨진 회계적 특이점이 투자자들의 불신을 설명할 수 있다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "c3bc90bfe67a7f76",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "MU Stock Soars on New Apple Deal, but Options Price 8% Micron Earnings Swing",
-   "excerpt": "Micron stock jumps 7% on an $8.5 billion Apple deal, but options price an 8% earnings swing. See what analysts expect.",
-   "url": "https://beincrypto.com/micron-stock-apple-deal-earnings/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-   "published": "2026-12-16T15:37:26+00:00",
-   "tickers": [
-    "AAPL",
-    "MU"
-   ],
-   "summary_ko": [
-    "애플과의 계약 소식으로 마이크론 주가가 급등했다고 전했다.",
-    "옵션 시장에서는 마이크론의 실적 발표 전후로 큰 폭의 주가 변동을 가격에 반영하고 있다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "60e948e5eb71ec9c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Netherlands Plans to Lobby Trump Against a Chip Bill. ASML Expected About 20% of Its 2026 Sales From China",
-   "excerpt": "Key TakeawaysDutch Prime Minister Rob Jetten plans to press President Donald Trump at the G20 on the MATCH Act. The bill would curb ASML’s sales and servicing of lithography tools in China, where ASML expected about 20% of its 2026 sales.",
-   "url": "https://www.tikr.com/blog/netherlands-plans-to-lobby-trump-against-a-chip-bill-asml-expected-about-20-of-its-2026-sales-from-china?ref=yahoofinance&tlnk=yf-261216-4xx55375&.tsrc=rss",
-   "published": "2026-12-16T15:36:43+00:00",
-   "tickers": [
-    "ASML"
-   ],
-   "summary_ko": [
-    "네덜란드 총리가 트럼프 대통령을 상대로 ASML의 중국 판매를 제한하는 법안에 반대하는 로비 계획을 세우고 있다고 전했다.",
-    "ASML은 2026년 전체 매출의 약 20%를 중국에서 기대하고 있었다고 덧붙였다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "c1077356d531cec5",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Amazon Discontinuing Automated Bidding Feature",
-   "excerpt": "The company is not eliminating all automated bidding - only the one used to manage Sponsored Brands bids against an average CPC target.",
-   "url": "https://www.mediapost.com/publications/article/420149/amazon-to-discontinue-an-automated-bidding-feature.html?.tsrc=rss",
-   "published": "2026-12-16T15:36:26+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "아마존이 평균 CPC 목표에 맞춰 스폰서 브랜드 입찰을 관리하던 자동 입찰 기능을 중단할 것이라고 밝혔다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "d56dd6053b7a4fed",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Did Oracle Just Save the AI Trade?",
-   "excerpt": "Oracle put several AI fears to bed, even though the market remains skeptical.",
-   "url": "https://www.fool.com/investing/2026/12/16/did-oracle-just-save-the-ai-trade/?.tsrc=rss",
-   "published": "2026-12-16T15:35:02+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "오라클이 AI 관련 우려들을 일부 해소했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "9e5dbd854f0eb664",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "AppLovin makes binding $1.5B offer for Criteo",
-   "excerpt": "AppLovin Corp (NASDAQ:APP) made a binding offer to buy Criteo S.A. (NASDAQ:CRTO) for $27.50 a share in cash, valuing the provider of advertising tools for brands and retailers at about $1.5 billion. The offer price is about 55% above Criteo’s 30-day volume-weighted average share price through...",
-   "url": "https://www.proactiveinvestors.com/companies/news/1103685/applovin-makes-binding-1-5b-offer-for-criteo-1103685.html?.tsrc=rss",
-   "published": "2026-12-16T15:35:00+00:00",
-   "tickers": [
-    "APP"
-   ],
-   "summary_ko": [
-    "앱러빈이 크리테오를 현금 인수하기 위한 구속력 있는 제안을 했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "c2c20477737469db",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Stock Market Today: Dow Falls, Salesforce Slides; Micron, Anthropic, Nvidia Rally (Live Coverage)",
-   "excerpt": "The Dow Jones index drops Wednesday after November retail sales. AI giants Anthropic and Nvidia rally.",
-   "url": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow.html?.tsrc=rss",
-   "published": "2026-12-16T15:34:54+00:00",
-   "tickers": [
-    "NVDA",
-    "MU",
-    "CRM"
-   ],
-   "summary_ko": [
-    "소매 판매 지표 여파로 다우 지수가 하락한 반면 AI 관련주인 앤트로픽과 엔비디아는 상승했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "42318f971f26b152",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Tesla Stock Wavers As Elon Musk Endorses Optimus Cleaning Crews For Cybercabs",
-   "excerpt": "Tesla stock fell about 0.5% on Wednesday, as CEO Elon Musk expounded on his ambition to have Optimus robots service Cybercab robotaxis.",
-   "url": "https://finance.yahoo.com/m/c0632a02-aefa-360b-9357-7bb8a459f716/tesla-stock-wavers-as-elon.html?.tsrc=rss",
-   "published": "2026-12-16T15:34:51+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "일론 머스크가 사이버캐브를 위해 옵티머스 로봇을 활용하겠다는 포부를 밝힌 가운데 테슬라 주가는 하락했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "9f5b530ab3275353",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Barron’s just gave up on Nvidia. Is this the ultimate contrarian buy signal?",
-   "excerpt": "Investing.com -- For investors looking for a sign that the worst may be over for NVIDIA (NASDAQ:NVDA), it may have arrived Tuesday courtesy of one of Wall Street’s most respected financial publications.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/barron-just-gave-nvidia-ultimate-153051481.html?.tsrc=rss",
-   "published": "2026-12-16T15:30:51+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "배런스가 엔비디아에 대해 부정적인 입장을 보였다며 역발상 매수 신호인지 다뤘다."
-   ],
-   "tone": "neu"
   }
  ]
 }
