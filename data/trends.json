@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:30:34.567409+00:00",
+ "updated": "2026-12-23T04:00:47.540679+00:00",
  "trends": [
   {
    "ticker": "META",
@@ -123,9 +123,9 @@
   {
    "ticker": "AVGO",
    "name_ko": "브로드컴",
-   "mentions_24h": 26,
+   "mentions_24h": 27,
    "mentions_prev_24h": 17,
-   "ratio": 1.53
+   "ratio": 1.59
   },
   {
    "ticker": "COST",
@@ -159,8 +159,8 @@
    "ticker": "NVDA",
    "name_ko": "엔비디아",
    "mentions_24h": 164,
-   "mentions_prev_24h": 115,
-   "ratio": 1.43
+   "mentions_prev_24h": 114,
+   "ratio": 1.44
   },
   {
    "ticker": "BAC",
@@ -228,8 +228,15 @@
   {
    "ticker": "TSLA",
    "name_ko": "테슬라",
-   "mentions_24h": 30,
+   "mentions_24h": 31,
    "mentions_prev_24h": 30,
+   "ratio": 1.03
+  },
+  {
+   "ticker": "ORCL",
+   "name_ko": "오라클",
+   "mentions_24h": 20,
+   "mentions_prev_24h": 20,
    "ratio": 1.0
   },
   {
@@ -259,13 +266,6 @@
    "mentions_24h": 3,
    "mentions_prev_24h": 3,
    "ratio": 1.0
-  },
-  {
-   "ticker": "ORCL",
-   "name_ko": "오라클",
-   "mentions_24h": 19,
-   "mentions_prev_24h": 20,
-   "ratio": 0.95
   },
   {
    "ticker": "MU",
@@ -317,17 +317,17 @@
    "ratio": 0.82
   },
   {
-   "ticker": "PLTR",
-   "name_ko": "팔란티어",
-   "mentions_24h": 14,
-   "mentions_prev_24h": 19,
-   "ratio": 0.74
-  },
-  {
    "ticker": "MSFT",
    "name_ko": "마이크로소프트",
    "mentions_24h": 31,
    "mentions_prev_24h": 48,
+   "ratio": 0.65
+  },
+  {
+   "ticker": "PLTR",
+   "name_ko": "팔란티어",
+   "mentions_24h": 13,
+   "mentions_prev_24h": 20,
    "ratio": 0.65
   },
   {
