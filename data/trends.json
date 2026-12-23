@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:50:45.737439+00:00",
+ "updated": "2026-12-23T08:00:38.312280+00:00",
  "trends": [
   {
    "ticker": "INTC",
@@ -186,9 +186,9 @@
   {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 151,
+   "mentions_24h": 152,
    "mentions_prev_24h": 120,
-   "ratio": 1.26
+   "ratio": 1.27
   },
   {
    "ticker": "BA",
@@ -208,8 +208,8 @@
    "ticker": "NKE",
    "name_ko": "나이키",
    "mentions_24h": 27,
-   "mentions_prev_24h": 23,
-   "ratio": 1.17
+   "mentions_prev_24h": 22,
+   "ratio": 1.23
   },
   {
    "ticker": "TSLA",
@@ -217,13 +217,6 @@
    "mentions_24h": 33,
    "mentions_prev_24h": 29,
    "ratio": 1.14
-  },
-  {
-   "ticker": "JPM",
-   "name_ko": "JP모건",
-   "mentions_24h": 13,
-   "mentions_prev_24h": 12,
-   "ratio": 1.08
   },
   {
    "ticker": "NFLX",
@@ -266,6 +259,13 @@
    "mentions_24h": 43,
    "mentions_prev_24h": 46,
    "ratio": 0.93
+  },
+  {
+   "ticker": "JPM",
+   "name_ko": "JP모건",
+   "mentions_24h": 12,
+   "mentions_prev_24h": 13,
+   "ratio": 0.92
   },
   {
    "ticker": "GOOGL",
