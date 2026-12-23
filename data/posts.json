@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-23T20:55:16.017623+00:00",
+ "updated": "2026-12-23T21:00:52.317699+00:00",
  "posts": [
+  {
+   "id": "5dc67ae2d6d88df2",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nike turnaround outlook: cheap valuation but estimates keep falling",
+   "excerpt": "Investing.com -- Nike Inc (NKE) trades at $32.78 (as of Dec 23, 2026, 3:21 PM EST). That is -48.5% YTD and near its 52-week low of $31.33. The 52-week high was $68.49.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nike-turnaround-outlook-cheap-valuation-205524672.html?.tsrc=rss",
+   "published": "2026-12-23T20:55:24+00:00",
+   "tickers": [
+    "NKE"
+   ],
+   "summary_ko": [
+    "나이키 주가가 연초 대비 큰 폭으로 하락하며 52주 신저가 근처에서 거래되고 있음을 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "f8d8d052337d9d15",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "AAPL Stock: Veteran Bank Sees Apple Selling 10 Million iPhone Duos",
+   "excerpt": "Yorkville Ives sees a powerful AI opportunity for Apple that is not yet reflected in how the company is valued",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/aapl-stock-veteran-bank-sees-205515286.html?.tsrc=rss",
+   "published": "2026-12-23T20:55:15+00:00",
+   "tickers": [
+    "AAPL"
+   ],
+   "summary_ko": [
+    "요크빌 아이브스는 애플이 1천만 대의 아이폰 듀오를 판매할 것으로 전망했다.",
+    "애플의 강력한 AI 기회가 아직 기업 가치에 충분히 반영되지 않았다고 보았다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "f2304e5e08f28a66",
    "kind": "news",
@@ -13,9 +48,44 @@
    "tickers": [
     "TSM"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "대만 TSMC가 친환경 건물 건설 자금 마련을 위해 녹색 채권을 발행한다고 보도했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "cb102079e34ffa23",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Adobe vs. Okta: Which Stock Is a Better Buy for 2027?",
+   "excerpt": "Adobe serves over 1 billion monthly active users, while Okta secures more than 20,000 customers with cloud-based identity software.",
+   "url": "https://www.fool.com/coverage/better-buy/2026/12/23/adobe-vs-okta-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+   "published": "2026-12-23T20:50:01+00:00",
+   "tickers": [
+    "ADBE"
+   ],
+   "summary_ko": [
+    "어도비와 옥타의 사용자 규모 및 클라우드 소프트웨어 현황을 비교했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "da367eabca5d878c",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Datadog vs. Snowflake: Which Technology Stock Is a Better Buy for 2027?",
+   "excerpt": "Datadog generated net income of around $262 million, while Snowflake reported a net loss of about $1 billion over its latest twelve-month period.",
+   "url": "https://www.fool.com/coverage/better-buy/2026/12/23/datadog-vs-snowflake-which-technology-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+   "published": "2026-12-23T20:50:01+00:00",
+   "tickers": [
+    "SNOW"
+   ],
+   "summary_ko": [
+    "데이터독과 스노우플레이크의 최근 순이익 및 순손실 규모를 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "bbeb0ac0a7e09667",
@@ -29,9 +99,45 @@
    "tickers": [
     "NVDA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "브래들리 터스크는 엔비디아의 젠슨 황이 사임해야 한다고 주장했다.",
+    "소송과 조사 등 악재가 이어지는 점을 이유로 들었다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "f5eb2cb8d470a2d9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Palantir Stock Flashing Can't-Miss Signal To Start 2027",
+   "excerpt": "Palantir stock has a fan in J.P. Morgan, and could test all-time highs soon",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-flashing-cant-miss-204842390.html?.tsrc=rss",
+   "published": "2026-12-23T20:48:42+00:00",
+   "tickers": [
+    "PLTR"
+   ],
+   "summary_ko": [
+    "팔란티어 주식이 JP모건의 호평을 받으며 사상 최고가를 테스트할 수 있다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "e6c13c33528e8760",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tesla delivers first Cybercab to private buyer",
+   "excerpt": "Investing.com -- Tesla has delivered its first Cybercab to a private customer, CEO Elon Musk announced Wednesday, marking the first sale of the company’s purpose-built robotaxi to someone outside its own ride-hailing fleet.",
+   "url": "https://finance.yahoo.com/technology/articles/tesla-delivers-first-cybercab-private-204714439.html?.tsrc=rss",
+   "published": "2026-12-23T20:47:14+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "테슬라가 첫 번째 사이버캡을 일반 민간 고객에게 인도했다고 발표했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "a65fc40378b9876d",
@@ -45,9 +151,10 @@
    "tickers": [
     "PLTR"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "캐시 우드의 ARK 인베스트가 아처 에비에이션 주식을 추가 매수했다고 밝혔다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "9a1681b4a33f5404",
@@ -61,9 +168,10 @@
    "tickers": [
     "MU"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "마이크론 주식이 저렴한 밸류에이션 속에서도 향후 몇 년간 크게 상승할 수 있다는 전망을 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "23cde62c294d6827",
@@ -77,9 +185,10 @@
    "tickers": [
     "TSM"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "TSMC가 전망치 중단점에 도달하기 위해 12월 동안 약 17억 달러가 필요하다고 전했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "7d93f7f37d838927",
@@ -93,9 +202,10 @@
    "tickers": [
     "ASML"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "ASML의 중국 고객 비중이 시스템 매출의 23%를 차지했다고 전했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "0ce7c4d8afedb8b3",
@@ -109,9 +219,10 @@
    "tickers": [
     "NVDA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "엔비디아를 퇴사할 때 보유 주식과 보상, 퇴직연금 등을 어떻게 관리해야 할지 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "6e981088f35378f7",
@@ -125,9 +236,10 @@
    "tickers": [
     "AVGO"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 2
+   "summary_ko": [
+    "Erste 그룹은 브로드컴이 경쟁사보다 빠르게 성장하고 있다고 언급했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "2ad7e6f5edfa4dab",
@@ -141,9 +253,10 @@
    "tickers": [
     "NVDA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 2
+   "summary_ko": [
+    "트럼프가 칩 법안에 의문을 제기한 가운데 엔비디아 주가는 상승했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "cc46ed7d792bbfbf",
@@ -158,9 +271,10 @@
     "GOOGL",
     "META"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "VOX ETF의 절반 가량이 메타와 알파벳으로 구성되어 있다고 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "917577ff205dd222",
@@ -175,9 +289,10 @@
     "NFLX",
     "DIS"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 2
+   "summary_ko": [
+    "넷플릭스가 스트리밍을 넘어선 새로운 수익 요소를 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "12b86f15701f4431",
@@ -191,9 +306,10 @@
    "tickers": [
     "BAC"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 2
+   "summary_ko": [
+    "뱅크오브아메리카가 퀀티넘을 현재 성과 리더로 언급했다고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "ed33046128fc57a6",
@@ -208,9 +324,10 @@
     "BAC",
     "OKLO"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 2
+   "summary_ko": [
+    "뱅크오브아메리카가 오클로에 대한 의견을 조정하면서도 매수 의견은 유지했다고 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "a3a4ab75637ed0bc",
@@ -226,8 +343,10 @@
     "SMCI",
     "DELL"
    ],
-   "summary_ko": null,
-   "tone": null
+   "summary_ko": [
+    "트럼프의 무역 전쟁 경고 속에 슈퍼마이크로 주가가 상승했다고 보도했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "0d5247d6dfd5d1ed",
@@ -241,9 +360,10 @@
    "tickers": [
     "NVDA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "S&P는 엔비디아가 리더십 위험에 직면할 수 있다고 경고했다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "2cd143a22709b0ff",
@@ -257,9 +377,10 @@
    "tickers": [
     "ORCL"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "짐 크레이머가 오라클 주식 하락론자들에게 경고를 보냈다고 전했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "bca6c16ebcb536f9",
@@ -273,9 +394,10 @@
    "tickers": [
     "NVDA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "알티메터의 브래드 거스트너가 매각으로 가격이 낮아졌다고 언급했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "f4d048ad5b63f1a9",
@@ -289,9 +411,10 @@
    "tickers": [
     "BA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "보잉 주가가 지난 3년간 하락한 후 저평가되어 보인다고 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "5d87ec704a2b844c",
@@ -305,9 +428,10 @@
    "tickers": [
     "RDDT"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "애널리스트들의 우려를 반영해 레딧의 적정 가치 추정치가 하향 조정되었다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "270b140f84d3fe05",
@@ -321,9 +445,10 @@
    "tickers": [
     "MU"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "마이크론 테크놀로지가 대규모 매출과 순이익을 기록했다고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "a1dca7a63732c5fa",
@@ -337,9 +462,10 @@
    "tickers": [
     "COIN"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "코인베이스가 이더리움 보안을 보호하기 위해 얼라이언에 가입했다고 밝혔다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "d6e823d76ccee86b",
@@ -354,9 +480,10 @@
     "NVDA",
     "AMD"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "미즈호가 엔비디아 대신 AMD를 선택했다고 보도했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "8d8d5e2234d321ea",
@@ -370,9 +497,11 @@
    "tickers": [
     "TSLA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "테슬라가 첫 번째 사이버캡을 개인 소유자에게 인도했다고 밝혔다.",
+    "해당 차량의 정가는 2만 9,990달러이며 월 299달러의 자율주행 구독료가 포함된다고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "d6b5d603e4f1e040",
@@ -386,8 +515,10 @@
    "tickers": [
     "NVDA"
    ],
-   "summary_ko": null,
-   "tone": null
+   "summary_ko": [
+    "웰타워가 20%의 소득 성장을 바탕으로 연이은 최고가 마감을 기록했다고 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "296b1a7137b35f16",
@@ -401,9 +532,10 @@
    "tickers": [
     "AMZN"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 2
+   "summary_ko": [
+    "앤스로픽(ANT) 투자자들이 치열해진 AI 경쟁과 규제 불확실성 속에서 난관을 겪을 수 있다고 언급했다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "33c9ad05e193334e",
@@ -417,8 +549,10 @@
    "tickers": [
     "INTC"
    ],
-   "summary_ko": null,
-   "tone": null
+   "summary_ko": [
+    "인텔 주가가 작년 고점에서 크게 하락했으나 연초 대비로는 여전히 상승한 상태라고 언급했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "a022eeef2b896477",
@@ -432,8 +566,10 @@
    "tickers": [
     "NKE"
    ],
-   "summary_ko": null,
-   "tone": null
+   "summary_ko": [
+    "나이키가 여전히 좋은 기업이지만 주가 하락으로 인해 장기 보유자들에게 기회비용이 발생했다고 전했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "6dafe0db28a82619",
@@ -465,8 +601,10 @@
    "tickers": [
     "SMCI"
    ],
-   "summary_ko": null,
-   "tone": null
+   "summary_ko": [
+    "슈퍼마이크로컴퓨터 주가가 최근 급등했음에도 얇은 마진과 지배구조 의문 등으로 월스트리트는 신중하다고 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "7b40d9aec37a1a8d",
@@ -583,9 +721,10 @@
    "tickers": [
     "NVDA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "저스트너가 엔비디아에 다시 합류했다는 내용을 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "a6d9acbf71fc54ed",
@@ -804,8 +943,10 @@
    "tickers": [
     "MU"
    ],
-   "summary_ko": null,
-   "tone": null
+   "summary_ko": [
+    "중국 칩 법안으로 마이크론이 주요 수혜를 입을 수 있다는 주장을 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "b780d756e2a47ab3",
@@ -820,8 +961,11 @@
     "NVDA",
     "MU"
    ],
-   "summary_ko": null,
-   "tone": null
+   "summary_ko": [
+    "마이크론이 2026년에 급등하며 엔비디아를 앞섰다고 전했다.",
+    "마이크론의 AI 성장과 HBM 수요가 2027년까지 우위를 유지할 수 있을지 조명했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "ca142571de28e133",
@@ -69046,114 +69190,6 @@
    ],
    "summary_ko": [
     "일론 머스크의 칩 구매 발언 이후 삼성과 TSMC가 텍사스에 대규모 투자를 계획 중이라고 보도했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "d9274cc44deeb788",
-   "kind": "youtube",
-   "source": "Schwab Network",
-   "author": "Schwab Network",
-   "title": "ANT Taps Record High: Stock Shapes 2027 IPO Outlook, NDX Soon After Debut",
-   "excerpt": "As Anthropic (ANT) touches new all-time highs less than a month following its IPO, Willy Lee and Will Rhind discuss the outlook they see for the Claude parent company. Lee explains why investors are willing to pay a lofty premium as the company grows into its valuation. Rhind argues that Anthropic serving as a \"pure play\" AI stock adds to the bullish momentum. Both guests talk about Anthropic's incoming addition into the Nasdaq-100 (NDX) and how the public trading debut sets the stage for other key tech IPOs in 2027. ======== Schwab Network ======== Empowering every investor and trader, every market day. Subscribe to the Market Minute newsletter - Download the iOS app - Download the Amazon Fire Tv App - Watch on Sling - Watch on Vizio - Watch on DistroTV - Follow us on X – Follow us on Fac",
-   "url": "https://www.youtube.com/watch?v=D6aqmpwCa-E",
-   "published": "2026-12-16T21:00:06+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "앤스로픽이 상장 이후 사상 최고가를 기록하며 긍정적인 모멘텀을 보이고 있음을 다뤘다.",
-    "나스닥-100 지수 편입 및 2027년 기술주 IPO 전망에 대한 내용을 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "0dd65266d13cec06",
-   "kind": "youtube",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Up to half of AI companies could fail, ex-Cisco CEO says",
-   "excerpt": "John Chambers, Founder and CEO of JC2 Ventures and former Executive Chairman and CEO of Cisco, says as many as half of the companies in AI could fail over the next five years, even as the AI boom continues. He also says the test for CEOs in 2027 will be getting results out of AI, and that trust in AI companies is what's missing. These are his views, said on air, and were not checked here. Brian Sozzi, Executive Editor, Yahoo Finance, hosts. Brian Sozzi's full episode: Apple and Micron's $8.5 billion deal, Nvidia's slide and Anthropic's expected cash burn. Featuring John Chambers, Founder and CEO, JC2 Ventures, and former Executive Chairman and CEO, Cisco Brian Sozzi, Executive Editor, Yahoo Finance Watch the full episode: Timestamps 0:00 John Chambers's three big predictions for 2027 1:03 ",
-   "url": "https://www.youtube.com/watch?v=zg9Q9Pk3oyE",
-   "published": "2026-12-16T21:00:03+00:00",
-   "tickers": [
-    "NVDA",
-    "AAPL",
-    "MU"
-   ],
-   "summary_ko": [
-    "전직 시스코 CEO는 AI 붐 속에서도 향후 5년 내 AI 기업의 절반이 실패할 수 있다고 전망했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "52ec3d63bf23067e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Oracle Is Down 42% This Year Even After a 15% Rebound in the Past Week. What Will It Take to Get ORCL Stock Back to $125?",
-   "excerpt": "Oracle posted blowout cloud growth and a record backlog, yet its cash flow is deeply negative and a chipmaker may be bankrolling its customers. Can a rebound survive that tension, or is the stock still a bet on promises?",
-   "url": "https://247wallst.com/investing/2026/12/16/oracle-is-down-42-this-year-even-after-a-15-rebound-in-the-past-week-what-will-it-take-to-get-orcl-stock-back-to-125/?.tsrc=rss",
-   "published": "2026-12-16T20:57:47+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "오라클이 클라우드 성과에도 불구하고 현금 흐름과 고객 자금 조달 우려를 겪고 있다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "3cc0758be1339593",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "‘The Robust Growth Continues in Q1 2027,’ Says Broadcom CEO Hock Tan. The Stock Just Rose 4%, Extending a 17% One-Week Rally",
-   "excerpt": "Bank of America just dethroned NVIDIA as its favorite chip stock, and Broadcom is the one wearing the crown. But a quiet warning about further chip losses and one looming March date could decide whether the rally holds.",
-   "url": "https://247wallst.com/investing/2026/12/16/the-robust-growth-continues-in-q1-2027-says-broadcom-ceo-hock-tan-the-stock-just-rose-4-extending-a-17-one-week-rally/?.tsrc=rss",
-   "published": "2026-12-16T20:57:31+00:00",
-   "tickers": [
-    "NVDA",
-    "AVGO",
-    "BAC"
-   ],
-   "summary_ko": [
-    "브로드컴이 1분기에도 탄탄한 성장을 이어갈 것이라고 CEO가 밝혔으며 주가가 상승했다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "535af5985ca04364",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Pancreatic Cancer Precision Medicine Market Forecast to Grow from $712.47 Million (2025) to $2.88 Billion by 2034, Profiling AstraZeneca, Pfizer, Novartis & 5 Other Key Players",
-   "excerpt": "Genomic profiling, targeted therapies for KRAS, NRG1 and HER2 alterations, and liquid biopsy monitoring are expanding precision treatment options for a cancer with more than 510,000 new cases a year.Dublin, Dec. 16, 2026 (GLOBE NEWSWIRE) -- \"Pancreatic Cancer Precision Medicine Market Report by Therapeutic Approach, Diagnostic Technology, Countries and Companies Analysis 2026-2034\" has been added to ResearchAndMarkets.com's offering. Pancreatic Cancer Precision Medicine Market to Reach US$ 2.88",
-   "url": "https://finance.yahoo.com/healthcare/articles/pancreatic-cancer-precision-medicine-market-205700957.html?.tsrc=rss",
-   "published": "2026-12-16T20:57:00+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "summary_ko": [
-    "췌장암 정밀 의료 시장이 2034년까지 성장할 것이라는 전망을 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "ab0796ee08fe9a74",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Sandisk Surges 12% Alongside Micron’s Rally on an $8.5 Billion Apple Memory Deal, Even as the Stock Sits 17% Below Where It Was a Month Ago",
-   "excerpt": "Sandisk jumped on news it had no part in, yet the shares still trail where they stood a month ago. The real question is whether falling spot prices will break the contract pricing that bulls are counting on.",
-   "url": "https://247wallst.com/investing/2026/12/16/sandisk-surges-12-alongside-microns-rally-on-an-8-5-billion-apple-memory-deal-even-as-the-stock-sits-17-below-where-it-was-a-month-ago/?.tsrc=rss",
-   "published": "2026-12-16T20:56:49+00:00",
-   "tickers": [
-    "AAPL",
-    "MU"
-   ],
-   "summary_ko": [
-    "마이크론의 애플 메모리 계약 소식과 함께 샌디스크 주가도 급등했다고 전했다."
    ],
    "tone": "pos"
   }
