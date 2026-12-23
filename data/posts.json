@@ -1,6 +1,97 @@
 {
- "updated": "2026-12-23T09:00:58.555767+00:00",
+ "updated": "2026-12-23T09:30:33.702877+00:00",
  "posts": [
+  {
+   "id": "3bdb45584250de45",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
+   "excerpt": "Several key tech stocks are having a year end to remember.",
+   "url": "https://finance.yahoo.com/markets/article/google-meta-and-tesla-are-market-leaders-again-and-dan-niles-says-investors-may-have-to-chase-the-rally-093000177.html?.tsrc=rss",
+   "published": "2026-12-23T09:30:00+00:00",
+   "tickers": [
+    "TSLA",
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "구글, 메타, 테슬라 등이 다시 시장 주도주로 부상했다고 다뤘다.",
+    "댄 나일스는 투자자들이 상승 랠리를 뒤쫓아야 할 수도 있다고 언급했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "9f35c7fb749d56d1",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nvidia’s Jensen Huang Just Pledged to Do This in the New Year. Here’s What It Could Mean for the Stock Price.",
+   "excerpt": "Nvidia stock has dropped more than 20% in just a few weeks.",
+   "url": "https://www.fool.com/investing/2026/12/23/nvidia-s-jensen-huang-just-pledged-to-do-this-in-the-new-year-here-s-what-it-could-mean-for-the-stock-price/?.tsrc=rss",
+   "published": "2026-12-23T09:10:02+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아 주가가 몇 주 만에 20% 이상 하락했다고 다뤘다.",
+    "젠슨 황의 새해 공약이 주가에 미칠 의미를 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "f4086ce09308b36c",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Prosus shares rise after Tencent jumps on report of Intel AI chip commitments",
+   "excerpt": "Investing.com -- Shares of Prosus rose more than 2% Wednesday after Tencent Holdings stock jumped 4.6% on a Reuters report that Intel has won major purchase commitments for its new artificial intelligence chips in China. Prosus is the largest shareholder in Tencent, holding roughly a 22%–23% stake.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/prosus-shares-rise-tencent-jumps-090817123.html?.tsrc=rss",
+   "published": "2026-12-23T09:08:17+00:00",
+   "tickers": [
+    "INTC"
+   ],
+   "summary_ko": [
+    "텐센트 주가가 인텔의 AI 칩 구매 약정 보도 이후 상승했다고 전했다.",
+    "텐센트의 최대 주주인 프로서스 주가도 동반 상승했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "2284d4583f335f7d",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Netflix Stock Has Lost About a Third of Its Value in 2026. Here's Where I Think It Finishes 2027.",
+   "excerpt": "The streaming giant could grow earnings at an impressive rate next year (excluding a one-time gain in 2026) and still recoup only a fraction of this year's losses.",
+   "url": "https://www.fool.com/investing/2026/12/23/netflix-stock-has-lost-about-a-third-of-its-value-in-2026-here-s-where-i-think-it-finishes-2027/?.tsrc=rss",
+   "published": "2026-12-23T09:07:01+00:00",
+   "tickers": [
+    "NFLX"
+   ],
+   "summary_ko": [
+    "넷플릭스 주가가 2026년에 가치의 약 3분의 1을 잃었다고 언급했다.",
+    "내년 순이익이 상당한 속도로 성장할 수 있다고 전망했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "767ce2a8067b6920",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Micron Has Said It Will “Distribute 100% of Free Cash Flow,” per Jim Lebenthal. So Why Call Its Buyback Opportunistic?",
+   "excerpt": "Key TakeawaysMicron Technology (MU) increased its share repurchase authorization by $36 billion on Dec. 17, yet its stock fell 6.",
+   "url": "https://www.tikr.com/blog/micron-has-said-it-will-distribute-100-of-free-cash-flow-per-jim-lebenthal-so-why-call-its-buyback-opportunistic?ref=yahoofinance&tlnk=yf-261223-j25rc3vr&.tsrc=rss",
+   "published": "2026-12-23T08:40:51+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "마이크론이 잉여현금흐름의 100%를 배분하겠다고 밝혔음을 전했다.",
+    "자사주 매입 승인 확대에도 불구하고 주가가 하락한 점을 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "c73c774c22be4c28",
    "kind": "news",
@@ -535,6 +626,24 @@
    "tone": "pos"
   },
   {
+   "id": "ce8c00d2a0c62b96",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Anthropic and OpenAI “Don’t Have the Balance Sheets to Withstand a Price War,” per Steve Eisman. That’s Great News for Alphabet",
+   "excerpt": "Key Takeaways“Big Short” investor Steve Eisman says Anthropic and OpenAI can’t survive a price war because they lose money, and Google is already undercutting them. Anthropic’s operating loss shrank to 4% of revenue in the first nine months of 2026, but it has about $901 billion of commitments to cover.",
+   "url": "https://www.tikr.com/blog/anthropic-and-openai-dont-have-the-balance-sheets-to-withstand-a-price-war-per-steve-eisman-thats-great-news-for-alphabet?ref=yahoofinance&tlnk=yf-261223-2gj6h2wf&.tsrc=rss",
+   "published": "2026-12-23T04:52:02+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "스티브 아이즈먼은 앤트로픽과 오픈아이가 가격 경쟁을 견딜 재무구조가 아니라고 주장했다.",
+    "구글이 이미 이들을 저렴한 가격으로 압박하고 있으며 이는 알파벳에 호재라고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
    "id": "c961bf8c81d5cdc5",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -549,6 +658,23 @@
    "summary_ko": [
     "모더나가 개인 맞춤형 암 백신의 규제 승인 기대를 바탕으로 S&P 500 상위 종목 급등세를 보이고 있다고 다뤘다.",
     "2026년 주가 상승률이 700%를 넘어서며 테슬라의 2020년 이후 최대 연간 상승 기록에 근접했다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "4e10ff890996aa01",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Piper Sandler Raises Its Tesla Target to $490. Is It Still Too Low?",
+   "excerpt": "Key TakeawaysPiper Sandler raised its Tesla price target to $490 from $475 on Dec. 22 and kept its Overweight rating.",
+   "url": "https://www.tikr.com/blog/piper-sandler-raises-its-tesla-target-to-490-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261223-xp2wjffm&.tsrc=rss",
+   "published": "2026-12-23T04:37:39+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "파이퍼 샌들러가 테슬라의 목표주가를 상향 조정했다고 다뤘다."
    ],
    "tone": "pos"
   },
@@ -783,6 +909,24 @@
    ],
    "summary_ko": [
     "2027년을 대비해 주목할 만한 7개의 주식을 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "14c3068af6131396",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Is Robinhood Markets Stock Underperforming the Dow?",
+   "excerpt": "While Robinhood Markets has lagged behind the Dow over the past year, analysts remain bullish about the stock’s prospects.",
+   "url": "https://www.barchart.com/story/news/9405314/is-robinhood-markets-stock-underperforming-the-dow?.tsrc=rss",
+   "published": "2026-12-23T02:56:41+00:00",
+   "tickers": [
+    "HOOD"
+   ],
+   "summary_ko": [
+    "로빈후드 마켓이 지난해 동안 다우지수에 비해 부진한 모습을 보였다고 다뤘다.",
+    "그럼에도 분석가들은 이 종목의 전망에 대해 여전히 낙관적이라고 전했다."
    ],
    "tone": "pos"
   },
@@ -72475,162 +72619,6 @@
    ],
    "summary_ko": [
     "제프리스는 나이키에 대한 매수 의견과 60달러 목표주가를 유지했다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "7a7206bf673adef0",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Why Broadcom Is a Top AI Stock for 2027",
-   "excerpt": "Broadcom just hiked its dividend by 11% amid surging AI chip demand.",
-   "url": "https://www.fool.com/investing/2026/12/16/why-broadcom-is-a-top-ai-stock-for-2027/?.tsrc=rss",
-   "published": "2026-12-16T09:26:01+00:00",
-   "tickers": [
-    "AVGO"
-   ],
-   "summary_ko": [
-    "브로드컴이 AI 칩 수요 증가에 힘입어 배당금을 11% 인상했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "1ead1cdd9027317b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Joby Aviation (JOBY) Dubai Air Taxi Debut Puts A Pricey Narrative In Focus",
-   "excerpt": "Joby Aviation (JOBY) just moved its electric air taxi concept into real-world service trials, flying piloted eVTOL aircraft between new vertiports at Dubai International Airport and Dubai Marina. Despite this operational milestone in Dubai, Joby Aviation’s share price has been under heavy pressure, with the stock down 33.27% over the past 30 days and 44.24% over 90 days, while the 1-year total shareholder return has fallen 75.91%. This suggests that enthusiasm around its long-term air...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/joby-aviation-joby-dubai-air-091117108.html?.tsrc=rss",
-   "published": "2026-12-16T09:11:17+00:00",
-   "tickers": [
-    "JOBY"
-   ],
-   "summary_ko": [
-    "조비 에비에이션은 두바이에서 유인 전기 에어택시 실증 비행을 시작하며 운영 마일스톤을 달성했다고 전했다.",
-    "다만 이러한 진전에도 불구하고 최근 주가는 큰 하락 압력을 받았다고 언급했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "7fd3e2aab863fc9a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Rigetti Computing (RGTI) Is Up 7.1% What's Changed After Quantum Funding Deal",
-   "excerpt": "Rigetti Computing reported that its Cepheus-1 108 qubit processor achieved 99.5% accuracy on a key two-qubit gate and secured a research funding agreement with the U.S. Department of Commerce for up to US$100 million focused on chip design, cooling, and manufacturing improvements. This combination of higher gate fidelity and sizeable government-backed funding points to Rigetti’s focus on turning lab-grade quantum hardware into more commercially relevant systems and services. We will examine...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/rigetti-computing-rgti-7-1-091116526.html?.tsrc=rss",
-   "published": "2026-12-16T09:11:16+00:00",
-   "tickers": [
-    "RGTI"
-   ],
-   "summary_ko": [
-    "리게티 컴퓨팅은 108큐비트 프로세서의 높은 정확도를 달성하고 미국 상무부와 연구 자금 지원 협약을 맺었다고 밝혔다.",
-    "양자 하드웨어를 상용 시스템으로 전환하려는 노력을 다루며 주가가 상승했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "7d09640215c5caa5",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Snowflake (SNOW) Moves Into UAE Sovereign Data With New AI Cloud Pact",
-   "excerpt": "Snowflake (NYSE:SNOW) signed a memorandum of understanding with UAE based Core42 to explore sovereign enabled data solutions. The collaboration targets data platforms that keep sensitive information within the United Arab Emirates for public sector and regulated entities. The MoU is aligned with the UAE National AI Strategy and focuses on enabling local AI use cases in areas such as finance and healthcare. The Snowflake and Core42 sovereign data initiative in the UAE is important, but it...",
-   "url": "https://finance.yahoo.com/technology/ai/articles/snowflake-snow-moves-uae-sovereign-090939355.html?.tsrc=rss",
-   "published": "2026-12-16T09:09:39+00:00",
-   "tickers": [
-    "SNOW"
-   ],
-   "summary_ko": [
-    "스노우플레이크는 UAE의 코어42와 양해각서를 체결하고 공공 부문 등을 위한 주권 데이터 솔루션을 모색한다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "077037d4101f082d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Amazon expands 30-minute delivery service to 300 US locations",
-   "excerpt": "The expanded footprint covers major metropolitan areas including Los Angeles, Chicago, Houston, Miami, Washington, DC, and Nashville.",
-   "url": "https://www.retail-insight-network.com/news/amazon-30-minute-delivery-300-us-locations/?.tsrc=rss",
-   "published": "2026-12-16T09:07:51+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "아마존이 30분 배송 서비스를 미국 내 300개 지역으로 확대했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "2bb2ee643b6e7387",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Microsoft Stock Has Finished Lower in Only 10 Calendar Years. With 2026 Set to Be the 11th, History Says What Usually Came Next.",
-   "excerpt": "This year's loss looks a lot more like 2010's than 2022's, and what followed those two years was very different.",
-   "url": "https://www.fool.com/investing/2026/12/16/microsoft-stock-has-finished-lower-in-only-10-calendar-years-with-2026-set-to-be-the-11th-history-says-what-usually-came-next/?.tsrc=rss",
-   "published": "2026-12-16T09:07:02+00:00",
-   "tickers": [
-    "MSFT"
-   ],
-   "summary_ko": [
-    "마이크로소프트 주가는 캘린더 연도 기준으로 하락 마감한 해가 드물다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "7402d901197bc724",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Opinion: Fast Custom Chips “Could Be Very Bad for TSMC,” per a Podcast Guest. Its Moat Rests on Slow Design",
-   "excerpt": "Key TakeawaysTaiwan Semiconductor Manufacturing (TSM) could face long-term pricing pressure from faster AI-designed custom chips, according to Square Tower COO Daniel Painter. Broadcom (AVGO) reported $22.",
-   "url": "https://www.tikr.com/blog/opinion-fast-custom-chips-could-be-very-bad-for-tsmc-per-a-podcast-guest-its-moat-rests-on-slow-design?ref=yahoofinance&tlnk=yf-261216-hmqvghvc&.tsrc=rss",
-   "published": "2026-12-16T09:03:45+00:00",
-   "tickers": [
-    "AVGO",
-    "TSM"
-   ],
-   "summary_ko": [
-    "빠른 맞춤형 칩이 TSMC에 부정적일 수 있다는 주장을 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "1bc52471518c031a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Google Unveils New Flow Agent to Expand AI Video Creation",
-   "excerpt": "The new feature allows users to create and edit AI-generated videos lasting up to 60 seconds.",
-   "url": "https://finance.yahoo.com/technology/ai/articles/google-unveils-flow-agent-expand-090126699.html?.tsrc=rss",
-   "published": "2026-12-16T09:01:26+00:00",
-   "tickers": [
-    "GOOGL"
-   ],
-   "summary_ko": [
-    "구글이 AI 동영상 제작 기능을 확장하기 위해 새로운 플로우 에이전트를 공개했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "3f733bfbbed5a4b0",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Walmart's Myntra Wins Court Relief in $535 Million India Case",
-   "excerpt": "An Indian court temporarily halts proceedings over alleged violations of foreign investment rules.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/walmarts-myntra-wins-court-relief-090101385.html?.tsrc=rss",
-   "published": "2026-12-16T09:01:01+00:00",
-   "tickers": [
-    "WMT"
-   ],
-   "summary_ko": [
-    "월마트의 민트라가 인도 법원 소송에서 일시적인 구제를 받았다."
    ],
    "tone": "pos"
   }
