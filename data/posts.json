@@ -1,6 +1,75 @@
 {
- "updated": "2026-12-24T06:30:36.641400+00:00",
+ "updated": "2026-12-24T07:00:39.815139+00:00",
  "posts": [
+  {
+   "id": "1f763b735777c7e4",
+   "kind": "youtube",
+   "source": "Bloomberg Television",
+   "author": "Bloomberg Television",
+   "title": "US and China Play Truce or Dare With Chips and Rare Earths",
+   "excerpt": "Insight with Haslinda Amin, a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter. The show features prominent leaders spanning the worlds of business, finance, politics and culture. Chapters: 00:00:00 - Insight with Haslinda Amin Begins 00:01:12 - US says trade truce with China extended by six months 00:03:44 - China's WTO complaints over US chip export restrictions 00:05:44 - China's rare earth leverage and potential retaliation 00:07:25 - Rhodium Group's Ben Reynolds on Trump's limited options to block chip restrictions 00:09:12 - Georgetown University Law Center Professor Jennifer Hillman on US-China trade truce 00:11:52 - Hillman on implications of US chip restrictions for ASML 00:13:45 - Reynolds ",
+   "url": "https://www.youtube.com/watch?v=4MzYvCuDUUQ",
+   "published": "2026-12-24T06:58:26+00:00",
+   "tickers": [
+    "ASML"
+   ],
+   "summary_ko": [
+    "미·중 간 반도체 및 희토류 관련 무역 휴전 연장과 규제 문제를 다뤘다.",
+    "ASML에 미치는 반도체 규제 영향 등을 분석했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "bb73c1b73b0625bb",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "1 Number Tells Me Alphabet's Stock Has Never Been This Cheap Before. But There's a Catch.",
+   "excerpt": "Selecting the right valuation metric is key.",
+   "url": "https://www.fool.com/investing/2026/12/24/1-number-tells-me-alphabets-stock-has-never-been-this-cheap-before-but-there-s-a-catch/?.tsrc=rss",
+   "published": "2026-12-24T06:49:02+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "알파벳 주식이 역대 가장 저렴하다는 지표와 함께 유의할 점을 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "c7e8424407bfb01c",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "4 Reasons Netflix Could Be a Big Winner in 2027",
+   "excerpt": "The streaming stock has tumbled in 2026, but it could be poised for a comeback next year.",
+   "url": "https://www.fool.com/investing/2026/12/24/4-reasons-netflix-could-be-a-big-winner-in-2027/?.tsrc=rss",
+   "published": "2026-12-24T06:49:02+00:00",
+   "tickers": [
+    "NFLX"
+   ],
+   "summary_ko": [
+    "넷플릭스 주가가 2026년에 하락했으나 내년에 반등할 수 있는 4가지 이유를 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "475a82977b005292",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "AI Billionaire Winners And Losers Of 2026: Musk, Bezos, Dell Add Over $520B, But Ellison Loses A Third Of His Fortune",
+   "excerpt": "The trio’s net worth increased about 50% each in 2026, according to Bloomberg.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/musk-bezos-dell-ellison-ai-billionaire-winner-loser-2026-net-worth/cNdkknZRa7Z?.tsrc=rss",
+   "published": "2026-12-24T06:19:38+00:00",
+   "tickers": [
+    "DELL"
+   ],
+   "summary_ko": [
+    "2026년 블룸버그 집계를 바탕으로 AI 억만장자들의 자산 증감 현황을 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "9f5f1143044e52f1",
    "kind": "youtube",
@@ -18,6 +87,25 @@
     "전문가들은 이것이 중국과 동맹국 및 ASML에 미칠 영향을 분석했다고 전했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "dcf92b5c6fc8c18f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Advanced Micro Devices (AMD) Gets A New AI Software Edge With GPT Ada",
+   "excerpt": "OpenAI's new GPT-Ada model is reported to improve the efficiency of Advanced Micro Devices (NasdaqGS:AMD) chips for AI workloads. The software release narrows the historical gap between AMD and Nvidia in AI tooling used to run large language models. Enterprise and data center customers now have a new way to deploy AI models on AMD hardware without changing existing AI architectures. GPT-Ada support for AMD hardware is only part of the story, since investors still need to weigh broader AI...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-gets-060958466.html?.tsrc=rss",
+   "published": "2026-12-24T06:09:58+00:00",
+   "tickers": [
+    "NVDA",
+    "AMD"
+   ],
+   "summary_ko": [
+    "오픈AI의 GPT-Ada 모델이 AMD 칩의 AI 효율성을 개선할 것이라고 다뤘다.",
+    "이번 소프트웨어로 AMD와 엔비디아 간의 AI 도구 격차가 좁혀졌다고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "e8aa3902157e5c1a",
@@ -67791,44 +67879,6 @@
     "이번 계약으로 실제 수요를 시험할 수 있는 레퍼런스 고객을 확보했다고 다뤘다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "6d6d73a724bea3c2",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "The $440 Billion Threat Faced by Microsoft, Amazon and Google: Elizabeth Warren’s AI Data Center Tax",
-   "excerpt": "Key TakeawaysSen. Elizabeth Warren’s bill would tax large AI data centers 10 or 20 cents per kilowatt-hour, raising more than $440 billion over 10 years, per the Yale Budget Lab.",
-   "url": "https://www.tikr.com/blog/the-440-billion-threat-faced-by-microsoft-amazon-and-google-elizabeth-warrens-ai-data-center-tax?ref=yahoofinance&tlnk=yf-261217-gh8m366p&.tsrc=rss",
-   "published": "2026-12-17T06:49:41+00:00",
-   "tickers": [
-    "MSFT",
-    "GOOGL",
-    "AMZN"
-   ],
-   "summary_ko": [
-    "엘리자베스 워런 상원의원이 대형 AI 데이터센터에 전력당 세금을 부과하는 법안을 발의했다고 다뤘다.",
-    "해당 법안은 10년간 4,400억 달러 이상을 모금할 것으로 예상된다고 언급했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "7c208bc6a5d60a00",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027.",
-   "excerpt": "The chipmaker's stock has crashed by more than 40% seven times before, and its recoveries took anywhere from three months to more than eight years.",
-   "url": "https://www.fool.com/investing/2026/12/17/nvidia-stock-is-down-49-from-its-high-history-suggests-a-usd5-000-investment-made-now-could-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
-   "published": "2026-12-17T06:42:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 주가는 고점 대비 49% 하락했다고 다뤘다.",
-    "과거 주가 급락 사례와 회복 기간을 다뤘다."
-   ],
-   "tone": "neu"
   }
  ]
 }
