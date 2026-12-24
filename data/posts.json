@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-24T05:30:33.631601+00:00",
+ "updated": "2026-12-24T06:00:41.759691+00:00",
  "posts": [
+  {
+   "id": "e8aa3902157e5c1a",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Costco's Membership Fee Growth Just Slowed Sharply. Should Investors Worry?",
+   "excerpt": "Membership fees grew -- just not as quickly as before.",
+   "url": "https://www.fool.com/investing/2026/12/24/costco-membership-fee-growth-just-slowed-sharply-should-investors-worry/?.tsrc=rss",
+   "published": "2026-12-24T05:50:02+00:00",
+   "tickers": [
+    "COST"
+   ],
+   "summary_ko": [
+    "코스트코의 멤버십 수수료 성장이 이전보다 둔화되었다고 다뤘다.",
+    "투자자들이 이를 우려해야 하는지 여부에 대해 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "5d80228daac08307",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Doba Launches Direct Amazon Listing With ASIN Matching and AI-Assisted Listing Optimization",
+   "excerpt": "Amazon sellers can now source from Doba's U.S. supply network, list products and fulfill orders from one platformLEHI, Utah, Dec. 24, 2026 (GLOBE NEWSWIRE) -- Doba, an AI-powered, U.S.-focused dropshipping operations platform, today launched direct product listing for Amazon. Sellers can now match Doba products to existing Amazon listings or create new listings and optimize them with AI, then manage inventory and order fulfillment from the same platform. Independent sellers account for more than",
+   "url": "https://finance.yahoo.com/small-business/articles/doba-launches-direct-amazon-listing-053900114.html?.tsrc=rss",
+   "published": "2026-12-24T05:39:00+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "summary_ko": [
+    "도바가 아마존 직접 상품 등록 기능을 출시했다고 밝혔다.",
+    "판매자들이 ASIN 매칭과 AI 최적화 기능을 활용할 수 있게 되었다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "0f1ccb2891f46d6d",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "AAPL Stock Heads For 4th Year Of Gains: Yorkville Ives Calls Apple A ‘Toll Collector’ On The ‘AI Highway’, Sees 17% Upside",
+   "excerpt": "AI monetization, strong iPhone demand and U.S. manufacturing investments support Apple’s growth.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/aapl-stock-fourth-year--gains-yorkville-ives-bulis-apple-siri-ai-iphone/cNdkS59Ra70?.tsrc=rss",
+   "published": "2026-12-24T05:22:47+00:00",
+   "tickers": [
+    "AAPL"
+   ],
+   "summary_ko": [
+    "애플이 4년 연속 상승세를 향해 가고 있다고 전했다.",
+    "요크빌 아이브스가 애플을 AI 고속도로의 톨게이트에 비유하며 상승 여력을 전망했다고 밝혔다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "4ccbe830f279bd1e",
    "kind": "news",
@@ -693,6 +747,25 @@
     "자동차 제조사들이 전기차 인센티브를 대폭 축소하고 있다고 전했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "6e19b7d54c695b0f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Jim Cramer Says ‘Get Out of Nvidia, Get Out of Micron’ and Own SpaceX Instead. What That Means If Your Portfolio Is Full of AI Chip Stocks.",
+   "excerpt": "Cramer says to swap AI chip stocks for SpaceX, but its heavy spending and Musk's 2027 unlock are the risks to keep in mind.",
+   "url": "https://www.barchart.com/story/news/9420404/jim-cramer-says-get-out-of-nvidia-get-out-of-micron-and-own-spacex-instead-what-that-means-if-your-portfolio-is-full-of-ai-chip-stocks?.tsrc=rss",
+   "published": "2026-12-23T23:16:42+00:00",
+   "tickers": [
+    "NVDA",
+    "MU"
+   ],
+   "summary_ko": [
+    "짐 크레이머가 AI 반도체 주식에서 벗어나 스페이스엑스를 보유하라고 주장했다.",
+    "다만 스페이스엑스의 막대한 지출과 리스크도 함께 언급했다고 전했다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "ecf239b8b648fc9a",
@@ -67806,96 +67879,6 @@
    "summary_ko": [
     "블룸버그는 앤스로픽이 엔비디아 칩을 구매하기 위해 170억 달러를 조달하려 한다고 전했다.",
     "또한 엔비디아 칩 관련 청문회를 앞두고 루트닉이 공격적인 태도를 취했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "aa36fc7a9fc351ea",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia chip deal beneficiaries: TSMC, SK Hynix and memory suppliers",
-   "excerpt": "Investing.com -- Bloomberg reported that Anthropic was seeking to raise $17 billion to buy more Nvidia chips. While the report entails a financing arrangement, not a purchase order sent to TSMC, every Nvidia GPU Anthropic buys starts as a wafer at Taiwan Semiconductor ADR (TSM). If the deal closes, it adds to the demand that TSMC’s advanced-node capacity already serves.",
-   "url": "https://finance.yahoo.com/technology/articles/nvidia-chip-deal-beneficiaries-tsmc-055158994.html?.tsrc=rss",
-   "published": "2026-12-17T05:51:58+00:00",
-   "tickers": [
-    "NVDA",
-    "TSM"
-   ],
-   "summary_ko": [
-    "앤트로픽이 엔비디아 칩 구매를 위해 자금 조달을 추진 중이라고 다뤘다.",
-    "해당 거래가 성사되면 TSMC 등의 수요로 이어진다고 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "e870a8692b4aa449",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "$200 Million Nvidia Chip Heist: California Police Recover Two Stolen Trailers, FBI Probes National Security Risks",
-   "excerpt": "California authorities have recovered more than $200 million worth of stolen Nvidia Corp. (NASDAQ:NVDA) chips after intercepting a stolen truck trailer and locating a second one. Police Recover Two Stolen Trailers Carrying Nvidia Chips Officers in Ontario, Calif. stopped a stolen tractor-trailer on a freeway Dec. 9 after responding to a theft report, the Fontana Police Department said in a statement Tuesday. Police arrested the driver, 25-year-old Amrinder Singh and recovered the truck, trailer",
-   "url": "https://finance.yahoo.com/technology/articles/200-million-nvidia-chip-heist-054800537.html?.tsrc=rss",
-   "published": "2026-12-17T05:48:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "캘리포니아 경찰이 도난당한 2억 달러 상당의 엔비디아 칩을 회수했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "8aca6a12d00cedcf",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Amazon Sets $1 Trillion Revenue Target For AWS — CEO Calls Potential Curbs On Open-Weight Models ‘A Significant Mistake’",
-   "excerpt": "AWS and retail could be two $1 trillion annual revenue businesses, Andy Jassy said in a podcast.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/amazon-sets-1-trillion-revenue-target-for-aws-ceo-calls-potential-curbs-on-open-weight-models-a-significant-mistake/cNdcdqsRacV?.tsrc=rss",
-   "published": "2026-12-17T05:47:10+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "아마존 CEO는 AWS와 소매 부문이 각각 연간 1조 달러 매출을 올릴 수 있다고 언급했다.",
-    "오픈웨이트 모델에 대한 규제는 큰 실수가 될 것이라고 주장했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "1425dfec2bbaed6a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Anthropic in talks to buy $17 bln Nvidia chips- Bloomberg",
-   "excerpt": "Investing.com-- Anthropic is in talks with lenders to raise $17 billion to buy advanced artificial intelligence chips from Nvidia, Bloomberg reported on Wednesday, citing people familiar with the matter.",
-   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-talks-buy-17-bln-054520701.html?.tsrc=rss",
-   "published": "2026-12-17T05:45:20+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "앤트로픽이 엔비디아의 첨단 AI 칩을 구매하기 위해 17억 달러 조달을 논의 중이라고 보도됐다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "ad79a1c567e7820f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Are Chip Stocks Near a Bottom? Bank of America Lists 3 Things That Must Happen",
-   "excerpt": "Chip stocks are moving about 4% a day as the Nvidia probe and Fed rate hikes rattle the SOX index ahead of Micron earnings.",
-   "url": "https://beincrypto.com/chip-stocks-swing-bofa-sees-downside/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-   "published": "2026-12-17T05:38:54+00:00",
-   "tickers": [
-    "NVDA",
-    "MU",
-    "BAC"
-   ],
-   "summary_ko": [
-    "뱅크오브아메리카는 반도체 주식이 바닥에 근접했는지 판단하기 위한 세 가지 조건을 제시했다."
    ],
    "tone": "neu"
   }
