@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:00:57.122618+00:00",
+ "updated": "2026-12-24T08:30:33.599696+00:00",
  "trends": [
   {
    "ticker": "PANW",
@@ -79,13 +79,6 @@
    "ratio": 1.22
   },
   {
-   "ticker": "AMZN",
-   "name_ko": "아마존",
-   "mentions_24h": 62,
-   "mentions_prev_24h": 61,
-   "ratio": 1.02
-  },
-  {
    "ticker": "UBER",
    "name_ko": "우버",
    "mentions_24h": 10,
@@ -156,18 +149,25 @@
    "ratio": 1.0
   },
   {
-   "ticker": "TSLA",
-   "name_ko": "테슬라",
-   "mentions_24h": 33,
-   "mentions_prev_24h": 36,
-   "ratio": 0.92
+   "ticker": "AMZN",
+   "name_ko": "아마존",
+   "mentions_24h": 61,
+   "mentions_prev_24h": 62,
+   "ratio": 0.98
   },
   {
    "ticker": "AAPL",
    "name_ko": "애플",
    "mentions_24h": 18,
-   "mentions_prev_24h": 20,
-   "ratio": 0.9
+   "mentions_prev_24h": 19,
+   "ratio": 0.95
+  },
+  {
+   "ticker": "TSLA",
+   "name_ko": "테슬라",
+   "mentions_24h": 33,
+   "mentions_prev_24h": 36,
+   "ratio": 0.92
   },
   {
    "ticker": "HOOD",
@@ -194,8 +194,8 @@
    "ticker": "MSFT",
    "name_ko": "마이크로소프트",
    "mentions_24h": 27,
-   "mentions_prev_24h": 32,
-   "ratio": 0.84
+   "mentions_prev_24h": 31,
+   "ratio": 0.87
   },
   {
    "ticker": "PFE",
