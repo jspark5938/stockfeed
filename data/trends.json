@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:00:39.821335+00:00",
+ "updated": "2026-12-24T23:30:33.631679+00:00",
  "trends": [
   {
    "ticker": "SHOP",
@@ -156,18 +156,18 @@
    "ratio": 1.0
   },
   {
-   "ticker": "TSLA",
-   "name_ko": "테슬라",
-   "mentions_24h": 35,
-   "mentions_prev_24h": 38,
-   "ratio": 0.92
-  },
-  {
    "ticker": "LLY",
    "name_ko": "일라이릴리",
    "mentions_24h": 6,
    "mentions_prev_24h": 7,
    "ratio": 0.86
+  },
+  {
+   "ticker": "TSLA",
+   "name_ko": "테슬라",
+   "mentions_24h": 33,
+   "mentions_prev_24h": 40,
+   "ratio": 0.82
   },
   {
    "ticker": "PANW",
@@ -180,8 +180,8 @@
    "ticker": "GOOGL",
    "name_ko": "알파벳(구글)",
    "mentions_24h": 28,
-   "mentions_prev_24h": 37,
-   "ratio": 0.76
+   "mentions_prev_24h": 36,
+   "ratio": 0.78
   },
   {
    "ticker": "SOFI",
@@ -189,20 +189,6 @@
    "mentions_24h": 3,
    "mentions_prev_24h": 4,
    "ratio": 0.75
-  },
-  {
-   "ticker": "NVDA",
-   "name_ko": "엔비디아",
-   "mentions_24h": 97,
-   "mentions_prev_24h": 131,
-   "ratio": 0.74
-  },
-  {
-   "ticker": "MU",
-   "name_ko": "마이크론",
-   "mentions_24h": 31,
-   "mentions_prev_24h": 42,
-   "ratio": 0.74
   },
   {
    "ticker": "META",
@@ -226,6 +212,20 @@
    "ratio": 0.7
   },
   {
+   "ticker": "NVDA",
+   "name_ko": "엔비디아",
+   "mentions_24h": 92,
+   "mentions_prev_24h": 136,
+   "ratio": 0.68
+  },
+  {
+   "ticker": "MU",
+   "name_ko": "마이크론",
+   "mentions_24h": 29,
+   "mentions_prev_24h": 44,
+   "ratio": 0.66
+  },
+  {
    "ticker": "NFLX",
    "name_ko": "넷플릭스",
    "mentions_24h": 7,
@@ -236,8 +236,8 @@
    "ticker": "AMZN",
    "name_ko": "아마존",
    "mentions_24h": 40,
-   "mentions_prev_24h": 64,
-   "ratio": 0.62
+   "mentions_prev_24h": 63,
+   "ratio": 0.63
   },
   {
    "ticker": "UBER",
@@ -296,18 +296,18 @@
    "ratio": 0.4
   },
   {
+   "ticker": "INTC",
+   "name_ko": "인텔",
+   "mentions_24h": 6,
+   "mentions_prev_24h": 15,
+   "ratio": 0.4
+  },
+  {
    "ticker": "RIVN",
    "name_ko": "리비안",
    "mentions_24h": 2,
    "mentions_prev_24h": 5,
    "ratio": 0.4
-  },
-  {
-   "ticker": "INTC",
-   "name_ko": "인텔",
-   "mentions_24h": 6,
-   "mentions_prev_24h": 16,
-   "ratio": 0.38
   },
   {
    "ticker": "PLTR",
@@ -327,8 +327,8 @@
    "ticker": "BAC",
    "name_ko": "뱅크오브아메리카",
    "mentions_24h": 3,
-   "mentions_prev_24h": 15,
-   "ratio": 0.2
+   "mentions_prev_24h": 14,
+   "ratio": 0.21
   }
  ]
 }
