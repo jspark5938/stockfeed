@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-24T01:00:39.810097+00:00",
+ "updated": "2026-12-24T01:26:42.253570+00:00",
  "posts": [
+  {
+   "id": "52fbebcba5cdaed0",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Jeep-maker price hike sends big signal to Micron, SanDisk stocks",
+   "excerpt": "An unexpected Detroit squeeze just backed chip bulls.",
+   "url": "https://www.thestreet.com/investing/stocks/jeep-maker-price-hike-sends-big-signal-to-micron-sandisk-stocks?.tsrc=rss",
+   "published": "2026-12-24T01:03:00+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "지프 제조사의 가격 인상이 마이크론과 샌디스크 주식에 중요한 신호를 보냈다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "da1823fb0711bd14",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "PGi Partners with Denodo and Tableau to Tackle AI Agent Adoption and Data Governance Challenges in Manufacturing",
+   "excerpt": "For manufacturers adopting AI agents, the key bottleneck is often not model capability but the underlying data governance. PGi (Perform Global Inc.), an enterprise AI operations partner, hosted the Manufacturing AI Agent Governance Seminar at the Sheraton Hsinchu Hotel, inviting BSI, Denodo and Tableau, from Salesforce, to share how manufacturers can put AI and data governance into practice. The event brought together 32 executives from key segments of the manufacturing supply chain, including s",
+   "url": "https://finance.yahoo.com/technology/ai/articles/pgi-partners-denodo-tableau-tackle-010000084.html?.tsrc=rss",
+   "published": "2026-12-24T01:00:00+00:00",
+   "tickers": [
+    "CRM"
+   ],
+   "summary_ko": [
+    "PGi가 제조업의 AI 에이전트 도입과 데이터 거버넌스 과제를 다루기 위해 파트너십을 맺었다고 전했다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "be0b93793083e84c",
    "kind": "news",
@@ -1866,6 +1900,24 @@
     "에어비앤비와 파이브빌로우의 사업 규모와 매장 수를 비교했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "5f2af50c95bafa03",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Amazon Just Signed a 20-Year Nuclear Power Deal. Its Bet on 12 Mini Reactors Is Even More Interesting.",
+   "excerpt": "Amazon's 20-year nuclear power deal addresses near-term electricity needs, but its investment in 12 small modular reactors could unlock long-term AWS growth and provide a second source of returns.",
+   "url": "https://www.barchart.com/story/news/9417417/amazon-just-signed-a-20-year-nuclear-power-deal-its-bet-on-12-mini-reactors-is-even-more-interesting?.tsrc=rss",
+   "published": "2026-12-23T19:19:28+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "summary_ko": [
+    "아마존이 20년짜리 원자력 발전 계약을 체결했다고 전했다.",
+    "소형 원자로 12기 투자가 장기적인 AWS 성장을 이끌 수 있다고 전망했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "53df75ca585b6d79",
@@ -68489,57 +68541,6 @@
     "한 전략가는 엔비디아가 아닌 애플이 크리스마스 이전 나스닥 100의 하락을 유발할 수 있다고 경고했다."
    ],
    "tone": "neg"
-  },
-  {
-   "id": "c1c29c5cdb2afdf8",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Google Locks In 519K SF In San Francisco Financial District Office Complex",
-   "excerpt": "Google renews and expands its Rincon Center office lease through 2038, occupying both San Francisco towers.",
-   "url": "https://www.bisnow.com/news/san-francisco/office/google-locks-in-519k-sf-in-financial-district-office-complex?.tsrc=rss",
-   "published": "2026-12-17T01:21:36+00:00",
-   "tickers": [
-    "GOOGL"
-   ],
-   "summary_ko": [
-    "구글이 샌프란시스코 링콘 센터의 오피스 임대 계약을 2038년까지 연장 및 확장했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "65f4529ad4d7ce4e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Why Commerce Secretary Howard Lutnick is central to the Nvidia scandal",
-   "excerpt": "As Howard Lutnick prepares to testify before the Senate on Thursday, questions swirl around whether his department was too lax in regulating Nvidia when it came to export licensing and controls on its chips. CNN’s Rachel Siegel explains how the commerce secretary became embroiled in the Nvidia scandal in the first place.",
-   "url": "https://www.cnn.com/business/video/commerce-secretary-howard-lutnick-nvidia-scandal?cid=external-feeds_iluminar_yahoo&.tsrc=rss",
-   "published": "2026-12-17T01:12:35+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "상무장관의 상원 증언을 앞두고 엔비디아 수출 규제와 관련된 논란을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "5023f329f77250fa",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "iPhone 18 shoppers have a Jan. 8 problem with Apple",
-   "excerpt": "Buying now and swapping later sounds like a safe bet. The return dates say otherwise, with one exception.",
-   "url": "https://www.thestreet.com/retail/iphone-18-shoppers-have-a-jan-8-problem-with-apple?.tsrc=rss",
-   "published": "2026-12-17T01:03:00+00:00",
-   "tickers": [
-    "AAPL"
-   ],
-   "summary_ko": [
-    "아이폰 18 구매자와 애플의 반품 기한과 관련된 문제를 다뤘다."
-   ],
-   "tone": "neu"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:00:39.810097+00:00",
+ "updated": "2026-12-24T01:26:42.253570+00:00",
  "trends": [
   {
    "ticker": "SNOW",
@@ -114,24 +114,31 @@
    "ratio": 1.12
   },
   {
-   "ticker": "MU",
-   "name_ko": "마이크론",
-   "mentions_24h": 44,
-   "mentions_prev_24h": 40,
-   "ratio": 1.1
-  },
-  {
    "ticker": "AMZN",
    "name_ko": "아마존",
-   "mentions_24h": 60,
+   "mentions_24h": 61,
    "mentions_prev_24h": 60,
+   "ratio": 1.02
+  },
+  {
+   "ticker": "MU",
+   "name_ko": "마이크론",
+   "mentions_24h": 43,
+   "mentions_prev_24h": 42,
+   "ratio": 1.02
+  },
+  {
+   "ticker": "NFLX",
+   "name_ko": "넷플릭스",
+   "mentions_24h": 10,
+   "mentions_prev_24h": 10,
    "ratio": 1.0
   },
   {
-   "ticker": "PFE",
-   "name_ko": "화이자",
-   "mentions_24h": 6,
-   "mentions_prev_24h": 6,
+   "ticker": "CRM",
+   "name_ko": "세일즈포스",
+   "mentions_24h": 7,
+   "mentions_prev_24h": 7,
    "ratio": 1.0
   },
   {
@@ -170,18 +177,11 @@
    "ratio": 1.0
   },
   {
-   "ticker": "NFLX",
-   "name_ko": "넷플릭스",
-   "mentions_24h": 10,
-   "mentions_prev_24h": 11,
-   "ratio": 0.91
-  },
-  {
    "ticker": "MSFT",
    "name_ko": "마이크로소프트",
    "mentions_24h": 30,
-   "mentions_prev_24h": 34,
-   "ratio": 0.88
+   "mentions_prev_24h": 32,
+   "ratio": 0.94
   },
   {
    "ticker": "BAC",
@@ -189,13 +189,6 @@
    "mentions_24h": 13,
    "mentions_prev_24h": 15,
    "ratio": 0.87
-  },
-  {
-   "ticker": "CRM",
-   "name_ko": "세일즈포스",
-   "mentions_24h": 6,
-   "mentions_prev_24h": 7,
-   "ratio": 0.86
   },
   {
    "ticker": "ORCL",
@@ -254,6 +247,13 @@
    "ratio": 0.75
   },
   {
+   "ticker": "PFE",
+   "name_ko": "화이자",
+   "mentions_24h": 5,
+   "mentions_prev_24h": 7,
+   "ratio": 0.71
+  },
+  {
    "ticker": "META",
    "name_ko": "메타",
    "mentions_24h": 10,
@@ -275,13 +275,6 @@
    "ratio": 0.67
   },
   {
-   "ticker": "NKE",
-   "name_ko": "나이키",
-   "mentions_24h": 16,
-   "mentions_prev_24h": 26,
-   "ratio": 0.62
-  },
-  {
    "ticker": "JPM",
    "name_ko": "JP모건",
    "mentions_24h": 8,
@@ -294,6 +287,13 @@
    "mentions_24h": 16,
    "mentions_prev_24h": 27,
    "ratio": 0.59
+  },
+  {
+   "ticker": "NKE",
+   "name_ko": "나이키",
+   "mentions_24h": 15,
+   "mentions_prev_24h": 27,
+   "ratio": 0.56
   },
   {
    "ticker": "RIVN",
@@ -347,9 +347,9 @@
   {
    "ticker": "INTC",
    "name_ko": "인텔",
-   "mentions_24h": 14,
-   "mentions_prev_24h": 36,
-   "ratio": 0.39
+   "mentions_24h": 13,
+   "mentions_prev_24h": 37,
+   "ratio": 0.35
   },
   {
    "ticker": "UNH",
