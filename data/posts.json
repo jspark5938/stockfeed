@@ -1,6 +1,145 @@
 {
- "updated": "2026-12-24T19:30:34.579751+00:00",
+ "updated": "2026-12-24T20:00:38.679511+00:00",
  "posts": [
+  {
+   "id": "b80ab63122231a3d",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tigress Cuts Nvidia Stock Target to $360, Still 152% Above the Price",
+   "excerpt": "Nvidia rose 1.31% Thursday as Tigress Financial kept its Strong Buy rating despite trimming the target from $425.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tigress-cuts-nvidia-stock-target-191820214.html?.tsrc=rss",
+   "published": "2026-12-24T19:18:20+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "타이그리스 파이낸셜은 엔비디아의 목표주가를 425달러에서 360달러로 낮췄다.",
+    "그럼에도 매수 의견은 유지했다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "6d51d32e91f01216",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Cathie Wood Buys $9 Million of TSMC Stock Ahead of a Big December",
+   "excerpt": "TSMC rose 0.45% Thursday after two ARK funds added 25,733 U.S.-listed shares.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-buys-9-million-191800242.html?.tsrc=rss",
+   "published": "2026-12-24T19:18:00+00:00",
+   "tickers": [
+    "TSM"
+   ],
+   "summary_ko": [
+    "캐시 우드의 ARK 펀드가 TSMC 미국 상장 주식을 추가로 매수했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "cc6d5fd328f02e00",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Micron Takes 9.6% Wolfspeed Stake for $200 Million. What Does It Get?",
+   "excerpt": "Micron rose 0.59% Thursday after a filing showed the size of its new holding.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-takes-9-6-wolfspeed-191757249.html?.tsrc=rss",
+   "published": "2026-12-24T19:17:57+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "마이크론이 2억 달러를 투자해 울프스피드 지분 9.6%를 취득했다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "1b6be2ec92b47776",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Intel Has Up to $22 Billion in AI Chip Commitments. Can It Deliver?",
+   "excerpt": "Intel moved 0.29% lower Thursday, with supply of its new Crescent Island chip looking like the tightest limit.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/intel-22-billion-ai-chip-191748293.html?.tsrc=rss",
+   "published": "2026-12-24T19:17:48+00:00",
+   "tickers": [
+    "INTC"
+   ],
+   "summary_ko": [
+    "인텔이 최대 220억 달러 규모의 AI 칩 계약을 확보했다고 다뤘다.",
+    "다만 신제품 크레센트 아일랜드 칩의 공급이 주요 제약 요인이 될 수 있다고 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "bfee40fcbfa73903",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Oracle Stock Rises With $638 Billion in Contracts. When Does the Cash Arrive?",
+   "excerpt": "Oracle gained 1.54% Thursday, trading above the $116 price of its recent share sale.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-rises-638-billion-191745607.html?.tsrc=rss",
+   "published": "2026-12-24T19:17:45+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "summary_ko": [
+    "오라클이 6,380억 달러 규모의 계약을 바탕으로 주가가 상승했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "ef00b89f32de7503",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Coinbase Stock Climbs Past $100, but Nearly Half Its Revenue Isn't Trading",
+   "excerpt": "The crypto exchange rose 3.02% Thursday as bitcoin's rebound lifted hopes for busier markets.",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-stock-climbs-past-100-191716458.html?.tsrc=rss",
+   "published": "2026-12-24T19:17:16+00:00",
+   "tickers": [
+    "COIN"
+   ],
+   "summary_ko": [
+    "비트코인 반등에 힘입어 코인베이스 주가가 100달러를 넘었다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "faea073cc5e926d4",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Dell Stock Rises With $132 Billion in AI Orders. How Fast Can It Ship?",
+   "excerpt": "Dell gained 2.89% Thursday as Investing.com linked the move to its place in a mega-cap index.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/dell-stock-rises-132-billion-191231347.html?.tsrc=rss",
+   "published": "2026-12-24T19:12:31+00:00",
+   "tickers": [
+    "DELL"
+   ],
+   "summary_ko": [
+    "델이 1,320억 달러 규모의 AI 주문을 기록하며 주가가 상승했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "01e5997ddb685e79",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Did AI Marketing Tie Up Just Shift Snowflake (SNOW) Stock Narrative?",
+   "excerpt": "Iterable recently announced the launch of its Iterable MCP Server on Snowflake Marketplace, connecting Snowflake Cortex AI insights with Iterable Nova journeys so marketers can design, test, and measure campaigns inside their existing AI tools. The Zebra’s reported shift from months to days for campaign creation using this joint setup highlights how Snowflake’s AI Data Cloud can reshape real world workflow speed and marketing execution. We will look at how Snowflake's investment narrative is...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/did-ai-marketing-tie-just-191142009.html?.tsrc=rss",
+   "published": "2026-12-24T19:11:42+00:00",
+   "tickers": [
+    "SNOW"
+   ],
+   "summary_ko": [
+    "스노우플레이크 마켓플레이스에 Iterable MCP 서버가 출시되었다고 다뤘다.",
+    "이를 통해 마케팅 캠페인 제작 속도가 단축되는 사례를 소개했다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "5b694c8c6fd44c6c",
    "kind": "news",
@@ -62622,414 +62761,6 @@
     "마이크론 3분기 실적 발표와 관련된 라이브 방송 소식을 다뤘다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "9fede6f288b54db9",
-   "kind": "youtube",
-   "source": "Schwab Network",
-   "author": "Schwab Network",
-   "title": "Bull v. Bear: 700% MU Earnings Growth Enough to Power Stock Surge?",
-   "excerpt": "Characteristics and Risks of Standardized Options: Brace for volatility in Micron (MU) earnings, says Kevin Hincks. He tilts bullish ahead of Thursday's report due to the AI memory giant's significant earnings growth over the last year paired with a low P/E ratio. Tom White adds that high margins will bolster the earnings even as analysts project a slight decrease. Both Kevin and Tom offer their own example options trade for Micron as the company readies to report. ======== Schwab Network ======== Empowering every investor and trader, every market day. Options involve risks and are not suitable for all investors. Before trading, read the Options Disclosure Document. Subscribe to the Market Minute newsletter - Download the iOS app - Download the Amazon Fire Tv App - Watch on Sling - Watch o",
-   "url": "https://www.youtube.com/watch?v=Y1cyo5VhfF4",
-   "published": "2026-12-17T20:00:21+00:00",
-   "tickers": [
-    "AMZN",
-    "MU"
-   ],
-   "summary_ko": [
-    "일각에서는 마이크론의 지난 1년간 대규모 실적 성장과 낮은 주가수익비율을 근거로 실적 발표를 앞두고 강세 전망을 제기했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "03ac12fd5b33173b",
-   "kind": "youtube",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Who Gets Paid When Avengers: Doomsday Hits Theaters?",
-   "excerpt": "Marvel's movies have made more than $35 billion worldwide, counting the Sony Spider-Man films, according to Disney. With Avengers: Doomsday coming to theaters, who gets paid when a Marvel movie hits the big screen? This video walks through the money around a Marvel release: how Marvel went from a $525 million loan in 2005 to a global franchise, how each film was used to sell the next one, what the stars reportedly make, how the ticket is split between the studio and theaters, why brands like Dunkin', McDonald's, Audi, and Coca-Cola sign on, how Hasbro's toy sales rose when Avengers: Endgame opened, and how Disney keeps getting paid after theaters through streaming, digital rentals, and TV licensing. We also look at why Marvel's recent films have earned less than the early ones, what the bo",
-   "url": "https://www.youtube.com/watch?v=QbOwuyaU0mw",
-   "published": "2026-12-17T20:00:01+00:00",
-   "tickers": [
-    "DIS"
-   ],
-   "summary_ko": [
-    "마블 영화 '어벤져스: 둠스데이' 개봉을 앞두고 마블 프랜차이즈가 수익을 창출하는 구조와 주요 수익 배분 방식을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "42b219982cd563ea",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "AppLovin could accelerate access to big brands with $1.5 billion Criteo deal",
-   "excerpt": "AppLovin Corp (NASDAQ:APP)'s proposed $1.5 billion purchase of Criteo S.A. (NASDAQ:CRTO) would bring large consumer brands to its advertising business years sooner than AppLovin would reach them on its own, according to Jefferies. CRTO serves more than 17,000 e-commerce customers, including...",
-   "url": "https://www.proactiveinvestors.com/companies/news/1103784/applovin-could-accelerate-access-to-big-brands-with-1-5-billion-criteo-deal-1103784.html?.tsrc=rss",
-   "published": "2026-12-17T20:00:00+00:00",
-   "tickers": [
-    "APP"
-   ],
-   "summary_ko": [
-    "제프리스는 앱러빈이 크리테오를 인수할 경우 대형 브랜드 광고주들에 훨씬 빠르게 접근할 수 있게 될 것이라고 분석했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "5724a1aa9cff6f74",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "The Nasdaq Is Back in the Green for 2026, but Tech Stocks Are Still 22% Off Their High",
-   "excerpt": "A blockbuster Apple and Micron deal lit up chip stocks, yet it skips the one product driving the memory shortage. With Micron earnings due next, one price level will show whether the selloff is fading or just pausing.",
-   "url": "https://247wallst.com/investing/2026/12/17/the-nasdaq-is-back-in-the-green-for-2026-but-tech-stocks-are-still-22-off-their-high/?.tsrc=rss",
-   "published": "2026-12-17T19:58:30+00:00",
-   "tickers": [
-    "AAPL",
-    "MU"
-   ],
-   "summary_ko": [
-    "애플과 마이크론의 계약이 반도체주를 끌어올렸으나 기술주는 여전히 고점 대비 낮다고 다뤘다.",
-    "마이크론 실적 발표를 앞두고 매도세가 약화될지 주목된다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "70d9aa7338eaff43",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Bank of America Slashed Its Price Target on Nvidia Stock. Here’s What to Know.",
-   "excerpt": "Bank of America cut its price target on Nvidia to $180 from $280 while keeping a \"Buy\" rating, citing lingering trust issues after management and reporting turmoil.",
-   "url": "https://www.barchart.com/story/news/9336678/bank-of-america-slashed-its-price-target-on-nvidia-stock-heres-what-to-know?.tsrc=rss",
-   "published": "2026-12-17T19:56:47+00:00",
-   "tickers": [
-    "NVDA",
-    "BAC"
-   ],
-   "summary_ko": [
-    "뱅크오브아메리카가 엔비디아의 목표주가를 하향 조정했다고 전했다.",
-    "경영진 및 실적 관련 논란 이후 신뢰 문제가 원인으로 언급됐다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "9b0448c31e3558ad",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile",
-   "excerpt": "The company is reportedly in talks to raise $17 billion through the debt market to buy Nvidia chips.",
-   "url": "https://finance.yahoo.com/m/d3a16b19-9fd0-3df5-8169-4e6734c13e78/why-anthropic-wants-%2417.html?.tsrc=rss",
-   "published": "2026-12-17T19:55:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "앤스로픽이 엔비디아 칩 구매를 위해 170억 달러의 부채 조달을 논의 중이라고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "a7cfcc43882986ad",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Costco Stock Cools as Jefferies Downgrades on Valuation. How to Play COST Here.",
-   "excerpt": "Jefferies downgraded Costco on valuation as COST shares are near their price target, even though Wall Street stays broadly bullish.",
-   "url": "https://www.barchart.com/story/news/9336592/costco-stock-cools-as-jefferies-downgrades-on-valuation-how-to-play-cost-here?.tsrc=rss",
-   "published": "2026-12-17T19:53:03+00:00",
-   "tickers": [
-    "COST"
-   ],
-   "summary_ko": [
-    "제프리스가 밸류에이션 부담을 이유로 코스트코 투자의견을 하향 조정했다고 다뤘다.",
-    "주가가 목표가 부근에 도달했음을 언급했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "eb0970098c12ee60",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Apollo Soars 7% on $17 Billion Anthropic Chip Talks: Partner Sees “$1.8 Trillion of External Finance Needs”",
-   "excerpt": "Key TakeawaysApollo shares rose 7% on reports it’s helping finance Anthropic’s talks to borrow $17 billion for Nvidia chips, as AI stocks including Wolfspeed rallied. An Apollo partner puts AI’s need for outside money at $1.",
-   "url": "https://www.tikr.com/blog/apollo-soars-7-on-17-billion-anthropic-chip-talks-partner-sees-1-8-trillion-of-external-finance-needs?ref=yahoofinance&tlnk=yf-261217-684vxw8h&.tsrc=rss",
-   "published": "2026-12-17T19:52:44+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "아폴로가 앤스로픽의 엔비디아 칩 구매 자금 조달을 돕는다는 소식에 주가가 상승했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "b48757bdeecdaf28",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Rigetti Computing Is Still Down 50% This Year Despite a 6% Gain Today Alongside IonQ. Can RGTI Stock Hit $14 by the End of 2027?",
-   "excerpt": "Rigetti is rallying with its quantum rivals, yet one deadline in India could decide whether the company hits its revenue target or deepens the bears' case. What would a $14 stock need to survive before 2027 closes?",
-   "url": "https://247wallst.com/investing/2026/12/17/rigetti-computing-is-still-down-50-this-year-despite-a-6-gain-today-alongside-ionq-can-rgti-stock-hit-14-by-the-end-of-2027/?.tsrc=rss",
-   "published": "2026-12-17T19:51:29+00:00",
-   "tickers": [
-    "IONQ",
-    "RGTI"
-   ],
-   "summary_ko": [
-    "리게티 컴퓨팅이 양자주와 함께 반등했으나 인도에서의 마감 시한이 수익 목표에 영향을 줄 것이라고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "5d1ec059ff085f4b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Why Microsoft could be the 'best cybersecurity company in the world'",
-   "excerpt": "Host Kenny Polcari, SlateStone Wealth Chief Market Strategist, and his panel of experts weigh in on Microsoft (MSFT) after its stock got hammered, arguing the stock looks undervalued and that its cybersecurity strength could be a tailwind as enterprise AI agents spread. Today's panel includes Shay Boloor, Futurum Chief Market Strategist; Sarah Kunst, Cleo Capital Managing Director; and Chris Versace, Tematica Research chief investment officer.",
-   "url": "https://finance.yahoo.com/video/why-microsoft-could-be-the-best-cybersecurity-company-in-the-world-194827189.html?.tsrc=rss",
-   "published": "2026-12-17T19:48:27+00:00",
-   "tickers": [
-    "MSFT"
-   ],
-   "summary_ko": [
-    "마이크로소프트 주가 하락 이후 전문가들이 저평가 가능성을 제기했다고 다뤘다.",
-    "사이버보안 강점이 기업용 AI 확산 시 호재가 될 수 있다고 진단했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "3b83854a3a3d3086",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "‘Dunesday’ Showdown Reveals What’s at Stake for Disney and Skydance",
-   "excerpt": "Will Hollywood’s latest double-debut weekend drive domestic box office sales past this critical threshold?",
-   "url": "https://finance.yahoo.com/m/dc5d2896-cf61-3e49-abb6-8c41fb51d99a/%E2%80%98dunesday%E2%80%99-showdown-reveals.html?.tsrc=rss",
-   "published": "2026-12-17T19:48:00+00:00",
-   "tickers": [
-    "DIS"
-   ],
-   "summary_ko": [
-    "디즈니와 스카이댄스의 흥행 대결이 국내 박스오피스 매출에 미칠 영향에 대해 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "e49c0359ca0f34f6",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Micron Stock (MU) Faces Wells Fargo Downgrade Ahead of Q1 Earnings; Price Target Slashed to $860",
-   "excerpt": "Wells Fargo (WFC) analyst Joseph Quatrochi downgraded his rating on Micron Technology (MU) from Buy to Hold ahead of the memory chip giant’s fiscal first-quarter earnings, scheduled for release after the market closes on December 17. The 5-star analyst slashed his price target on MU stock to $860 from $1,400, saying that he no longer finds the risk/reward attractive. Quatrochi also cited the lack of any major catalyst ahead. The analyst’s revised price target is based on a P/E multiple of about",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-mu-faces-wells-194646289.html?.tsrc=rss",
-   "published": "2026-12-17T19:46:46+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "웰스파고가 마이크론 테크놀로지의 투자의견을 하향 조정했다고 전했다.",
-    "위험 대비 보상이 매력적이지 않고 주요 촉매가 부족하다는 점을 이유로 꼽았다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "d37bc39dc7acd568",
-   "kind": "youtube",
-   "source": "Fox Business",
-   "author": "Fox Business",
-   "title": "Warren MOCKS Lutnick's role as Senate hearing turns personal",
-   "excerpt": "'The Big Money Show' panel breaks down Howard Lutnick’s Senate grilling over when he was told advanced Nvidia chips were being diverted to China and why lawmakers say his department took too long to tighten export rules. Subscribe to Fox Business: Watch more Fox Business Video: Watch Fox Business Network Live: FOX Business Network (FBN) is a financial news channel delivering real-time information across all platforms that impact both Main Street and Wall Street. Headquartered in New York — the business capital of the world — FBN launched in October 2007 and is one of the leading business networks on television. In 2025 it opened the year posting double-digit advantages across business day, market hours and total day viewers in January. Additionally, the network continued to lead business n",
-   "url": "https://www.youtube.com/watch?v=mMNhizjCjxk",
-   "published": "2026-12-17T19:45:39+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "하워드 루트닉의 상원 청문회 내용을 다뤘다.",
-    "엔비디아의 첨단 칩이 중국으로 유출된 시점과 규제 강화 지연 이유에 대한 질의가 있었다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "8df473e3854c345c",
-   "kind": "youtube",
-   "source": "CNBC Television",
-   "author": "CNBC Television",
-   "title": "Lutnick says he doesn't think Huang knew Megaspeed allegedly smuggled chips to China",
-   "excerpt": "Asked by Sen. Cynthia Lummis, R-Wyo., whether Huang knew Megaspeed was smuggling Nvidia chips, Lutnick said “I don’t think so.” “Why do you think that?” Lummis asked. “Because he’d be out of his mind if he spent time with them and did business with them. He put them on a no-sale list,” Lutnick said. “He did what he was supposed to do from a corporate perspective.”",
-   "url": "https://www.youtube.com/watch?v=dgYyG43eIjY",
-   "published": "2026-12-17T19:45:18+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "루트닉은 젠슨 황이 메가스피드의 칩 밀반출을 알지 못했을 것이라고 주장했다.",
-    "황 CEO가 해당 업체를 거래 중단 목록에 올리는 등 기업 입장에서 적절한 조치를 취했다고 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "1035f85710baeaa2",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Washington Is Restricting China's Access To Nvidia Chips. Alibaba And Tencent Are Eyeing US Data Centers Instead.",
-   "excerpt": "Alibaba and Tencent are reportedly exploring access to advanced AI computing power through US data centers as Washington tightens semiconductor export restrictions.",
-   "url": "https://www.ibtimes.com/alibaba-tencent-us-data-centers-ai-computing-3811023?.tsrc=rss",
-   "published": "2026-12-17T19:42:47+00:00",
-   "tickers": [
-    "NVDA",
-    "BABA"
-   ],
-   "summary_ko": [
-    "미국의 대중국 반도체 수출 제한 속에서 알리바바와 텐센트가 미국 데이터센터 이용을 모색하고 있다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "701a691826044fbf",
-   "kind": "youtube",
-   "source": "Bloomberg Television",
-   "author": "Bloomberg Television",
-   "title": "Nvidia Proposes Revenue-Sharing Terms to Cloud Providers",
-   "excerpt": "Nvidia is proposing a new business model under which it will retain ownership of data center servers outside the US and share revenue with cloud providers. Ed Ludlow reports. -------- More on Bloomberg Television and Markets Like this video? Subscribe and turn on notifications so you don't miss any videos from Bloomberg Markets & Finance: Visit for business news & analysis, up-to-the-minute market data, features, profiles and more. Connect with Bloomberg Television on: X: Facebook: Instagram: Connect with Bloomberg Business on: X: Facebook: Instagram: TikTok: Reddit: LinkedIn: More from Bloomberg: Bloomberg Radio: Bloomberg Surveillance: Bloomberg Politics: Bloomberg Originals: Watch more on YouTube: Bloomberg Technology: Bloomberg Originals: Bloomberg Quicktake: Bloomberg Espanol: Bloombe",
-   "url": "https://www.youtube.com/watch?v=iYfhbcTGw7I",
-   "published": "2026-12-17T19:41:12+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아가 클라우드 제공업체들에 새로운 수익유통 모델을 제안했다고 다뤘다.",
-    "미국 외 지역의 데이터센터 서버 소유권을 유지하고 수익을 공유하는 방안이라고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "f574bf7463dd5711",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Costco Just Reported Earnings. Is Now a Good Time to Buy the Stock?",
-   "excerpt": "The warehouse club retailer is still firing on all cylinders.",
-   "url": "https://www.fool.com/investing/2026/12/17/costco-just-reported-earnings-is-now-a-good-time-to-buy-the-stock/?.tsrc=rss",
-   "published": "2026-12-17T19:40:02+00:00",
-   "tickers": [
-    "COST"
-   ],
-   "summary_ko": [
-    "코스트코가 최근 실적을 발표했다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "fbb7be9ac60f6410",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Should You Buy Nvidia Stock Before Jan. 5?",
-   "excerpt": "Nvidia could make big announcements next month that could boost investor confidence in the stock.",
-   "url": "https://www.fool.com/investing/2026/12/17/should-you-buy-nvidia-stock-before-jan-5/?.tsrc=rss",
-   "published": "2026-12-17T19:39:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아가 다음 달 투자자 신뢰를 높일 수 있는 주요 발표를 할 가능성이 있다고 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "1f59d315d274be16",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Redwire vs. Rocket Lab: Which Space Stock Has Better the Better Revenue Trend?",
-   "excerpt": "Rocket Lab's revenue rose in seven sequential quarters, while Redwire's peaked in the quarter ended June 2026.",
-   "url": "https://www.fool.com/coverage/charts/2026/12/17/redwire-vs-rocket-lab-which-space-stock-has-better-the-better-revenue-trend/?.tsrc=rss",
-   "published": "2026-12-17T19:39:02+00:00",
-   "tickers": [
-    "RKLB"
-   ],
-   "summary_ko": [
-    "로켓랩과 레드와이어의 매출 추이를 비교했다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "d82b4ef47a8b670a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Starbucks Is Still Up 19.8% in 2026 After a 10% Slide: Take Profits, or Buy More?",
-   "excerpt": "Key TakeawaysStarbucks is still up 19. 8% in 2026 but sits roughly 10% below its 52-week high, while Chipotle is down 1.",
-   "url": "https://www.tikr.com/blog/starbucks-is-still-up-19-8-in-2026-after-a-10-slide-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261217-vc9vcmcx&.tsrc=rss",
-   "published": "2026-12-17T19:36:22+00:00",
-   "tickers": [
-    "SBUX"
-   ],
-   "summary_ko": [
-    "스타벅스가 연초 대비 상승세를 유지하고 있으나 52주 고점보다는 하락한 상태라고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "374119342be8f222",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Lutnick 'Evaded Responsibility' in Testimony, Says Panetta",
-   "excerpt": "Leon Panetta, who served as both Defense Secretary and CIA director, said that Commerce Secretary Howard Lutnick 'evaded responsibility' during his testimony in front of the Senate Banking Committee on export controls around Nvidia chips. Panetta said that President Trump should have established an investigation into how chips were found in Chinese-affiliated facilities, instead of leaving it to Congress to call on individual members of his administration to testify.",
-   "url": "https://finance.yahoo.com/video/lutnick-evaded-responsibility-testimony-says-193459274.html?.tsrc=rss",
-   "published": "2026-12-17T19:34:59+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "레온 파네타는 하워드 루트닉 상무장관이 엔비디아 칩 수출 통제 증언에서 책임을 회피했다고 주장했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "81f86549679713c1",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Is The AI Boom Over?",
-   "excerpt": "Cracks are continuing to emerge in the AI trade; most recently thanks. to the growing opposition to data centers. 24/7 Wall St. Analysts Lee Jackson and Doug McIntyre examine some of the questions that are being raised, as well as whether market momentum resembles the late 1990s dot-com era. During the discussion, the duo point to funding hurdles and circular-financing questions around Nvidia-backed Nscale as a key warning sign that capital for massive AI infrastructure projects is facing tighter scrutiny. The conversation also touches on memory and storage stocks - including Micron, SanDisk, and Western Digital - alongside strong numbers from Oracle while weighing whether the pace of the AI rally is starting to slow.",
-   "url": "https://247wallst.com/videos/is-the-ai-boom-over/?.tsrc=rss",
-   "published": "2026-12-17T19:34:53+00:00",
-   "tickers": [
-    "NVDA",
-    "MU",
-    "ORCL"
-   ],
-   "summary_ko": [
-    "AI 랠리와 데이터센터를 둘러싼 자금 조달 장벽과 우려를 다뤘다.",
-    "AI 인프라 프로젝트의 자본에 대한 감시가 강화되고 있다고 지적했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "2cf62ac0ba2d5042",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Cathie Wood Dumps $42.2 Million in Nvidia Stock as Smuggling Allegations Surface, Doubles Down on Crypto Stocks as Bitcoin Slides Below $45,000",
-   "excerpt": "Quick Read Cathie Wood’s Ark Invest sold approximately $42.2 million in Nvidia shares on Tuesday, extending its recent retreat from the chipmaker as fresh allegations of a $2.5 billion scheme to smuggle restricted Nvidia chips to China surfaced. Ark sold...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-dumps-42-2-193103328.html?.tsrc=rss",
-   "published": "2026-12-17T19:31:03+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "캐시 우드의 아크 인베스트가 엔비디아의 대중국 밀수 의혹 제기 속에서 엔비디아 주식을 대거 매각했다고 전했다.",
-    "비트코인 하락세 속에서도 암호화폐 관련 주식에 대한 투자 비중을 확대했다고 다뤘다."
-   ],
-   "tone": "neg"
   }
  ]
 }
