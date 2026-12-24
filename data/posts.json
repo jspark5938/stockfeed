@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-24T09:30:32.646326+00:00",
+ "updated": "2026-12-24T10:00:42.992345+00:00",
  "posts": [
+  {
+   "id": "a5eeecee27fc4a41",
+   "kind": "youtube",
+   "source": "Bloomberg Television",
+   "author": "Bloomberg Television",
+   "title": "US-China Trade Truce Extended By Six Months | Daybreak Europe 12/24/2026",
+   "excerpt": "Bloomberg Daybreak Europe is your essential morning viewing to stay ahead. Live from London, we set the agenda for your day, catching you up with overnight markets news from the US and Asia. And we'll tell you what matters for investors in Europe, giving you insight before trading begins. The US and China agreed to extend their trade truce by six more months, giving the two sides additional time to negotiate thorny disagreements over tariffs even as the ongoing Nvidia scandal and a Congressional move to impose new export controls threaten to inflame tensions anew. Asian stocks advanced as a rally in US tech shares and the US-China trade agreement outweighed concerns about tighter chip export curbs. And Russia and Ukraine began a two-day holiday ceasefire with a focus on whether even a shor",
+   "url": "https://www.youtube.com/watch?v=cemXFWre8NQ",
+   "published": "2026-12-24T09:50:06+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "미국과 중국이 관세 이견을 조율하기 위해 무역 휴전을 6개월 연장했다고 다뤘다.",
+    "엔디비아 관련 논란과 수출 통제 움직임 속에서도 아시아 증시는 상승했다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "66782b7693a4d665",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Coinbase Cuts Stablecoin Forecast By 60% — Now Higher Treasury Yields Are Vying For Investors’ Dollars",
+   "excerpt": "Coinbase said higher yields are partly responsible for the decline in outstanding stablecoin supply.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/coinbase-cuts-stablecoin-forecast-higher-treasury-yields-are-vying-for-investors-dollars/cNdk8uERaJR?.tsrc=rss",
+   "published": "2026-12-24T09:34:08+00:00",
+   "tickers": [
+    "COIN"
+   ],
+   "summary_ko": [
+    "코인베이스가 스테이블코인 전망치를 60% 하향 조정했다고 전했다.",
+    "국채 금리 상승이 스테이블코인 공급 감소의 원인 중 하나라고 설명했다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "1fc3b9d906039a3f",
    "kind": "news",
@@ -899,6 +935,24 @@
     "그는 엔비디아와 시스코의 사례를 통해 다음 시장 순환의 흐름을 분석했다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "4198beb317aa945e",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Could SpaceX Actually Climb 94%? Or Is Morgan Stanley Totally Wrong?",
+   "excerpt": "Key TakeawaysMorgan Stanley kept its Overweight rating and $300 SpaceX target after Starship’s first double catch. A faster Starship also matters for launch rival Rocket Lab.",
+   "url": "https://www.tikr.com/blog/could-spacex-actually-climb-94-or-is-morgan-stanley-totally-wrong?ref=yahoofinance&tlnk=yf-261224-xj77m7rj&.tsrc=rss",
+   "published": "2026-12-24T01:55:06+00:00",
+   "tickers": [
+    "RKLB"
+   ],
+   "summary_ko": [
+    "모건스탠리가 스타쉽의 성공 이후 스페이스엑스의 목표주가를 유지했다고 다뤘다.",
+    "빨라진 스타쉽 일정이 발사체 경쟁사인 로켓랩에도 중요하다고 언급했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "924433cfb8806fc8",
@@ -67516,178 +67570,6 @@
    "summary_ko": [
     "브로드컴의 주가가 고점 대비 27% 하락한 상태라고 언급했다.",
     "브로드컴이 4분기 실적이 좋았고 주가가 반등 중이나 추가 상승 여력이 있다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "451f627eb8a5876e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Micron’s Stock Is Caught Between Hot Growth and AI ‘Tug-of-War’",
-   "excerpt": "Micron Technology Inc. is expected to show strong growth when it reports its first-quarter results after the market close, yet investors don’t anticipate that lifting the shares out of a second-half rut.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-caught-between-hot-100000685.html?.tsrc=rss",
-   "published": "2026-12-17T10:00:00+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "마이크론이 1분기 실적에서 강한 성장을 보일 것으로 예상되나 주가 침체 탈출 여부는 불투명하다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "db4bb3d0523f3c7f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Retirees Have a 1,400% Micron Problem to Solve Before They’re Safe",
-   "excerpt": "A memory-chip maker with a history of brutal busts now sits inside the fund many retirees own on autopilot. One hypothetical $10,000 bet shows how quietly a single cyclical stock can take over a nest egg, and what it costs when withdrawals begin.",
-   "url": "https://247wallst.com/investing/2026/12/17/retirees-have-a-1400-micron-problem-to-solve-before-theyre-safe/?.tsrc=rss",
-   "published": "2026-12-17T09:58:02+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "은퇴자들이 보유한 펀드 내에서 순환 주식인 메모리 칩 메이커 마이크론이 차지하는 비중과 위험을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "544e91367043c25d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Why Nvidia Stock Is Rising Ahead of Lutnick’s Senate Grilling",
-   "excerpt": "Nvidia stock was getting a boost from a report over Anthropic’s interest in its chips before Commerce Secretary Howard Lutnick testifies over chip-export controls.",
-   "url": "https://finance.yahoo.com/m/2ab0922e-2b32-3881-aaac-fd8388983000/why-nvidia-stock-is-rising.html?.tsrc=rss",
-   "published": "2026-12-17T09:57:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "앤스로픽의 칩 관심 보도와 상무장관 청문회를 앞두고 엔비디아 주가가 상승세를 보였다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "7481a0f42d584f87",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Robinhood Applies for US Federal Bank Charter to Expand Crypto Custody Services",
-   "excerpt": "Robinhood has applied for a US federal bank charter to expand its cryptocurrency custody and transactional services. The proposed Robinhood National Trust Bank would safeguard…",
-   "url": "https://www.ccn.com/news/crypto/robinhood-us-bank-charter-crypto-custody/?.tsrc=rss",
-   "published": "2026-12-17T09:45:37+00:00",
-   "tickers": [
-    "HOOD"
-   ],
-   "summary_ko": [
-    "로빈후드가 암호화폐 커스터디 및 거래 서비스를 확장하기 위해 미국 연방은행 인가를 신청했다고 밝혔다.",
-    "신청된 로빈후드 내셔널 트러스트 은행이 자산을 안전하게 보호할 것이라고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "bc372ec1c2ed30b6",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Democrats probe Trump DoJ's 'failure' to investigate Jensen Huang case",
-   "excerpt": "The incoming head of the House judiciary committee is probing whether top US officials executed a \"brazen cover-up campaign\" to clear Nvidia...",
-   "url": "https://finance.yahoo.com/technology/ai/articles/democrats-probe-trump-doj-failure-094506584.html?.tsrc=rss",
-   "published": "2026-12-17T09:45:06+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "민주당 의원들은 트럼프 법무부가 젠슨 황 관련 사건을 제대로 조사하지 않은 의혹을 조사 중이라고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "35499f066b87ae06",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia Fallout Prompts Probe of FBI, DOJ by Key House Democrat",
-   "excerpt": "A senior House Democrat accused the heads of the Justice Department and FBI of turning a \"blind eye\" to the national security risks of Nvidia Corp. Chief Executive Officer Jensen Huang's affair with a suspected Chinese asset and later trying to protect him from the public fallout.",
-   "url": "https://finance.yahoo.com/technology/articles/nvidia-fallout-prompts-probe-fbi-094500966.html?.tsrc=rss",
-   "published": "2026-12-17T09:45:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "민주당 하원 의원이 법무부와 FBI를 상대로 엔비디아 CEO 관련 안보 리스크 대응을 조사하고 있다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "b93f990bb94bc477",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Micron Just Opened Its Buyback Window. Should You Buy the Stock Before 2027?",
-   "excerpt": "The memory-chip maker can now spend up to $35.16 billion repurchasing its shares -- but investors should read the fine print.",
-   "url": "https://www.fool.com/investing/2026/12/17/micron-just-opened-its-buyback-window-should-you-buy-the-stock-before-2027/?.tsrc=rss",
-   "published": "2026-12-17T09:42:02+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "마이크론이 주식 환매를 시작할 수 있게 되었으며, 투자자들은 세부 사항을 살펴봐야 한다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "25457233828db2bc",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "If Oracle’s Cash Burn Shrinks to $5 Billion, “the Stock Rallies From Here,” per Josh Brown. Its CFO Guided There",
-   "excerpt": "Key TakeawaysOracle burned $24. 4 billion of free cash flow last quarter, and its CFO guides to about negative $5 billion for the second half.",
-   "url": "https://www.tikr.com/blog/if-oracles-cash-burn-shrinks-to-5-billion-the-stock-rallies-from-here-per-josh-brown-its-cfo-guided-there?ref=yahoofinance&tlnk=yf-261217-j68q7v8c&.tsrc=rss",
-   "published": "2026-12-17T09:40:16+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "오라클의 현금 소진 규모가 줄어들 경우 주가가 반등할 것이라는 전망을 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "8e767295ef0bb79b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Renewed AI optimism boosts stocks; Micron to report - what’s moving markets",
-   "excerpt": "Investing.com - U.S. stock futures advance on Thursday, after a slew of deals reinvigorated the artificial intelligence trade. Micron is slated to report quarterly returns that could test the appetite for AI, while a series of major central banks are anticipated to raise interest rates to combat inflation.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/renewed-ai-optimism-boosts-stocks-093940207.html?.tsrc=rss",
-   "published": "2026-12-17T09:39:40+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "인공지능 관련 호재로 미국 주가 선물은 상승세를 보였다.",
-    "마이크론의 실적 발표가 AI에 대한 투자 심리를 시험할 것이라고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "fd6dab7d1f3ab19e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "JPMorgan Strategists See $140 Billion Stock Buying Into Year End",
-   "excerpt": "Global stocks look set to receive a last-minute driver for a year-end rally as fund managers overhaul their portfolios in the final days of this quarter.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-strategists-see-140-billion-093251198.html?.tsrc=rss",
-   "published": "2026-12-17T09:32:51+00:00",
-   "tickers": [
-    "JPM"
-   ],
-   "summary_ko": [
-    "JP모간 전략가들은 연말까지 펀드 매니저들의 포트폴리오 재편으로 막대한 주식 매수세가 유입될 것으로 전망했다."
    ],
    "tone": "pos"
   }
