@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:00:40.912415+00:00",
+ "updated": "2026-12-25T01:18:21.166734+00:00",
  "trends": [
   {
    "ticker": "SHOP",
@@ -51,6 +51,13 @@
    "ratio": 1.5
   },
   {
+   "ticker": "SBUX",
+   "name_ko": "스타벅스",
+   "mentions_24h": 7,
+   "mentions_prev_24h": 5,
+   "ratio": 1.4
+  },
+  {
    "ticker": "SMCI",
    "name_ko": "슈퍼마이크로",
    "mentions_24h": 7,
@@ -77,13 +84,6 @@
    "mentions_24h": 21,
    "mentions_prev_24h": 17,
    "ratio": 1.24
-  },
-  {
-   "ticker": "SBUX",
-   "name_ko": "스타벅스",
-   "mentions_24h": 6,
-   "mentions_prev_24h": 5,
-   "ratio": 1.2
   },
   {
    "ticker": "HOOD",
@@ -247,18 +247,18 @@
    "ratio": 0.62
   },
   {
-   "ticker": "MU",
-   "name_ko": "마이크론",
-   "mentions_24h": 27,
-   "mentions_prev_24h": 45,
-   "ratio": 0.6
-  },
-  {
    "ticker": "AMD",
    "name_ko": "AMD",
    "mentions_24h": 9,
    "mentions_prev_24h": 15,
    "ratio": 0.6
+  },
+  {
+   "ticker": "MU",
+   "name_ko": "마이크론",
+   "mentions_24h": 26,
+   "mentions_prev_24h": 45,
+   "ratio": 0.58
   },
   {
    "ticker": "ASML",
@@ -271,8 +271,8 @@
    "ticker": "NKE",
    "name_ko": "나이키",
    "mentions_24h": 7,
-   "mentions_prev_24h": 16,
-   "ratio": 0.44
+   "mentions_prev_24h": 15,
+   "ratio": 0.47
   },
   {
    "ticker": "INTC",
