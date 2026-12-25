@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:52:28.297712+00:00",
+ "updated": "2026-12-25T21:00:40.505289+00:00",
  "trends": [
   {
    "ticker": "SCHD",
@@ -89,8 +89,8 @@
    "ticker": "AAPL",
    "name_ko": "애플",
    "mentions_24h": 14,
-   "mentions_prev_24h": 17,
-   "ratio": 0.82
+   "mentions_prev_24h": 16,
+   "ratio": 0.88
   },
   {
    "ticker": "AMD",
@@ -126,13 +126,6 @@
    "mentions_24h": 2,
    "mentions_prev_24h": 3,
    "ratio": 0.67
-  },
-  {
-   "ticker": "UBER",
-   "name_ko": "우버",
-   "mentions_24h": 4,
-   "mentions_prev_24h": 7,
-   "ratio": 0.57
   },
   {
    "ticker": "APP",
@@ -198,11 +191,18 @@
    "ratio": 0.39
   },
   {
+   "ticker": "UBER",
+   "name_ko": "우버",
+   "mentions_24h": 3,
+   "mentions_prev_24h": 8,
+   "ratio": 0.38
+  },
+  {
    "ticker": "AMZN",
    "name_ko": "아마존",
-   "mentions_24h": 16,
-   "mentions_prev_24h": 44,
-   "ratio": 0.36
+   "mentions_24h": 15,
+   "mentions_prev_24h": 45,
+   "ratio": 0.33
   },
   {
    "ticker": "DELL",
@@ -217,13 +217,6 @@
    "mentions_24h": 2,
    "mentions_prev_24h": 6,
    "ratio": 0.33
-  },
-  {
-   "ticker": "AVGO",
-   "name_ko": "브로드컴",
-   "mentions_24h": 7,
-   "mentions_prev_24h": 23,
-   "ratio": 0.3
   },
   {
    "ticker": "CRM",
@@ -247,11 +240,18 @@
    "ratio": 0.28
   },
   {
+   "ticker": "AVGO",
+   "name_ko": "브로드컴",
+   "mentions_24h": 6,
+   "mentions_prev_24h": 24,
+   "ratio": 0.25
+  },
+  {
    "ticker": "NKE",
    "name_ko": "나이키",
    "mentions_24h": 2,
-   "mentions_prev_24h": 9,
-   "ratio": 0.22
+   "mentions_prev_24h": 8,
+   "ratio": 0.25
   }
  ]
 }
