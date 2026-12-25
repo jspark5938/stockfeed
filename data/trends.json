@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:30:33.685843+00:00",
+ "updated": "2026-12-25T02:00:43.225803+00:00",
  "trends": [
   {
    "ticker": "SHOP",
@@ -247,18 +247,18 @@
    "ratio": 0.62
   },
   {
+   "ticker": "MU",
+   "name_ko": "마이크론",
+   "mentions_24h": 26,
+   "mentions_prev_24h": 43,
+   "ratio": 0.6
+  },
+  {
    "ticker": "AMD",
    "name_ko": "AMD",
    "mentions_24h": 9,
    "mentions_prev_24h": 15,
    "ratio": 0.6
-  },
-  {
-   "ticker": "MU",
-   "name_ko": "마이크론",
-   "mentions_24h": 26,
-   "mentions_prev_24h": 44,
-   "ratio": 0.59
   },
   {
    "ticker": "ASML",
@@ -280,13 +280,6 @@
    "mentions_24h": 6,
    "mentions_prev_24h": 13,
    "ratio": 0.46
-  },
-  {
-   "ticker": "RKLB",
-   "name_ko": "로켓랩",
-   "mentions_24h": 6,
-   "mentions_prev_24h": 14,
-   "ratio": 0.43
   },
   {
    "ticker": "MSFT",
@@ -317,6 +310,13 @@
    "ratio": 0.35
   },
   {
+   "ticker": "RKLB",
+   "name_ko": "로켓랩",
+   "mentions_24h": 5,
+   "mentions_prev_24h": 15,
+   "ratio": 0.33
+  },
+  {
    "ticker": "ORCL",
    "name_ko": "오라클",
    "mentions_24h": 5,
@@ -324,18 +324,18 @@
    "ratio": 0.29
   },
   {
-   "ticker": "BAC",
-   "name_ko": "뱅크오브아메리카",
-   "mentions_24h": 3,
-   "mentions_prev_24h": 13,
-   "ratio": 0.23
-  },
-  {
    "ticker": "WMT",
    "name_ko": "월마트",
    "mentions_24h": 2,
    "mentions_prev_24h": 11,
    "ratio": 0.18
+  },
+  {
+   "ticker": "BAC",
+   "name_ko": "뱅크오브아메리카",
+   "mentions_24h": 2,
+   "mentions_prev_24h": 14,
+   "ratio": 0.14
   }
  ]
 }
