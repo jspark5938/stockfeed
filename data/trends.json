@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:30:32.376190+00:00",
+ "updated": "2026-12-25T09:00:39.580750+00:00",
  "trends": [
   {
    "ticker": "APP",
@@ -114,13 +114,6 @@
    "ratio": 1.17
   },
   {
-   "ticker": "TSM",
-   "name_ko": "TSMC",
-   "mentions_24h": 6,
-   "mentions_prev_24h": 6,
-   "ratio": 1.0
-  },
-  {
    "ticker": "SBUX",
    "name_ko": "스타벅스",
    "mentions_24h": 5,
@@ -205,11 +198,18 @@
    "ratio": 0.71
   },
   {
+   "ticker": "TSM",
+   "name_ko": "TSMC",
+   "mentions_24h": 5,
+   "mentions_prev_24h": 7,
+   "ratio": 0.71
+  },
+  {
    "ticker": "MU",
    "name_ko": "마이크론",
    "mentions_24h": 26,
-   "mentions_prev_24h": 39,
-   "ratio": 0.67
+   "mentions_prev_24h": 37,
+   "ratio": 0.7
   },
   {
    "ticker": "COST",
@@ -217,13 +217,6 @@
    "mentions_24h": 4,
    "mentions_prev_24h": 6,
    "ratio": 0.67
-  },
-  {
-   "ticker": "NVDA",
-   "name_ko": "엔비디아",
-   "mentions_24h": 81,
-   "mentions_prev_24h": 126,
-   "ratio": 0.64
   },
   {
    "ticker": "META",
@@ -238,6 +231,13 @@
    "mentions_24h": 7,
    "mentions_prev_24h": 11,
    "ratio": 0.64
+  },
+  {
+   "ticker": "NVDA",
+   "name_ko": "엔비디아",
+   "mentions_24h": 79,
+   "mentions_prev_24h": 128,
+   "ratio": 0.62
   },
   {
    "ticker": "AMZN",
