@@ -1,6 +1,59 @@
 {
- "updated": "2026-12-25T19:00:53.362941+00:00",
+ "updated": "2026-12-25T19:30:33.138631+00:00",
  "posts": [
+  {
+   "id": "7203955ea57a9464",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Is Microsoft (MSFT) Fully Valued Following Its Bosch AI Partnership?",
+   "excerpt": "Event-driven interest in Microsoft stock Microsoft (MSFT) has expanded its work with Robert Bosch GmbH to push artificial intelligence deeper into vehicles through Bosch’s Ally.Cockpit assistant, tying in-car functions directly to the tech group’s cloud and productivity tools. The collaboration links Microsoft’s generative AI and data platforms with Bosch’s cockpit computing, infotainment and driver assistance systems, creating a single conversational interface that can interact with both...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-fully-valued-following-190740239.html?.tsrc=rss",
+   "published": "2026-12-25T19:07:40+00:00",
+   "tickers": [
+    "MSFT"
+   ],
+   "summary_ko": [
+    "마이크로소프트가 보쉬와 협력해 차량용 인공지능 기술을 확대했다고 다뤘다.",
+    "생성형 AI와 클라우드를 보쉬의 차량 시스템과 연결하는 인터페이스를 다룬다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "604014acd8f1f7dc",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "What Could Rivian Automotive (RIVN) Gain From An R2 Police SUV Push?",
+   "excerpt": "Rivian Automotive (NasdaqGS:RIVN) is set to feature in a new aftermarket police SUV package based on the upcoming R2 platform. Upfitter HedFleet announced a dedicated Rivian R2 police SUV package, designed specifically for law enforcement fleet requirements. The first HedFleet equipped Rivian R2 police SUV delivery to a department is targeted for 2027, subject to vehicle availability and procurement timelines. The HedFleet Rivian R2 police SUV project hints at fresh public service demand,...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/could-rivian-automotive-rivn-gain-190740157.html?.tsrc=rss",
+   "published": "2026-12-25T19:07:40+00:00",
+   "tickers": [
+    "RIVN"
+   ],
+   "summary_ko": [
+    "리비안의 R2 플랫폼 기반 경찰용 SUV 패키지 출시 계획을 다뤘다.",
+    "첫 차량 인도 시기는 2027년으로 예상되며 공공 부문 수요를 시사한다고 언급했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "cb669edea0b2cbd0",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tesla's new $29,990 car comes with an expensive catch",
+   "excerpt": "Buyers should consider the true cost of a vehicle they can’t operate everywhere, and that won’t run without another monthly purchase.",
+   "url": "https://www.thestreet.com/automotive/tesla-29990-cybercab-monthly-subscription-cost-geographic-restrictions?.tsrc=rss",
+   "published": "2026-12-25T19:03:00+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "테슬라의 저렴한 신차에 숨겨진 추가 비용 문제를 다뤘다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "fa93262be4f73574",
    "kind": "youtube",
@@ -37,6 +90,24 @@
    "tone": "pos"
   },
   {
+   "id": "5912192921e2ffbc",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Singapore Will Charge Megaspeed, Which Bought $4.8 Billion of Nvidia Chips. A Senator Wants Nvidia’s Tax Answers by Jan",
+   "excerpt": "Key TakeawaysMegaspeed is a Singapore cloud firm that bought $4. 8 billion of Nvidia chips from June 2024 to June 2025, according to a New York Times investigation.",
+   "url": "https://www.tikr.com/blog/singapore-will-charge-megaspeed-which-bought-4-8-billion-of-nvidia-chips-a-senator-wants-nvidias-tax-answers-by-jan?ref=yahoofinance&tlnk=yf-261225-hjmxx3vh&.tsrc=rss",
+   "published": "2026-12-25T18:36:31+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "싱가포르 클라우드 기업 메가스피드가 엔비디아 칩을 대량 매입했다고 다뤘다.",
+    "미국 상원이 엔비디아에 관련 세부 답변을 요구하고 있다고 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
    "id": "6accb613e52f4a15",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -50,6 +121,25 @@
    ],
    "summary_ko": [
     "버크셔 해서웨이의 핵심 사업 중 하나가 AI 붐을 활용할 수 있다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "820e26c9b7e8425f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Dell Is the Real Winner in SpaceX’s Reported $250 Billion Nvidia Order",
+   "excerpt": "Key TakeawaysSpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027. Dell, which built servers for SpaceX’s Colossus 1 alongside Super Micro, needs a big US buyer more than Nvidia does.",
+   "url": "https://www.tikr.com/blog/dell-is-the-real-winner-in-spacexs-reported-250-billion-nvidia-order?ref=yahoofinance&tlnk=yf-261225-wh23xgr5&.tsrc=rss",
+   "published": "2026-12-25T18:20:32+00:00",
+   "tickers": [
+    "NVDA",
+    "SMCI",
+    "DELL"
+   ],
+   "summary_ko": [
+    "스페이스X의 대규모 엔비디아 칩 주문과 관련해 델이 수혜를 볼 것이라고 다뤘다."
    ],
    "tone": "pos"
   },
@@ -1117,6 +1207,23 @@
     "매도 이후 주가는 하락했으나 회사의 매출은 계속 증가하고 있다고 언급했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "77d6e32c9ad1478e",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Taiwan Semiconductor (TSM) Stock Makes a Statistical Case for a Comeback",
+   "excerpt": "While TSM stock has been one of the hardest-hit tech names, history favors a recovery rally.",
+   "url": "https://www.barchart.com/story/news/9437767/taiwan-semiconductor-tsm-stock-makes-a-statistical-case-for-a-comeback?.tsrc=rss",
+   "published": "2026-12-25T13:15:02+00:00",
+   "tickers": [
+    "TSM"
+   ],
+   "summary_ko": [
+    "대만반도체(TSM) 주가가 큰 타격을 입은 후 통계적으로 반등 가능성이 있다고 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "b29164539f915f9b",
@@ -51621,298 +51728,6 @@
     "퀄컴은 구 알파벳원 임직원을 대상으로 5% 규모의 감원을 단행했다고 발표했다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "65ed101660f7540a",
-   "kind": "youtube",
-   "source": "Schwab Network",
-   "author": "Schwab Network",
-   "title": "IPOs in SPCX, ANT, CBRS Set Unique Stage for 2027 #shorts",
-   "excerpt": "Diane King Hall reflects on the massive year for IPOs that was an how they set the stage for 2027, including a highly anticipated public market debut for OpenAI. ======== Schwab Network ======== Empowering every investor and trader, every market day. Subscribe to the Market Minute newsletter - Download the iOS app - Download the Amazon Fire Tv App - Watch on Sling - Watch on Vizio - Watch on DistroTV - Follow us on X – Follow us on Facebook – Follow us on LinkedIn - About Schwab Network: #spacex #anthropic #openai #economy #finance #investing #marketnews #stock #stockmarket #stockmarkettoday #trading #live #schwabnetwork #spcx #ant #claude #chatgpt #cerebras #cbrs #skhynix #skhy #ai #artificialintelligence #chips #datacenter #space #spacestocks #elonmusk #tesla #tsla #ipo #publicmarket #in",
-   "url": "https://www.youtube.com/watch?v=0hVQ4EI9ETg",
-   "published": "2026-12-18T19:30:30+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "과거의 대규모 기업공개(IPO) 실적이 2027년 시장에 미칠 영향을 조명했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "ff7fd633b076acc1",
-   "kind": "youtube",
-   "source": "Fox Business",
-   "author": "Fox Business",
-   "title": "BILLION-DOLLAR TWIST: Mamdani celebrates Amazon victory as staggering warning EMERGES",
-   "excerpt": "'The Big Money Show' panel weighs whether New Yorkers could pay $5 more per Amazon order after the City Council passed Mayor Zohran Mamdani’s delivery bill, which he hailed as a victory for local workers over Jeff Bezos. Subscribe to Fox Business: Watch more Fox Business Video: Watch Fox Business Network Live: FOX Business Network (FBN) is a financial news channel delivering real-time information across all platforms that impact both Main Street and Wall Street. Headquartered in New York — the business capital of the world — FBN launched in October 2007 and is one of the leading business networks on television. In 2025 it opened the year posting double-digit advantages across business day, market hours and total day viewers in January. Additionally, the network continued to lead business n",
-   "url": "https://www.youtube.com/watch?v=OkXihi8e2Xc",
-   "published": "2026-12-18T19:30:08+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "뉴욕시의회 통과 배송 법안으로 인해 아마존 주문 비용이 오를 수 있다는 우려를 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "8fceca30e6216880",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Here's How Much Nvidia Stock Could Be Worth by the End of 2027, According to Wall Street Analysts",
-   "excerpt": "Wall Street predicts gains between 6% and 174%, but which is more likely?",
-   "url": "https://www.fool.com/investing/2026/12/18/how-much-nvidia-stock-worth-by-end-2027-wall-street-analysts/?.tsrc=rss",
-   "published": "2026-12-18T19:25:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "월스트리트 애널리스트들은 2027년 말 엔비디아 주가 상승을 전망했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "e837db56b51fc567",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "18% Upside for Palantir? Mizuho Thinks So, and Here’s How",
-   "excerpt": "Key TakeawaysPalantir Technologies (PLTR) received a price target cut from $245 to $230 from Mizuho on Dec. 16, implying approximately 18% upside.",
-   "url": "https://www.tikr.com/blog/18-upside-for-palantir-mizuho-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261218-4q7qg44g&.tsrc=rss",
-   "published": "2026-12-18T19:24:05+00:00",
-   "tickers": [
-    "PLTR"
-   ],
-   "summary_ko": [
-    "미즈호는 팔란티어의 목표주가를 낮췄으나 약 18%의 상승 여력이 있다고 보았다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "03e356835ad877ab",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nike CEO Says Caitlin Clark’s Sneaker Launch Brought In a ‘New Generation of Consumers’",
-   "excerpt": "The Nike Caitlin 1 launched on Oct. 1 during the Swoosh's second quarter.",
-   "url": "https://wwd.com/footwear-news/shoe-industry-news/nike-ceo-caitlin-clark-sneaker-launch-remarks-1239505961/?.tsrc=rss",
-   "published": "2026-12-18T19:22:21+00:00",
-   "tickers": [
-    "NKE"
-   ],
-   "summary_ko": [
-    "나이키 CEO는 케이틀린 클라크의 운동화 출시가 새로운 세대의 소비자를 유입했다고 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "fe539bf3ada84208",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Own Amazon? Its Anthropic Profit Isn't Cash",
-   "excerpt": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-   "url": "https://www.trefis.com/stock/amzn/articles/636861/own-amazon-its-anthropic-profit-isn-t-cash/2026-12-18?.tsrc=rss",
-   "published": "2026-12-18T19:21:34+00:00",
-   "tickers": [
-    "TSLA",
-    "AMZN"
-   ],
-   "summary_ko": [
-    "아마존의 앤트로픽 관련 이익이 현금이 아니라는 점을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "9dfd013df53ef32b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Company AI Spend Has “Only Risen by Maybe Single Digits” Lately, per Ramp. Microsoft’s Payback Just Got Harder",
-   "excerpt": "Key TakeawaysRamp’s lead economist, Ara Kharazian, said business AI spending in Ramp’s data has risen only by single digits over the last three or four months, after growing something like 160%. That pushes out the payback on Microsoft’s data center build, since analysts expect its revenue growth to speed up through fiscal 2028.",
-   "url": "https://www.tikr.com/blog/company-ai-spend-has-only-risen-by-maybe-single-digits-lately-per-ramp-microsofts-payback-just-got-harder?ref=yahoofinance&tlnk=yf-261218-m9ppjp9g&.tsrc=rss",
-   "published": "2026-12-18T19:20:53+00:00",
-   "tickers": [
-    "MSFT"
-   ],
-   "summary_ko": [
-    "기업의 AI 지출 증가세가 둔화되면서 마이크론 등의 투자금 회수가 더 어려워졌다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "477787b8239194ea",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Does Tesla (TSLA) Face A Bigger Robotaxi Setback After The Texas Crash?",
-   "excerpt": "Tesla (NasdaqGS:TSLA) paused its Cybercab robotaxi service in parts of Texas after a reported crash involving an autonomous vehicle. State transportation officials said the incident triggered a temporary suspension order for new Cybercab rides while data is reviewed. Tesla engineers have shifted more Cybercab units to supervised operation, reducing fully driverless routes on affected Texas streets. The Cybercab crash and resulting Texas service suspension deserve attention alongside the rest...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/does-tesla-tsla-face-bigger-191341995.html?.tsrc=rss",
-   "published": "2026-12-18T19:13:41+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라는 자율주행 차량 충돌 사고 이후 텍사스 일부 지역에서 사이버캡 서비스를 일시 중단했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "5e1ddc4f8da9a955",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Pfizer-backed oncology firm Artios Pharma files for U.S. IPO under symbol DDR",
-   "excerpt": "Investing.com -- Artios Pharma Holdings plc has filed for a U.S. initial public offering, positioning the Pfizer-backed oncology biotech to potentially become one of the earliest listings of 2027. The Cambridge, U.K.-based company intends to list its ordinary shares on the Nasdaq Global Market under the ticker symbol “DDR,” according to a registration statement filed Friday with the U.S. Securities and Exchange Commission.",
-   "url": "https://finance.yahoo.com/healthcare/articles/pfizer-backed-oncology-firm-artios-191332492.html?.tsrc=rss",
-   "published": "2026-12-18T19:13:32+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "summary_ko": [
-    "화이자의 지원을 받는 항암 신약 기업 아티오스 파마가 미국 나스닥에 'DDR' 심볼로 상장을 신청했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "ba224d08616fa237",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Apple (AAPL) Is Scaling Back Vision Pro Development",
-   "excerpt": "Apple (NasdaqGS:AAPL) is cutting back Vision Pro headset sales and development after positioning it as a key post iPhone platform. The company is reported to be halting new Vision Pro hardware work and reallocating engineers to other internal projects. Commercial efforts for Vision Pro are being reduced as Apple redirects mixed reality resources toward alternative product and software initiatives. Apple's pullback from Vision Pro as a core platform beyond the iPhone is worth weighing against...",
-   "url": "https://finance.yahoo.com/technology/articles/apple-aapl-scaling-back-vision-191135981.html?.tsrc=rss",
-   "published": "2026-12-18T19:11:35+00:00",
-   "tickers": [
-    "AAPL"
-   ],
-   "summary_ko": [
-    "애플이 비전 프로 헤드셋의 판매와 개발 규모를 축소하고 있다고 보도했다.",
-    "하드웨어 개발 작업을 중단하고 엔지니어를 다른 내부 프로젝트로 재배치하고 있다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "874cdc704cd1fb80",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Opinion: AI Is Making the Internet “Trustless Again.” That’s the Environment Where Coinbase Thrives",
-   "excerpt": "Key TakeawaysFranklin Templeton’s Chris Perkins said AI is making the internet “trustless again,” and that crypto thrives in that kind of environment, as bitcoin slid to about $42,650 on Dec. 16.",
-   "url": "https://www.tikr.com/blog/opinion-ai-is-making-the-internet-trustless-again-thats-the-environment-where-coinbase-thrives?ref=yahoofinance&tlnk=yf-261218-q26f4v89&.tsrc=rss",
-   "published": "2026-12-18T19:10:54+00:00",
-   "tickers": [
-    "COIN"
-   ],
-   "summary_ko": [
-    "AI가 인터넷을 신뢰가 필요 없는 환경으로 만들며, 이는 코인베이스에 유리하다고 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "e9ffb0fed7cb6709",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Is Anthropic PBC (ANT) Fully Priced After Its 42% Rally?",
-   "excerpt": "Anthropic PBC has rallied hard in 2026, and with enthusiasm swirling around frontier AI and a fresh listing, the real question is whether the current share price lines up with the cash the business may eventually produce. The stock is up 41.5% year to date, which puts more pressure on the cash flow story to justify how much investors are already paying for Anthropic today. Heavy spending plans, including billions earmarked for data centers and Nvidia chips, can support future AI capacity but...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-pbc-ant-fully-priced-191042760.html?.tsrc=rss",
-   "published": "2026-12-18T19:10:42+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "앤스로픽이 올해 주가가 큰 폭으로 상승한 가운데 현재 주가가 미래 현금 흐름을 정당화할 수 있는지 의문을 제기했다.",
-    "데이터 센터와 엔비디아 칩에 대한 막대한 지출 계획이 언급되었다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "f27efa1d7bbb7d6b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Import Prices “Smashed All Estimates” on Memory Chips. Micron’s Pricing Power Is Now the Fed’s Problem, Too",
-   "excerpt": "Key TakeawaysUS import prices rose 0. 8% in November, when economists had expected a 0.",
-   "url": "https://www.tikr.com/blog/import-prices-smashed-all-estimates-on-memory-chips-microns-pricing-power-is-now-the-feds-problem-too?ref=yahoofinance&tlnk=yf-261218-9qvjvq5c&.tsrc=rss",
-   "published": "2026-12-18T19:07:45+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "메모리 칩 수입 가격이 예상을 깨고 급등하면서 마이크론의 가격 결정력이 주목받고 있다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "48ccb7e5dc26c610",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Wells Fargo’s $200 Target Says NVIDIA’s Selloff Went Too Far",
-   "excerpt": "Key TakeawaysWells Fargo cut its NVIDIA price target to $200 from $250 on Dec. 17 and kept its Overweight rating.",
-   "url": "https://www.tikr.com/blog/wells-fargos-200-target-says-nvidias-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261218-92972xph&.tsrc=rss",
-   "published": "2026-12-18T19:07:05+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "웰스파고는 엔비디아의 목표주가를 내렸으나 주가 하락이 과도했다고 주장했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "83437898eb85d2ba",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Why Nike Stock Is Sinking Today",
-   "excerpt": "Nike's latest quarterly report has investors feeling nervous.",
-   "url": "https://www.fool.com/investing/2026/12/18/why-nike-stock-is-sinking-today/?.tsrc=rss",
-   "published": "2026-12-18T19:04:02+00:00",
-   "tickers": [
-    "NKE"
-   ],
-   "summary_ko": [
-    "나이키의 최근 분기 실적 발표로 인해 투자자들이 불안감을 느끼고 있다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "7dee51558b0a03b7",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Energy Transfer Stock: Regulators Approve Its Pipeline for Oracle’s Data Center",
-   "excerpt": "Regulators just cleared a short pipeline to power Oracle's massive AI campus, but the real prize may be a ruling that reshapes future approvals. Income investors should check what still threatens the timeline.",
-   "url": "https://247wallst.com/investing/2026/12/18/energy-transfer-stock-regulators-approve-its-pipeline-for-oracles-data-center/?.tsrc=rss",
-   "published": "2026-12-18T19:02:22+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "규제 당국이 오라클의 AI 캠퍼스를 지원할 파이프라인을 승인했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "856b568db5b0e571",
-   "kind": "youtube",
-   "source": "CNBC Television",
-   "author": "CNBC Television",
-   "title": "Google launches Gemini Helium AI model that can cut coding costs",
-   "excerpt": "Google released Gemini Helium on Friday, two days after introducing a cybersecurity model called Gemini Titanium that is limited to vetted partners.",
-   "url": "https://www.youtube.com/watch?v=dqvnZj0SdKo",
-   "published": "2026-12-18T19:01:43+00:00",
-   "tickers": [
-    "GOOGL"
-   ],
-   "summary_ko": [
-    "구글은 코딩 비용을 절감할 수 있는 '제미나이 헬륨' AI 모델을 출시했다고 밝혔다."
-   ],
-   "tone": "pos"
   }
  ]
 }
