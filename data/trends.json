@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T07:00:52.602096+00:00",
+ "updated": "2026-12-25T07:30:33.223881+00:00",
  "trends": [
   {
    "ticker": "APP",
@@ -18,6 +18,13 @@
   {
    "ticker": "ADBE",
    "name_ko": "어도비",
+   "mentions_24h": 2,
+   "mentions_prev_24h": 1,
+   "ratio": 2.0
+  },
+  {
+   "ticker": "BABA",
+   "name_ko": "알리바바",
    "mentions_24h": 2,
    "mentions_prev_24h": 1,
    "ratio": 2.0
@@ -93,13 +100,6 @@
    "ratio": 1.33
   },
   {
-   "ticker": "AAPL",
-   "name_ko": "애플",
-   "mentions_24h": 22,
-   "mentions_prev_24h": 17,
-   "ratio": 1.29
-  },
-  {
    "ticker": "HOOD",
    "name_ko": "로빈후드",
    "mentions_24h": 10,
@@ -114,11 +114,11 @@
    "ratio": 1.25
   },
   {
-   "ticker": "SHOP",
-   "name_ko": "쇼피파이",
-   "mentions_24h": 5,
-   "mentions_prev_24h": 4,
-   "ratio": 1.25
+   "ticker": "AAPL",
+   "name_ko": "애플",
+   "mentions_24h": 21,
+   "mentions_prev_24h": 18,
+   "ratio": 1.17
   },
   {
    "ticker": "TSM",
@@ -142,13 +142,6 @@
    "ratio": 1.0
   },
   {
-   "ticker": "BABA",
-   "name_ko": "알리바바",
-   "mentions_24h": 2,
-   "mentions_prev_24h": 2,
-   "ratio": 1.0
-  },
-  {
    "ticker": "OKLO",
    "name_ko": "오클로",
    "mentions_24h": 2,
@@ -159,8 +152,8 @@
    "ticker": "TSLA",
    "name_ko": "테슬라",
    "mentions_24h": 33,
-   "mentions_prev_24h": 36,
-   "ratio": 0.92
+   "mentions_prev_24h": 35,
+   "ratio": 0.94
   },
   {
    "ticker": "CRM",
@@ -168,6 +161,20 @@
    "mentions_24h": 5,
    "mentions_prev_24h": 6,
    "ratio": 0.83
+  },
+  {
+   "ticker": "SHOP",
+   "name_ko": "쇼피파이",
+   "mentions_24h": 4,
+   "mentions_prev_24h": 5,
+   "ratio": 0.8
+  },
+  {
+   "ticker": "UBER",
+   "name_ko": "우버",
+   "mentions_24h": 10,
+   "mentions_prev_24h": 13,
+   "ratio": 0.77
   },
   {
    "ticker": "GOOGL",
@@ -191,18 +198,11 @@
    "ratio": 0.73
   },
   {
-   "ticker": "PANW",
-   "name_ko": "팔로알토",
-   "mentions_24h": 8,
-   "mentions_prev_24h": 11,
-   "ratio": 0.73
-  },
-  {
-   "ticker": "UBER",
-   "name_ko": "우버",
-   "mentions_24h": 10,
-   "mentions_prev_24h": 14,
-   "ratio": 0.71
+   "ticker": "MU",
+   "name_ko": "마이크론",
+   "mentions_24h": 26,
+   "mentions_prev_24h": 39,
+   "ratio": 0.67
   },
   {
    "ticker": "COST",
@@ -212,18 +212,18 @@
    "ratio": 0.67
   },
   {
-   "ticker": "MU",
-   "name_ko": "마이크론",
-   "mentions_24h": 26,
-   "mentions_prev_24h": 40,
-   "ratio": 0.65
-  },
-  {
    "ticker": "META",
    "name_ko": "메타",
    "mentions_24h": 7,
    "mentions_prev_24h": 11,
    "ratio": 0.64
+  },
+  {
+   "ticker": "NVDA",
+   "name_ko": "엔비디아",
+   "mentions_24h": 82,
+   "mentions_prev_24h": 130,
+   "ratio": 0.63
   },
   {
    "ticker": "JPM",
@@ -233,11 +233,11 @@
    "ratio": 0.62
   },
   {
-   "ticker": "NVDA",
-   "name_ko": "엔비디아",
-   "mentions_24h": 81,
-   "mentions_prev_24h": 132,
-   "ratio": 0.61
+   "ticker": "PANW",
+   "name_ko": "팔로알토",
+   "mentions_24h": 7,
+   "mentions_prev_24h": 12,
+   "ratio": 0.58
   },
   {
    "ticker": "AMZN",
@@ -275,6 +275,13 @@
    "ratio": 0.45
   },
   {
+   "ticker": "PLTR",
+   "name_ko": "팔란티어",
+   "mentions_24h": 7,
+   "mentions_prev_24h": 17,
+   "ratio": 0.41
+  },
+  {
    "ticker": "CRWD",
    "name_ko": "크라우드스트라이크",
    "mentions_24h": 2,
@@ -289,11 +296,11 @@
    "ratio": 0.4
   },
   {
-   "ticker": "PLTR",
-   "name_ko": "팔란티어",
-   "mentions_24h": 6,
-   "mentions_prev_24h": 18,
-   "ratio": 0.33
+   "ticker": "INTC",
+   "name_ko": "인텔",
+   "mentions_24h": 4,
+   "mentions_prev_24h": 13,
+   "ratio": 0.31
   },
   {
    "ticker": "DIS",
@@ -303,18 +310,11 @@
    "ratio": 0.29
   },
   {
-   "ticker": "INTC",
-   "name_ko": "인텔",
-   "mentions_24h": 4,
-   "mentions_prev_24h": 14,
-   "ratio": 0.29
-  },
-  {
    "ticker": "RKLB",
    "name_ko": "로켓랩",
    "mentions_24h": 4,
-   "mentions_prev_24h": 15,
-   "ratio": 0.27
+   "mentions_prev_24h": 14,
+   "ratio": 0.29
   },
   {
    "ticker": "ASML",
@@ -334,8 +334,8 @@
    "ticker": "BAC",
    "name_ko": "뱅크오브아메리카",
    "mentions_24h": 3,
-   "mentions_prev_24h": 14,
-   "ratio": 0.21
+   "mentions_prev_24h": 13,
+   "ratio": 0.23
   },
   {
    "ticker": "WMT",
