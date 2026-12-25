@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T04:30:32.163190+00:00",
+ "updated": "2026-12-25T05:00:53.727439+00:00",
  "trends": [
   {
    "ticker": "APP",
@@ -165,8 +165,8 @@
   {
    "ticker": "TSLA",
    "name_ko": "테슬라",
-   "mentions_24h": 34,
-   "mentions_prev_24h": 37,
+   "mentions_24h": 33,
+   "mentions_prev_24h": 36,
    "ratio": 0.92
   },
   {
@@ -177,18 +177,18 @@
    "ratio": 0.82
   },
   {
+   "ticker": "GOOGL",
+   "name_ko": "알파벳(구글)",
+   "mentions_24h": 29,
+   "mentions_prev_24h": 36,
+   "ratio": 0.81
+  },
+  {
    "ticker": "META",
    "name_ko": "메타",
    "mentions_24h": 8,
    "mentions_prev_24h": 10,
    "ratio": 0.8
-  },
-  {
-   "ticker": "GOOGL",
-   "name_ko": "알파벳(구글)",
-   "mentions_24h": 29,
-   "mentions_prev_24h": 37,
-   "ratio": 0.78
   },
   {
    "ticker": "CRWD",
@@ -296,18 +296,18 @@
    "ratio": 0.4
   },
   {
-   "ticker": "INTC",
-   "name_ko": "인텔",
-   "mentions_24h": 5,
-   "mentions_prev_24h": 13,
-   "ratio": 0.38
-  },
-  {
    "ticker": "PLTR",
    "name_ko": "팔란티어",
    "mentions_24h": 6,
    "mentions_prev_24h": 18,
    "ratio": 0.33
+  },
+  {
+   "ticker": "INTC",
+   "name_ko": "인텔",
+   "mentions_24h": 4,
+   "mentions_prev_24h": 14,
+   "ratio": 0.29
   },
   {
    "ticker": "DIS",
