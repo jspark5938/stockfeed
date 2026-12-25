@@ -1,6 +1,59 @@
 {
- "updated": "2026-12-25T11:30:32.501518+00:00",
+ "updated": "2026-12-25T12:00:38.231855+00:00",
  "posts": [
+  {
+   "id": "1bb8abfca11c6e3d",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny",
+   "excerpt": "Recent developments in the AI chip market have seen significant changes in financial practices among major players, with Nvidia reportedly offering extended payment terms to key clients like Amazon and Meta for their high-end AI chips. These terms have granted up to 364 days for payments from Amazon and 90 days from Meta, diverging from Nvidia's typical payment requirements. This move appears amid heightened scrutiny and pending legal action concerning Nvidia's financial reporting and...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/ai-chips-today-nvidia-shifts-113715784.html?.tsrc=rss",
+   "published": "2026-12-25T11:37:15+00:00",
+   "tickers": [
+    "NVDA",
+    "AMZN"
+   ],
+   "summary_ko": [
+    "엔비디아가 아마존과 메타 등 주요 고객사에 AI 칩 대금 지급 기한을 연장해 준 것으로 전해졌다.",
+    "재무 보고와 관련된 감시 및 법적 조치가 대두되는 가운데 이러한 변화가 나타났다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "63d9805d0f9b7196",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Strategy Inc. (MSTR) Stock Gets a Festive Lift. Here’s What’s Happening",
+   "excerpt": "Strategy Inc. (NASDAQ:MSTR) is one of the 10 Stocks Investors Are Buying in this Santa Claus Rally. Strategy Inc. (NASDAQ:MSTR) grew its share price by 7.31 percent on Thursday to finish at $65.90 as investors gobbled up its shares following Bitcoin’s surge to the $49,000 level. The climb was particularly influenced by what the markets […]",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-inc-mstr-stock-gets-113128463.html?.tsrc=rss",
+   "published": "2026-12-25T11:31:28+00:00",
+   "tickers": [
+    "MSTR"
+   ],
+   "summary_ko": [
+    "비트코인 상승세에 힘입어 스트래티지 인크의 주가가 목요일에 상승했다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "80a5f38e5a380dc1",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Is Nvidia Stock a Buy Right Now?",
+   "excerpt": "A patient investor can buy this AI leader at just 8.1 times projected earnings.",
+   "url": "https://www.fool.com/investing/2026/12/25/is-nvidia-stock-a-buy-right-now/?.tsrc=rss",
+   "published": "2026-12-25T11:20:03+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "인내심 있는 투자자가 예상 이익의 8.1배 수준에서 AI 선두 주자를 매수할 수 있다고 언급했다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "4ed6c24722d3ff1a",
    "kind": "news",
@@ -132,6 +185,25 @@
    "tone": "neu"
   },
   {
+   "id": "909a8bcf95e2c810",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Michael Burry Is Now Short Costco and Apple. Wall Street’s Safest Stocks Have a Valuation Problem",
+   "excerpt": "Key TakeawaysMichael Burry has disclosed short positions in Costco, Apple and Coca-Cola, three of the widely owned stocks he calls the market’s “Generals. ”Costco trades at 46x forward earnings, about 22% above its 10-year average, while analysts expect revenue growth of about 9% in fiscal 2027.",
+   "url": "https://www.tikr.com/blog/michael-burry-is-now-short-costco-and-apple-wall-streets-safest-stocks-have-a-valuation-problem?ref=yahoofinance&tlnk=yf-261225-gr9m6j97&.tsrc=rss",
+   "published": "2026-12-25T10:02:50+00:00",
+   "tickers": [
+    "AAPL",
+    "COST"
+   ],
+   "summary_ko": [
+    "마이클 베리가 코스트코, 애플, 코카콜라에 대한 숏 포지션을 공개했다고 밝혔다.",
+    "코스트코 등의 밸류에이션에 문제가 있다고 지적했다."
+   ],
+   "tone": "neg"
+  },
+  {
    "id": "b8a8c0efd64fe634",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -252,6 +324,25 @@
     "코인베이스와 스트래티지의 주가가 2026년에 반토막 이상 하락했다고 언급했다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "6ff20a5e43eec581",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "If an AI-built portfolio falls 40%, who is responsible? Coinbase, Robinhood, and Ulys differ",
+   "excerpt": "Coinbase uses an SEC-registered adviser, Robinhood relies on a disclaimer, and startup Ulys calls it \"shared.\" An SEC staff carve-out excludes apps that give advice.",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/ai-built-portfolio-falls-40-084600966.html?.tsrc=rss",
+   "published": "2026-12-25T08:46:00+00:00",
+   "tickers": [
+    "COIN",
+    "HOOD"
+   ],
+   "summary_ko": [
+    "AI가 구축한 포트폴리오의 손실에 대한 책임 소재를 다뤘다.",
+    "코인베이스, 로빈후드, 스타트업 울리스가 각각 다른 방식을 취하고 있다고 설명했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "e22894564f32176c",
@@ -58230,379 +58321,6 @@
     "AI 관련 주식들의 매도세 속에서 버티는 일부 기술주들을 다뤘다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "6c94cd24d90472fb",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "$100,000 In IBIT Became About $98,000; Gold Beat It",
-   "excerpt": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-   "url": "https://www.trefis.com/stock/ibit/articles/635555/100-000-in-ibit-became-91-000-in-gold-176-000/2026-12-18?.tsrc=rss",
-   "published": "2026-12-18T12:00:25+00:00",
-   "tickers": [
-    "TSLA",
-    "IBIT"
-   ],
-   "summary_ko": [
-    "중국산 자동차 금지법 투표 소식과 함께 시장 관련 내용을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "6e3d4a7e736700ee",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "The muni bond market effectively shut down this week because of a glitch — and its administrator is staying tight-lipped",
-   "excerpt": "\"This is our version of the Microsoft Outlook being down,\" one municipal bond underwriter told On The Money.",
-   "url": "https://nypost.com/2026/12/18/business/municipal-bond-market-effectively-shut-down-due-to-glitch-its-administrator-is-staying-tight-lipped/?.tsrc=rss",
-   "published": "2026-12-18T12:00:00+00:00",
-   "tickers": [
-    "MSFT"
-   ],
-   "summary_ko": [
-    "지속된 시스템 장애로 이번 주 지방채 시장이 사실상 마비되었다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "13e54587d2e01a71",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Amazon warns NYC shoppers of up to $5 more an order, but the City Council says a company-funded study points to 15 cents",
-   "excerpt": "New York City shoppers could pay hundreds of dollars more a year for deliveries under the Delivery Protection Act. But analysts say Amazon may struggle to raise fees without losing customers.",
-   "url": "https://finance.yahoo.com/economy/policy/articles/amazon-warns-nyc-shoppers-5-120000614.html?.tsrc=rss",
-   "published": "2026-12-18T12:00:00+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "아마존은 배송 보호법으로 뉴욕 고객의 주문당 비용이 최대 5달러까지 늘어날 수 있다고 경고했다.",
-    "시의회 측은 기업 자금 지원 연구를 근거로 비용 증가가 15센트에 불과하다고 반박했다.",
-    "분석가들은 아마존이 고객 이탈 없이 수수료를 올리기 어려울 것이라고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "54d416302eba99f4",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Wolfspeed Stock Explodes 30% After $600 Million Micron Deal",
-   "excerpt": "Wolfspeed Scores Major Micron Deal as $600 Million Debt Paydown Looms",
-   "url": "https://finance.yahoo.com/technology/articles/wolfspeed-stock-explodes-30-600-115847551.html?.tsrc=rss",
-   "published": "2026-12-18T11:58:47+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "마이크론과의 6억 달러 규모 거래 소식에 울프스피드 주가가 30% 급등했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "2465e7cd08dbd87f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Morgan Stanley Sees 54% Upside for Microsoft Stock in 2027",
-   "excerpt": "The investment bank names Microsoft its preferred large-cap software stock, citing opportunities in cloud computing and artificial intelligence.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sees-54-upside-115840595.html?.tsrc=rss",
-   "published": "2026-12-18T11:58:40+00:00",
-   "tickers": [
-    "MSFT"
-   ],
-   "summary_ko": [
-    "모건스탠리는 클라우드와 AI 기회를 근거로 마이크로소프트의 2027년 주가 상승 여력을 54%로 전망했다.",
-    "이 투자은행은 마이크로소프트를 대형주 소프트웨어 최선호주로 꼽았다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "d32fdaa01bbb802a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "States Sue To Stop AI Training. Nvidia Could Pay",
-   "excerpt": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-   "url": "https://www.trefis.com/stock/nvda/articles/635442/four-states-sue-to-halt-the-most-advanced-ai-about-150-billion-of-nvidia-s-sales-is-for-te/2026-12-18?.tsrc=rss",
-   "published": "2026-12-18T11:56:13+00:00",
-   "tickers": [
-    "NVDA",
-    "TSLA"
-   ],
-   "summary_ko": [
-    "주 정부들이 AI 학습 중단을 요구하며 소송을 제기해 엔비디아에 영향이 있을 수 있음을 다뤘다.",
-    "의회의 중국산 자동차 금지 투표와 중국의 대응에 걸린 테슬라의 자금을 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "cbb00fabd5440d00",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nike's Expense Cuts Could Negatively Impact Long-Term Turnaround Potential, Truist Says",
-   "excerpt": "Nike's (NKE) aggressive expense cuts could lead to underinvestment and weaken the sportswear company",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nike-apos-expense-cuts-could-115440887.html?.tsrc=rss",
-   "published": "2026-12-18T11:54:40+00:00",
-   "tickers": [
-    "NKE"
-   ],
-   "summary_ko": [
-    "나이키의 공격적인 비용 절감이 과소투자로 이어져 장기적인 회복 잠재력을 약화시킬 수 있다고 트루이스트가 분석했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "e945541c5716daab",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "3 Forces Are Driving Nvidia’s Rollercoaster Stock Moves— the Key One Is the Scariest",
-   "excerpt": "Of the various factors informing the latest stage of the stock’s rollercoaster, one stands out—and carries the scariest implication for the shares.",
-   "url": "https://finance.yahoo.com/m/c8b1b106-7d30-385b-bede-77df5e9bf2cc/3-forces-are-driving-nvidia%E2%80%99s.html?.tsrc=rss",
-   "published": "2026-12-18T11:53:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 주가의 롤러코스터 같은 변동을 이끄는 세 가지 요인을 다뤘다.",
-    "이 중 가장 두드러지는 한 가지 요인이 주가에 가장 두려운 의미를 담고 있다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "9b91852164c4bf65",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Apple Is “a Year Plus Behind” in AI, per Mark Gurman. Its Premium Multiple Doesn’t Leave Room for That",
-   "excerpt": "Key TakeawaysBloomberg’s Mark Gurman says Apple is “a year plus behind” in AI agents and would need a cultural overhaul that he doesn’t think it’s ready for. Apple trades at 35x forward earnings against a five-year average of 29x, while analysts expect earnings per share to grow 5% in fiscal 2027.",
-   "url": "https://www.tikr.com/blog/apple-is-a-year-plus-behind-in-ai-per-mark-gurman-its-premium-multiple-doesnt-leave-room-for-that?ref=yahoofinance&tlnk=yf-261218-993vm9c9&.tsrc=rss",
-   "published": "2026-12-18T11:50:24+00:00",
-   "tickers": [
-    "AAPL"
-   ],
-   "summary_ko": [
-    "마크 거먼은 애플이 AI 부문에서 1년 이상 뒤처져 있으며 문화적 개편이 필요하다고 주장했다.",
-    "애플의 선행 주가수익비율은 35배로 5년 평균치인 29배를 상회한다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "6d79221a18c0f267",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Could Your Nvidia Investment Double by the End of 2027? Here's What Wall Street Thinks.",
-   "excerpt": "Wall Street sees huge upside for Nvidia stock, but doubling by late 2027 looks challenging.",
-   "url": "https://www.fool.com/investing/2026/12/18/could-your-nvidia-investment-double-by-the-end-of-2027-here-s-what-wall-street-thinks/?.tsrc=rss",
-   "published": "2026-12-18T11:50:01+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "월스트리트는 엔비디아 주식에 큰 상승 여력이 있다고 보면서도 2027년 말까지 두 배로 오르기는 어려울 것으로 전망했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "9a8b75d6a8ee16ba",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "ASML Holding vs. Dell Technologies: Which AI-Driven Company Is Seeing Stronger Revenue Trends?",
-   "excerpt": "ASML Holding's revenue the past two years peaked in the quarter ended Sept. 2026, while Dell Technologies has been on a different trajectory.",
-   "url": "https://www.fool.com/coverage/charts/2026/12/18/asml-holding-vs-dell-technologies-which-ai-driven-company-is-seeing-stronger-revenue-trends/?.tsrc=rss",
-   "published": "2026-12-18T11:50:01+00:00",
-   "tickers": [
-    "ASML",
-    "DELL"
-   ],
-   "summary_ko": [
-    "ASML 홀딩의 최근 2년 매출은 2026년 9월 마감 분기에 정점을 찍었으며 델 테크놀로지는 다른 궤적을 보였다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "91164cff2a2579c9",
-   "kind": "youtube",
-   "source": "Bloomberg Television",
-   "author": "Bloomberg Television",
-   "title": "Nvidia Chip Scandal Reveals Deepening Rifts in Trump’s Cabinet",
-   "excerpt": "US Commerce Secretary Howard Lutnick’s implication of fellow administration officials in congressional testimony over how advanced Nvidia chips ended up in China deepened the rift in President Donald Trump’s cabinet over one of its most consequential policy matters. US equities are poised to give back some of the gains from an extraordinary rally after a lackluster outlook from Micron cooled enthusiasm for artificial intelligence stocks. The Bank of Japan raised its benchmark interest rate, delivering its third hike of 2026 and signaling more would be coming as it focuses on stabilizing inflation around its target after years of attempting to coax it higher. Today’s guests: Mark Haefele, UBS Global Wealth Management CIO; Jonathan Cain, Cain Co-Founder & CEO; Christine Ourmières-Widener, Ze",
-   "url": "https://www.youtube.com/watch?v=cYLLnjjNIrI",
-   "published": "2026-12-18T11:49:27+00:00",
-   "tickers": [
-    "NVDA",
-    "MU"
-   ],
-   "summary_ko": [
-    "미 상무장관의 의회 증언이 엔비디아 칩의 중국 유입과 관련해 트럼프 행정부 내 갈등을 심화시켰다고 다뤘다.",
-    "마이크론의 부진한 전망이 AI 주식에 대한 열기를 식히면서 미 증시가 상승분을 반납할 가능성이 있다고 언급했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "37255cb9ac05eabc",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nike’s Q2 Results Don’t Change The Thesis, Citi Says — China Reset, Shipping Delays, Tariffs Test The Turnaround",
-   "excerpt": "Citi said Nike’s longer-term turnaround depends on marketplace cleanup, product innovation and rebuilding brand momentum, with new products expected to begin making an impact from Spring 2027.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/nike-s-q2-results-don-t-change-the-thesis-citi-says-china-reset-shipping-delays-tariffs-test-the-turnaround/cNddZjbRa5b?.tsrc=rss",
-   "published": "2026-12-18T11:48:01+00:00",
-   "tickers": [
-    "NKE"
-   ],
-   "summary_ko": [
-    "씨티는 나이키의 장기적 회복이 시장 정화와 제품 혁신 등에 달려 있으며 신제품은 2027년 봄부터 영향을 미칠 것으로 보았다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "8120c0ab159d6f98",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Market Chatter: Eli Lilly to Begin Foundayo Launch in Europe This Month",
-   "excerpt": "Eli Lilly (LLY) plans to begin launching its Foundayo obesity and diabetes pill across Europe this m",
-   "url": "https://finance.yahoo.com/healthcare/articles/market-chatter-eli-lilly-begin-114734091.html?.tsrc=rss",
-   "published": "2026-12-18T11:47:34+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "summary_ko": [
-    "일라이 릴리가 이달 유럽에서 비만 및 당뇨병 치료 알약인 파운다요 출시를 시작할 계획이라고 보도했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "ccca982c37bc3821",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Social Buzz: Wallstreetbets Stocks Mostly Declining Premarket Friday; Micron Technology, Sandisk to Open Lower",
-   "excerpt": "The most-talked-about stocks in the Reddit subforum Wallstreetbets were mostly lower hours before Fr",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mostly-114438493.html?.tsrc=rss",
-   "published": "2026-12-18T11:44:38+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "레딧의 월스트리트베츠에서 주로 언급된 종목들이 금요일 장 마감 전에 대체로 하락세를 보였다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "01d93646fed4ba0b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Forget Sandisk. Micron Has Apple in Its Corner.",
-   "excerpt": "Sandisk has soared more than 200% this year on a flash pricing boom, yet its rally rests on a single product and one fragile assumption. A rival memory giant just locked in a major deal with Apple, and the gap between them may matter more than the headlines suggest.",
-   "url": "https://247wallst.com/investing/2026/12/18/forget-sandisk-micron-has-apple-in-its-corner/?.tsrc=rss",
-   "published": "2026-12-18T11:42:38+00:00",
-   "tickers": [
-    "AAPL",
-    "MU"
-   ],
-   "summary_ko": [
-    "샌디스크가 플래시 가격 호조로 급등한 반면 라이벌 메모리 거대 기업은 애플과 주요 계약을 체결했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "adf0668715ffdb65",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Reddit’s Google Deal Extension Opens Door To New AI Revenue Opportunities, Says Citi — Sees 85% Upside For RDDT Stock",
-   "excerpt": "Citi expects Reddit to sign a longer-term agreement with Google in the first half of 2027, estimating that the existing partnership brings in about $60 million in annual revenue.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/reddit-s-google-deal-extension-opens-door-to-new-ai-revenue-opportunities-says-citi-sees-85-upside-for-rddt-stock/cNddZXhRa5G?.tsrc=rss",
-   "published": "2026-12-18T11:42:05+00:00",
-   "tickers": [
-    "GOOGL",
-    "RDDT"
-   ],
-   "summary_ko": [
-    "씨티는 레딧이 구글과 장기 계약을 맺을 것으로 예상하며 기존 파트너십으로 연간 약 6천만 달러의 매출을 올린다고 분석했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "fc459351b854ffb4",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang should not face charges",
-   "excerpt": "Nvidia shares jumped nearly 12% on Thursday after US Commerce Secretary Howard Lutnick told a Senate hearing he did not think CEO Jensen Huang should face criminal charges. The chipmaker is also reportedly pitching a new revenue-sharing model to cloud providers.View on euronews",
-   "url": "https://www.euronews.com/2026/12/18/nvidia-shares-jump-nearly-12-as-lutnick-says-ceo-jensen-huang-shouldnt-face-charges?.tsrc=rss",
-   "published": "2026-12-18T11:40:26+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "미 상무장관이 엔비디아 CEO가 형사 처벌을 받아서는 안 된다고 말한 후 엔비디아 주가가 급등했다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "d5f777cae97cda8d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia vs. Broadcom vs. Micron: Which Is the Best Chip Stock to Buy for 2027?",
-   "excerpt": "All of these chipmakers are forecasting stellar growth, for now.",
-   "url": "https://www.fool.com/investing/2026/12/18/nvidia-vs-broadcom-vs-micron-which-is-the-best-chip-stock-to-buy-for-2027/?.tsrc=rss",
-   "published": "2026-12-18T11:40:02+00:00",
-   "tickers": [
-    "NVDA",
-    "AVGO",
-    "MU"
-   ],
-   "summary_ko": [
-    "엔비디아, 브로드컴, 마이크론 등 칩 제조업체들이 모두 일단 뛰어난 성장을 전망하고 있다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "8abc6fe6915ec030",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Latest News In AI Chips - Boosting Vehicle AI Performance With Cerence And NVIDIA Technology",
-   "excerpt": "Cerence AI has unveiled an expansion of its in-vehicle AI capabilities through its Cerence xUI® platform, now running on an AI Box built with NVIDIA DRIVE AGX Thor technology. This advancement provides automakers with added compute capacity to support sophisticated vision and reasoning models, offering flexibility in the continuous development of AI functionalities without necessitating major vehicle platform overhauls. Demonstrated at CES 2027, Cerence xUI showcases multimodal, agentic AI...",
-   "url": "https://finance.yahoo.com/technology/ai/articles/latest-news-ai-chips-boosting-113733129.html?.tsrc=rss",
-   "published": "2026-12-18T11:37:33+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "세렌스 AI가 엔비디아 DRIVE AGX Thor 기술 기반의 AI 박스에서 실행되는 차량 내 AI 기능을 공개했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "d4193cd6ec7f7cdf",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "What Has The Market Missed In AppLovin Stock's Drop?",
-   "excerpt": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-   "url": "https://www.trefis.com/stock/app/articles/636297/what-has-the-market-missed-in-applovin-stock-s-drop/2026-12-18?.tsrc=rss",
-   "published": "2026-12-18T11:36:49+00:00",
-   "tickers": [
-    "TSLA",
-    "APP"
-   ],
-   "summary_ko": [
-    "미 의회가 중국산 자동차 금지법안을 통과시켰으며 테슬라가 중국의 대응에 큰 금액을 걸고 있다고 다뤘다."
-   ],
-   "tone": "neu"
   }
  ]
 }
