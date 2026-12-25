@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:18:21.166734+00:00",
+ "updated": "2026-12-25T01:30:33.685843+00:00",
  "trends": [
   {
    "ticker": "SHOP",
@@ -82,8 +82,15 @@
    "ticker": "AAPL",
    "name_ko": "애플",
    "mentions_24h": 21,
-   "mentions_prev_24h": 17,
-   "ratio": 1.24
+   "mentions_prev_24h": 16,
+   "ratio": 1.31
+  },
+  {
+   "ticker": "LLY",
+   "name_ko": "일라이릴리",
+   "mentions_24h": 6,
+   "mentions_prev_24h": 5,
+   "ratio": 1.2
   },
   {
    "ticker": "HOOD",
@@ -91,13 +98,6 @@
    "mentions_24h": 10,
    "mentions_prev_24h": 9,
    "ratio": 1.11
-  },
-  {
-   "ticker": "LLY",
-   "name_ko": "일라이릴리",
-   "mentions_24h": 6,
-   "mentions_prev_24h": 6,
-   "ratio": 1.0
   },
   {
    "ticker": "COST",
@@ -177,13 +177,6 @@
    "ratio": 0.8
   },
   {
-   "ticker": "GOOGL",
-   "name_ko": "알파벳(구글)",
-   "mentions_24h": 28,
-   "mentions_prev_24h": 36,
-   "ratio": 0.78
-  },
-  {
    "ticker": "SNOW",
    "name_ko": "스노우플레이크",
    "mentions_24h": 3,
@@ -196,6 +189,13 @@
    "mentions_24h": 3,
    "mentions_prev_24h": 4,
    "ratio": 0.75
+  },
+  {
+   "ticker": "GOOGL",
+   "name_ko": "알파벳(구글)",
+   "mentions_24h": 27,
+   "mentions_prev_24h": 37,
+   "ratio": 0.73
   },
   {
    "ticker": "NFLX",
@@ -228,9 +228,9 @@
   {
    "ticker": "AMZN",
    "name_ko": "아마존",
-   "mentions_24h": 41,
+   "mentions_24h": 40,
    "mentions_prev_24h": 62,
-   "ratio": 0.66
+   "ratio": 0.65
   },
   {
    "ticker": "UBER",
@@ -257,8 +257,8 @@
    "ticker": "MU",
    "name_ko": "마이크론",
    "mentions_24h": 26,
-   "mentions_prev_24h": 45,
-   "ratio": 0.58
+   "mentions_prev_24h": 44,
+   "ratio": 0.59
   },
   {
    "ticker": "ASML",
@@ -278,8 +278,8 @@
    "ticker": "INTC",
    "name_ko": "인텔",
    "mentions_24h": 6,
-   "mentions_prev_24h": 14,
-   "ratio": 0.43
+   "mentions_prev_24h": 13,
+   "ratio": 0.46
   },
   {
    "ticker": "RKLB",
