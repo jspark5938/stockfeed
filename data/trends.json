@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:30:32.840453+00:00",
+ "updated": "2026-12-26T07:00:41.076085+00:00",
  "trends": [
   {
    "ticker": "RIVN",
@@ -51,18 +51,18 @@
    "ratio": 1.0
   },
   {
+   "ticker": "ASML",
+   "name_ko": "ASML",
+   "mentions_24h": 3,
+   "mentions_prev_24h": 3,
+   "ratio": 1.0
+  },
+  {
    "ticker": "PLTR",
    "name_ko": "팔란티어",
    "mentions_24h": 5,
    "mentions_prev_24h": 6,
    "ratio": 0.83
-  },
-  {
-   "ticker": "ASML",
-   "name_ko": "ASML",
-   "mentions_24h": 3,
-   "mentions_prev_24h": 4,
-   "ratio": 0.75
   },
   {
    "ticker": "BA",
@@ -79,18 +79,18 @@
    "ratio": 0.69
   },
   {
+   "ticker": "GOOGL",
+   "name_ko": "알파벳(구글)",
+   "mentions_24h": 19,
+   "mentions_prev_24h": 28,
+   "ratio": 0.68
+  },
+  {
    "ticker": "BAC",
    "name_ko": "뱅크오브아메리카",
    "mentions_24h": 2,
    "mentions_prev_24h": 3,
    "ratio": 0.67
-  },
-  {
-   "ticker": "GOOGL",
-   "name_ko": "알파벳(구글)",
-   "mentions_24h": 19,
-   "mentions_prev_24h": 29,
-   "ratio": 0.66
   },
   {
    "ticker": "COIN",
@@ -149,18 +149,18 @@
    "ratio": 0.44
   },
   {
-   "ticker": "NVDA",
-   "name_ko": "엔비디아",
-   "mentions_24h": 35,
-   "mentions_prev_24h": 82,
-   "ratio": 0.43
-  },
-  {
    "ticker": "DELL",
    "name_ko": "델",
    "mentions_24h": 3,
    "mentions_prev_24h": 7,
    "ratio": 0.43
+  },
+  {
+   "ticker": "NVDA",
+   "name_ko": "엔비디아",
+   "mentions_24h": 34,
+   "mentions_prev_24h": 82,
+   "ratio": 0.41
   },
   {
    "ticker": "AAPL",
@@ -198,13 +198,6 @@
    "ratio": 0.33
   },
   {
-   "ticker": "AVGO",
-   "name_ko": "브로드컴",
-   "mentions_24h": 7,
-   "mentions_prev_24h": 22,
-   "ratio": 0.32
-  },
-  {
    "ticker": "NKE",
    "name_ko": "나이키",
    "mentions_24h": 2,
@@ -217,6 +210,13 @@
    "mentions_24h": 10,
    "mentions_prev_24h": 36,
    "ratio": 0.28
+  },
+  {
+   "ticker": "AVGO",
+   "name_ko": "브로드컴",
+   "mentions_24h": 6,
+   "mentions_prev_24h": 23,
+   "ratio": 0.26
   },
   {
    "ticker": "UBER",
