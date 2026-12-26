@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:09:04.479330+00:00",
+ "updated": "2026-12-26T01:30:31.688909+00:00",
  "trends": [
   {
    "ticker": "SCHD",
@@ -89,8 +89,8 @@
    "ticker": "GOOGL",
    "name_ko": "알파벳(구글)",
    "mentions_24h": 19,
-   "mentions_prev_24h": 28,
-   "ratio": 0.68
+   "mentions_prev_24h": 27,
+   "ratio": 0.7
   },
   {
    "ticker": "COIN",
@@ -151,9 +151,9 @@
   {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 36,
+   "mentions_24h": 37,
    "mentions_prev_24h": 88,
-   "ratio": 0.41
+   "ratio": 0.42
   },
   {
    "ticker": "HOOD",
@@ -177,6 +177,13 @@
    "ratio": 0.4
   },
   {
+   "ticker": "AMZN",
+   "name_ko": "아마존",
+   "mentions_24h": 15,
+   "mentions_prev_24h": 40,
+   "ratio": 0.38
+  },
+  {
    "ticker": "DELL",
    "name_ko": "델",
    "mentions_24h": 3,
@@ -184,11 +191,11 @@
    "ratio": 0.38
   },
   {
-   "ticker": "AMZN",
-   "name_ko": "아마존",
-   "mentions_24h": 15,
-   "mentions_prev_24h": 41,
-   "ratio": 0.37
+   "ticker": "DIS",
+   "name_ko": "디즈니",
+   "mentions_24h": 2,
+   "mentions_prev_24h": 6,
+   "ratio": 0.33
   },
   {
    "ticker": "LLY",
@@ -205,18 +212,18 @@
    "ratio": 0.33
   },
   {
-   "ticker": "TSLA",
-   "name_ko": "테슬라",
-   "mentions_24h": 10,
-   "mentions_prev_24h": 35,
-   "ratio": 0.29
-  },
-  {
    "ticker": "NKE",
    "name_ko": "나이키",
    "mentions_24h": 2,
    "mentions_prev_24h": 7,
    "ratio": 0.29
+  },
+  {
+   "ticker": "TSLA",
+   "name_ko": "테슬라",
+   "mentions_24h": 9,
+   "mentions_prev_24h": 36,
+   "ratio": 0.25
   },
   {
    "ticker": "AVGO",
