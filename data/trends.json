@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:00:52.755185+00:00",
+ "updated": "2026-12-26T05:30:33.033754+00:00",
  "trends": [
   {
    "ticker": "RIVN",
@@ -30,18 +30,11 @@
    "ratio": 2.0
   },
   {
-   "ticker": "BAC",
-   "name_ko": "뱅크오브아메리카",
-   "mentions_24h": 3,
-   "mentions_prev_24h": 2,
-   "ratio": 1.5
-  },
-  {
    "ticker": "CRWD",
    "name_ko": "크라우드스트라이크",
    "mentions_24h": 3,
-   "mentions_prev_24h": 3,
-   "ratio": 1.0
+   "mentions_prev_24h": 2,
+   "ratio": 1.5
   },
   {
    "ticker": "WMT",
@@ -65,11 +58,25 @@
    "ratio": 0.83
   },
   {
+   "ticker": "BA",
+   "name_ko": "보잉",
+   "mentions_24h": 3,
+   "mentions_prev_24h": 4,
+   "ratio": 0.75
+  },
+  {
    "ticker": "MSFT",
    "name_ko": "마이크로소프트",
    "mentions_24h": 9,
    "mentions_prev_24h": 13,
    "ratio": 0.69
+  },
+  {
+   "ticker": "BAC",
+   "name_ko": "뱅크오브아메리카",
+   "mentions_24h": 2,
+   "mentions_prev_24h": 3,
+   "ratio": 0.67
   },
   {
    "ticker": "COIN",
@@ -121,13 +128,6 @@
    "ratio": 0.5
   },
   {
-   "ticker": "BA",
-   "name_ko": "보잉",
-   "mentions_24h": 2,
-   "mentions_prev_24h": 4,
-   "ratio": 0.5
-  },
-  {
    "ticker": "RGTI",
    "name_ko": "리게티",
    "mentions_24h": 2,
@@ -142,11 +142,25 @@
    "ratio": 0.5
   },
   {
+   "ticker": "AMZN",
+   "name_ko": "아마존",
+   "mentions_24h": 16,
+   "mentions_prev_24h": 37,
+   "ratio": 0.43
+  },
+  {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
    "mentions_24h": 35,
    "mentions_prev_24h": 83,
    "ratio": 0.42
+  },
+  {
+   "ticker": "AAPL",
+   "name_ko": "애플",
+   "mentions_24h": 9,
+   "mentions_prev_24h": 22,
+   "ratio": 0.41
   },
   {
    "ticker": "HOOD",
@@ -168,20 +182,6 @@
    "mentions_24h": 2,
    "mentions_prev_24h": 5,
    "ratio": 0.4
-  },
-  {
-   "ticker": "AMZN",
-   "name_ko": "아마존",
-   "mentions_24h": 15,
-   "mentions_prev_24h": 38,
-   "ratio": 0.39
-  },
-  {
-   "ticker": "AAPL",
-   "name_ko": "애플",
-   "mentions_24h": 9,
-   "mentions_prev_24h": 23,
-   "ratio": 0.39
   },
   {
    "ticker": "DELL",
