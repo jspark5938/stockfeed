@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:30:31.688909+00:00",
+ "updated": "2026-12-26T02:00:39.857993+00:00",
  "trends": [
   {
    "ticker": "SCHD",
@@ -37,6 +37,13 @@
    "ratio": 1.6
   },
   {
+   "ticker": "BAC",
+   "name_ko": "뱅크오브아메리카",
+   "mentions_24h": 3,
+   "mentions_prev_24h": 2,
+   "ratio": 1.5
+  },
+  {
    "ticker": "RIVN",
    "name_ko": "리비안",
    "mentions_24h": 3,
@@ -49,13 +56,6 @@
    "mentions_24h": 4,
    "mentions_prev_24h": 3,
    "ratio": 1.33
-  },
-  {
-   "ticker": "BAC",
-   "name_ko": "뱅크오브아메리카",
-   "mentions_24h": 3,
-   "mentions_prev_24h": 3,
-   "ratio": 1.0
   },
   {
    "ticker": "WMT",
@@ -177,6 +177,13 @@
    "ratio": 0.4
   },
   {
+   "ticker": "RKLB",
+   "name_ko": "로켓랩",
+   "mentions_24h": 2,
+   "mentions_prev_24h": 5,
+   "ratio": 0.4
+  },
+  {
    "ticker": "AMZN",
    "name_ko": "아마존",
    "mentions_24h": 15,
@@ -200,13 +207,6 @@
   {
    "ticker": "LLY",
    "name_ko": "일라이릴리",
-   "mentions_24h": 2,
-   "mentions_prev_24h": 6,
-   "ratio": 0.33
-  },
-  {
-   "ticker": "RKLB",
-   "name_ko": "로켓랩",
    "mentions_24h": 2,
    "mentions_prev_24h": 6,
    "ratio": 0.33
