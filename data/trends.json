@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:00:41.076085+00:00",
+ "updated": "2026-12-26T07:15:00.157775+00:00",
  "trends": [
   {
    "ticker": "RIVN",
@@ -58,13 +58,6 @@
    "ratio": 1.0
   },
   {
-   "ticker": "PLTR",
-   "name_ko": "팔란티어",
-   "mentions_24h": 5,
-   "mentions_prev_24h": 6,
-   "ratio": 0.83
-  },
-  {
    "ticker": "BA",
    "name_ko": "보잉",
    "mentions_24h": 3,
@@ -100,18 +93,25 @@
    "ratio": 0.64
   },
   {
-   "ticker": "SMCI",
-   "name_ko": "슈퍼마이크로",
+   "ticker": "PANW",
+   "name_ko": "팔로알토",
    "mentions_24h": 4,
    "mentions_prev_24h": 7,
    "ratio": 0.57
   },
   {
-   "ticker": "PANW",
-   "name_ko": "팔로알토",
+   "ticker": "PLTR",
+   "name_ko": "팔란티어",
    "mentions_24h": 4,
-   "mentions_prev_24h": 8,
-   "ratio": 0.5
+   "mentions_prev_24h": 7,
+   "ratio": 0.57
+  },
+  {
+   "ticker": "SMCI",
+   "name_ko": "슈퍼마이크로",
+   "mentions_24h": 4,
+   "mentions_prev_24h": 7,
+   "ratio": 0.57
   },
   {
    "ticker": "SBUX",
