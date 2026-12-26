@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:00:40.851394+00:00",
+ "updated": "2026-12-26T01:09:04.479330+00:00",
  "trends": [
   {
    "ticker": "SCHD",
@@ -93,13 +93,6 @@
    "ratio": 0.68
   },
   {
-   "ticker": "SBUX",
-   "name_ko": "스타벅스",
-   "mentions_24h": 4,
-   "mentions_prev_24h": 6,
-   "ratio": 0.67
-  },
-  {
    "ticker": "COIN",
    "name_ko": "코인베이스",
    "mentions_24h": 7,
@@ -138,8 +131,8 @@
    "ticker": "MU",
    "name_ko": "마이크론",
    "mentions_24h": 12,
-   "mentions_prev_24h": 27,
-   "ratio": 0.44
+   "mentions_prev_24h": 26,
+   "ratio": 0.46
   },
   {
    "ticker": "PANW",
@@ -147,6 +140,13 @@
    "mentions_24h": 4,
    "mentions_prev_24h": 9,
    "ratio": 0.44
+  },
+  {
+   "ticker": "SBUX",
+   "name_ko": "스타벅스",
+   "mentions_24h": 3,
+   "mentions_prev_24h": 7,
+   "ratio": 0.43
   },
   {
    "ticker": "NVDA",
