@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:30:34.413624+00:00",
+ "updated": "2026-12-26T01:00:40.851394+00:00",
  "trends": [
   {
    "ticker": "SCHD",
@@ -135,6 +135,13 @@
    "ratio": 0.48
   },
   {
+   "ticker": "MU",
+   "name_ko": "마이크론",
+   "mentions_24h": 12,
+   "mentions_prev_24h": 27,
+   "ratio": 0.44
+  },
+  {
    "ticker": "PANW",
    "name_ko": "팔로알토",
    "mentions_24h": 4,
@@ -142,18 +149,11 @@
    "ratio": 0.44
   },
   {
-   "ticker": "MU",
-   "name_ko": "마이크론",
-   "mentions_24h": 12,
-   "mentions_prev_24h": 28,
-   "ratio": 0.43
-  },
-  {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
    "mentions_24h": 36,
-   "mentions_prev_24h": 89,
-   "ratio": 0.4
+   "mentions_prev_24h": 88,
+   "ratio": 0.41
   },
   {
    "ticker": "HOOD",
@@ -165,6 +165,13 @@
   {
    "ticker": "BA",
    "name_ko": "보잉",
+   "mentions_24h": 2,
+   "mentions_prev_24h": 5,
+   "ratio": 0.4
+  },
+  {
+   "ticker": "CRM",
+   "name_ko": "세일즈포스",
    "mentions_24h": 2,
    "mentions_prev_24h": 5,
    "ratio": 0.4
@@ -182,13 +189,6 @@
    "mentions_24h": 15,
    "mentions_prev_24h": 41,
    "ratio": 0.37
-  },
-  {
-   "ticker": "CRM",
-   "name_ko": "세일즈포스",
-   "mentions_24h": 2,
-   "mentions_prev_24h": 6,
-   "ratio": 0.33
   },
   {
    "ticker": "LLY",
