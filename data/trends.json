@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:00:39.303526+00:00",
+ "updated": "2026-12-27T22:30:32.695028+00:00",
  "trends": [
   {
    "ticker": "ADBE",
@@ -16,10 +16,10 @@
    "ratio": 2.0
   },
   {
-   "ticker": "BAC",
-   "name_ko": "뱅크오브아메리카",
-   "mentions_24h": 4,
-   "mentions_prev_24h": 2,
+   "ticker": "MSFT",
+   "name_ko": "마이크로소프트",
+   "mentions_24h": 8,
+   "mentions_prev_24h": 4,
    "ratio": 2.0
   },
   {
@@ -65,10 +65,10 @@
    "ratio": 1.67
   },
   {
-   "ticker": "MSFT",
-   "name_ko": "마이크로소프트",
-   "mentions_24h": 6,
-   "mentions_prev_24h": 4,
+   "ticker": "BAC",
+   "name_ko": "뱅크오브아메리카",
+   "mentions_24h": 3,
+   "mentions_prev_24h": 2,
    "ratio": 1.5
   },
   {
@@ -86,11 +86,18 @@
    "ratio": 1.5
   },
   {
+   "ticker": "AMZN",
+   "name_ko": "아마존",
+   "mentions_24h": 13,
+   "mentions_prev_24h": 10,
+   "ratio": 1.3
+  },
+  {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 37,
+   "mentions_24h": 36,
    "mentions_prev_24h": 28,
-   "ratio": 1.32
+   "ratio": 1.29
   },
   {
    "ticker": "JPM",
@@ -100,25 +107,11 @@
    "ratio": 1.25
   },
   {
-   "ticker": "AMZN",
-   "name_ko": "아마존",
-   "mentions_24h": 13,
-   "mentions_prev_24h": 11,
-   "ratio": 1.18
-  },
-  {
    "ticker": "MU",
    "name_ko": "마이크론",
    "mentions_24h": 12,
    "mentions_prev_24h": 11,
    "ratio": 1.09
-  },
-  {
-   "ticker": "UBER",
-   "name_ko": "우버",
-   "mentions_24h": 4,
-   "mentions_prev_24h": 4,
-   "ratio": 1.0
   },
   {
    "ticker": "WMT",
@@ -151,9 +144,9 @@
   {
    "ticker": "TSLA",
    "name_ko": "테슬라",
-   "mentions_24h": 10,
+   "mentions_24h": 11,
    "mentions_prev_24h": 12,
-   "ratio": 0.83
+   "ratio": 0.92
   },
   {
    "ticker": "ORCL",
@@ -163,18 +156,18 @@
    "ratio": 0.75
   },
   {
+   "ticker": "GOOGL",
+   "name_ko": "알파벳(구글)",
+   "mentions_24h": 8,
+   "mentions_prev_24h": 11,
+   "ratio": 0.73
+  },
+  {
    "ticker": "INTC",
    "name_ko": "인텔",
    "mentions_24h": 2,
    "mentions_prev_24h": 3,
    "ratio": 0.67
-  },
-  {
-   "ticker": "GOOGL",
-   "name_ko": "알파벳(구글)",
-   "mentions_24h": 7,
-   "mentions_prev_24h": 11,
-   "ratio": 0.64
   },
   {
    "ticker": "AAPL",
@@ -184,11 +177,18 @@
    "ratio": 0.62
   },
   {
+   "ticker": "UBER",
+   "name_ko": "우버",
+   "mentions_24h": 3,
+   "mentions_prev_24h": 5,
+   "ratio": 0.6
+  },
+  {
    "ticker": "AVGO",
    "name_ko": "브로드컴",
    "mentions_24h": 3,
-   "mentions_prev_24h": 8,
-   "ratio": 0.38
+   "mentions_prev_24h": 7,
+   "ratio": 0.43
   }
  ]
 }
