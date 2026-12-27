@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:30:34.246956+00:00",
+ "updated": "2026-12-27T06:00:38.533308+00:00",
  "posts": [
   {
    "id": "ca65b36e7d0bb531",
@@ -13,9 +13,29 @@
    "tickers": [
     "NVDA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "월스트리트의 엔비디아 2027년 주가 전망이 130달러에서 350달러 사이로 넓게 분포한다고 다뤘다.",
+    "실제 주가는 그 중간 정도에 위치하며 여전히 상승 여력이 남아있다고 주장했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "fcefa2696b970f47",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tesla Stock And 2 China Exposed Shares Worth A Closer Look",
+   "excerpt": "China’s slowdown story is no longer a background worry, it is front-page material as bond yields touch record lows and local shares turn sharply red. That kind of stress in the world’s second largest economy can reshape fortunes for exporters and luxury brands tied to Chinese demand, creating both sharp pitfalls and rare entry points. This article walks through three stocks from our screener that appear positioned on the positive side of that tug of war. The three companies in this article...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-2-china-exposed-050954823.html?.tsrc=rss",
+   "published": "2026-12-27T05:09:54+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "중국의 경제 둔화와 채권 금리 하락이 수출 기업과 중국 관련주에 큰 영향을 미치고 있다고 다뤘다.",
+    "이러한 상황 속에서 중국 수요와 연관된 테슬라 등 3개 종목을 주목할 필요가 있다고 언급했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "c6e76ee9c6d4b770",
@@ -29,9 +49,11 @@
    "tickers": [
     "NVDA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "트럼프 전 대통령이 공황을 막기 위해 젠슨 황의 엔비디아 CEO 복귀를 지지한다고 발언했다고 다뤘다.",
+    "대통령의 지지가 엔비디아 주식의 핵심 인물 할인율을 낮추는 데 도움이 될 것이라고 주장했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "28be2f1d5f37576a",
@@ -48230,23 +48252,6 @@
    "summary_ko": [
     "댄 아이브스는 의회 청문회 이후 젠슨 황의 CEO 입지가 90% 안전하다고 평가했다.",
     "다만 엔비디아를 둘러싼 정치적 공방은 끝나지 않았고 더 강도 높은 조사가 있을 것이라고 경고했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "edbdbb70b02faecb",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Prediction: Where SpaceX Stock Goes After the Tesla Merger Decision",
-   "excerpt": "SpaceX and Tesla ended merger talks. Here's why going at it alone could help SpaceX shareholders, and what Wall Street expects from the stock.",
-   "url": "https://www.fool.com/investing/2026/12/20/prediction-where-spacex-stock-goes-after-the-tesla-merger-decision/?.tsrc=rss",
-   "published": "2026-12-20T05:50:02+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "스페이스X와 테슬라의 합병 협상 종료 배경과 주주 영향 등을 다뤘다."
    ],
    "tone": "neu"
   }
