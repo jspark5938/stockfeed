@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-27T20:38:59.488695+00:00",
+ "updated": "2026-12-27T21:00:39.256139+00:00",
  "trends": [
   {
    "ticker": "COIN",
    "name_ko": "코인베이스",
-   "mentions_24h": 9,
+   "mentions_24h": 10,
    "mentions_prev_24h": 3,
-   "ratio": 3.0
+   "ratio": 3.33
   },
   {
    "ticker": "ADBE",
@@ -58,6 +58,13 @@
    "ratio": 1.67
   },
   {
+   "ticker": "MSFT",
+   "name_ko": "마이크로소프트",
+   "mentions_24h": 6,
+   "mentions_prev_24h": 4,
+   "ratio": 1.5
+  },
+  {
    "ticker": "META",
    "name_ko": "메타",
    "mentions_24h": 3,
@@ -74,9 +81,9 @@
   {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 36,
-   "mentions_prev_24h": 26,
-   "ratio": 1.38
+   "mentions_24h": 37,
+   "mentions_prev_24h": 27,
+   "ratio": 1.37
   },
   {
    "ticker": "MU",
@@ -93,8 +100,8 @@
    "ratio": 1.25
   },
   {
-   "ticker": "MSFT",
-   "name_ko": "마이크로소프트",
+   "ticker": "JPM",
+   "name_ko": "JP모건",
    "mentions_24h": 5,
    "mentions_prev_24h": 4,
    "ratio": 1.25
@@ -104,13 +111,6 @@
    "name_ko": "아마존",
    "mentions_24h": 12,
    "mentions_prev_24h": 12,
-   "ratio": 1.0
-  },
-  {
-   "ticker": "JPM",
-   "name_ko": "JP모건",
-   "mentions_24h": 4,
-   "mentions_prev_24h": 4,
    "ratio": 1.0
   },
   {
