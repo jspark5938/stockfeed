@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:30:35.131102+00:00",
+ "updated": "2026-12-27T11:00:53.490225+00:00",
  "trends": [
   {
    "ticker": "BABA",
@@ -114,13 +114,6 @@
    "ratio": 1.0
   },
   {
-   "ticker": "NVDA",
-   "name_ko": "엔비디아",
-   "mentions_24h": 31,
-   "mentions_prev_24h": 32,
-   "ratio": 0.97
-  },
-  {
    "ticker": "AAPL",
    "name_ko": "애플",
    "mentions_24h": 7,
@@ -130,16 +123,23 @@
   {
    "ticker": "ORCL",
    "name_ko": "오라클",
-   "mentions_24h": 5,
+   "mentions_24h": 6,
    "mentions_prev_24h": 7,
-   "ratio": 0.71
+   "ratio": 0.86
+  },
+  {
+   "ticker": "NVDA",
+   "name_ko": "엔비디아",
+   "mentions_24h": 28,
+   "mentions_prev_24h": 34,
+   "ratio": 0.82
   },
   {
    "ticker": "MU",
    "name_ko": "마이크론",
    "mentions_24h": 8,
-   "mentions_prev_24h": 12,
-   "ratio": 0.67
+   "mentions_prev_24h": 11,
+   "ratio": 0.73
   },
   {
    "ticker": "BA",
