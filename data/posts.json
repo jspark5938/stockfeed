@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-28T07:00:42.973711+00:00",
+ "updated": "2026-12-28T07:30:31.669494+00:00",
  "posts": [
+  {
+   "id": "04ae51afd31c7847",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Three New AI Models Were Reportedly Released Every Day In Q4 — But Anthropic, OpenAI, Google And xAI Weren’t The Biggest Developers",
+   "excerpt": "Many companies released smaller and specialized models to supplement their own applications.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/three-new-ai-models-were-reportedly-released-every-day-in-q4/cNdMX0dRa9E?.tsrc=rss",
+   "published": "2026-12-28T07:05:20+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "작년 4분기 동안 매일 3개의 새로운 AI 모델이 출시되었다고 전해졌다.",
+    "많은 기업이 자체 애플리케이션을 보완하기 위해 소형 및 특화 모델을 출시했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "c8036ace187cef7f",
    "kind": "news",
@@ -18,6 +36,57 @@
     "2026년에 기록적인 26회의 일렉트론 발사를 확정했다고 전했다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "162b922e9ec9022c",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "The Zacks Analyst Blog Highlights Super Micro Computer and Teradata",
+   "excerpt": "Super Micro Computer and Teradata are included in this Analyst Blog.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-super-061500411.html?.tsrc=rss",
+   "published": "2026-12-28T06:15:00+00:00",
+   "tickers": [
+    "SMCI"
+   ],
+   "summary_ko": [
+    "잭스 애널리스트 블로그에서 슈퍼 마이크로 컴퓨터와 테라데이터를 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "68d8e125acce3077",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "The Zacks Analyst Blog Highlights Eli Lilly, AbbVie, Amgen, Biogen and Gilead",
+   "excerpt": "Eli Lilly, AbbVie, Amgen, Biogen and Gilead are included in this Analyst Blog.",
+   "url": "https://finance.yahoo.com/healthcare/articles/zacks-analyst-blog-highlights-eli-061400376.html?.tsrc=rss",
+   "published": "2026-12-28T06:14:00+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "summary_ko": [
+    "잭스 애널리스트 블로그에서 릴리, 애브비, 암젠, 바이오젠, 길리어드를 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "759fd3a779903435",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Zacks Investment Ideas feature highlights: MP Materials, Delek US, General Motors and Apple",
+   "excerpt": "MP Materials, Delek US, General Motors and Apple have been highlighted in this Investment Ideas article.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-060900546.html?.tsrc=rss",
+   "published": "2026-12-28T06:09:00+00:00",
+   "tickers": [
+    "AAPL"
+   ],
+   "summary_ko": [
+    "잭스 투자 아이디어 기사에서 MP 머티리얼즈, 델렉 US, 제너럴 모터스, 애플을 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "76fd43361c3722e2",
@@ -47827,131 +47896,6 @@
    "summary_ko": [
     "마이크로소프트, 아마존, 구글 등 대형 클라우드 제공업체가 여전히 중국 기업에 AI 칩 파워를 임대하고 있다고 전했다.",
     "바이든 정부의 전직 관리는 이러한 공백이 북버지니아를 중국 AI의 허브로 만들 수 있다고 경고했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "dcdba7274a08afd3",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Trump’s Attorney General Won’t Rule Out Nvidia Charges: “I Haven’t Said There Is No National Security Problem”",
-   "excerpt": "Key TakeawaysNvidia added nearly $350 billion of market value on Dec. 17 as Commerce Secretary Howard Lutnick’s testimony seemed to clear Jensen Huang.",
-   "url": "https://www.tikr.com/blog/trumps-attorney-general-wont-rule-out-nvidia-charges-i-havent-said-there-is-no-national-security-problem?ref=yahoofinance&tlnk=yf-261221-9p5hgrv6&.tsrc=rss",
-   "published": "2026-12-21T07:18:46+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "트럼프 행정부의 법무장관이 엔비디아에 대한 조사를 배제하지 않았다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "3e00a0e9dd8f4f3a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nscale's Data Center for Anthropic Damaged Before Pause, Report Says",
-   "excerpt": "Parts of a data center that Nscale Plc was building in the US collapsed days before the Nvidia Corp.-backed AI infrastructure company paused the project over financing problems, the Financial Times reported.",
-   "url": "https://finance.yahoo.com/technology/ai/articles/nscale-data-center-anthropic-damaged-070758726.html?.tsrc=rss",
-   "published": "2026-12-21T07:07:58+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "파이낸셜타임스는 엔스케일의 데이터센터 일부가 프로젝트 중단 며칠 전에 붕괴했다고 보도했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "c8dca8b163cc345d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Surprised By Uber Technologies (UBER)'s Slide? What Bears Saw",
-   "excerpt": "Uber Technologies has rarely been out of the headlines this year, from a planned $14.8b bid for Delivery Hero to a fresh $10b push into robotaxis with partners like Lucid, Nuro, and Rivian. For Uber Technologies shareholders, the loss from the start of the year was 27.8%, including dividends. If you had bought at the turn of 2026 on the AV and delivery story, how much of this outcome was already hinted at in what was on record then? The easy part of this move is behind Uber Technologies. Zero...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/surprised-uber-technologies-uber-slide-070738818.html?.tsrc=rss",
-   "published": "2026-12-21T07:07:38+00:00",
-   "tickers": [
-    "UBER",
-    "RIVN"
-   ],
-   "summary_ko": [
-    "우버 테크놀로지는 올해 다양한 협력과 인수 시도 등으로 주목받았다.",
-    "연초 대비 주가는 배당을 포함해 27.8% 하락한 상태라고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "53ea67c9c772609d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "What Does SpaceX (SPCX) Risk With $44 Billion In AI Chip Debt?",
-   "excerpt": "Space Exploration Technologies (NasdaqGS:SPCX) has lined up US$44b in high-yield AI chip financing backed by Apollo and Goldman Sachs. The package reportedly includes about US$32b of higher cost debt secured against Nvidia AI chips to fund the Kyber Galaxy data platform. SpaceX outlined plans for a proprietary Texas AI chip plant as Samsung and TSMC pursue large semiconductor projects in the same region. The US$44b Nvidia backed financing for Kyber Galaxy is important context, but investors...",
-   "url": "https://finance.yahoo.com/technology/ai/articles/does-spacex-spcx-risk-44-070732732.html?.tsrc=rss",
-   "published": "2026-12-21T07:07:32+00:00",
-   "tickers": [
-    "NVDA",
-    "TSM"
-   ],
-   "summary_ko": [
-    "스페이스엑스는 AI 칩 자금 조달로 44억 달러 규모의 부채를 마련했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "2e04e1054acc615b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "OpenAI’s Tougher Lenders Are Bad News for AMD. Here’s the Number That Matters",
-   "excerpt": "Key TakeawaysOpenAI’s lenders are asking for shorter, stricter loans. That’s a problem for AMD, Oracle and Nvidia, which all have business riding on OpenAI’s data center buildout.",
-   "url": "https://www.tikr.com/blog/openais-tougher-lenders-are-bad-news-for-amd-heres-the-number-that-matters?ref=yahoofinance&tlnk=yf-261221-h6f3j4mf&.tsrc=rss",
-   "published": "2026-12-21T07:05:34+00:00",
-   "tickers": [
-    "NVDA",
-    "AMD",
-    "ORCL"
-   ],
-   "summary_ko": [
-    "오픈AI의 대주주들이 더 짧고 엄격한 대출 조건을 요구하고 있다고 전했다.",
-    "이는 데이터센터 구축 사업과 연관된 기업들에게 문제될 수 있다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "0237f27455934294",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "OpenAI Faces “Harsher Demands From Lenders.” Arm Has a Big Problem: SoftBank’s $25 Billion Arm-Backed Loan",
-   "excerpt": "Key TakeawaysOpenAI’s lenders are demanding tougher terms on chip-backed loans, and Broadcom has agreed to backstop most of the financing for OpenAI’s custom chip, the Financial Times reported. Arm is exposed through its owner: SoftBank Group owns 86.",
-   "url": "https://www.tikr.com/blog/openai-faces-harsher-demands-from-lenders-arm-has-a-big-problem-softbanks-25-billion-arm-backed-loan?ref=yahoofinance&tlnk=yf-261221-7vm9f256&.tsrc=rss",
-   "published": "2026-12-21T07:03:22+00:00",
-   "tickers": [
-    "AVGO"
-   ],
-   "summary_ko": [
-    "오픈AI가 대출 기관으로부터 더 엄격한 요구에 직면해 있다고 보도했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "055bf4e8b738005f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "‘Why Buy Fire Extinguisher From Arsonists?’ Microsoft CEO Calls for Affordable AI Access As Cyber Risks Grow — Bill Ackman Calls It ‘Compelling Case’",
-   "excerpt": "Satya Nadella warned that rising protection costs could turn AI into a permanent tax on businesses.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/why-buy-fire-extinguisher-from-arsonists-microsoft-ceo-calls-for-affordable-ai-access-as-cyber-risks-grow-bill-ackman-calls-it-compelling-case/cNdf6fXRa3e?.tsrc=rss",
-   "published": "2026-12-21T07:01:14+00:00",
-   "tickers": [
-    "MSFT"
-   ],
-   "summary_ko": [
-    "마이크로소프트 CEO는 AI 비용 증가가 기업에 영구적 세금처럼 작용할 수 있다고 경고했다."
    ],
    "tone": "neu"
   }
