@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:30:31.669494+00:00",
+ "updated": "2026-12-28T08:00:49.609955+00:00",
  "trends": [
   {
    "ticker": "ASML",
@@ -9,18 +9,18 @@
    "ratio": 5.0
   },
   {
+   "ticker": "AMD",
+   "name_ko": "AMD",
+   "mentions_24h": 8,
+   "mentions_prev_24h": 2,
+   "ratio": 4.0
+  },
+  {
    "ticker": "MSFT",
    "name_ko": "마이크로소프트",
    "mentions_24h": 11,
    "mentions_prev_24h": 3,
    "ratio": 3.67
-  },
-  {
-   "ticker": "AMD",
-   "name_ko": "AMD",
-   "mentions_24h": 7,
-   "mentions_prev_24h": 2,
-   "ratio": 3.5
   },
   {
    "ticker": "ADBE",
@@ -65,6 +65,13 @@
    "ratio": 2.5
   },
   {
+   "ticker": "GOOGL",
+   "name_ko": "알파벳(구글)",
+   "mentions_24h": 14,
+   "mentions_prev_24h": 7,
+   "ratio": 2.0
+  },
+  {
    "ticker": "INTC",
    "name_ko": "인텔",
    "mentions_24h": 6,
@@ -107,13 +114,6 @@
    "ratio": 2.0
   },
   {
-   "ticker": "GOOGL",
-   "name_ko": "알파벳(구글)",
-   "mentions_24h": 13,
-   "mentions_prev_24h": 7,
-   "ratio": 1.86
-  },
-  {
    "ticker": "NKE",
    "name_ko": "나이키",
    "mentions_24h": 3,
@@ -151,9 +151,9 @@
   {
    "ticker": "MU",
    "name_ko": "마이크론",
-   "mentions_24h": 11,
+   "mentions_24h": 12,
    "mentions_prev_24h": 11,
-   "ratio": 1.0
+   "ratio": 1.09
   },
   {
    "ticker": "TSLA",
