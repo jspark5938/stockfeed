@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-28T02:30:43.500474+00:00",
+ "updated": "2026-12-28T03:00:44.761336+00:00",
  "posts": [
+  {
+   "id": "86d86e0816f16156",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Microsoft's $360 AI proposition faces an uncomfortable test",
+   "excerpt": "Businesses are spending heavily on artificial intelligence, but fresh scrutiny of workplace adoption raises questions about what they’re getting for their money.",
+   "url": "https://www.thestreet.com/investing/microsofts-360-ai-proposition-faces-an-uncomfortable-test?.tsrc=rss",
+   "published": "2026-12-28T02:47:00+00:00",
+   "tickers": [
+    "MSFT"
+   ],
+   "summary_ko": [
+    "기업들이 인공지능에 거액을 투자하고 있다.",
+    "직장 내 인공지능 도입에 대한 새로운 검증이 비용 대비 효과에 의문을 제기한다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "8f431b31d3723205",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Asian stocks sink as Trump to allow US chip bill to become law",
+   "excerpt": "Chip firms led losses across Asian stock markets Monday after Donald Trump said he would not sign a bill tightening chip export rules but would allow the legislation to become law.Asian chip firms sank in holiday-thinned trade Monday, with South Korea's SK hynix and Samsung leading losses, while Japanese firm Kioxia and Taiwan's TSMC were also sharply lower.",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html?.tsrc=rss",
+   "published": "2026-12-28T02:45:53+00:00",
+   "tickers": [
+    "TSM"
+   ],
+   "summary_ko": [
+    "트럼프가 미국 반도체 법안에 서명하지 않고 법안이 발효되도록 허용하겠다고 밝혔다.",
+    "이로 인해 아시아 증시에서 반도체 관련 주식들이 하락세를 보였다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "d043319719dc1192",
    "kind": "news",
@@ -48099,23 +48135,6 @@
     "이 금융 거물은 약화된 경제에 대비할 준비가 된 것으로 보인다고 전했다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "538dc95284c7fbea",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia Stock Is Down 48%. Is It a No-Brainer Buy at $125 or a Value Trap?",
-   "excerpt": "Nvidia is a beaten-down stock, but is it worth buying?",
-   "url": "https://www.fool.com/investing/2026/12/20/nvidia-stock-is-down-48-is-it-a-no-brainer-buy-at-usd125-or-a-value-trap/?.tsrc=rss",
-   "published": "2026-12-21T02:31:01+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 주가가 하락한 상황에서 125달러에 매수할 기회인지 가치 함정인지 다뤘다."
-   ],
-   "tone": "neu"
   }
  ]
 }
