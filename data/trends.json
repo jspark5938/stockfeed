@@ -1,18 +1,25 @@
 {
- "updated": "2026-12-28T04:00:40.797174+00:00",
+ "updated": "2026-12-28T04:30:33.498420+00:00",
  "trends": [
   {
    "ticker": "ASML",
    "name_ko": "ASML",
-   "mentions_24h": 4,
+   "mentions_24h": 5,
    "mentions_prev_24h": 1,
-   "ratio": 4.0
+   "ratio": 5.0
   },
   {
    "ticker": "ADBE",
    "name_ko": "어도비",
    "mentions_24h": 3,
    "mentions_prev_24h": 0,
+   "ratio": 3.0
+  },
+  {
+   "ticker": "META",
+   "name_ko": "메타",
+   "mentions_24h": 3,
+   "mentions_prev_24h": 1,
    "ratio": 3.0
   },
   {
@@ -32,9 +39,9 @@
   {
    "ticker": "MSFT",
    "name_ko": "마이크로소프트",
-   "mentions_24h": 10,
+   "mentions_24h": 11,
    "mentions_prev_24h": 4,
-   "ratio": 2.5
+   "ratio": 2.75
   },
   {
    "ticker": "BAC",
@@ -46,9 +53,9 @@
   {
    "ticker": "AMD",
    "name_ko": "AMD",
-   "mentions_24h": 6,
+   "mentions_24h": 7,
    "mentions_prev_24h": 3,
-   "ratio": 2.0
+   "ratio": 2.33
   },
   {
    "ticker": "SHOP",
@@ -86,20 +93,6 @@
    "ratio": 1.5
   },
   {
-   "ticker": "META",
-   "name_ko": "메타",
-   "mentions_24h": 3,
-   "mentions_prev_24h": 2,
-   "ratio": 1.5
-  },
-  {
-   "ticker": "NFLX",
-   "name_ko": "넷플릭스",
-   "mentions_24h": 3,
-   "mentions_prev_24h": 2,
-   "ratio": 1.5
-  },
-  {
    "ticker": "NKE",
    "name_ko": "나이키",
    "mentions_24h": 3,
@@ -112,13 +105,6 @@
    "mentions_24h": 3,
    "mentions_prev_24h": 2,
    "ratio": 1.5
-  },
-  {
-   "ticker": "COIN",
-   "name_ko": "코인베이스",
-   "mentions_24h": 7,
-   "mentions_prev_24h": 5,
-   "ratio": 1.4
   },
   {
    "ticker": "GOOGL",
@@ -163,6 +149,13 @@
    "ratio": 1.0
   },
   {
+   "ticker": "AVGO",
+   "name_ko": "브로드컴",
+   "mentions_24h": 4,
+   "mentions_prev_24h": 5,
+   "ratio": 0.8
+  },
+  {
    "ticker": "JPM",
    "name_ko": "JP모건",
    "mentions_24h": 4,
@@ -191,25 +184,32 @@
    "ratio": 0.71
   },
   {
-   "ticker": "PLTR",
-   "name_ko": "팔란티어",
+   "ticker": "COIN",
+   "name_ko": "코인베이스",
+   "mentions_24h": 5,
+   "mentions_prev_24h": 7,
+   "ratio": 0.71
+  },
+  {
+   "ticker": "NFLX",
+   "name_ko": "넷플릭스",
+   "mentions_24h": 2,
+   "mentions_prev_24h": 3,
+   "ratio": 0.67
+  },
+  {
+   "ticker": "ORCL",
+   "name_ko": "오라클",
    "mentions_24h": 3,
    "mentions_prev_24h": 5,
    "ratio": 0.6
   },
   {
-   "ticker": "AVGO",
-   "name_ko": "브로드컴",
+   "ticker": "PLTR",
+   "name_ko": "팔란티어",
    "mentions_24h": 3,
-   "mentions_prev_24h": 6,
-   "ratio": 0.5
-  },
-  {
-   "ticker": "ORCL",
-   "name_ko": "오라클",
-   "mentions_24h": 2,
    "mentions_prev_24h": 5,
-   "ratio": 0.4
+   "ratio": 0.6
   }
  ]
 }
