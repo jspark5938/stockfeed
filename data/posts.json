@@ -1,6 +1,98 @@
 {
- "updated": "2026-12-28T02:00:55.028675+00:00",
+ "updated": "2026-12-28T02:30:43.500474+00:00",
  "posts": [
+  {
+   "id": "d043319719dc1192",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Not IonQ. Not Rigetti. This Is the Quantum Stock I'd Buy for 2027 and Beyond.",
+   "excerpt": "IonQ and Rigetti offer pure bets on quantum computing, but I think IBM gives investors a real shot at the quantum payoff without betting the whole company on it.",
+   "url": "https://www.fool.com/investing/2026/12/27/not-ionq-not-rigetti-this-is-the-quantum-stock-i-d-buy-for-2027-and-beyond/?.tsrc=rss",
+   "published": "2026-12-28T02:20:02+00:00",
+   "tickers": [
+    "IONQ",
+    "RGTI"
+   ],
+   "summary_ko": [
+    "필자는 아이온큐나 리게티 대신 IBM이 양자 컴퓨팅 투자에 더 적합하다고 주장했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "5ab0eb49d3826ba4",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Is the AI Race Getting More Dangerous? Why Google’s Good Models Make It ‘Worse’",
+   "excerpt": "Infinex founder Kain Warwick argues that more competition between AI labs makes things worse, because the incentives reward rushing and protecting a lead over safety. From Unchained, the no-hype resource for all things crypto.",
+   "url": "https://unchainedcrypto.com/is-the-ai-race-getting-more-dangerous-why-googles-good-models-make-it-worse/?.tsrc=rss",
+   "published": "2026-12-28T02:15:00+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "인파이넥스 창립자 케인 워릭은 AI 연구소 간의 경쟁이 안전보다 속도를 우선시하게 만든다고 주장했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "ed65e7fbaec195bd",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "SPCX, GOOGL, AMZN, META, INTC— Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
+   "excerpt": "Orbital history, agentic commerce turf wars, smart-glasses privacy rulings, and China chip diplomacy dominated last week.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/spcx-googl-amzn-meta-intc-why-retail-traders-couldnt-take-their-eyes-off-these-stocks-last-week/cNdM3F6RaBH?.tsrc=rss",
+   "published": "2026-12-28T02:13:45+00:00",
+   "tickers": [
+    "GOOGL",
+    "AMZN",
+    "INTC"
+   ],
+   "summary_ko": [
+    "지난주 개인 투자자들 사이에서 우주 역사와 AI 상거래 등의 이슈가 주목받았다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "ee972043893653f5",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Pfizer (PFE) On Its HitGen Deal And The Case For An Undervalued Pipeline",
+   "excerpt": "Pfizer (PFE) just signed a research collaboration and license agreement with HitGen that focuses on discovering small molecule “molecular glue” drugs, tying future economics to potential royalties and milestones worth more than $250 million per program. Pfizer shares have seen mixed momentum recently, with a 7 day share price return of 3.57% and a year to date share price return of 6.08% at a last close of US$26.71, but the 30 day share price return declined 6.35% and the 5 year total...",
+   "url": "https://finance.yahoo.com/healthcare/articles/pfizer-pfe-hitgen-deal-case-020805284.html?.tsrc=rss",
+   "published": "2026-12-28T02:08:05+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "summary_ko": [
+    "화이자는 힛젠과 저분자 약물 발굴을 위한 연구 협력 및 라이선스 계약을 체결했다고 밝혔다.",
+    "최근 주가는 혼조세를 보였으나 파이프라인의 저평가 가능성을 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "7e4aa69ad371fad3",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Trump Says China Chip Bill Is ‘Bad And Dangerous’ But Will Let It Pass – NVDA, AMD, INTC Stocks Slip, While USAR, UUUU, MP Shares Gain",
+   "excerpt": "In a post on Truth Social, U.S. President Donald Trump said he would not sign the Export Controls Modernization Act of 2026 “because it is not necessary,” and would cause serious damage to the country’s relationship with China.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/trump-wont-sign-china-chip-export-bill-usar-mp-uuuu-nvda-intc-amd-stocks/cNdMdcIRaBM?.tsrc=rss",
+   "published": "2026-12-28T01:52:20+00:00",
+   "tickers": [
+    "NVDA",
+    "AMD",
+    "INTC"
+   ],
+   "summary_ko": [
+    "도널드 트럼프 미국 대통령은 중국 반도체 법안이 나쁘고 위험하다고 언급했다.",
+    "해당 발언 이후 관련 반도체 주식들은 하락하고 일부 주식은 상승했다고 전했다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "d7223da4314fd49f",
    "kind": "news",
@@ -553,6 +645,23 @@
     "소프트뱅크 주가는 최근 몇 달간 큰 변동성을 보였다고 언급했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "5dbce09eb81fe26e",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "457 Reasons to Buy CrowdStrike Stock in 2027",
+   "excerpt": "CrowdStrike has seen an increase AI-assisted cyberattack cases in 2026. Here's what record growth, the Zscaler deal, and new AI tools could mean for CRWD stock in 2027.",
+   "url": "https://www.barchart.com/story/news/9447835/457-reasons-to-buy-crowdstrike-stock-in-2027?.tsrc=rss",
+   "published": "2026-12-27T20:05:24+00:00",
+   "tickers": [
+    "CRWD"
+   ],
+   "summary_ko": [
+    "크라우드스트라이크의 기록적인 성장과 Zscaler 계약 등이 주가에 미칠 영향을 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "b1695ebabdbc7c81",
@@ -48005,134 +48114,6 @@
    ],
    "summary_ko": [
     "엔비디아 주가가 하락한 상황에서 125달러에 매수할 기회인지 가치 함정인지 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "a2b07f6f9d3210bb",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Tom Lee Calls Tesla A ‘Granny Shot’ As Musk Sees Used Model S And X Outpricing New Ones",
-   "excerpt": "Tesla shares have risen more than 17-fold since Fundstrat first picked the stock at a split-adjusted $23 in January 2019.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/tom-lee-tesla-granny-shot-musk-used-model-s-and-x-outpricing-new-ones/cNdfsD4Rad8?.tsrc=rss",
-   "published": "2026-12-21T02:23:01+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "톰 리가 테슬라를 긍정적으로 언급했으며, 테슬라 주가는 과거 추천가 대비 크게 상승했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "cca05e0b403e02aa",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "SPCX, NVDA, TSLA, MU, ORCL: Why Retail Traders Couldn't Take Their Eyes Off These Stocks Last Week",
-   "excerpt": "SpaceX called off Starship's major test, Nvidia got pulled deeper into Washington's chip fight, and Micron and Oracle served up record numbers with caveats.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/spcx-nvda-tsla-mu-orcl-why-retail-traders-couldnt-take-their-eyes-off-these-stocks-last-week/cNdfsuBRadF?.tsrc=rss",
-   "published": "2026-12-21T02:20:58+00:00",
-   "tickers": [
-    "NVDA",
-    "TSLA",
-    "MU",
-    "ORCL"
-   ],
-   "summary_ko": [
-    "지난주 개인 투자자들의 이목을 끈 주요 종목들의 동향을 다뤘다.",
-    "엔비디아는 반도체 규제에 얽혔고 마이크론과 오라클은 실적을 발표했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "4d9ba842c984ff34",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "CoreWeave Is the Real Loser in OpenAI’s Lender Squeeze. $22.4 Billion Says Why",
-   "excerpt": "Key TakeawaysOpenAI’s lenders are reportedly asking for shorter loans and full repayment by the end of each lease, and so far Oracle has drawn most of the attention. CoreWeave has announced up to $22.",
-   "url": "https://www.tikr.com/blog/coreweave-is-the-real-loser-in-openais-lender-squeeze-22-4-billion-says-why?ref=yahoofinance&tlnk=yf-261221-3329rp6r&.tsrc=rss",
-   "published": "2026-12-21T02:20:17+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "OpenAI의 대출자들이 더 짧은 대출 기간과 전액 상환을 요구하고 있다고 전했다.",
-    "오라클이 주로 주목받는 가운데 코어위브가 224억 달러 규모와 관련되어 있음을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "2c3a47a922613991",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Netflix ‘paywalled’ World Cup is no different than sports airing on cable",
-   "excerpt": "People are angry that the 2030 and 2034 World Cups won’t air on traditional television.",
-   "url": "https://www.thestreet.com/retail/netflix-paywalled-world-cup-is-no-different-than-sports-airing-on-cable?.tsrc=rss",
-   "published": "2026-12-21T02:17:00+00:00",
-   "tickers": [
-    "NFLX"
-   ],
-   "summary_ko": [
-    "넷플릭스의 월드컵 중계 유료화가 케이블 방송 스포츠와 다르지 않다고 보도했다.",
-    "일부 시청자들은 월드컵이 전통적인 TV로 방영되지 않는 것에 분노하고 있다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "ff87ab6a100cae25",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "GitHub Pushes Could Hit “36, 40 or More” Billion in 2027 After 18 Billion This Year. That’s Great News for Microsoft",
-   "excerpt": "Key TakeawaysGitHub Chief Product Officer Mario Rodriguez says GitHub took 18 billion code pushes in 2026, more than 2024 and 2025 combined, and expects 36 to 40 billion or more in 2027. That growth is great news for Microsoft, which owns GitHub.",
-   "url": "https://www.tikr.com/blog/github-pushes-could-hit-36-40-or-more-billion-in-2027-after-18-billion-this-year-thats-great-news-for-microsoft?ref=yahoofinance&tlnk=yf-261221-29jw386h&.tsrc=rss",
-   "published": "2026-12-21T02:15:28+00:00",
-   "tickers": [
-    "MSFT"
-   ],
-   "summary_ko": [
-    "깃허브가 올해 180억 건의 코드 푸시를 기록했다고 밝혔다.",
-    "2027년에는 360~400억 건 이상으로 증가할 것으로 전망했다.",
-    "이러한 성장이 소유주인 마이크로소프트에 좋은 소식이라고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "d873a040888b02f7",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Vision Pro Is “on Its Last Legs,” per Mark Gurman. Apple Holders Shouldn’t Mourn It",
-   "excerpt": "Key TakeawaysBloomberg’s Mark Gurman says Apple’s shrinking Vision Pro supply confirms a year and a half of his reporting that the headset was on its last legs. A quiet wind-down should free up resources for the iPhone, AI and glasses, which is good news for holders.",
-   "url": "https://www.tikr.com/blog/vision-pro-is-on-its-last-legs-per-mark-gurman-apple-holders-shouldnt-mourn-it?ref=yahoofinance&tlnk=yf-261221-v3h52wjw&.tsrc=rss",
-   "published": "2026-12-21T02:12:54+00:00",
-   "tickers": [
-    "AAPL"
-   ],
-   "summary_ko": [
-    "애플의 비전 프로 공급 감소가 제품의 부진을 확인시켜 준다고 전했다.",
-    "조용한 사업 정리가 아이폰, AI, 안경 등에 자원을 집중하는 계기가 될 것이라고 보도했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "87b10f5d0c92d106",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Kalshi Faces a Supreme Court Test. Robinhood’s $173 Million Event-Contract Line Has a Big Problem",
-   "excerpt": "Key TakeawaysThe Supreme Court is expected to consider on Jan. 8 whether to hear New Jersey’s appeal against Kalshi over sports contracts, and a ruling would likely apply nationwide.",
-   "url": "https://www.tikr.com/blog/kalshi-faces-a-supreme-court-test-robinhoods-173-million-event-contract-line-has-a-big-problem?ref=yahoofinance&tlnk=yf-261221-5pmjc9mv&.tsrc=rss",
-   "published": "2026-12-21T02:09:17+00:00",
-   "tickers": [
-    "HOOD"
-   ],
-   "summary_ko": [
-    "대법원은 스포츠 계약 관련 뉴저지주의 칼시 상고 심리 여부를 검토할 것으로 전해졌다."
    ],
    "tone": "neu"
   }
