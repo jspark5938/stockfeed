@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-28T17:44:26.857295+00:00",
+ "updated": "2026-12-28T18:00:42.747656+00:00",
  "posts": [
+  {
+   "id": "302b13213618d219",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Short Sellers Haven’t Bet This Much Against Disney Stock Since 2019",
+   "excerpt": "Bearish bets on Disney surged in just two weeks, and nobody has explained why. Before Avengers: Doomsday hit theaters, someone was positioning for something, but the numbers behind the move tell a stranger story than the headline suggests.",
+   "url": "https://247wallst.com/investing/2026/12/28/short-sellers-havent-bet-this-much-against-disney-stock-since-2019/?.tsrc=rss",
+   "published": "2026-12-28T17:43:12+00:00",
+   "tickers": [
+    "DIS"
+   ],
+   "summary_ko": [
+    "디즈니 주식에 대한 약세 베팅이 2주일 만에 급증했다고 다뤘다.",
+    "정확한 이유는 설명되지 않았으나 관련 수치들이 특이한 상황을 보여준다고 언급했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "058c3bb00f43c209",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Alphabet Stock Has Plenty of Wall Street Support. But There’s a Catch.",
+   "excerpt": "Analysts have almost no sell ratings on Google's parent, yet its record AI spending is turning free cash flow negative and adding new shares. Is the bargain price worth what shareholders are quietly paying for it?",
+   "url": "https://247wallst.com/investing/2026/12/28/alphabet-stock-has-plenty-of-wall-street-support-but-theres-a-catch/?.tsrc=rss",
+   "published": "2026-12-28T17:33:44+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "알파벳은 월스트리트의 강력한 지지를 받고 있으나 기록적인 인공지능 지출이 부담이 되고 있다고 다뤘다.",
+    "이로 인해 잉여현금흐름이 마이너스가 되고 신주가 발행되고 있다고 언급했다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "1747a702560298db",
    "kind": "news",
@@ -17,6 +53,24 @@
     "마이클 버리가 넷플릭스의 요금 인상 뒤에 숨겨진 적신호를 우려했다고 다뤘다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "9e86e3a0ea9c8c75",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Musk: As FSD Went, “So It Will Go With” Humanoid Robots. Is Tesla’s Optimus Next?",
+   "excerpt": "Key TakeawaysElon Musk said humanoid robots and digital superintelligence will follow the path of Tesla’s Full Self-Driving, which one owner traced from dismissed at V11 to indispensable at V15. That analogy is the case for valuing Optimus before it ships at scale, but FSD took about three years and five software versions to win owners over.",
+   "url": "https://www.tikr.com/blog/musk-as-fsd-went-so-it-will-go-with-humanoid-robots-is-teslas-optimus-next?ref=yahoofinance&tlnk=yf-261228-jq6j34fp&.tsrc=rss",
+   "published": "2026-12-28T17:30:39+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "일론 머스크는 휴머노이드 로봇이 테슬라의 완전자율주행과 같은 경로를 따를 것이라고 주장했다.",
+    "자율주행이 초기 불신을 딛고 필수적으로 자리잡았듯이 옵티머스도 유사한 과정을 거칠 수 있다고 언급했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "1b5ceb270483d0ea",
@@ -383,6 +437,42 @@
     "일론 머스크는 테슬라의 FSD가 철도 건널목에서 지나치게 신중하다고 언급하며 수정 조치가 예정되어 있다고 밝혔다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "3d1ce14e65bb7c7f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Cisco's Networking Growth Accelerates: Can it Beat ANET & NVDA?",
+   "excerpt": "CSCO's AI networking momentum accelerates on hyperscaler demand, Silicon One adoption and enterprise upgrades.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/ciscos-networking-growth-accelerates-beat-164000510.html?.tsrc=rss",
+   "published": "2026-12-28T16:40:00+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "시스코의 인공지능 네트워킹 성장이 가속화되고 있다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "2d20828e6b40e8ab",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "META's Advertising Growth Accelerates: Can GOOGL and AMZN Slow it?",
+   "excerpt": "Meta's AI-powered advertising tools, rising user engagement and creator-led campaigns are fueling growth, but can it sustain momentum against Alphabet and Amazon?",
+   "url": "https://finance.yahoo.com/media-advertising/articles/metas-advertising-growth-accelerates-googl-163900077.html?.tsrc=rss",
+   "published": "2026-12-28T16:39:00+00:00",
+   "tickers": [
+    "GOOGL",
+    "AMZN"
+   ],
+   "summary_ko": [
+    "메타의 인공지능 기반 광고 도구와 사용자 참여도가 성장을 이끌고 있다고 다뤘다.",
+    "알파벳과 아마존과의 경쟁 속에서 이러한 모멘텀을 유지할 수 있을지 다루었다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "681e6e076d183bf1",
@@ -45359,265 +45449,6 @@
    ],
    "summary_ko": [
     "아마존과 연계된 원자력 프로젝트 소식에 엑스에너지 주가가 상승했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "1f11becf4ece1a49",
-   "kind": "youtube",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Bitcoin is about to do something it has never done",
-   "excerpt": "Bitcoin is on track for the first back-to-back annual loss in its history. 2025 closed down about 6%, and 2026 is running close to 50% down from last December. Chartists have long held that Bitcoin never posts two red years in a row, and every previous down year through 2024 was followed by an annual gain. Scott Melker's read on why: the quantum overhang, now compounded by an AI threat, has pushed holders out all year. Bitcoin fell 2% last week while the Nasdaq 100 rose 5.75%. Also in this episode, Strategy sold MSTR stock to fund $328.3 million of buybacks and $68.3 million of Bitcoin, the Senate confirmed four new SEC and CFTC commissioners, and ICE will accept USDC as futures margin. Timestamps: 0:00 Bitcoin heads for back-to-back annual losses 2:34 Strategy buys Bitcoin and buys back s",
-   "url": "https://www.youtube.com/watch?v=TaFt2wWcTpA",
-   "published": "2026-12-21T18:00:31+00:00",
-   "tickers": [
-    "MSTR"
-   ],
-   "summary_ko": [
-    "비트코인이 사상 첫 2년 연속 연간 하락세를 기록할 것으로 전망됐다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "064e2c79b2636cbf",
-   "kind": "youtube",
-   "source": "Schwab Network",
-   "author": "Schwab Network",
-   "title": "The Big 3: BE, CRDO, TSM",
-   "excerpt": "Mike Shorr with @ProsperTradingAcademy is cautiously optimistic about the stock market valuations in 2027 but doesn't think it's going to be a smooth ride. He highlights stocks potentially rebounding from recent down trends like Bloom Energy (BE) as it has earnings approaching in February, Credo Technology (CRDO), and TSMC (TSM). Mike offers example options trades for his picks while Rick Ducat assesses technical levels on each stock. ======== Schwab Network ======== Empowering every investor and trader, every market day. Options involve risks and are not suitable for all investors. Before trading, read the Options Disclosure Document. Subscribe to the Market Minute newsletter - Download the iOS app - Download the Amazon Fire Tv App - Watch on Sling - Watch on Vizio - Watch on DistroTV - F",
-   "url": "https://www.youtube.com/watch?v=OSqUEpsVDII",
-   "published": "2026-12-21T18:00:29+00:00",
-   "tickers": [
-    "AMZN",
-    "TSM"
-   ],
-   "summary_ko": [
-    "전문가는 2027년 주식시장에 대해 신중한 낙관론을 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "be4e8d49c268874f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Elon Musk’s SpaceX Could Reach $500 in 2027, Says JPMorgan. Here’s the One Shift Behind the Call",
-   "excerpt": "SpaceX now earns more from AI compute than from rockets or Starlink, and one JPMorgan analyst thinks that pivot justifies a price far beyond what Wall Street expects. The math behind it hinges on a single bet Musk keeps repeating.",
-   "url": "https://247wallst.com/investing/2026/12/21/elon-musks-spacex-could-reach-500-in-2027-says-jpmorgan-heres-the-one-shift-behind-the-call/?.tsrc=rss",
-   "published": "2026-12-21T17:59:01+00:00",
-   "tickers": [
-    "JPM"
-   ],
-   "summary_ko": [
-    "JP모간은 스페이스X가 AI 연산으로 큰 수익을 내고 있다고 분석했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "e9ebf5cf9ff1351b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Applied Materials Sinks 5%, Sandisk Down 1% as House Readies Vote on China Chip-Equipment Curbs",
-   "excerpt": "Key TakeawaysApplied Materials fell 5% as the House prepared to vote on a Senate bill tightening chip-equipment exports to China, and ASML and Sandisk fell with it. The bill could require a license to service some machines already in China, putting service revenue at risk too.",
-   "url": "https://www.tikr.com/blog/applied-materials-sinks-5-sandisk-down-1-as-house-readies-vote-on-china-chip-equipment-curbs?ref=yahoofinance&tlnk=yf-261221-rpm4v5vx&.tsrc=rss",
-   "published": "2026-12-21T17:58:50+00:00",
-   "tickers": [
-    "ASML"
-   ],
-   "summary_ko": [
-    "미국 하원의 중국 반도체 장비 규제 투표 준비 소식에 관련 주가가 하락했다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "151bd1df89e27052",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Cathie Wood’s ARK Boosted Its AMD Stake by 14% in Two Weeks. The Chip Stock Just Fell 3% Today After an 18% Weekly Surge",
-   "excerpt": "While ARK quietly loaded up on AMD and dumped nearly half its NVIDIA shares, a record quarter and a red-hot rally collided with rising rates. Why is Cathie Wood leaning toward the challenger, and what could trip it up?",
-   "url": "https://247wallst.com/investing/2026/12/21/cathie-woods-ark-boosted-its-amd-stake-by-14-in-two-weeks-the-chip-stock-just-fell-3-today-after-an-18-weekly-surge/?.tsrc=rss",
-   "published": "2026-12-21T17:58:28+00:00",
-   "tickers": [
-    "NVDA",
-    "AMD"
-   ],
-   "summary_ko": [
-    "캐시 우드의 ARK는 AMD 지분을 늘리고 엔비디아 지분을 줄였다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "88024a01491c307b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nike’s running push could boost clothing sales, says Jefferies",
-   "excerpt": "Nike Inc (NYSE:NKE, XETRA:NKE) could squeeze more sales out of its running business by encouraging shoppers who come in for trainers to leave with a complete outfit, analysts at Jefferies believe. The investment bank maintained its ‘buy’ rating and $60 price target on the American sportswear...",
-   "url": "https://www.proactiveinvestors.com/companies/news/1103919/nike-s-running-push-could-boost-clothing-sales-says-jefferies-1103919.html?.tsrc=rss",
-   "published": "2026-12-21T17:58:00+00:00",
-   "tickers": [
-    "NKE"
-   ],
-   "summary_ko": [
-    "제프리스는 나이키가 러닝 부문을 통해 의류 판매를 늘릴 수 있다고 전망했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "557b58622c32c2aa",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Rivian Is Up 8% Today, Extending a Month-Long Rebound, but Still Down 31% This Year. What Will It Take to Get RIVN Stock Back to $17?",
-   "excerpt": "Rivian's comeback has momentum, a self-driving push, and a hit earnings report behind it. But one-off gains flattered the quarter, and the real test arrives soon. Can the R2 turn a rally into a lasting recovery?",
-   "url": "https://247wallst.com/investing/2026/12/21/rivian-is-up-8-today-extending-a-month-long-rebound-but-still-down-31-this-year-what-will-it-take-to-get-rivn-stock-back-to-17/?.tsrc=rss",
-   "published": "2026-12-21T17:54:51+00:00",
-   "tickers": [
-    "RIVN"
-   ],
-   "summary_ko": [
-    "리비안 주가가 반등세를 보이고 있다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "8cb553709e2aa62c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Top Bank Picks Palantir, Microsoft and Other 3 as AI Winners for 2027",
-   "excerpt": "Yorkville Ives Names 5 Tech Stocks Poised to Win Big From the Next AI Boom",
-   "url": "https://finance.yahoo.com/technology/ai/articles/top-bank-picks-palantir-microsoft-175429873.html?.tsrc=rss",
-   "published": "2026-12-21T17:54:29+00:00",
-   "tickers": [
-    "MSFT",
-    "PLTR"
-   ],
-   "summary_ko": [
-    "일부 은행들은 팔란티어와 마이크로소프트를 AI 수혜주로 꼽았다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "c91115b6aa8be868",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Micron Trades Below 5x Despite a 735% Earnings Jump. Investors Doubt 80%+ Margins Can Last.",
-   "excerpt": "Key TakeawaysMicron Technology (MU:NASDAQ)‘s fiscal Q1 adjusted EPS rose 735%, beating the roughly 700% jump analysts expected. The stock trades under 5x forward earnings, while Seagate Technology (STX:NASDAQ) and KLA (KLAC:NASDAQ), which serve the same AI buildout, trade at 13x and 23.",
-   "url": "https://www.tikr.com/blog/micron-5x-forward-earnings-700-percent-eps-jump-margins?ref=yahoofinance&tlnk=yf-261221-gxjrcm43&.tsrc=rss",
-   "published": "2026-12-21T17:50:30+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "마이크론의 1분기 조정 주당순이익이 크게 증가했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "8c5f6348d75b6d00",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Barclays’ $2,000 Target Says Micron’s Selloff Went Too Far",
-   "excerpt": "Key TakeawaysMicron fell 6% on Dec. 18 after a record quarter and an outlook that only narrowly beat estimates.",
-   "url": "https://www.tikr.com/blog/barclays-2000-target-says-microns-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261221-c548ffmv&.tsrc=rss",
-   "published": "2026-12-21T17:49:50+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "바클레이즈는 마이크론의 주가 하락이 지나치다는 견해를 밝혔다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "851ae7d849561cf6",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Amazon opens up to outside AI shopping agents — as long as they show its ads and leave out rivals",
-   "excerpt": "Amazon announced Monday that US users of the viral personal AI assistant Instinct can now get product recommendations from Amazon's Alexa for Shopping.",
-   "url": "https://finance.yahoo.com/technology/article/amazon-opens-up-to-outside-ai-shopping-agents--as-long-as-they-show-its-ads-and-leave-out-rivals-174800169.html?.tsrc=rss",
-   "published": "2026-12-21T17:48:00+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "아마존은 미국 내 인스티닉트 사용자가 아마존 알렉사 쇼핑의 상품 추천을 받을 수 있게 되었다고 발표했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "6ed3acfbe2ebc9a5",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Amazon opens up to outside AI shopping agents — as long as they leave out rivals",
-   "excerpt": "Amazon announced Monday that US users of the viral personal AI assistant Instinct can now get product recommendations from Amazon's Alexa for Shopping.",
-   "url": "https://finance.yahoo.com/technology/article/amazon-opens-up-to-outside-ai-shopping-agents--as-long-as-they-leave-out-rivals-225305949.html?.tsrc=rss",
-   "published": "2026-12-21T17:48:00+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "아마존은 외부 AI 쇼핑 어시스턴트 사용자에게 아마존 알렉사의 상품 추천을 제공한다고 밝혔다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "7161c0466867b19f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Citizens JMP Raises Its Palo Alto Networks Target to $525. Is It Still Too Low?",
-   "excerpt": "Key TakeawaysCitizens JMP kept its Market Outperform rating on Palo Alto Networks and raised its price target to $525 from $415, 8% above the Dec. 18 close.",
-   "url": "https://www.tikr.com/blog/citizens-jmp-raises-its-palo-alto-networks-target-to-525-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261221-39323372&.tsrc=rss",
-   "published": "2026-12-21T17:47:50+00:00",
-   "tickers": [
-    "PANW"
-   ],
-   "summary_ko": [
-    "시티즌스 JMP는 팔로 알토 네트웍스의 목표주가를 상향 조정했다고 밝혔다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "4ba5d8b4decdb910",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Tesla Is Back Near $400 After a 14% Run. Is the Rally Real?",
-   "excerpt": "Merger talks with SpaceX collapsed and the stock dropped, yet buyers stormed back within two weeks. With $20 billion in capex looming and one analyst downgrading, can Tesla's comeback survive its own spending plans?",
-   "url": "https://247wallst.com/investing/2026/12/21/tesla-is-back-near-400-after-a-14-run-is-the-rally-real/?.tsrc=rss",
-   "published": "2026-12-21T17:47:19+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "스페이스엑스 합병 무산 이후 테슬라 주가가 반등했다고 다뤘다.",
-    "거액의 자본 지출 계획 속에서 상승세 지속 여부가 주목된다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "3ab41cfff088f029",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Underweight Position in Microsoft (MSFT) Detracted as Shares Re-Rate on Strong Cloud Outlook",
-   "excerpt": "Columbia Threadneedle Investments, an investment management company, released its third-quarter 2026 investor letter for “Columbia Seligman Global Technology Fund”. The letter can be downloaded here. U.S. large-cap equities rose 1.80% in the quarter, as measured by the Russell 1000 Index, supported by strong corporate earnings and gains in the Magnificent Seven stocks. However, geopolitical tensions, […]",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/underweight-position-microsoft-msft-detracted-174644672.html?.tsrc=rss",
-   "published": "2026-12-21T17:46:44+00:00",
-   "tickers": [
-    "MSFT"
-   ],
-   "summary_ko": [
-    "컬럼비아 스레드니들 인베스트먼트는 3분기 투자 서한을 통해 마이크로소프트 비중 확대 의견 등을 다뤘다."
    ],
    "tone": "pos"
   }
