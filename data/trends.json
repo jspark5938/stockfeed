@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T04:30:33.498420+00:00",
+ "updated": "2026-12-28T05:00:40.790552+00:00",
  "trends": [
   {
    "ticker": "ASML",
@@ -13,6 +13,13 @@
    "name_ko": "어도비",
    "mentions_24h": 3,
    "mentions_prev_24h": 0,
+   "ratio": 3.0
+  },
+  {
+   "ticker": "HOOD",
+   "name_ko": "로빈후드",
+   "mentions_24h": 3,
+   "mentions_prev_24h": 1,
    "ratio": 3.0
   },
   {
@@ -62,13 +69,6 @@
    "name_ko": "쇼피파이",
    "mentions_24h": 4,
    "mentions_prev_24h": 2,
-   "ratio": 2.0
-  },
-  {
-   "ticker": "HOOD",
-   "name_ko": "로빈후드",
-   "mentions_24h": 2,
-   "mentions_prev_24h": 1,
    "ratio": 2.0
   },
   {
@@ -131,8 +131,8 @@
    "ticker": "NVDA",
    "name_ko": "엔비디아",
    "mentions_24h": 37,
-   "mentions_prev_24h": 33,
-   "ratio": 1.12
+   "mentions_prev_24h": 34,
+   "ratio": 1.09
   },
   {
    "ticker": "TSLA",
