@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:00:44.761336+00:00",
+ "updated": "2026-12-28T03:30:34.155150+00:00",
  "trends": [
   {
    "ticker": "ASML",
@@ -72,6 +72,13 @@
    "ratio": 2.0
   },
   {
+   "ticker": "COST",
+   "name_ko": "코스트코",
+   "mentions_24h": 3,
+   "mentions_prev_24h": 2,
+   "ratio": 1.5
+  },
+  {
    "ticker": "META",
    "name_ko": "메타",
    "mentions_24h": 3,
@@ -128,13 +135,6 @@
    "ratio": 1.33
   },
   {
-   "ticker": "JPM",
-   "name_ko": "JP모건",
-   "mentions_24h": 5,
-   "mentions_prev_24h": 4,
-   "ratio": 1.25
-  },
-  {
    "ticker": "AMZN",
    "name_ko": "아마존",
    "mentions_24h": 13,
@@ -149,18 +149,25 @@
    "ratio": 1.09
   },
   {
-   "ticker": "COST",
-   "name_ko": "코스트코",
-   "mentions_24h": 2,
-   "mentions_prev_24h": 2,
-   "ratio": 1.0
-  },
-  {
    "ticker": "CRWD",
    "name_ko": "크라우드스트라이크",
    "mentions_24h": 2,
    "mentions_prev_24h": 2,
    "ratio": 1.0
+  },
+  {
+   "ticker": "TSLA",
+   "name_ko": "테슬라",
+   "mentions_24h": 10,
+   "mentions_prev_24h": 11,
+   "ratio": 0.91
+  },
+  {
+   "ticker": "JPM",
+   "name_ko": "JP모건",
+   "mentions_24h": 4,
+   "mentions_prev_24h": 5,
+   "ratio": 0.8
   },
   {
    "ticker": "MU",
@@ -170,11 +177,11 @@
    "ratio": 0.77
   },
   {
-   "ticker": "TSLA",
-   "name_ko": "테슬라",
-   "mentions_24h": 10,
-   "mentions_prev_24h": 13,
-   "ratio": 0.77
+   "ticker": "UBER",
+   "name_ko": "우버",
+   "mentions_24h": 3,
+   "mentions_prev_24h": 4,
+   "ratio": 0.75
   },
   {
    "ticker": "AAPL",
@@ -186,13 +193,6 @@
   {
    "ticker": "PLTR",
    "name_ko": "팔란티어",
-   "mentions_24h": 3,
-   "mentions_prev_24h": 5,
-   "ratio": 0.6
-  },
-  {
-   "ticker": "UBER",
-   "name_ko": "우버",
    "mentions_24h": 3,
    "mentions_prev_24h": 5,
    "ratio": 0.6
