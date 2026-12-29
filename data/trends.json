@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:30:35.993880+00:00",
+ "updated": "2026-12-29T08:00:56.491727+00:00",
  "trends": [
   {
    "ticker": "DIS",
@@ -93,13 +93,6 @@
    "ratio": 3.67
   },
   {
-   "ticker": "MU",
-   "name_ko": "마이크론",
-   "mentions_24h": 40,
-   "mentions_prev_24h": 11,
-   "ratio": 3.64
-  },
-  {
    "ticker": "RKLB",
    "name_ko": "로켓랩",
    "mentions_24h": 14,
@@ -112,6 +105,13 @@
    "mentions_24h": 17,
    "mentions_prev_24h": 5,
    "ratio": 3.4
+  },
+  {
+   "ticker": "MU",
+   "name_ko": "마이크론",
+   "mentions_24h": 39,
+   "mentions_prev_24h": 12,
+   "ratio": 3.25
   },
   {
    "ticker": "AMZN",
@@ -156,13 +156,6 @@
    "ratio": 2.68
   },
   {
-   "ticker": "AMD",
-   "name_ko": "AMD",
-   "mentions_24h": 18,
-   "mentions_prev_24h": 7,
-   "ratio": 2.57
-  },
-  {
    "ticker": "COIN",
    "name_ko": "코인베이스",
    "mentions_24h": 10,
@@ -177,6 +170,20 @@
    "ratio": 2.5
   },
   {
+   "ticker": "META",
+   "name_ko": "메타",
+   "mentions_24h": 7,
+   "mentions_prev_24h": 3,
+   "ratio": 2.33
+  },
+  {
+   "ticker": "NKE",
+   "name_ko": "나이키",
+   "mentions_24h": 7,
+   "mentions_prev_24h": 3,
+   "ratio": 2.33
+  },
+  {
    "ticker": "PLTR",
    "name_ko": "팔란티어",
    "mentions_24h": 7,
@@ -184,22 +191,15 @@
    "ratio": 2.33
   },
   {
+   "ticker": "AMD",
+   "name_ko": "AMD",
+   "mentions_24h": 17,
+   "mentions_prev_24h": 8,
+   "ratio": 2.12
+  },
+  {
    "ticker": "HOOD",
    "name_ko": "로빈후드",
-   "mentions_24h": 6,
-   "mentions_prev_24h": 3,
-   "ratio": 2.0
-  },
-  {
-   "ticker": "META",
-   "name_ko": "메타",
-   "mentions_24h": 6,
-   "mentions_prev_24h": 3,
-   "ratio": 2.0
-  },
-  {
-   "ticker": "NKE",
-   "name_ko": "나이키",
    "mentions_24h": 6,
    "mentions_prev_24h": 3,
    "ratio": 2.0
@@ -263,9 +263,9 @@
   {
    "ticker": "MSFT",
    "name_ko": "마이크로소프트",
-   "mentions_24h": 17,
+   "mentions_24h": 18,
    "mentions_prev_24h": 11,
-   "ratio": 1.55
+   "ratio": 1.64
   },
   {
    "ticker": "COST",
