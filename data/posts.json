@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-29T10:00:54.493254+00:00",
+ "updated": "2026-12-29T10:30:34.323641+00:00",
  "posts": [
+  {
+   "id": "7e35afded7be4e39",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tesla Faces NHTSA Engineering Probe Over Electronic Door Handle Malfunctions",
+   "excerpt": "Tesla (TSLA) is under investigation by the US auto regulator over a potential malfunction of its ele",
+   "url": "https://finance.yahoo.com/technology/articles/tesla-faces-nhtsa-engineering-probe-101537280.html?.tsrc=rss",
+   "published": "2026-12-29T10:15:37+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "미국 자동차 규제 당국이 테슬라를 대상으로 조사를 진행 중이라고 다뤘다.",
+    "전자식 도어 핸들의 잠재적 오작동 가능성이 조사 배경이라고 언급했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "eedcfa47302491f3",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell?",
+   "excerpt": "Broadcom's custom AI chips are gaining market share with leading model developers, raising questions about Nvidia's long-term growth prospects.",
+   "url": "https://www.fool.com/investing/2026/12/29/broadcom-hock-tan-bad-news-nvidia-stock-time-to-sell/?.tsrc=rss",
+   "published": "2026-12-29T10:13:02+00:00",
+   "tickers": [
+    "NVDA",
+    "AVGO"
+   ],
+   "summary_ko": [
+    "브로드컴 CEO가 엔비디아 주주들에게 악재가 될 소식을 전했다고 다뤘다.",
+    "맞춤형 AI 칩의 시장 점유율 확대가 엔비디아의 장기 성장에 질문을 던진다고 전했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "86a6993cdc956588",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Why Is Aptiv (APTV) Drawing Fresh Attention Now?",
+   "excerpt": "Why Aptiv’s NVIDIA alliance matters for shareholders Aptiv (APTV) has expanded its work with NVIDIA to provide long-term Wind River Linux support on Jetson platforms, targeting production-grade physical AI uses in sectors from robotics to autos and smart infrastructure. Recent trading tells a different story to the headlines. Aptiv’s share price is around US$37.73, with the stock down 13% over the past 90 days and the year-to-date share price return falling 51.9%, while the 5-year total...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-aptiv-aptv-drawing-fresh-100531658.html?.tsrc=rss",
+   "published": "2026-12-29T10:05:31+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "앱티브가 엔비디아와의 협력을 확대했다고 다뤘다.",
+    "최근 주가는 하락세를 보였다고 언급했다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "52265d400cb28166",
    "kind": "news",
@@ -198,6 +253,24 @@
    "tone": "pos"
   },
   {
+   "id": "8bf4c50ca048c400",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Semis Should Drive “50% of the Earnings Growth” for the S&P 500 in 2027. One Nvidia Miss Moves the Index",
+   "excerpt": "Key TakeawaysChip stocks are expected to deliver 50% of the S&P 500’s earnings growth in 2027, NewEdge Wealth’s Cameron Dawson said on Bloomberg Surveillance. Nvidia is the biggest piece: analysts expect it to add roughly $170 billion of profit in the fiscal year that covers most of 2027, so even a 10% miss would show up in the index.",
+   "url": "https://www.tikr.com/blog/semis-should-drive-50-of-the-earnings-growth-for-the-sp-500-in-2027-one-nvidia-miss-moves-the-index?ref=yahoofinance&tlnk=yf-261229-3rvv5w63&.tsrc=rss",
+   "published": "2026-12-29T06:26:51+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "반도체 주식이 2027년 S&P 500 이익 성장의 절반을 견인할 것이라고 전망했다.",
+    "엔비디아가 이익 증가의 가장 큰 비중을 차지한다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
    "id": "21b627bafd737bb7",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -214,6 +287,24 @@
     "월스트리트는 추가로 140% 상승 여력이 있다고 전망했다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "b87d2555ede85cea",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Opinion: Security Stocks Go “Up 100% Next Year,” per SaaStr’s Jason Lemkin. Palo Alto Holders Shouldn’t Count On It",
+   "excerpt": "Key TakeawaysSaaStr founder Jason Lemkin predicted on 20VC that security stocks will be up 100% in 2027, with $12 billion to $20 billion tuck-in deals becoming normal. Palo Alto Networks trades at 114x forward earnings, nearly double its five-year average.",
+   "url": "https://www.tikr.com/blog/opinion-security-stocks-go-up-100-next-year-per-saastrs-jason-lemkin-palo-alto-holders-shouldnt-count-on-it?ref=yahoofinance&tlnk=yf-261229-42pmfp6x&.tsrc=rss",
+   "published": "2026-12-29T06:10:25+00:00",
+   "tickers": [
+    "PANW"
+   ],
+   "summary_ko": [
+    "한 전문가가 2027년 보안 주식이 100% 상승할 것이라고 예측했다고 다뤘다.",
+    "팔로알토 네트웍스의 밸류에이션이 5년 평균을 웃돈다고 전했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "7cfd779bab5db55c",
@@ -44488,171 +44579,6 @@
     "나이키와 케빈 듀랜트의 결별 소식을 다뤘다."
    ],
    "tone": "neg"
-  },
-  {
-   "id": "d9af2bd688cfd15e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Better Bargain AI Stock For 2027: Nvidia vs. Alphabet",
-   "excerpt": "Both stocks look cheap right now.",
-   "url": "https://www.fool.com/investing/2026/12/22/better-bargain-ai-stock-for-2027-nvidia-vs-alphabet/?.tsrc=rss",
-   "published": "2026-12-22T10:30:01+00:00",
-   "tickers": [
-    "NVDA",
-    "GOOGL"
-   ],
-   "summary_ko": [
-    "엔비디아와 알파벳 두 종목 모두 현재 저렴해 보인다고 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "cab85d481e60dfd3",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "1 \"Magnificent Seven\" Stock to Buy Confidently in 2027, and 2 to Avoid",
-   "excerpt": "Among Apple, Alphabet, Nvidia, Microsoft, Amazon, Meta Platforms, and Tesla, there’s one seemingly surefire winner in 2027 and two historically expensive brand-name stocks.",
-   "url": "https://www.fool.com/investing/2026/12/22/1-magnificent-seven-stock-to-buy-confidently-in-2027-and-2-to-avoid/?.tsrc=rss",
-   "published": "2026-12-22T10:21:01+00:00",
-   "tickers": [
-    "NVDA",
-    "TSLA",
-    "AAPL",
-    "MSFT",
-    "GOOGL",
-    "AMZN",
-    "META"
-   ],
-   "summary_ko": [
-    "매그니피센트 세븐 종목들 가운데 2027년의 유망 종목과 고평가된 종목을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "5bd99f07722be46e",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Market Chatter: Meta Platforms Faces India Scrutiny Over Decision to Bar Rival AI Agents From WhatsApp",
-   "excerpt": "Meta Platforms Inc. (META) is facing fresh antitrust scrutiny by Indian regulators over its blocking",
-   "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-meta-platforms-faces-101855340.html?.tsrc=rss",
-   "published": "2026-12-22T10:18:55+00:00",
-   "tickers": [
-    "META"
-   ],
-   "summary_ko": [
-    "메타 플랫폼스가 왓츠앱에서 라이벌 AI 에이전트의 접근을 차단한 문제로 인도 규제 당국의 반독점 조사를 받고 있다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "75273a97a1670b04",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "MARA Is Down 19% in a Month. What Will It Take to Get MARA Stock Back to $5?",
-   "excerpt": "Key TakeawaysMARA Holdings (MARA:NASDAQ) is down 19% in the past month as bitcoin fell to about $44,500 on a quantum-encryption scare and a Fed rate hike, but it fell far less than Strategy (MSTR:NASDAQ). The Long Ridge power plant MARA closed on in November and Hut 8’s $7.",
-   "url": "https://www.tikr.com/blog/mara-stock-price-back-to-5-dollars?ref=yahoofinance&tlnk=yf-261222-9wrmccgg&.tsrc=rss",
-   "published": "2026-12-22T10:17:40+00:00",
-   "tickers": [
-    "MSTR"
-   ],
-   "summary_ko": [
-    "비트코인 하락 등의 이유로 MARA 홀딩스 주가가 한 달간 하락했다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "8a2a69a6be9ac21c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Prediction: This Will Be Micron's Stock Price by Year-End 2027 (Hint: It Implies Big Gains)",
-   "excerpt": "Micron stock could advance 45% by December 2027 if Wall Street's earnings forecast holds.",
-   "url": "https://www.fool.com/investing/2026/12/22/prediction-microns-stock-price-late-2027-big-gains/?.tsrc=rss",
-   "published": "2026-12-22T10:15:01+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "월스트리트의 실적 전망이 유지될 경우 마이크론 주가가 2027년 12월까지 45% 상승할 수 있다고 전망했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "10c840c028c223f9",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "3 Artificial Intelligence (AI) Stocks That Could Be Worth More Than Nvidia 10 Years From Now",
-   "excerpt": "Nvidia leads AI chips today, but AMD, TSMC, and ASML each have a path to close the gap if their growth holds up over the next decade.",
-   "url": "https://www.fool.com/investing/2026/12/22/3-artificial-intelligence-ai-stocks-that-could-be-worth-more-than-nvidia-10-years-from-now/?.tsrc=rss",
-   "published": "2026-12-22T10:11:02+00:00",
-   "tickers": [
-    "NVDA",
-    "AMD",
-    "TSM",
-    "ASML"
-   ],
-   "summary_ko": [
-    "향후 10년 동안 AMD, TSMC, ASML이 성장을 유지한다면 엔비디아의 가치를 넘어설 수 있는 잠재력이 있다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "b371da123e05bbe0",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Demand From “Southeast Asia and Neoclouds” Was Hit, Says Micron’s CEO. Micron’s Weak Spot Isn’t the Hyperscalers",
-   "excerpt": "Key TakeawaysMicron CEO Sanjay Mehrotra said demand from some Southeast Asia buyers and neoclouds has been hit, along with softer consumer demand. He said higher demand from other large data center customers more than made up for it, and Micron is sold out of HBM for calendar 2027.",
-   "url": "https://www.tikr.com/blog/demand-from-southeast-asia-and-neoclouds-was-hit-says-microns-ceo-microns-weak-spot-isnt-the-hyperscalers?ref=yahoofinance&tlnk=yf-261222-f3jrf89g&.tsrc=rss",
-   "published": "2026-12-22T10:10:57+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "summary_ko": [
-    "마이크론 CEO는 일부 동남아 구매자와 네오클라우드의 수요가 타격을 입었다고 밝혔다.",
-    "다른 대형 데이터센터 고객의 수요가 이를 상쇄했으며 2027년 HBM 물량은 완판되었다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "3cc270d6de5e0bcf",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia Stock Investors Just Got Bad News From Broadcom CEO Hock Tan",
-   "excerpt": "Custom AI chips are gaining market share among major technology companies, raising questions about Nvidia’s ability",
-   "url": "https://www.fool.com/investing/2026/12/22/nvidia-stock-bad-news-from-broadcom-ceo-hock-tan/?.tsrc=rss",
-   "published": "2026-12-22T10:08:01+00:00",
-   "tickers": [
-    "NVDA",
-    "AVGO"
-   ],
-   "summary_ko": [
-    "브로드컴 CEO의 발언으로 맞춤형 AI 칩이 시장 점유율을 확대하면서 엔비디아의 입지에 대한 의문이 제기되었다고 보도했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "a15d5acdea042ff3",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "What Could Metrology Growth Mean For ASML Holding (ENXTAM:ASML)?",
-   "excerpt": "ASML Holding (ENXTAM:ASML) is highlighted as a key beneficiary in fresh research on the semiconductor metrology and inspection market. Industry forecasts point to strong growth potential in metrology and inspection tied to sub-5nm production and high-NA EUV adoption. Analysts link this projected expansion to rising use of AI-driven process control and 3D chip architectures in advanced fabs. The new focus on metrology and inspection growth, and ASML's role in it, connects with broader sector...",
-   "url": "https://finance.yahoo.com/technology/articles/could-metrology-growth-mean-asml-100722079.html?.tsrc=rss",
-   "published": "2026-12-22T10:07:22+00:00",
-   "tickers": [
-    "ASML"
-   ],
-   "summary_ko": [
-    "반도체 계측 및 검사 시장의 성장과 함께 ASML이 주요 수혜주로 주목받고 있다고 전했다."
-   ],
-   "tone": "pos"
   }
  ]
 }
