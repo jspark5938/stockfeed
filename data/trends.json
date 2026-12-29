@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:00:46.916753+00:00",
+ "updated": "2026-12-29T01:16:35.407712+00:00",
  "trends": [
   {
    "ticker": "DIS",
@@ -51,13 +51,6 @@
    "ratio": 7.0
   },
   {
-   "ticker": "LLY",
-   "name_ko": "일라이릴리",
-   "mentions_24h": 6,
-   "mentions_prev_24h": 0,
-   "ratio": 6.0
-  },
-  {
    "ticker": "AVGO",
    "name_ko": "브로드컴",
    "mentions_24h": 17,
@@ -83,6 +76,13 @@
    "name_ko": "알리바바",
    "mentions_24h": 5,
    "mentions_prev_24h": 0,
+   "ratio": 5.0
+  },
+  {
+   "ticker": "LLY",
+   "name_ko": "일라이릴리",
+   "mentions_24h": 5,
+   "mentions_prev_24h": 1,
    "ratio": 5.0
   },
   {
@@ -144,9 +144,9 @@
   {
    "ticker": "MU",
    "name_ko": "마이크론",
-   "mentions_24h": 33,
+   "mentions_24h": 34,
    "mentions_prev_24h": 11,
-   "ratio": 3.0
+   "ratio": 3.09
   },
   {
    "ticker": "NFLX",
@@ -186,9 +186,9 @@
   {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 92,
-   "mentions_prev_24h": 35,
-   "ratio": 2.63
+   "mentions_24h": 91,
+   "mentions_prev_24h": 36,
+   "ratio": 2.53
   },
   {
    "ticker": "PFE",
@@ -196,6 +196,20 @@
    "mentions_24h": 5,
    "mentions_prev_24h": 2,
    "ratio": 2.5
+  },
+  {
+   "ticker": "PLTR",
+   "name_ko": "팔란티어",
+   "mentions_24h": 7,
+   "mentions_prev_24h": 3,
+   "ratio": 2.33
+  },
+  {
+   "ticker": "MSFT",
+   "name_ko": "마이크로소프트",
+   "mentions_24h": 18,
+   "mentions_prev_24h": 9,
+   "ratio": 2.0
   },
   {
    "ticker": "ORCL",
@@ -207,13 +221,6 @@
   {
    "ticker": "META",
    "name_ko": "메타",
-   "mentions_24h": 6,
-   "mentions_prev_24h": 3,
-   "ratio": 2.0
-  },
-  {
-   "ticker": "PLTR",
-   "name_ko": "팔란티어",
    "mentions_24h": 6,
    "mentions_prev_24h": 3,
    "ratio": 2.0
@@ -247,20 +254,6 @@
    "ratio": 2.0
   },
   {
-   "ticker": "MSFT",
-   "name_ko": "마이크로소프트",
-   "mentions_24h": 17,
-   "mentions_prev_24h": 9,
-   "ratio": 1.89
-  },
-  {
-   "ticker": "ASML",
-   "name_ko": "ASML",
-   "mentions_24h": 5,
-   "mentions_prev_24h": 3,
-   "ratio": 1.67
-  },
-  {
    "ticker": "NKE",
    "name_ko": "나이키",
    "mentions_24h": 5,
@@ -286,6 +279,13 @@
    "name_ko": "JP모건",
    "mentions_24h": 5,
    "mentions_prev_24h": 5,
+   "ratio": 1.0
+  },
+  {
+   "ticker": "ASML",
+   "name_ko": "ASML",
+   "mentions_24h": 4,
+   "mentions_prev_24h": 4,
    "ratio": 1.0
   },
   {
