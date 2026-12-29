@@ -1,6 +1,43 @@
 {
- "updated": "2026-12-29T02:00:40.585632+00:00",
+ "updated": "2026-12-29T02:30:35.948428+00:00",
  "posts": [
+  {
+   "id": "f8293fb3022fdf5a",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist",
+   "excerpt": "Apple has reportedly been testing CXMT's chips for devices sold in China.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/pressure-for-micron-and-sk-hynix-but-a-boon-for-apple-pentagon-removes-china-s-biggest-dram-supplier-from-military-blacklist/cNdwXGDRaaF?.tsrc=rss",
+   "published": "2026-12-29T02:21:43+00:00",
+   "tickers": [
+    "AAPL",
+    "MU"
+   ],
+   "summary_ko": [
+    "마이크론과 SK하이닉스에는 압박이 될 수 있으나 애플에는 호재가 될 수 있다고 전했다.",
+    "애플이 중국 판매 기기에 CXMT의 칩을 테스트하고 있다고 보도됐다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "55e3633cd7a47591",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Little known AI memory stock with Micron in its corner surges 17%",
+   "excerpt": "Netlist’s $600 million licensing agreement with the memory chip giant is set to transform its earnings.",
+   "url": "https://www.thestreet.com/investing/stocks/little-known-ai-memory-stock-netlist-with-micron-in-its-corner-surges-17?.tsrc=rss",
+   "published": "2026-12-29T02:03:00+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "마이크론과 연계된 AI 메모리 관련 주식이 17% 급등했다고 다뤘다.",
+    "6억 달러 규모의 라이선스 계약이 실적을 바꿀 것이라고 언급했다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "39b21c5268de5551",
    "kind": "news",
@@ -17,6 +54,24 @@
     "테슬라의 2026년 4분기 및 연간 실적 발표가 1월 말에 예정되어 있다고 전했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "4bed9c8605d0f0b4",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Chinese AI Companion App Barred by Apple Scores $1 Billion Value",
+   "excerpt": "Two-year-old Chinese AI companion app Tipsy Chat doubled its valuation to more than $1 billion in a funding round, reflecting investor appetite for practical artificial intelligence products that can generate revenue.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/chinese-ai-companion-app-barred-012623439.html?.tsrc=rss",
+   "published": "2026-12-29T01:26:23+00:00",
+   "tickers": [
+    "AAPL"
+   ],
+   "summary_ko": [
+    "애플에서 차단당한 중국 AI 앱이 10억 달러의 가치를 기록했다고 전했다.",
+    "투자자들의 실용적 AI 제품에 대한 선호도를 보여준다고 설명했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "88246de62136a8bd",
@@ -1255,6 +1310,23 @@
    "tone": "neu"
   },
   {
+   "id": "7e72dd16edccaf28",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Dear AMD Stock Fans, Mark Your Calendars for January 1",
+   "excerpt": "AMD stock sinks ahead of bipartisan chip export bill becoming law on Jan. 1. Here’s why AMD shares are worth buying on the dip today.",
+   "url": "https://www.barchart.com/story/news/9457401/dear-amd-stock-fans-mark-your-calendars-for-january-1?.tsrc=rss",
+   "published": "2026-12-28T20:25:34+00:00",
+   "tickers": [
+    "AMD"
+   ],
+   "summary_ko": [
+    "법안 통과를 앞두고 AMD 주가가 하락했다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
    "id": "bb1d505f4d65e91b",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -1287,6 +1359,24 @@
     "캐시 우드가 12월 두 차례의 매수 행보를 통해 TSMC 주식에 대규모 자금을 투입했다고 다뤘다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "8e74aa4815c783f7",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tesla Sold Its First Cybercab With No Steering Wheel for $29,990 and YouTuber Marques Brownlee May Have to Shave His Head. What It Means for TSLA Stock.",
+   "excerpt": "Tesla's first Cybercab sale is a big milestone that could cost Brownlee his hair, but it won't move Tesla's revenue or justify its steep valuation anytime soon.",
+   "url": "https://www.barchart.com/story/news/9457390/tesla-sold-its-first-cybercab-with-no-steering-wheel-for-29-990-and-youtuber-marques-brownlee-may-have-to-shave-his-head-what-it-means-for-tsla-stock?.tsrc=rss",
+   "published": "2026-12-28T20:23:11+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "테슬라가 핸들이 없는 첫 사이버캐브를 판매했다고 전했다.",
+    "이번 판매가 단기간에 매출을 크게 움직이거나 밸류에이션을 정당화하기는 어렵다고 분석했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "3ce878dedd97f8e3",
@@ -1484,6 +1574,24 @@
     "배송 실적 발표와 새로운 반도체 규제가 기술주에 영향을 미쳤다고 언급했다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "581a60dc58608481",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Morgan Stanley Says Disney Is Safe From AI. Why DIS Stock Just Hit a 52-Week High.",
+   "excerpt": "Morgan Stanley calls Disney “AI-safe,” and the record Avengers opening helped push the stock to a 52-week high.",
+   "url": "https://www.barchart.com/story/news/9457111/morgan-stanley-says-disney-is-safe-from-ai-why-dis-stock-just-hit-a-52-week-high?.tsrc=rss",
+   "published": "2026-12-28T19:56:48+00:00",
+   "tickers": [
+    "DIS"
+   ],
+   "summary_ko": [
+    "모건스탠리는 디즈니가 AI로부터 안전하다고 평가했다고 다뤘다.",
+    "어벤져스의 기록적인 오프닝이 주가를 52주 최고가로 밀어 올렸다고 언급했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "0e80feda5d6ae6d1",
@@ -45153,60 +45261,6 @@
    "summary_ko": [
     "새로운 대중국 수출 규제로 인해 반도체 주식들이 하락했다고 다뤘다.",
     "의회를 통과한 법안이 적대국 시장에 대한 장비 판매를 제한한다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "822ee5388411656a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Moonshot Unveils New AI Model With Focus on Speed, Affordability",
-   "excerpt": "China’s Moonshot AI unveiled a new flash artificial intelligence model, the company’s first release following US moves to further limit China’s AI development by restricting the country’s remote access to Nvidia Corp. chips.",
-   "url": "https://finance.yahoo.com/technology/ai/articles/moonshot-unveils-ai-model-focus-022130728.html?.tsrc=rss",
-   "published": "2026-12-22T02:21:30+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "중국의 문샷 AI가 속도와 경제성에 초점을 맞춘 새로운 플래시 AI 모델을 공개했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "288c759ebeab97f1",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027",
-   "excerpt": "Morningstar’s chief U.S. market strategist Dave Sekera said the market is likely underestimating growth in Broadcom’s semiconductors.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/2027-stocks-to-watch-avgo-lhx-clx-lpla-dvn-morningstar/cNdWCu6RaEo?.tsrc=rss",
-   "published": "2026-12-22T02:15:43+00:00",
-   "tickers": [
-    "NVDA",
-    "AVGO"
-   ],
-   "summary_ko": [
-    "모닝스타 전략가는 브로드컴이 엔비디아의 뒤를 이어 AI 칩 성장을 주도할 것이라고 전망했다.",
-    "시장이 브로드컴의 반도체 성장세를 과소평가하고 있을 가능성이 있다고 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "82b5f697b1f8ef63",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "How Investors Are Reacting To Microsoft (MSFT) AI Cyber Threat Warning",
-   "excerpt": "In recent days, Microsoft CEO Satya Nadella has warned that AI driven cyberattacks are raising security costs, calling this a potential permanent tax on businesses and urging tighter controls on powerful models alongside earlier access for defenders. These comments spotlight Microsoft’s effort to fuse its AI investments with its security portfolio, positioning the company as both a provider of cyber defense tools and a central voice in emerging AI safety rules. We will look at how...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-microsoft-msft-ai-020910685.html?.tsrc=rss",
-   "published": "2026-12-22T02:09:10+00:00",
-   "tickers": [
-    "MSFT"
-   ],
-   "summary_ko": [
-    "마이크로소프트 CEO는 AI 기반 사이버 공격이 보안 비용을 높여 기업에 영구적 부담이 될 것이라고 경고했다.",
-    "마이크로소프트는 AI 투자와 보안 포트폴리오를 결합해 사이버 방어 도구 제공자로서 입지를 다지고 있다."
    ],
    "tone": "neu"
   }
