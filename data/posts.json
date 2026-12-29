@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-29T01:16:35.407712+00:00",
+ "updated": "2026-12-29T01:30:33.079462+00:00",
  "posts": [
+  {
+   "id": "5374c24a1545b8e8",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Berkshire Hathaway (BRK.A), Why Is It Getting Fresh Attention Today?",
+   "excerpt": "Berkshire Hathaway (BRK.A) is ending Greg Abel’s first year as chief executive with investors focused on a busy 2026 that included Alphabet buys, an Occidental chemicals deal, and sizeable repurchases. Recent moves under Greg Abel, from Alphabet purchases to the Occidental chemicals agreement and renewed buybacks, sit against a firm share price backdrop, with a 90 day share price return of 17.45% and a 5 year total shareholder return of 94.76%, suggesting momentum has been building rather...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-brk-why-getting-010648964.html?.tsrc=rss",
+   "published": "2026-12-29T01:06:48+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "버크셔 해서웨이의 그렉 아벨 CEO 첫 해 행보와 알파벳 매수 등이 주목받고 있다고 다뤘다.",
+    "최근 주가 상승세를 바탕으로 투자자들의 관심이 이어지고 있다고 전했다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "e1b22f170191196e",
    "kind": "news",
@@ -54,6 +72,42 @@
     "대통령의 발표가 ASML과 반도체 관련 종목들의 주가를 끌어올렸다고 다뤘다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "7f25cd91e7b18769",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Renting Out Chips “to Take Advantage of the Shortage” Ends When the Shortage Does. CoreWeave and Nebius Should Worry",
+   "excerpt": "Key TakeawaysCoreWeave (CRWV) and Nebius (NBIS) face long-term pricing risks as supplies of Nvidia (NVDA) chips expand. Taiwan Semiconductor Manufacturing (TSM) plans to spend $60 billion to $64 billion on capital expenditures in 2026, while IREN (IREN) has secured a $9.",
+   "url": "https://www.tikr.com/blog/renting-out-chips-to-take-advantage-of-the-shortage-ends-when-the-shortage-does-coreweave-and-nebius-should-worry?ref=yahoofinance&tlnk=yf-261228-3xh95gmr&.tsrc=rss",
+   "published": "2026-12-29T00:50:17+00:00",
+   "tickers": [
+    "NVDA",
+    "TSM"
+   ],
+   "summary_ko": [
+    "엔비디아 칩 공급 확대에 따라 코어위브와 네비우스가 장기적인 가격 리스크에 직면할 수 있다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "63c8c7be2d347139",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Musk: Superintelligence “Will Exceed Almost All (Maybe All) Humans” in 2027. SpaceX’s Chip Bill Depends on It",
+   "excerpt": "Key TakeawaysElon Musk wrote on Christmas Day that digital superintelligence will beat almost all humans at everything in 2027. SpaceX is reportedly set to buy about $250 billion of Nvidia chips in 2027, and that bill only pays off if AI demand keeps up with Musk’s timeline.",
+   "url": "https://www.tikr.com/blog/musk-superintelligence-will-exceed-almost-all-maybe-all-humans-in-2027-spacexs-chip-bill-depends-on-it?ref=yahoofinance&tlnk=yf-261228-hjpx87wq&.tsrc=rss",
+   "published": "2026-12-29T00:50:15+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "일론 머스크는 2027년에 디지털 초지능이 인간을 거의 다 뛰어넘을 것이라고 주장했다.",
+    "스페이스X의 대규모 엔비디아 칩 구매 비용은 AI 수요가 머스크의 일정에 맞춰 유지되는지에 달려 있다고 전했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "ce1e37a53b850a5b",
@@ -1657,6 +1711,23 @@
     "스트래티지가 비트코인 매수를 중단하고 자사주 매입을 진행했다고 다뤘다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "7e86985154cdae6e",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Broadcom Stock Is Soaring. Here’s How High It Can Go in 2027.",
+   "excerpt": "Wall Street remains optimistic about Broadcom stock, supported by accelerating AI revenue.",
+   "url": "https://www.barchart.com/story/news/9456811/broadcom-stock-is-soaring-heres-how-high-it-can-go-in-2027?.tsrc=rss",
+   "published": "2026-12-28T19:17:02+00:00",
+   "tickers": [
+    "AVGO"
+   ],
+   "summary_ko": [
+    "가속화되는 AI 매출을 바탕으로 월가는 브로드컴 주식에 대해 낙관적인 시각을 유지하고 있다고 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "d4742979d305d89e",
@@ -45121,40 +45192,6 @@
     "중국 사업이 이미 축소되는 가운데 압박이 커지고 있다고 전했다."
    ],
    "tone": "neg"
-  },
-  {
-   "id": "d2a2062e0b270134",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
-   "excerpt": "The US House of Representatives has approved legislation designed to prevent foreign adversaries from gaining access to US companies' most advanced computer chips. It comes after members of both parties raised concerns that the Trump administration was slow to respond to Nvidia's technology making its way into China.",
-   "url": "https://uk.finance.yahoo.com/news/us-congress-approves-bill-tighten-012900082.html?.tsrc=rss",
-   "published": "2026-12-22T01:29:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "미국 하원이 첨단 반도체 수출 통제 강화 법안을 승인했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "1cd2a5d6449ed501",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "‘We Should Not Have Transition of Value From One Generation to the Next,’ Says Microsoft AI CEO Mustafa Suleyman, Who Just Called for a Massive Inheritance Tax Increase. A 68-Year-Old Widow With $2 Million Owes No Federal Estate Tax Today",
-   "excerpt": "Microsoft AI chief Mustafa Suleyman said Britain should \"massively increase inheritance tax\" so most people start \"broadly afresh.\" Under U.S. law today, a 68-year-old widow with $2 million owes no federal estate tax, and her two children's main tax is about $264,000 of income tax on her IRA, spread over 10 years.",
-   "url": "https://247wallst.com/investing/2026/12/21/we-should-not-have-transition-of-value-from-one-generation-to-the-next-says-microsoft-ai-ceo-mustafa-suleyman-who-just-called-for-a-massive-inheritance-tax-increase-a-68-year-old-widow-with-2/?.tsrc=rss",
-   "published": "2026-12-22T01:17:00+00:00",
-   "tickers": [
-    "MSFT"
-   ],
-   "summary_ko": [
-    "마이크로소프트 AI 최고경영자가 상속세를 대폭 인상해야 한다고 주장했다."
-   ],
-   "tone": "neu"
   }
  ]
 }
