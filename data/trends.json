@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29T05:00:49.621795+00:00",
+ "updated": "2026-12-29T05:30:42.367694+00:00",
  "trends": [
   {
    "ticker": "DIS",
    "name_ko": "디즈니",
-   "mentions_24h": 14,
+   "mentions_24h": 15,
    "mentions_prev_24h": 1,
-   "ratio": 14.0
+   "ratio": 15.0
   },
   {
    "ticker": "SMCI",
@@ -86,13 +86,6 @@
    "ratio": 4.6
   },
   {
-   "ticker": "AVGO",
-   "name_ko": "브로드컴",
-   "mentions_24h": 18,
-   "mentions_prev_24h": 4,
-   "ratio": 4.5
-  },
-  {
    "ticker": "NFLX",
    "name_ko": "넷플릭스",
    "mentions_24h": 9,
@@ -116,9 +109,16 @@
   {
    "ticker": "MU",
    "name_ko": "마이크론",
-   "mentions_24h": 39,
-   "mentions_prev_24h": 10,
-   "ratio": 3.9
+   "mentions_24h": 38,
+   "mentions_prev_24h": 11,
+   "ratio": 3.45
+  },
+  {
+   "ticker": "AVGO",
+   "name_ko": "브로드컴",
+   "mentions_24h": 17,
+   "mentions_prev_24h": 5,
+   "ratio": 3.4
   },
   {
    "ticker": "AMZN",
@@ -126,6 +126,13 @@
    "mentions_24h": 42,
    "mentions_prev_24h": 13,
    "ratio": 3.23
+  },
+  {
+   "ticker": "TSLA",
+   "name_ko": "테슬라",
+   "mentions_24h": 33,
+   "mentions_prev_24h": 11,
+   "ratio": 3.0
   },
   {
    "ticker": "UBER",
@@ -149,18 +156,11 @@
    "ratio": 3.0
   },
   {
-   "ticker": "TSLA",
-   "name_ko": "테슬라",
-   "mentions_24h": 32,
-   "mentions_prev_24h": 12,
-   "ratio": 2.67
-  },
-  {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 97,
-   "mentions_prev_24h": 37,
-   "ratio": 2.62
+   "mentions_24h": 98,
+   "mentions_prev_24h": 38,
+   "ratio": 2.58
   },
   {
    "ticker": "AMD",
@@ -168,13 +168,6 @@
    "mentions_24h": 18,
    "mentions_prev_24h": 7,
    "ratio": 2.57
-  },
-  {
-   "ticker": "INTC",
-   "name_ko": "인텔",
-   "mentions_24h": 12,
-   "mentions_prev_24h": 5,
-   "ratio": 2.4
   },
   {
    "ticker": "PLTR",
@@ -245,6 +238,13 @@
    "mentions_24h": 2,
    "mentions_prev_24h": 1,
    "ratio": 2.0
+  },
+  {
+   "ticker": "INTC",
+   "name_ko": "인텔",
+   "mentions_24h": 11,
+   "mentions_prev_24h": 6,
+   "ratio": 1.83
   },
   {
    "ticker": "ORCL",
