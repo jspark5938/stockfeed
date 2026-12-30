@@ -1,6 +1,79 @@
 {
- "updated": "2026-12-30T11:00:43.427670+00:00",
+ "updated": "2026-12-30T11:30:32.345580+00:00",
  "posts": [
+  {
+   "id": "36bbf096ebaca197",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Coinbase Says Fake Solana Deposits Let Attacker Withdraw $87.5 Million on Christmas Day",
+   "excerpt": "The exchange says its software missed a change in who owned the receiving accounts, and that the money taken was its own, not customers’.",
+   "url": "https://unchainedcrypto.com/coinbase-says-fake-solana-deposits-let-attacker-withdraw-87-5-million-on-christmas-day/?.tsrc=rss",
+   "published": "2026-12-30T11:20:54+00:00",
+   "tickers": [
+    "COIN"
+   ],
+   "summary_ko": [
+    "코인베이스는 허위 솔라나 입금으로 인해 크리스마스에 8,750만 달러가 인출되었다고 밝혔다.",
+    "거래소 소프트웨어가 수령 계좌 소유권 변경을 놓쳤으며, 피해 금액은 고객이 아닌 회사 자산이라고 전했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "b3e16a14fcf8f553",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Jim Cramer Predicted an Amazon Breakout and Shares Gained Nearly 6% in Less Than 2 Weeks",
+   "excerpt": "Cramer says Wall Street is sleeping on Amazon, and AWS numbers seem to back him up. But a cash flow swing and a record spending plan could decide whether this breakout has real staying power.",
+   "url": "https://247wallst.com/investing/2026/12/30/jim-cramer-predicted-an-amazon-breakout-and-shares-gained-nearly-6-in-less-than-2-weeks/?.tsrc=rss",
+   "published": "2026-12-30T11:17:33+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "summary_ko": [
+    "짐 크레이머는 아마존의 상승을 예측했고 주가는 2주도 안 되어 거의 6% 상승했다고 다뤘다.",
+    "크레이머는 월스트리트가 아마존을 간과하고 있으며 AWS 수치가 이를 뒷받침한다고 주장했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "e517e259907b19f5",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Custom AI Chip Stocks To Watch As Oracle Backs OpenAI Hardware Buildout",
+   "excerpt": "Custom AI chips just moved from the sidelines to center stage, with Oracle reportedly ready to borrow up to US$15.7b from Broadcom to feed OpenAI’s Jalapeño hardware habit. That kind of spending can reshape where value sits across the AI supply chain, and investors who ignore it risk missing new winners. This article walks through three stocks linked to this custom silicon story and how this news might affect them. The three stocks covered next are only a sample set, and the full custom AI...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/custom-ai-chip-stocks-watch-110906118.html?.tsrc=rss",
+   "published": "2026-12-30T11:09:06+00:00",
+   "tickers": [
+    "AVGO",
+    "ORCL"
+   ],
+   "summary_ko": [
+    "오라클이 OpenAI의 하드웨어 구축을 위해 브로드컴으로부터 최대 157억 달러를 차입할 준비가 되었다고 보도됐다.",
+    "해당 기사는 맞춤형 실리콘 스토리와 연관된 3개의 종목 및 이 소식이 미칠 영향에 대해 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "c30685323a39dce0",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tesla’s Gains Since SpaceX Merger Talks Collapsed Signal Shift In Investor Focus, Says Baird – Flags Two Potential Catalysts For 2027",
+   "excerpt": "Baird expects Tesla to gradually ramp up Optimus production at its Fremont facility.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/tesla-gains-since-spacex-merger-talks-collapsed-signal-shift-in-investor-focus-says-baird-flags-two-potential-catalysts-for-2027/cNdyU4ERaQa?.tsrc=rss",
+   "published": "2026-12-30T11:06:32+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "베어드는 스페이스X와의 합병 협상 결렬 이후 테슬라의 상승이 투자자 초점의 변화를 시사한다고 분석했다.",
+    "또한 베어드는 테슬라가 프리몬트 공장에서 옵티머스 생산을 점진적으로 늘릴 것으로 전망했다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "75774a7fdf3dea11",
    "kind": "news",
@@ -18,6 +91,25 @@
     "세일즈포스와 서비스나우가 조용한 소프트웨어 종말의 타격을 받고 있다고 언급했다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "fa4a003f917983e6",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Oracle secures $16bn Broadcom loan for OpenAI chips",
+   "excerpt": "Under the terms, Oracle could take full ownership of the chips and lease them back to OpenAI.",
+   "url": "https://www.verdict.co.uk/oracle-16bn-broadcom-loan-openai/?.tsrc=rss",
+   "published": "2026-12-30T10:58:44+00:00",
+   "tickers": [
+    "AVGO",
+    "ORCL"
+   ],
+   "summary_ko": [
+    "오라클이 OpenAI 칩 구매를 위해 브로드컴으로부터 160억 달러 규모의 대출을 확보했다고 전했다.",
+    "계약 조건에 따라 오라클이 칩의 소유권을 완전히 갖고 OpenAI에 다시 임대할 수 있다고 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "16f7ac0d02ad3a03",
@@ -440,6 +532,24 @@
    "tone": "neu"
   },
   {
+   "id": "4fa21ee7ed8893b7",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Singapore hits Megaspeed—the company at the center of Nvidia’s China scandal—with criminal charges",
+   "excerpt": "The charges come as the Southeast Asian nation tries to safeguard its reputation as a neutral business hub.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/singapore-hits-megaspeed-company-center-081318382.html?.tsrc=rss",
+   "published": "2026-12-30T08:13:18+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "싱가포르는 엔비디아의 중국 스캔들 중심에 있는 메가스피드에 형사 고발 조치를 취했다고 보도됐다.",
+    "이번 조치는 싱가포르가 중립적인 비즈니스 허브로서의 명성을 보호하려는 노력의 일환으로 진행되었다."
+   ],
+   "tone": "neg"
+  },
+  {
    "id": "604ac76507faf830",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -456,6 +566,23 @@
     "AXON 엔진과 데이터 기반 모델이 수익성과 마진 개선을 이끌었다고 분석가들은 평가했다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "6a018a510861fa2f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "AppLovin Has Fallen 27% This Year. What Will It Take to Get Back to $670?",
+   "excerpt": "Key TakeawaysAppLovin (APP) is down 27% in 2026 despite reporting 55% third-quarter revenue growth. AppLovin’s $1.",
+   "url": "https://www.tikr.com/blog/applovin-has-fallen-27-this-year-what-will-it-take-to-get-back-to-670?ref=yahoofinance&tlnk=yf-261230-6w97hf35&.tsrc=rss",
+   "published": "2026-12-30T08:08:02+00:00",
+   "tickers": [
+    "APP"
+   ],
+   "summary_ko": [
+    "앱러빈은 3분기 55%의 매출 성장을 기록했음에도 불구하고 올해 27% 하락했다고 다뤘다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "11fbb0112d2a52a2",
@@ -747,6 +874,24 @@
     "로켓랩을 변동성 종목으로 언급하며 밸류에이션과 회복 가능성을 다뤘다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "4d4bf2c03340733f",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Archer Aviation Is Down 11% in a Month. What Will It Take to Get ACHR Stock Back to $3?",
+   "excerpt": "Key TakeawaysArcher Aviation is down 11% in the past month after a share resale filing tied to Boeing and an air taxi selloff that deepened after EHang’s weak quarter. Most of the registered shares belong to Boeing and are locked up until December 2027, and Joby Aviation fell even more over the month.",
+   "url": "https://www.tikr.com/blog/archer-aviation-is-down-11-in-a-month-what-will-it-take-to-get-achr-stock-back-to-3?ref=yahoofinance&tlnk=yf-261230-xcx83mwv&.tsrc=rss",
+   "published": "2026-12-30T05:52:22+00:00",
+   "tickers": [
+    "BA",
+    "JOBY"
+   ],
+   "summary_ko": [
+    "아처 에비에이션은 보잉과 연관된 주식 재판매 신고 및 에어택시 매도세 속에서 한 달 만에 11% 하락했다고 다뤘다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "a310716131f1ec43",
@@ -42513,285 +42658,6 @@
    ],
    "summary_ko": [
     "마이크로소프트 주식을 로스 계좌로 전환할 때 발생하는 세금과 공제 영향에 대해 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "0db05e9d9164b7f4",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "AI Agents Now Use 79% of OpenRouter’s Tokens. So Where Does That Leave Alphabet and Anthropic?",
-   "excerpt": "Key TakeawaysAI agents consumed 79% of OpenRouter’s tokens in November but accounted for just 54% of spending. Anthropic (ANT) maintains an advantage in premium AI models, while Alphabet (GOOG) grew its third-quarter Google Cloud revenue by 103%.",
-   "url": "https://www.tikr.com/blog/ai-agents-now-use-79-of-openrouters-tokens-so-where-does-that-leave-alphabet-and-anthropic?ref=yahoofinance&tlnk=yf-261223-2jjxpm74&.tsrc=rss",
-   "published": "2026-12-23T11:21:15+00:00",
-   "tickers": [
-    "GOOGL"
-   ],
-   "summary_ko": [
-    "AI 에이전트의 토큰 사용량과 알파벳 및 앤트로픽의 동향을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "122f7e79ae175bf6",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Michael Burry Sends Wake-Up Call to Nvidia Stock Investors",
-   "excerpt": "The Big Short investor closed his puts, yet he isn't calling a bottom.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-sends-wake-call-112048637.html?.tsrc=rss",
-   "published": "2026-12-23T11:20:48+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "마이클 베리가 엔비디아 풋옵션을 청산했으나 바닥을 선언한 것은 아니라고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "568015180ab635ba",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Bessent Signals Higher Limits on Nvidia H200 Exports to China",
-   "excerpt": "Nvidia's growing exposure to Chinese customers highlights the financial stakes of Washington's chip export policy.",
-   "url": "https://finance.yahoo.com/technology/ai/articles/bessent-signals-higher-limits-nvidia-112039039.html?.tsrc=rss",
-   "published": "2026-12-23T11:20:39+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "베센트가 엔비디아의 H200 대중국 수출 제한 상향 가능성을 시사했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "400177f8a4c8b5e4",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Oracle Targets $30 Billion in Cash Flow as Stock Trades at Discount",
-   "excerpt": "The cloud giant's $42 billion in new infrastructure contracts supports its growth ambitions, but rising capital expenditures continue to weigh on cash flow.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-targets-30-billion-cash-112021070.html?.tsrc=rss",
-   "published": "2026-12-23T11:20:21+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "summary_ko": [
-    "오라클이 300억 달러의 현금 흐름을 목표로 하고 있다고 다뤘다.",
-    "신규 인프라 계약이 성장을 뒷받침하지만 자본 지출이 현금 흐름에 부담을 준다고 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "4b90571a2b7e8ad5",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Cathie Wood Dumps Nearly $49 Million in Nvidia Stock",
-   "excerpt": "ARK Invest continues trimming its Nvidia holdings while increasing exposure to other technology and biotechnology companies.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-dumps-nearly-49-112009494.html?.tsrc=rss",
-   "published": "2026-12-23T11:20:09+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "캐시 우드의 아크 인베스트가 엔비디아 주식을 약 4,900만 달러어치 매각했다고 전했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "eb7eec9dd701717d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "$1,000 Invested in SoFi Stock at Its 2022 Low Is Worth About $3,000, Even After This Year's Drop",
-   "excerpt": "The market’s biggest and best opportunities often require you to tolerate an unnerving degree of volatility.",
-   "url": "https://www.fool.com/investing/2026/12/23/usd1000-invested-sofi-stock-at-2022-low-worth-about-usd3000-even-after-drop/?.tsrc=rss",
-   "published": "2026-12-23T11:20:02+00:00",
-   "tickers": [
-    "SOFI"
-   ],
-   "summary_ko": [
-    "2022년 저점에 소파이 주식에 투자했다면 최근 하락에도 불구하고 가치가 상승했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "4e2b50f443571e79",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Tesla Halts Cybercab Service Following Texas Crash",
-   "excerpt": "Federal safety regulators are seeking additional information about an incident involving an unoccupied autonomous vehicle.",
-   "url": "https://finance.yahoo.com/technology/ai/articles/tesla-halts-cybercab-following-texas-111902045.html?.tsrc=rss",
-   "published": "2026-12-23T11:19:02+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "summary_ko": [
-    "테슬라가 텍사스 사고 이후 사이버캡 서비스를 중단했다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "a457f9fe23cb1ae5",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Amazon Makes Major Nuclear Power Move to Fuel AI",
-   "excerpt": "The AI power race is taking an interesting turn.",
-   "url": "https://finance.yahoo.com/energy/articles/amazon-makes-major-nuclear-power-111839981.html?.tsrc=rss",
-   "published": "2026-12-23T11:18:39+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "아마존이 AI 전력 확보를 위해 원자력과 관련된 주요 행보를 보였다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "c74eb100260cef22",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Alphabet's $362 Million EU Tax Bill Draws Fresh Attention",
-   "excerpt": "New European disclosure rules offer a closer look at how Google's parent company distributes its profits across different countries.",
-   "url": "https://finance.yahoo.com/economy/policy/articles/alphabets-362-million-eu-tax-111837440.html?.tsrc=rss",
-   "published": "2026-12-23T11:18:37+00:00",
-   "tickers": [
-    "GOOGL"
-   ],
-   "summary_ko": [
-    "알파벳이 직면한 EU의 3억 6,200만 달러 세금 고지서가 주목받고 있다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "43884673d2f4a92d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Why IonQ, Rigetti and D-Wave Stocks Plunged Tuesday",
-   "excerpt": "Quantum Rally Cracks as IonQ and Rigetti Lead Overnight Slide",
-   "url": "https://finance.yahoo.com/technology/articles/why-ionq-rigetti-d-wave-111756383.html?.tsrc=rss",
-   "published": "2026-12-23T11:17:56+00:00",
-   "tickers": [
-    "IONQ",
-    "RGTI",
-    "QBTS"
-   ],
-   "summary_ko": [
-    "아이온큐, 리게티, 디웨이브 등 양자 관련 주식들이 급락한 이유를 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "06bf3c276e889fed",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "A 27-year-old cashed part of his Roth IRA and moved $12,000 to Robinhood for a shot at Anthropic's record IPO",
-   "excerpt": "Retail investors traded hundreds of millions of dollars worth of Anthropic shares on its first day.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/27-old-cashed-part-roth-111500537.html?.tsrc=rss",
-   "published": "2026-12-23T11:15:00+00:00",
-   "tickers": [
-    "HOOD"
-   ],
-   "summary_ko": [
-    "일부 개인 투자자가 로빈후드를 통해 앤트로픽 주식을 거래했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "b66a80f05ac8a095",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia and AMD Lead Chip Stocks Sell-Off as Congress Targets China Chip Exports",
-   "excerpt": "Nvidia, AMD Stocks Sink as New Export Curbs Threaten the Global Chip Trade",
-   "url": "https://finance.yahoo.com/technology/articles/nvidia-amd-lead-chip-stocks-111041472.html?.tsrc=rss",
-   "published": "2026-12-23T11:10:41+00:00",
-   "tickers": [
-    "NVDA",
-    "AMD"
-   ],
-   "summary_ko": [
-    "미 의회의 대중국 반도체 수출 통제 움직임으로 엔비디아와 AMD 주가가 하락했다고 다뤘다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "970ad64da244e0ed",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Reddit Stock: Is RDDT Underperforming the Communication Service Sector?",
-   "excerpt": "Despite Reddit's underperformance relative to the communication service sector over the past year, Wall Street analysts maintain a moderately optimistic outlook on the stock’s prospects.",
-   "url": "https://www.barchart.com/story/news/9409122/reddit-stock-is-rddt-underperforming-the-communication-service-sector?.tsrc=rss",
-   "published": "2026-12-23T11:10:27+00:00",
-   "tickers": [
-    "RDDT"
-   ],
-   "summary_ko": [
-    "레딧이 커뮤니케이션 서비스 섹터 대비 부진했으나 월가는 긍정적 전망을 유지한다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "ba8ebfa330a22a3d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Stock Futures Mixed Ahead Of Key Inflation Data — NVDA, PLTR, ANT, CSCO In Focus",
-   "excerpt": "Brent crude and WTI futures dropped more than 3% after President Donald Trump ruled out plans to attack Iran, easing immediate concerns over Middle East supply disruptions.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-mixed-ahead-of-key-inflation-data-nvda-pltr-ant-csco-in-focus/cNdKle0Raef?.tsrc=rss",
-   "published": "2026-12-23T11:08:50+00:00",
-   "tickers": [
-    "NVDA",
-    "PLTR"
-   ],
-   "summary_ko": [
-    "인플레이션 데이터를 앞두고 주가지수 선물은 혼조세를 보였다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "46e3c81f29276005",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia Isn't the Only AI Stock Down 30%. Here Are 2 Others I'd Buy for 2027.",
-   "excerpt": "Micron and Sandisk have big upside if their management is right and the market is wrong.",
-   "url": "https://www.fool.com/investing/2026/12/23/nvidia-isn-t-the-only-ai-stock-down-30-here-are-2-others-i-d-buy-for-2027/?.tsrc=rss",
-   "published": "2026-12-23T11:05:02+00:00",
-   "tickers": [
-    "NVDA",
-    "MU"
-   ],
-   "summary_ko": [
-    "엔비디아 외에도 마이크론과 샌디스크 등 하락세를 보인 AI 관련 종목을 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "3c57e82b3459cfc2",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Stocks: S&P 500 clings to Santa Rally despite tech stocks like Nvidia ruining the party",
-   "excerpt": "The equal-weight version of the S&P 500 has done almost twice as well as the market-cap-weighted version this year.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-p-500-clings-santa-110318984.html?.tsrc=rss",
-   "published": "2026-12-23T11:03:18+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 등 기술주가 부진했음에도 S&P 500 지수가 산타 랠리를 이어가고 있다고 다뤘다.",
-    "동일가중 지수가 시가총액 가중 지수보다 성과가 더 좋았다고 언급했다."
    ],
    "tone": "neu"
   }
