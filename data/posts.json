@@ -1,6 +1,109 @@
 {
- "updated": "2026-12-30T09:00:42.102249+00:00",
+ "updated": "2026-12-30T09:30:34.277588+00:00",
  "posts": [
+  {
+   "id": "3d250bdcc7a1b6ef",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Apple to pay Samsung about 30% more for mobile DRAM as supply tightens - report",
+   "excerpt": "Investing.com -- Apple has agreed to pay Samsung Electronics roughly 30% more for mobile DRAM, according to IT market research firm Sigmaintell, as reported by the Seoul Economic Daily. The price increase stems from tightening mobile memory supply, driven by major chipmakers shifting production capacity toward higher-margin AI server memory products.",
+   "url": "https://finance.yahoo.com/technology/articles/apple-pay-samsung-30-more-092432762.html?.tsrc=rss",
+   "published": "2026-12-30T09:24:32+00:00",
+   "tickers": [
+    "AAPL"
+   ],
+   "summary_ko": [
+    "애플이 모바일 메모리 공급 부족으로 삼성전자에 모바일 DRAM 가격을 약 30% 더 지불하기로 했다고 보도됐다.",
+    "주요 칩 제조업체들이 고마진 AI 서버 메모리로 생산 능력을 전환하면서 가격이 상승했다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "7f2d6b1b19068a1e",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Should You Buy Nvidia Stock Before Jan. 5?",
+   "excerpt": "Nvidia’s Jensen Huang may offer clues about what’s next.",
+   "url": "https://www.fool.com/investing/2026/12/30/should-you-buy-nvidia-stock-before-jan-5/?.tsrc=rss",
+   "published": "2026-12-30T09:22:02+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아의 젠슨 황이 향후 행보에 대한 단서를 제공할 수 있다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "bc9db86cf5d4ac1c",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Should You Buy Intel Stock Before Jan. 28?",
+   "excerpt": "Intel stock has taken a big beating in the second half of 2026, but its growth has been solid.",
+   "url": "https://www.fool.com/investing/2026/12/30/should-you-buy-intel-stock-before-jan-28/?.tsrc=rss",
+   "published": "2026-12-30T09:22:02+00:00",
+   "tickers": [
+    "INTC"
+   ],
+   "summary_ko": [
+    "인텔 주식이 2026년 하반기에 큰 타격을 입었으나 성장은 탄탄했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "8b933edf584aa883",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "SK Hynix to buy $6.9 billion of ASML DUV scanners through 2028",
+   "excerpt": "Investing.com -- South Korea’s SK Hynix plans to acquire deep ultraviolet (DUV) scanners from Dutch chip-equipment maker ASML for about 9.31 trillion won, or $6.9 billion, it said in a regulatory filing on Wednesday.",
+   "url": "https://finance.yahoo.com/technology/articles/sk-hynix-buy-6-9-091107732.html?.tsrc=rss",
+   "published": "2026-12-30T09:11:07+00:00",
+   "tickers": [
+    "ASML"
+   ],
+   "summary_ko": [
+    "SK하이닉스가 규제 공시를 통해 2028년까지 ASML의 DUV 스캐너를 매입할 계획이라고 밝혔다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "b102cae5f24210da",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Market Chatter: Taiwan Semiconductor Manufacturing Plans 25% Boost in 2027 Capital Outlays",
+   "excerpt": "Taiwan Semiconductor Manufacturing (TSM) plans a record-high $80 billion of capital spending in 2027",
+   "url": "https://finance.yahoo.com/technology/articles/market-chatter-taiwan-semiconductor-manufacturing-090847850.html?.tsrc=rss",
+   "published": "2026-12-30T09:08:47+00:00",
+   "tickers": [
+    "TSM"
+   ],
+   "summary_ko": [
+    "대만 반도체 제조업체가 2027년에 자본 지출을 25% 늘릴 계획이라고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "ee6bc526dcc0ad61",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Michael Burry Worries Netflix Will Make a Bad Acquisition. Here's Why I'm Less Concerned.",
+   "excerpt": "There's another risk the well-known investor highlighted that I think deserves more attention.",
+   "url": "https://www.fool.com/investing/2026/12/30/michael-burry-worries-netflix-will-make-a-bad-acquisition-here-s-why-i-m-less-concerned/?.tsrc=rss",
+   "published": "2026-12-30T09:02:01+00:00",
+   "tickers": [
+    "NFLX"
+   ],
+   "summary_ko": [
+    "마이클 버리가 넷플릭스의 인수합병에 대한 우려를 제기했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "71d3b95f42b06eb5",
    "kind": "news",
@@ -42639,130 +42742,6 @@
     "알파벳 산하 웨이모가 미성년자 단독 승차 문제로 캘리포니아주에서 벌금을 부과받을 가능성을 다뤘다."
    ],
    "tone": "neg"
-  },
-  {
-   "id": "3bdb45584250de45",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
-   "excerpt": "Several key tech stocks are having a year end to remember.",
-   "url": "https://finance.yahoo.com/markets/article/google-meta-and-tesla-are-market-leaders-again-and-dan-niles-says-investors-may-have-to-chase-the-rally-093000177.html?.tsrc=rss",
-   "published": "2026-12-23T09:30:00+00:00",
-   "tickers": [
-    "TSLA",
-    "GOOGL"
-   ],
-   "summary_ko": [
-    "구글, 메타, 테슬라 등이 다시 시장 주도주로 부상했다고 다뤘다.",
-    "댄 나일스는 투자자들이 상승 랠리를 뒤쫓아야 할 수도 있다고 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "521db3f2b1a259e4",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "PLTR Stock Nears Record High — Palantir’s European AI Ambitions Reportedly Face A Trust Test",
-   "excerpt": "Palantir was not included in a recent review by Germany of more than 30 military AI software providers, Bloomberg reported, and it faces resistance in other NATO countries too.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/pltr-stock-nears-record-high-palantir-s-european-ai-ambitions-reportedly-face-a-trust-test/cNdKKKBRaee?.tsrc=rss",
-   "published": "2026-12-23T09:26:10+00:00",
-   "tickers": [
-    "PLTR"
-   ],
-   "summary_ko": [
-    "팔란티어 주가가 최고가에 근접한 가운데, 유럽 내 군사 AI 소프트웨어 검토에서 제외되는 등 저항에 직면했다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "60d1af35f16af0cd",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Donald Trump's Investment Team Bought Nvidia Stock at Least 29 Times This Year Ahead of the President's Intervention to Get Jensen Huang Reinstated as CEO",
-   "excerpt": "Nvidia has a problem that neither President Trump nor CEO Jensen Huang can remedy anytime soon.",
-   "url": "https://www.fool.com/investing/2026/12/23/donald-trump-investment-team-bought-nvidia-stock-29-times-this-year-intervention-jensen-huang-reinstated-as-ceo/?.tsrc=rss",
-   "published": "2026-12-23T09:26:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "트럼프 투자팀이 올해 엔비디아 주식을 다수 매수했다고 언급했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "37904f2d1b4162ee",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Palantir (PLTR) Stock Could Be 31% Overvalued As Defense AI News Builds",
-   "excerpt": "Palantir Technologies has become a flashpoint for debate after a very large three year share price gain, which puts fresh focus on whether the current market value lines up with the cash the business can realistically generate. With the stock now heavily linked to AI, defense and government data contracts, the key issue for you is whether today’s price can be grounded in its cash flows rather than in headlines alone. Over the past three years, Palantir’s share price return of 1,063.7% means...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-pltr-stock-could-31-091054893.html?.tsrc=rss",
-   "published": "2026-12-23T09:10:54+00:00",
-   "tickers": [
-    "PLTR"
-   ],
-   "summary_ko": [
-    "팔란티어의 주가가 최근 크게 상승한 후 현금 흐름 대비 고평가되었는지에 대한 논쟁을 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "9f35c7fb749d56d1",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia’s Jensen Huang Just Pledged to Do This in the New Year. Here’s What It Could Mean for the Stock Price.",
-   "excerpt": "Nvidia stock has dropped more than 20% in just a few weeks.",
-   "url": "https://www.fool.com/investing/2026/12/23/nvidia-s-jensen-huang-just-pledged-to-do-this-in-the-new-year-here-s-what-it-could-mean-for-the-stock-price/?.tsrc=rss",
-   "published": "2026-12-23T09:10:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 주가가 몇 주 만에 20% 이상 하락했다고 다뤘다.",
-    "젠슨 황의 새해 공약이 주가에 미칠 의미를 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "f4086ce09308b36c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Prosus shares rise after Tencent jumps on report of Intel AI chip commitments",
-   "excerpt": "Investing.com -- Shares of Prosus rose more than 2% Wednesday after Tencent Holdings stock jumped 4.6% on a Reuters report that Intel has won major purchase commitments for its new artificial intelligence chips in China. Prosus is the largest shareholder in Tencent, holding roughly a 22%–23% stake.",
-   "url": "https://finance.yahoo.com/technology/ai/articles/prosus-shares-rise-tencent-jumps-090817123.html?.tsrc=rss",
-   "published": "2026-12-23T09:08:17+00:00",
-   "tickers": [
-    "INTC"
-   ],
-   "summary_ko": [
-    "텐센트 주가가 인텔의 AI 칩 구매 약정 보도 이후 상승했다고 전했다.",
-    "텐센트의 최대 주주인 프로서스 주가도 동반 상승했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "2284d4583f335f7d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Netflix Stock Has Lost About a Third of Its Value in 2026. Here's Where I Think It Finishes 2027.",
-   "excerpt": "The streaming giant could grow earnings at an impressive rate next year (excluding a one-time gain in 2026) and still recoup only a fraction of this year's losses.",
-   "url": "https://www.fool.com/investing/2026/12/23/netflix-stock-has-lost-about-a-third-of-its-value-in-2026-here-s-where-i-think-it-finishes-2027/?.tsrc=rss",
-   "published": "2026-12-23T09:07:01+00:00",
-   "tickers": [
-    "NFLX"
-   ],
-   "summary_ko": [
-    "넷플릭스 주가가 2026년에 가치의 약 3분의 1을 잃었다고 언급했다.",
-    "내년 순이익이 상당한 속도로 성장할 수 있다고 전망했다."
-   ],
-   "tone": "neu"
   }
  ]
 }
