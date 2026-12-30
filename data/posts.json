@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:30:42.955545+00:00",
+ "updated": "2026-12-30T23:36:21.215847+00:00",
  "posts": [
   {
    "id": "f3fba7c84f51c2de",
@@ -18,6 +18,42 @@
     "마이크로소프트가 기업들에게 안전한 선택지가 될 수 있는지에 대한 논의도 다뤘다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "86b2b5ea5101c612",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "The Biggest Stock Market Losers of 2026 Could Be 2027's Winners. Here Are 3 to Watch.",
+   "excerpt": "Nvidia, Alphabet, and Tesla could experience major rebounds.",
+   "url": "https://www.fool.com/investing/2026/12/30/the-biggest-stock-market-losers-of-2026-could-be-2027-s-winners-here-are-3-to-watch/?.tsrc=rss",
+   "published": "2026-12-30T23:21:01+00:00",
+   "tickers": [
+    "NVDA",
+    "TSLA",
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "엔비디아, 알파벳, 테슬라가 2026년의 부진을 딛고 2027년에 반등할 수 있다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "abbfdbd37868f0bd",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Microsoft Stock Lagged in 2026. Is 2027 the Year It Catches Up?",
+   "excerpt": "Microsoft still has a strong outlook despite a weak 2026.",
+   "url": "https://www.fool.com/investing/2026/12/30/microsoft-stock-lagged-in-2026-is-2027-the-year-it-catches-up/?.tsrc=rss",
+   "published": "2026-12-30T23:20:02+00:00",
+   "tickers": [
+    "MSFT"
+   ],
+   "summary_ko": [
+    "마이크로소프트가 2026년에 부진했으나 여전히 밝은 전망을 가지고 있다고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "6e5ba80398efe1ec",
@@ -57,6 +93,23 @@
    "tone": "pos"
   },
   {
+   "id": "8a5c3d04a80529d0",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Cathie Wood's $3.3 Million Tesla Stock Sale Hides a Big Twist",
+   "excerpt": "ARK Invest's sole Tuesday trade was tiny--yet the timing right before Saturday's delivery report says plenty",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-woods-3-3-million-231249478.html?.tsrc=rss",
+   "published": "2026-12-30T23:12:49+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "캐시 우드의 ARK 인베스트가 테슬라 주식을 매도했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
    "id": "64a8e82926b73ab0",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -71,6 +124,75 @@
    "summary_ko": [
     "규제 당국이 테슬라의 전자식 도어 핸들에 대한 조사를 확대했다고 다뤘다.",
     "이번 조사가 리콜 가능성 및 보증 비용 부담으로 이어질 수 있다고 전했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "7a029f503558ea12",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Report: Apple Accepts Stunning 30% Samsung Memory Price Hike",
+   "excerpt": "Report Reveals Apple Is Paying Up as Mobile Memory Crunch Bites",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/report-apple-accepts-stunning-30-231131001.html?.tsrc=rss",
+   "published": "2026-12-30T23:11:31+00:00",
+   "tickers": [
+    "AAPL"
+   ],
+   "summary_ko": [
+    "애플이 모바일 메모리 부족 속에 삼성의 30% 가격 인상을 수용했다고 보도했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "cad3d134c356bd12",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Uber Stock's Dip Record Favors Buyers Who Hold On",
+   "excerpt": "Many investors who follow Uber Technologies see a fall in its shares as a chance to buy a growing business for less. The stock has slid about 12% since its highest close of the past month, on November 27. Uber's own history says buying its big drops has usually paid off within a year, but the reward often went to people who could sit through a much steeper fall first.",
+   "url": "https://www.trefis.com/stock/uber/articles/640158/uber-stock-s-dip-record-favors-buyers-who-hold-on/2026-12-30?.tsrc=rss",
+   "published": "2026-12-30T23:10:45+00:00",
+   "tickers": [
+    "UBER"
+   ],
+   "summary_ko": [
+    "우버 주가 하락이 인내심 있는 투자자들에게 기회가 될 수 있음을 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "82ed89fd38a07fbd",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert",
+   "excerpt": "Google's expanding chip business could reshape Nvidia's pricing power.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/googles-quiet-ai-chip-surge-231016023.html?.tsrc=rss",
+   "published": "2026-12-30T23:10:16+00:00",
+   "tickers": [
+    "NVDA",
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "구글의 AI 칩 사업 확장이 엔비디아의 가격 결정력에 영향을 줄 수 있다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "3df9f00eae084ea3",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Roundhill CEO Delivers Blunt Warning to Tesla Stock Investors",
+   "excerpt": "Tesla's $20 Billion AI Gamble Puts Stock on Track for First Loss Since 2022",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/roundhill-ceo-delivers-blunt-warning-230719712.html?.tsrc=rss",
+   "published": "2026-12-30T23:07:19+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "summary_ko": [
+    "테슬라의 대규모 AI 투자로 인해 주가가 2022년 이후 첫 연간 하락세를 기록할 전망이라고 다뤘다."
    ],
    "tone": "neg"
   },
@@ -282,6 +404,23 @@
     "보안 관련 기업들의 주가 상승세 속에 해당 주식은 올랐다고 전했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "9a742d0eb8e392a5",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Here's Why Lucid Group (LCID) Fell More Than Broader Market",
+   "excerpt": "Lucid Group (LCID) reached $2.69 at the closing of the latest trading day, reflecting a -4.61% change compared to its last close.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-lucid-group-lcid-221503453.html?.tsrc=rss",
+   "published": "2026-12-30T22:15:03+00:00",
+   "tickers": [
+    "LCID"
+   ],
+   "summary_ko": [
+    "루시드 그룹의 주가가 전장 대비 하락하며 시장 평균보다 큰 낙폭을 기록했다고 다뤘다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "1b14cbf1faf7384b",
@@ -42895,58 +43034,6 @@
    "summary_ko": [
     "아크는 테슬라 로보택시가 머스크의 보링 컴퍼니 터널 수요를 늘릴 것으로 전망했다.",
     "교통 체증이 개선되기 전에 더 심해질 수 있다고 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "35b82a98767f10ec",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
-   "excerpt": "The chipmaker's investments have helped sustain demand for its own hardware, but growing concerns over AI financing could force it to become more selective in 2027.",
-   "url": "https://www.ibtimes.com/nvidia-ai-investments-chip-demand-2027-3811256?.tsrc=rss",
-   "published": "2026-12-23T23:35:01+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아가 2026년에 기업 지원으로 700억 달러를 지출했다고 전했다.",
-    "AI 자금 조달 우려로 인해 2027년에는 더 신중해질 수 있다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "0a311307accd087c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "UnitedHealth (UNH) Lost 17 Hedge Fund Holders. One Fund Grew Its Stake Sixfold",
-   "excerpt": "UnitedHealth Group Incorporated (NYSE:UNH) ranks seventh on our list of 10 stocks held by more hedge funds than a $1.49 trillion electric carmaker. A hedge fund can buy another million shares of a stock it already owns without moving the holder count at all. Take the ride-hailing company in third place. One fund held $2.35 […]",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-unh-lost-17-hedge-233227648.html?.tsrc=rss",
-   "published": "2026-12-23T23:32:27+00:00",
-   "tickers": [
-    "UNH"
-   ],
-   "summary_ko": [
-    "유나이티드헬스에서 17개 헤지펀드가 이탈한 반면, 한 펀드는 지분을 6배 늘렸다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "b1ab29d030f50188",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "ASML Holding (ASML) Sees Demand Outpacing Supply. Can Upgrades Help?",
-   "excerpt": "ASML Holding N.V. (NASDAQ:ASML) ranks eighth among the 10 stocks more popular with hedge funds than a $1.49 trillion electric carmaker. At the end of September 2026, hedge funds held $21.9 billion in the electric carmaker and $9.1 billion in a ride-hailing company. Which stock showed up in more portfolios? The ride-hailing company led by […]",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-asml-sees-demand-233201532.html?.tsrc=rss",
-   "published": "2026-12-23T23:32:01+00:00",
-   "tickers": [
-    "ASML"
-   ],
-   "summary_ko": [
-    "ASML은 수요가 공급을 앞서는 현상을 겪고 있다고 전했다."
    ],
    "tone": "pos"
   }
