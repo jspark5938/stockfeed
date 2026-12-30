@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T07:00:42.092905+00:00",
+ "updated": "2026-12-30T07:30:36.324541+00:00",
  "trends": [
   {
    "ticker": "RGTI",
@@ -23,18 +23,18 @@
    "ratio": 7.0
   },
   {
+   "ticker": "APP",
+   "name_ko": "앱러빈",
+   "mentions_24h": 5,
+   "mentions_prev_24h": 1,
+   "ratio": 5.0
+  },
+  {
    "ticker": "CRM",
    "name_ko": "세일즈포스",
    "mentions_24h": 9,
    "mentions_prev_24h": 2,
    "ratio": 4.5
-  },
-  {
-   "ticker": "APP",
-   "name_ko": "앱러빈",
-   "mentions_24h": 4,
-   "mentions_prev_24h": 1,
-   "ratio": 4.0
   },
   {
    "ticker": "ARM",
@@ -107,6 +107,13 @@
    "ratio": 2.25
   },
   {
+   "ticker": "GOOGL",
+   "name_ko": "알파벳(구글)",
+   "mentions_24h": 58,
+   "mentions_prev_24h": 27,
+   "ratio": 2.15
+  },
+  {
    "ticker": "QQQ",
    "name_ko": "나스닥100 ETF",
    "mentions_24h": 2,
@@ -119,13 +126,6 @@
    "mentions_24h": 2,
    "mentions_prev_24h": 1,
    "ratio": 2.0
-  },
-  {
-   "ticker": "GOOGL",
-   "name_ko": "알파벳(구글)",
-   "mentions_24h": 56,
-   "mentions_prev_24h": 29,
-   "ratio": 1.93
   },
   {
    "ticker": "PLTR",
@@ -179,9 +179,9 @@
   {
    "ticker": "WMT",
    "name_ko": "월마트",
-   "mentions_24h": 6,
+   "mentions_24h": 7,
    "mentions_prev_24h": 5,
-   "ratio": 1.2
+   "ratio": 1.4
   },
   {
    "ticker": "CRWD",
@@ -198,6 +198,13 @@
    "ratio": 1.14
   },
   {
+   "ticker": "AMZN",
+   "name_ko": "아마존",
+   "mentions_24h": 47,
+   "mentions_prev_24h": 43,
+   "ratio": 1.09
+  },
+  {
    "ticker": "TSLA",
    "name_ko": "테슬라",
    "mentions_24h": 38,
@@ -210,13 +217,6 @@
    "mentions_24h": 112,
    "mentions_prev_24h": 104,
    "ratio": 1.08
-  },
-  {
-   "ticker": "AMZN",
-   "name_ko": "아마존",
-   "mentions_24h": 46,
-   "mentions_prev_24h": 43,
-   "ratio": 1.07
   },
   {
    "ticker": "AVGO",
@@ -261,18 +261,18 @@
    "ratio": 0.87
   },
   {
+   "ticker": "MU",
+   "name_ko": "마이크론",
+   "mentions_24h": 33,
+   "mentions_prev_24h": 40,
+   "ratio": 0.82
+  },
+  {
    "ticker": "INTC",
    "name_ko": "인텔",
    "mentions_24h": 9,
    "mentions_prev_24h": 11,
    "ratio": 0.82
-  },
-  {
-   "ticker": "MU",
-   "name_ko": "마이크론",
-   "mentions_24h": 32,
-   "mentions_prev_24h": 40,
-   "ratio": 0.8
   },
   {
    "ticker": "BABA",
