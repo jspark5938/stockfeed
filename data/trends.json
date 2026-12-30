@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:00:05.699716+00:00",
+ "updated": "2026-12-30T03:30:32.972763+00:00",
  "trends": [
   {
    "ticker": "RGTI",
@@ -44,6 +44,13 @@
    "ratio": 4.0
   },
   {
+   "ticker": "XOM",
+   "name_ko": "엑슨모빌",
+   "mentions_24h": 4,
+   "mentions_prev_24h": 0,
+   "ratio": 4.0
+  },
+  {
    "ticker": "PANW",
    "name_ko": "팔로알토",
    "mentions_24h": 11,
@@ -79,18 +86,11 @@
    "ratio": 3.0
   },
   {
-   "ticker": "XOM",
-   "name_ko": "엑슨모빌",
-   "mentions_24h": 3,
-   "mentions_prev_24h": 0,
-   "ratio": 3.0
-  },
-  {
    "ticker": "IONQ",
    "name_ko": "아이온큐",
-   "mentions_24h": 20,
+   "mentions_24h": 21,
    "mentions_prev_24h": 8,
-   "ratio": 2.5
+   "ratio": 2.62
   },
   {
    "ticker": "BA",
@@ -179,9 +179,9 @@
   {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 114,
-   "mentions_prev_24h": 97,
-   "ratio": 1.18
+   "mentions_24h": 113,
+   "mentions_prev_24h": 98,
+   "ratio": 1.15
   },
   {
    "ticker": "TSLA",
@@ -240,18 +240,25 @@
    "ratio": 1.0
   },
   {
-   "ticker": "MU",
-   "name_ko": "마이크론",
-   "mentions_24h": 35,
-   "mentions_prev_24h": 37,
-   "ratio": 0.95
-  },
-  {
    "ticker": "AAPL",
    "name_ko": "애플",
-   "mentions_24h": 19,
+   "mentions_24h": 20,
    "mentions_prev_24h": 22,
-   "ratio": 0.86
+   "ratio": 0.91
+  },
+  {
+   "ticker": "MU",
+   "name_ko": "마이크론",
+   "mentions_24h": 34,
+   "mentions_prev_24h": 39,
+   "ratio": 0.87
+  },
+  {
+   "ticker": "INTC",
+   "name_ko": "인텔",
+   "mentions_24h": 9,
+   "mentions_prev_24h": 11,
+   "ratio": 0.82
   },
   {
    "ticker": "BABA",
@@ -268,15 +275,15 @@
    "ratio": 0.79
   },
   {
-   "ticker": "DELL",
-   "name_ko": "델",
-   "mentions_24h": 9,
-   "mentions_prev_24h": 12,
-   "ratio": 0.75
+   "ticker": "UNH",
+   "name_ko": "유나이티드헬스",
+   "mentions_24h": 7,
+   "mentions_prev_24h": 9,
+   "ratio": 0.78
   },
   {
-   "ticker": "INTC",
-   "name_ko": "인텔",
+   "ticker": "DELL",
+   "name_ko": "델",
    "mentions_24h": 9,
    "mentions_prev_24h": 12,
    "ratio": 0.75
@@ -301,13 +308,6 @@
    "mentions_24h": 14,
    "mentions_prev_24h": 19,
    "ratio": 0.74
-  },
-  {
-   "ticker": "UNH",
-   "name_ko": "유나이티드헬스",
-   "mentions_24h": 6,
-   "mentions_prev_24h": 9,
-   "ratio": 0.67
   },
   {
    "ticker": "SNOW",
