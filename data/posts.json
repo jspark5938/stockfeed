@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-30T18:00:42.821755+00:00",
+ "updated": "2026-12-30T18:03:07.426592+00:00",
  "posts": [
+  {
+   "id": "c5f48f14a7358fc5",
+   "kind": "youtube",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Microsoft's AI Chief Predicts a Cyberattack on Critical Infrastructure in 2027",
+   "excerpt": "Interactive Brokers' Steve Sosnick joins Julie Hyman and Jake Conley. Meta AI chief Alexandr Wang apologizes after a New York Times report on his remarks at a private event, as tech CEOs agree to testify before a House committee Feb. 9. Wyoming's governor declares a state of emergency after cyber incidents, Alphabet says hackers stole Gemini code, and The Information reports Broadcom is lending Oracle $15.7 billion for OpenAI's Jalapeño chips. Plus, AI predictions for 2027, a record year for ETFs, a judge blocking single-stock perpetual futures and Kering's CEO under fire. The ETF Report is brought to you by PIMCO. Steve Sosnick shares his own views. Nothing here is investment advice. 0:00 Meta AI chief Alexandr Wang apologizes after NYT report 5:49 Tech CEOs agree to testify before Congre",
+   "url": "https://www.youtube.com/watch?v=l_Z1hyhvwgw",
+   "published": "2026-12-30T18:00:25+00:00",
+   "tickers": [
+    "MSFT",
+    "GOOGL",
+    "AVGO",
+    "ORCL"
+   ],
+   "summary_ko": [
+    "마이크로소프트의 AI 책임자는 2027년 주요 기반시설에 대한 사이버 공격을 전망했다.",
+    "알파벳은 해커들이 제미나이 코드를 탈취했다고 밝혔으며, 브로드컴이 오픈AI 칩 관련 자금을 오라클에 빌려준다는 보도가 나왔다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "7cc743e50f6b3d45",
+   "kind": "youtube",
+   "source": "Schwab Network",
+   "author": "Schwab Network",
+   "title": "The Big 3: LEN, CRM, ANT",
+   "excerpt": "Don Kaufman with @Theotrade says there's still some volatility in Wednesday's market that can reap opportunity, but he's taking a bearish stance in certain sectors. He's shorting homebuilders like Lennar (LEN), bullish on Salesforce (CRM) in the short-term, and bearish on Anthropic on revenue concerns. He offers example options trades, while Rick Ducat examines technical trends on each of Don's picks. ======== Schwab Network ======== Empowering every investor and trader, every market day. Options involve risks and are not suitable for all investors. Before trading, read the Options Disclosure Document. Subscribe to the Market Minute newsletter - Download the iOS app - Download the Amazon Fire Tv App - Watch on Sling - Watch on Vizio - Watch on DistroTV - Follow us on X – Follow us on Faceb",
+   "url": "https://www.youtube.com/watch?v=xpZmlPxXYTs",
+   "published": "2026-12-30T18:00:11+00:00",
+   "tickers": [
+    "AMZN",
+    "CRM"
+   ],
+   "summary_ko": [
+    "한 전문가가 수요일 시장의 변동성 속에서 홈빌더 종목에 대해 약세 입장을 취하고 있다고 밝혔다.",
+    "세일즈포스에 대해서는 단기적으로 강세 시각을 보였다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "89205f6b03ea810e",
    "kind": "news",
@@ -17,6 +57,25 @@
     "일론 머스크는 운영 중인 블랙웰 칩의 규모를 소셜미디어를 통해 밝혔다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "cccb3fd9fa27230d",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "ANT Stock Gets Price Target Hike At Rosenblatt: Firm Names Amazon, Xometry, Airbnb, Wayfair Top 2027 Picks",
+   "excerpt": "Rosenblatt expects investor debate to shift toward AI-agent traffic monetization and control of customer relationships in 2027, while maintaining that disruption risks are overblown for most of the internet stocks on its shortlist.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/ant-stock-gets-price-target-hike-at-rosenblatt-firm-names-amazon-xometry-airbnb-wayfair-top-2027-picks/cNdz4xVRaQD?.tsrc=rss",
+   "published": "2026-12-30T17:49:54+00:00",
+   "tickers": [
+    "AMZN",
+    "ABNB"
+   ],
+   "summary_ko": [
+    "로젠블랫은 2027년 AI 에이전트 트래픽 수익화 등으로 투자 논점이 이동할 것으로 예상했다.",
+    "아마존 등을 2027년 주요 유망 종목으로 꼽았다고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "69f3322bbbfb871a",
@@ -42650,24 +42709,6 @@
     "테슬라가 첫 번째 사이버캡을 개인에게 인도하며 자율주행 이니셔티브의 이정표를 세웠다고 전했다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "8ec07ed2e387dd85",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia Fell 4.6% and AMD Dropped 5.8%. Should Investors Buy the AI Chip Sell-Off Heading Into 2027?",
-   "excerpt": "One vote in Congress sent three AI chip giants tumbling in a single afternoon, and Nvidia's latest forecast hints the damage may matter less than it looks. The bigger risk could be hiding inside your own retirement accounts.",
-   "url": "https://247wallst.com/investing/2026/12/23/nvidia-fell-4-6-and-amd-dropped-5-8-should-investors-buy-the-ai-chip-sell-off-heading-into-2027/?.tsrc=rss",
-   "published": "2026-12-23T18:00:54+00:00",
-   "tickers": [
-    "NVDA",
-    "AMD"
-   ],
-   "summary_ko": [
-    "의회의 AI 칩 규제 여파로 엔비디아와 AMD 주가가 하락한 가운데 관련 시장 상황을 다뤘다."
-   ],
-   "tone": "neu"
   }
  ]
 }
