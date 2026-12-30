@@ -1,6 +1,74 @@
 {
- "updated": "2026-12-30T11:30:32.345580+00:00",
+ "updated": "2026-12-30T12:00:41.738491+00:00",
  "posts": [
+  {
+   "id": "ea5d11ed7e3ca1cc",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Cathie Wood Sells $10 Million of Shopify Stock Before a 52-Week High",
+   "excerpt": "Shopify rose 1.25% to $177.25, after two ARK funds sold 57,255 shares last week",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-sells-10-million-113934128.html?.tsrc=rss",
+   "published": "2026-12-30T11:39:34+00:00",
+   "tickers": [
+    "SHOP"
+   ],
+   "summary_ko": [
+    "ARK 펀드가 52주 신고가 경신 전 쇼피파이 주식을 매각했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "86ba9f08b6ae6fc1",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Jim Cramer Calls Amazon Stock Cheap at 21 Times Earnings. Is It?",
+   "excerpt": "Shares move lower to $272.62, but this year's profit includes investment gains that may not repeat in 2027.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-calls-amazon-stock-112859565.html?.tsrc=rss",
+   "published": "2026-12-30T11:28:59+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "summary_ko": [
+    "짐 크레이머는 아마존의 주가가 저렴하다고 평가했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "6dd0b16329017408",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Yorkville Ives Backs CrowdStrike Stock for 2027 With $43.9 Billion Deal Pending",
+   "excerpt": "CrowdStrike rose 2.28% while trading 77% above GF Value, leaving little room for a slow integration.",
+   "url": "https://finance.yahoo.com/technology/articles/yorkville-ives-backs-crowdstrike-stock-112647432.html?.tsrc=rss",
+   "published": "2026-12-30T11:26:47+00:00",
+   "tickers": [
+    "CRWD"
+   ],
+   "summary_ko": [
+    "요크빌 아이브스는 대규모 거래를 앞두고 크라우드스트라이크를 지지했다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "ed339d4888b4533a",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Qualcomm Stock Has a $5 Billion AI Goal to Offset Weaker Phones",
+   "excerpt": "Shares move lower by nearly 1% as a review highlighted an operating margin that halved in a year.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-stock-5-billion-ai-112444700.html?.tsrc=rss",
+   "published": "2026-12-30T11:24:44+00:00",
+   "tickers": [
+    "QCOM"
+   ],
+   "summary_ko": [
+    "퀄컴은 부진한 스마트폰 수요를 상쇄하기 위한 AI 목표를 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "36bbf096ebaca197",
    "kind": "news",
@@ -18,6 +86,23 @@
     "거래소 소프트웨어가 수령 계좌 소유권 변경을 놓쳤으며, 피해 금액은 고객이 아닌 회사 자산이라고 전했다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "8be11c1f91253ff8",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "David Tepper and Other Big Funds Piled Into Chip Stocks. Credo Is Down 54% Since. Time to Buy?",
+   "excerpt": "Key TakeawaysDavid Tepper’s Appaloosa and other big funds added chip stocks in the third quarter, and Credo, Intel, Applied Materials and Lam Research have each fallen 40% or more since Sept. 30.",
+   "url": "https://www.tikr.com/blog/david-tepper-and-other-big-funds-piled-into-chip-stocks-credo-is-down-52-since-time-to-buy?ref=yahoofinance&tlnk=yf-261230-7qv3gw6w&.tsrc=rss",
+   "published": "2026-12-30T11:20:41+00:00",
+   "tickers": [
+    "INTC"
+   ],
+   "summary_ko": [
+    "데이비드 테퍼 등 대형 펀드들이 3분기에 칩 관련 주식을 매입했다고 전했다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "b3e16a14fcf8f553",
@@ -73,6 +158,25 @@
     "또한 베어드는 테슬라가 프리몬트 공장에서 옵티머스 생산을 점진적으로 늘릴 것으로 전망했다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "181d727ffaa96e29",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "The Trade Desk Is Down 63% From Its January High. What Will It Take to Get Back to $40?",
+   "excerpt": "Key TakeawaysThe Trade Desk is down 63% from its January high because three revenue outlooks in a row came in below Wall Street’s estimates, while Amazon undercut it on fees. A deeper Netflix tie-up and a possible opening at Alphabet’s YouTube are the bright spots, but neither has shown up in reported revenue yet.",
+   "url": "https://www.tikr.com/blog/the-trade-desk-is-down-63-from-its-january-high-what-will-it-take-to-get-back-to-40?ref=yahoofinance&tlnk=yf-261230-mfc8hw6r&.tsrc=rss",
+   "published": "2026-12-30T11:06:29+00:00",
+   "tickers": [
+    "GOOGL",
+    "AMZN",
+    "NFLX"
+   ],
+   "summary_ko": [
+    "더 트레이드 데스크는 연속적인 실적 전망치 하회로 하락세를 겪었다고 다뤘다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "75774a7fdf3dea11",
@@ -216,6 +320,24 @@
    "tone": "pos"
   },
   {
+   "id": "1f0f6ed1e91af222",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Stanley Druckenmiller and Dozens of Other Big Funds Bought Internet Stocks. Nebius Is Down 61% Since. Time to Buy?",
+   "excerpt": "Key TakeawaysStanley Druckenmiller’s Duquesne added 45% to its Sea stake in the third quarter, and dozens of other big funds bought Nebius, Alibaba, MercadoLibre and Alphabet, their 13Fs show. All five stocks have fallen since Sept.",
+   "url": "https://www.tikr.com/blog/stanley-druckenmiller-and-dozens-of-other-big-funds-bought-internet-stocks-nebius-is-down-60-since-time-to-buy?ref=yahoofinance&tlnk=yf-261230-xx7vvjg8&.tsrc=rss",
+   "published": "2026-12-30T10:21:44+00:00",
+   "tickers": [
+    "GOOGL",
+    "BABA"
+   ],
+   "summary_ko": [
+    "스탠리 드러켄밀러 등 주요 펀드들이 인터넷 관련 주식을 매입했다고 밝혔다."
+   ],
+   "tone": "neu"
+  },
+  {
    "id": "f77304328b9fd26e",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -250,6 +372,23 @@
     "일부 자산가들이 순수 양자컴퓨팅 주식 대신 경쟁 우위를 가진 독점적 성격의 기업에 투자하고 있다고 다뤘다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "51f15c8633494a5b",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "David Tepper and 11 Other Big Funds Bought ASML Last Quarter. It’s Down 24% Since. Time to Buy?",
+   "excerpt": "Key TakeawaysDavid Tepper’s Appaloosa and 11 other big funds opened or added to ASML stakes in the third quarter, and the stock has fallen 24% since Sept. 30.",
+   "url": "https://www.tikr.com/blog/david-tepper-and-11-other-big-funds-bought-asml-last-quarter-its-down-23-since-time-to-buy?ref=yahoofinance&tlnk=yf-261230-7hj8pgwj&.tsrc=rss",
+   "published": "2026-12-30T10:20:49+00:00",
+   "tickers": [
+    "ASML"
+   ],
+   "summary_ko": [
+    "데이비드 테퍼를 포함한 여러 대형 펀드가 ASML 주식을 매입했다고 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "487be93f72af3b50",
@@ -372,6 +511,23 @@
     "구글의 제미나이 AI 모델과 연관된 보안 침해 등 사이버 공격이 보안 우려를 더했다고 언급했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "883c326949c35099",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Hims & Hers Is Down 16% in a Month. What Will It Take to Get HIMS Stock Back to $15?",
+   "excerpt": "Key TakeawaysHims & Hers Health (HIMS) fell 16% in a month as five brokerages lowered their price targets. Eli Lilly (LLY) grew U.",
+   "url": "https://www.tikr.com/blog/hims-hers-is-down-16-in-a-month-what-will-it-take-to-get-hims-stock-back-to-15?ref=yahoofinance&tlnk=yf-261230-w4h7m7c8&.tsrc=rss",
+   "published": "2026-12-30T09:30:48+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "summary_ko": [
+    "증권사들의 목표가 하향 조정 등으로 힙스 앤 허스의 주가 하락을 다뤘다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "3d250bdcc7a1b6ef",
@@ -890,6 +1046,41 @@
    ],
    "summary_ko": [
     "아처 에비에이션은 보잉과 연관된 주식 재판매 신고 및 에어택시 매도세 속에서 한 달 만에 11% 하락했다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "a3d581d22dad69f1",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Nvidia’s $549 RTX 5070 Now Sells for $919 as AI “Servers Reportedly Come First.” Memory Pricing Has Reached Gamers",
+   "excerpt": "Key TakeawaysNvidia’s GeForce RTX 5070 launched at $549, and its lowest tracked US price on Dec. 21 was $919, a 67% markup.",
+   "url": "https://www.tikr.com/blog/nvidias-549-rtx-5070-now-sells-for-919-as-ai-servers-reportedly-come-first-memory-pricing-has-reached-gamers?ref=yahoofinance&tlnk=yf-261230-hfhhwx2r&.tsrc=rss",
+   "published": "2026-12-30T05:43:03+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아의 RTX 5070 가격이 출시가보다 높은 가격에 판매되고 있다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "c975df67105004f2",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "“BYD and Geely Caught Up” After Tesla Sold in China. Nvidia’s China Push Risks the Same Ending",
+   "excerpt": "Key TakeawaysAuthor Stephen Witt said BYD and Geely passed Tesla in China after Elon Musk insisted on selling there, and he isn’t sure Nvidia’s China strategy works either. XPeng and Baidu are building their own AI chips, and Nvidia’s outlook already assumes no data center compute revenue from China.",
+   "url": "https://www.tikr.com/blog/byd-and-geely-caught-up-after-tesla-sold-in-china-nvidias-china-push-risks-the-same-ending?ref=yahoofinance&tlnk=yf-261230-jgvppqrw&.tsrc=rss",
+   "published": "2026-12-30T05:36:03+00:00",
+   "tickers": [
+    "NVDA",
+    "TSLA"
+   ],
+   "summary_ko": [
+    "테슬라의 중국 시장 사례를 들어 엔비디아의 중국 전략에 위험성이 있다고 다뤘다."
    ],
    "tone": "neg"
   },
@@ -4674,6 +4865,23 @@
    ],
    "summary_ko": [
     "트럼프 대통령이 반도체 수출 법안에 서명하지 않고 내년 1월 1일에 발효되도록 둘 것이라고 말했다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "3c40096a89296ff0",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Musk: Grok 3.6T Hitting 60+ on a Key AI Index “Will Be Tough, but Not Impossible.” Can Google Stay Ahead?",
+   "excerpt": "Key TakeawaysElon Musk said a score of 60 or more for SpaceX’s Grok 3. 6T model “will be tough, but not impossible,” and that the smaller 1.",
+   "url": "https://www.tikr.com/blog/musk-grok-3-6t-hitting-60-on-a-key-ai-index-will-be-tough-but-not-impossible-can-google-stay-ahead?ref=yahoofinance&tlnk=yf-261230-g82f4q3x&.tsrc=rss",
+   "published": "2026-12-29T18:06:33+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "일론 머스크는 Grok 모델의 AI 지수 목표 달성이 쉽지 않을 것이라고 언급했다."
    ],
    "tone": "neu"
   },
@@ -42555,109 +42763,6 @@
    "summary_ko": [
     "마이크론의 2027년 HBM 공급 물량이 이미 완판되었고 가격이 인상될 예정이라고 전했다.",
     "그럼에도 주가가 고점에서 하락했으며 메모리 사이클에 대한 우려가 존재한다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "12dc801ee412054d",
-   "kind": "youtube",
-   "source": "The Motley Fool",
-   "author": "The Motley Fool",
-   "title": "Coca-Cola Consolidated, Disney, Aritzia: Stocks at Highs",
-   "excerpt": "Podcast: Coca-Cola Consolidated (COKE), Disney (DIS), and Aritzia (ATZAF) are quietly hitting highs as the year ends. Here's what the Hidden Gems team sees in each. COKE is near an all-time high after a roughly 12x run in a decade, Disney is at its highest level since early 2022, and Aritzia is up more than 400% in three years. Hear more on Hidden Gems Investing, on Apple Podcasts. #Shorts #Stocks #Disney #Investing ------------------------------------------------------------------------ This video is brought to you by The Motley Fool. The Motley Fool Stock Advisor returns are 927% as of 8/5/2026 and measured against the S&P 500 returns of 211% as of 8/5/2026. Past performance is not an indicator of future results. All investing involves a risk of loss. Individual investment results may va",
-   "url": "https://www.youtube.com/watch?v=-X63bmoD7eg",
-   "published": "2026-12-23T12:00:07+00:00",
-   "tickers": [
-    "DIS"
-   ],
-   "summary_ko": [
-    "디즈니를 포함한 일부 종목들이 연말을 맞아 최고가 근처에서 움직이고 있음을 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "8443c4be71b47b4f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "5 Artificial Intelligence ETFs that Have Surpassed Nasdaq-100 in 2026",
-   "excerpt": "AI spending growth may moderate in 2027 amid financing hurdles and uncertain returns. However, these five AI ETFs have outperformed QQQ in 2026.",
-   "url": "https://finance.yahoo.com/markets/options/articles/5-artificial-intelligence-etfs-surpassed-120000685.html?.tsrc=rss",
-   "published": "2026-12-23T12:00:00+00:00",
-   "tickers": [
-    "QQQ"
-   ],
-   "summary_ko": [
-    "2026년에 나스닥 100을 상회한 5개의 인공지능 ETF를 다뤘다.",
-    "2027년에는 자금 조달의 어려움과 불확실한 수익으로 AI 지출 증가세가 둔화될 수 있다고 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "bf99b8ec5390843c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "YieldMax® ETFs Announces Weekly Distributions for Group 2 ETFs",
-   "excerpt": "CHICAGO and MILWAUKEE and NEW YORK, Dec. 23, 2026 (GLOBE NEWSWIRE) -- YieldMax® ETFs today announced distributions for the YieldMax® Group 2 weekly pay ETFs. Group 2 Distribution Announcement Ex. & Record Date: December 24, 2026Payment Date: December 28, 2026 ETFTicker1ETF NameDistributionFrequencyDistributionper ShareDistributionRate2,4,530-DaySEC Yield3AIYYYieldMax® AI Option Income Strategy ETFWeekly$0.023845.29%3.16%AMDYYieldMax® AMD Option Income Strategy ETFWeekly$0.578085.09%3.67%AMZYYiel",
-   "url": "https://finance.yahoo.com/markets/options/articles/yieldmax-etfs-announces-weekly-distributions-115500928.html?.tsrc=rss",
-   "published": "2026-12-23T11:55:00+00:00",
-   "tickers": [
-    "AMD"
-   ],
-   "summary_ko": [
-    "일드맥스 ETF가 그룹 2 주간 지급형 ETF들의 분배금 지급 계획을 발표했다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "463c8fdf2d4ca34d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 in a Worst-Case Scenario",
-   "excerpt": "In a worst-case scenario, Nvidia has more than 50% downside in 2027.",
-   "url": "https://www.fool.com/investing/2026/12/23/prediction-usd10000-investment-nvidia-made-now-will-be-worth-this-much-by-end-2027-worst-case-scenario/?.tsrc=rss",
-   "published": "2026-12-23T11:50:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 주가가 2027년 최악의 시나리오에서 50% 이상 하락할 수 있다고 전망했다."
-   ],
-   "tone": "neg"
-  },
-  {
-   "id": "06c4cee536886dca",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Pony AI, Uber Expand Robotaxi Partnership To Third European City – Trials Set For Early 2027 In Berlin",
-   "excerpt": "Berlin marks the third European city where the companies are collaborating, following Zagreb and Manchester.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/pony-ai-uber-expand-robotaxi-partnership-to-third-european-city-trials-set-for-early-2027-in-berlin/cNdKmcnRaeh?.tsrc=rss",
-   "published": "2026-12-23T11:41:47+00:00",
-   "tickers": [
-    "UBER"
-   ],
-   "summary_ko": [
-    "포니 AI와 우버가 자율주행 택시 파트너십을 베를린으로 확장해 2027년 초에 시험 운행할 것이라고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "de316ffa755fb84f",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "How Much Tax Does a 65-Year-Old Couple Owe Converting $250,000 of Microsoft Shares to a Roth Before December 31? About $37,300, and Only the Last $3,200 Is Taxed at 24%",
-   "excerpt": "A Roth conversion looks like a simple tax-year move, but it quietly erases a new senior deduction, drags dividends into a surtax, and sets Medicare premiums two years out. One irreversible transfer before December 31 triggers all of it.",
-   "url": "https://247wallst.com/personal-finance/2026/12/23/how-much-tax-does-a-65-year-old-couple-owe-converting-250000-of-microsoft-shares-to-a-roth-before-december-31-about-37300-and-only-the-last-3200-is-taxed-at-24/?.tsrc=rss",
-   "published": "2026-12-23T11:37:35+00:00",
-   "tickers": [
-    "MSFT"
-   ],
-   "summary_ko": [
-    "마이크로소프트 주식을 로스 계좌로 전환할 때 발생하는 세금과 공제 영향에 대해 다뤘다."
    ],
    "tone": "neu"
   }
