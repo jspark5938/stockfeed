@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:00:39.326466+00:00",
+ "updated": "2026-12-31T04:30:35.125947+00:00",
  "trends": [
   {
    "ticker": "BAC",
@@ -142,13 +142,6 @@
    "ratio": 1.5
   },
   {
-   "ticker": "WMT",
-   "name_ko": "월마트",
-   "mentions_24h": 7,
-   "mentions_prev_24h": 5,
-   "ratio": 1.4
-  },
-  {
    "ticker": "COIN",
    "name_ko": "코인베이스",
    "mentions_24h": 22,
@@ -170,18 +163,25 @@
    "ratio": 1.17
   },
   {
-   "ticker": "AMZN",
-   "name_ko": "아마존",
-   "mentions_24h": 50,
-   "mentions_prev_24h": 44,
-   "ratio": 1.14
+   "ticker": "GOOGL",
+   "name_ko": "알파벳(구글)",
+   "mentions_24h": 61,
+   "mentions_prev_24h": 55,
+   "ratio": 1.11
   },
   {
    "ticker": "MSFT",
    "name_ko": "마이크로소프트",
    "mentions_24h": 33,
-   "mentions_prev_24h": 29,
-   "ratio": 1.14
+   "mentions_prev_24h": 30,
+   "ratio": 1.1
+  },
+  {
+   "ticker": "AMZN",
+   "name_ko": "아마존",
+   "mentions_24h": 49,
+   "mentions_prev_24h": 45,
+   "ratio": 1.09
   },
   {
    "ticker": "MU",
@@ -191,18 +191,11 @@
    "ratio": 1.09
   },
   {
-   "ticker": "GOOGL",
-   "name_ko": "알파벳(구글)",
-   "mentions_24h": 59,
-   "mentions_prev_24h": 55,
-   "ratio": 1.07
-  },
-  {
    "ticker": "TSLA",
    "name_ko": "테슬라",
    "mentions_24h": 41,
-   "mentions_prev_24h": 40,
-   "ratio": 1.02
+   "mentions_prev_24h": 39,
+   "ratio": 1.05
   },
   {
    "ticker": "QCOM",
@@ -256,9 +249,9 @@
   {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 95,
-   "mentions_prev_24h": 113,
-   "ratio": 0.84
+   "mentions_24h": 94,
+   "mentions_prev_24h": 114,
+   "ratio": 0.82
   },
   {
    "ticker": "COST",
@@ -287,6 +280,13 @@
    "mentions_24h": 10,
    "mentions_prev_24h": 13,
    "ratio": 0.77
+  },
+  {
+   "ticker": "WMT",
+   "name_ko": "월마트",
+   "mentions_24h": 5,
+   "mentions_prev_24h": 7,
+   "ratio": 0.71
   },
   {
    "ticker": "AAPL",
@@ -327,8 +327,8 @@
    "ticker": "AMD",
    "name_ko": "AMD",
    "mentions_24h": 9,
-   "mentions_prev_24h": 18,
-   "ratio": 0.5
+   "mentions_prev_24h": 17,
+   "ratio": 0.53
   },
   {
    "ticker": "QBTS",
@@ -345,6 +345,13 @@
    "ratio": 0.44
   },
   {
+   "ticker": "IONQ",
+   "name_ko": "아이온큐",
+   "mentions_24h": 9,
+   "mentions_prev_24h": 21,
+   "ratio": 0.43
+  },
+  {
    "ticker": "UNH",
    "name_ko": "유나이티드헬스",
    "mentions_24h": 3,
@@ -357,13 +364,6 @@
    "mentions_24h": 4,
    "mentions_prev_24h": 10,
    "ratio": 0.4
-  },
-  {
-   "ticker": "IONQ",
-   "name_ko": "아이온큐",
-   "mentions_24h": 8,
-   "mentions_prev_24h": 21,
-   "ratio": 0.38
   },
   {
    "ticker": "DIS",
