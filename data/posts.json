@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-31T23:00:38.075420+00:00",
+ "updated": "2026-12-31T23:30:48.952942+00:00",
  "posts": [
+  {
+   "id": "4ccc9f44ad5a2c71",
+   "kind": "youtube",
+   "source": "Schwab Network",
+   "author": "Schwab Network",
+   "title": "Bitcoin Bounces as Quantum Security Proposals Spark Optimism",
+   "excerpt": "Nathan Peterson of Charles Schwab explains how cryptocurrency developers are preparing for future quantum computing threats. Bitcoin developers have proposed moving forward with P-521 as a potential step toward stronger security, while Zcash is exploring a hash-based encryption protocol. Amid mounting cybersecurity concerns, Peterson discusses how these proposed upgrades are helping fuel Thursday's crypto rally. ======== Schwab Network ======== Empowering every investor and trader, every market day. Subscribe to the Market Minute newsletter - Download the iOS app - Download the Amazon Fire Tv App - Watch on Sling - Watch on Vizio - Watch on DistroTV - Follow us on X – Follow us on Facebook – Follow us on LinkedIn - About Schwab Network: #charlesschwab #volatility #ai #economy #finance #inv",
+   "url": "https://www.youtube.com/watch?v=f22AwVLEOKk",
+   "published": "2026-12-31T23:00:02+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "summary_ko": [
+    "찰스 슈왑의 네이선 피터슨은 개발자들이 양자 컴퓨팅 위협에 대비하고 있다고 언급했다.",
+    "비트코인과 제이캐시 등의 보안 업그레이드 논의가 암호화폐 상승세에 영향을 주었다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "e9cf9abf5424c6a3",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Bill Ackman Warns of “a Massive Global Cyber Security Problem.” That’s Great News for Palo Alto",
+   "excerpt": "Key TakeawaysPalo Alto Networks (PANW) closed at $514. 17 on December 31 after Bill Ackman warned that AI is intensifying cybersecurity threats.",
+   "url": "https://www.tikr.com/blog/bill-ackman-warns-of-a-massive-global-cyber-security-problem-thats-great-news-for-palo-alto?ref=yahoofinance&tlnk=yf-261231-mgrj722c&.tsrc=rss",
+   "published": "2026-12-31T22:59:46+00:00",
+   "tickers": [
+    "PANW"
+   ],
+   "summary_ko": [
+    "빌 애크먼은 인공지능이 사이버 보안 위협을 심화시키고 있다고 경고했다.",
+    "이러한 상황이 팔로알토에 호재가 될 것이라는 내용을 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "1ab53c3312429286",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
+   "excerpt": "Nvidia could spring a big surprise in the New Year.",
+   "url": "https://www.fool.com/investing/2026/12/31/prediction-nvidia-stock-will-trade-at-this-price-by-the-end-of-2027/?.tsrc=rss",
+   "published": "2026-12-31T22:53:01+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "엔비디아 주가가 2027년 말에 특정 가격으로 거래될 것이라는 전망을 다뤘다.",
+    "새해에 큰 반전을 보여줄 수 있다고 언급했다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "cb5461d41c7576f6",
    "kind": "news",
@@ -15,6 +69,24 @@
    ],
    "summary_ko": [
     "엔비디아 주가는 반도체 수출 규정 준수 여부 조사로 인해 하락했다고 전했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "645c346d180c15cc",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Unless US Buyers Replace China, Memory Could “End Up in a Down Cycle,” per Matt Bryson. Micron Isn’t Immune",
+   "excerpt": "Key TakeawaysPresident Trump is letting a bill that bars licenses for the most powerful AI chips to China become law without his signature. It takes effect Jan.",
+   "url": "https://www.tikr.com/blog/unless-us-buyers-replace-china-memory-could-end-up-in-a-down-cycle-per-matt-bryson-micron-isnt-immune?ref=yahoofinance&tlnk=yf-261231-mf537c3w&.tsrc=rss",
+   "published": "2026-12-31T22:36:28+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "미국 구매자가 중국을 대체하지 못하면 메모리 반도체가 하강 국면에 진입할 수 있다고 다뤘다.",
+    "매트 브라이슨은 마이크론도 이 영향에서 자유롭지 않다고 언급했다."
    ],
    "tone": "neg"
   },
@@ -158,6 +230,23 @@
    "tone": "pos"
   },
   {
+   "id": "d3e311b96f0101f4",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Cloudflare (NET) Falls More Steeply Than Broader Market: What Investors Need to Know",
+   "excerpt": "Cloudflare (NET) closed at $410.41 in the latest trading session, marking a -1.58% move from the prior day.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-net-falls-more-steeply-220005672.html?.tsrc=rss",
+   "published": "2026-12-31T22:00:05+00:00",
+   "tickers": [
+    "NET"
+   ],
+   "summary_ko": [
+    "클라우드플레어 주가가 최근 거래 세션에서 전장 대비 하락했다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
    "id": "c77b3d572cd97baf",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -173,6 +262,40 @@
     "캐시 우드의 ARK 인베스트가 로켓랩 주식을 매수하고 인튜이티브 머신스 주식은 매도했다고 전했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "c2bbb73ed75e1897",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Here's Why IonQ, Inc. (IONQ) Fell More Than Broader Market",
+   "excerpt": "IonQ, Inc. (IONQ) concluded the recent trading session at $32.49, signifying a -4.22% move from its prior day's close.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-ionq-inc-ionq-215003837.html?.tsrc=rss",
+   "published": "2026-12-31T21:50:03+00:00",
+   "tickers": [
+    "IONQ"
+   ],
+   "summary_ko": [
+    "아이온큐가 최근 거래 세션에서 광범위한 시장보다 더 큰 폭으로 하락했다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "1dcca0538ecd6762",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Airbnb, Inc. (ABNB) Declines More Than Market: Some Information for Investors",
+   "excerpt": "Airbnb, Inc. (ABNB) concluded the recent trading session at $178.1, signifying a -1.99% move from its prior day's close.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/airbnb-inc-abnb-declines-more-215002027.html?.tsrc=rss",
+   "published": "2026-12-31T21:50:02+00:00",
+   "tickers": [
+    "ABNB"
+   ],
+   "summary_ko": [
+    "에어비앤비가 최근 거래 세션에서 시장 평균보다 더 큰 하락세를 보였다고 다뤘다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "551848ae321f7dec",
@@ -1600,6 +1723,23 @@
    ],
    "summary_ko": [
     "해당 종목이 장기 주주들을 실망시키지 않았으며 AI 시대의 주요 보유 종목이라고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "54ad46e393ca3de9",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Amazon Is the Only Hyperscaler Beating the Nasdaq-100 in 2026. Here’s Why.",
+   "excerpt": "Amazon has emerged as the standout hyperscaler in 2026, powered by accelerating AWS growth, improving retail profitability, and rising AI demand.",
+   "url": "https://www.barchart.com/story/news/9496819/amazon-is-the-only-hyperscaler-beating-the-nasdaq-100-in-2026-heres-why?.tsrc=rss",
+   "published": "2026-12-31T17:16:48+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "summary_ko": [
+    "아마존은 AWS 성장 가속화와 소매 수익성 개선 등에 힘입어 2026년에 두드러진 성과를 내고 있다고 다뤘다."
    ],
    "tone": "pos"
   },
@@ -43151,24 +43291,6 @@
     "새로운 법으로 인해 아마존, 월마트, 넷플릭스 등이 끝없는 AI 고객 서비스 상담을 중단하게 될 수 있다고 다뤘다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "5ff63a0a7b508f5a",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Palo Alto Networks (PANW) Stock Gets Fair Value Bump On AI Security Demand",
-   "excerpt": "The updated analyst narrative on Palo Alto Networks centers on a modest fair value move from US$418.88 to US$436.18, signaling a slightly higher price target in the latest model. This shift comes as investors weigh NSA warnings about AI and quantum driven cryptographic risks alongside Palo Alto Networks’ reported 39% year over year growth tied to AI focused platforms and ongoing margin pressures. In the sections that follow, you will see how these factors shape the evolving story around the...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-panw-stock-231505075.html?.tsrc=rss",
-   "published": "2026-12-24T23:15:05+00:00",
-   "tickers": [
-    "PANW"
-   ],
-   "summary_ko": [
-    "AI 보안 수요에 맞춰 팔로알토 네트웍스의 공정가치 목표치가 상향 조정되었다고 다뤘다.",
-    "AI 플랫폼의 성장과 마진 압박 속에서 AI 및 양자 암호화 위험에 대한 우려를 다뤘다."
-   ],
-   "tone": "pos"
   }
  ]
 }
