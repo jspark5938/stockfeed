@@ -1,6 +1,97 @@
 {
- "updated": "2026-12-31T18:30:33.214340+00:00",
+ "updated": "2026-12-31T19:00:38.841294+00:00",
  "posts": [
+  {
+   "id": "8f8e1b8e95383bdd",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Micron's Next Growth Opportunity May Have Nothing to Do With Data Centers",
+   "excerpt": "New segments of the tech sector could keep demand for memory chips strong for years.",
+   "url": "https://www.fool.com/investing/2026/12/31/micron-s-next-growth-opportunity-may-have-nothing-to-do-with-data-centers/?.tsrc=rss",
+   "published": "2026-12-31T18:32:01+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "새로운 기술 부문이 수년 동안 메모리 칩 수요를 강하게 유지할 수 있다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "85f779cc5db4d3da",
+   "kind": "youtube",
+   "source": "Schwab Network",
+   "author": "Schwab Network",
+   "title": "Stephen Sopko on CES 2027: Physical AI Takes Center Stage",
+   "excerpt": "Stephen Sopko of HyperFRAME Research outlines what he's watching at CES 2027, including the expansion of AI into physical applications and continued financial pressures on the memory market. He highlights growth opportunities in AI robotics and potential bottlenecks in memory and data center infrastructure. Sopko also previews anticipated announcements from AMD (AMD) and Intel (INTC) as AI becomes increasingly integrated into PCs and physical technology. ======== Schwab Network ======== Empowering every investor and trader, every market day. Subscribe to the Market Minute newsletter - Download the iOS app - Download the Amazon Fire Tv App - Watch on Sling - Watch on Vizio - Watch on DistroTV - Follow us on X – Follow us on Facebook – Follow us on LinkedIn - About Schwab Network: #ai #robot",
+   "url": "https://www.youtube.com/watch?v=b87vJBOvDzY",
+   "published": "2026-12-31T18:30:25+00:00",
+   "tickers": [
+    "AMZN",
+    "AMD",
+    "INTC"
+   ],
+   "summary_ko": [
+    "Stephen Sopko는 CES 2027에서 물리적 AI의 확산과 메모리 시장의 재정적 압박을 다뤘다.",
+    "그는 AI 로보틱스의 성장 기회와 메모리 및 데이터 센터의 병목 현상을 언급했다.",
+    "또한 AMD와 인텔의 인공지능 관련 발표가 예상된다고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "ffbb171cdd27ed7b",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Should Investors Be Worried About Alphabet?",
+   "excerpt": "Alphabet certainly has the money and the know-how to make ads work inside AI answers.",
+   "url": "https://www.fool.com/investing/2026/12/31/should-investors-be-worried-about-alphabet/?.tsrc=rss",
+   "published": "2026-12-31T18:27:02+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "알파벳이 AI 답변 내에 광고를 구현할 자금과 노하우를 갖추고 있다고 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "56632e41aee476c7",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "In 2028, Anthropic “Will Be Broadcom’s Largest Customer,” per Gil Luria. Broadcom’s Growth Now Rides on Two AI Labs",
+   "excerpt": "Key TakeawaysOracle lined up a secured loan of up to $15. 7 billion at a fixed 5.",
+   "url": "https://www.tikr.com/blog/in-2028-anthropic-will-be-broadcoms-largest-customer-per-gil-luria-broadcoms-growth-now-rides-on-two-ai-labs?ref=yahoofinance&tlnk=yf-261231-75hrr8wq&.tsrc=rss",
+   "published": "2026-12-31T18:26:59+00:00",
+   "tickers": [
+    "AVGO"
+   ],
+   "summary_ko": [
+    "Gil Luria는 2028년에 앤스로픽이 브로드컴의 최대 고객이 될 것이라고 전망했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "c59e3067074aff74",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Cyber Budgets Are “Going to Double” Over the Next 2 or 3 Years, per Dan Ives. That’s Great News for Palo Alto",
+   "excerpt": "Key TakeawaysDan Ives forecasts that cybersecurity budgets will double over the next two or three years, after AI-assisted attacks hit Wyoming’s state systems and hackers reportedly stole code from Google’s Gemini models. Budgets that double in three years grow about 26% a year, well above the roughly 15% a year analysts expect from Palo Alto Networks after fiscal 2027.",
+   "url": "https://www.tikr.com/blog/cyber-budgets-are-going-to-double-over-the-next-2-or-3-years-per-dan-ives-thats-great-news-for-palo-alto?ref=yahoofinance&tlnk=yf-261231-pfw2hq7h&.tsrc=rss",
+   "published": "2026-12-31T18:22:14+00:00",
+   "tickers": [
+    "GOOGL",
+    "PANW"
+   ],
+   "summary_ko": [
+    "Dan Ives는 향후 2~3년간 사이버 보안 예산이 두 배로 증가할 것이라고 전망했다.",
+    "이러한 전망이 팔로알토 네트웍스에 긍정적이라고 언급했다."
+   ],
+   "tone": "pos"
+  },
   {
    "id": "186db2b563fd6af2",
    "kind": "news",
@@ -42735,144 +42826,6 @@
    ],
    "summary_ko": [
     "보잉 주가가 여러 악재로 하락했음에도 월가는 여전히 저평가된 것으로 보고 있다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "db83397675703319",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Forget NVIDIA? 3 Reasons Marvell Stock Could Soar in 2027",
-   "excerpt": "Could Marvell outperform Nvidia in 2027? Explore its AI-driven growth, bullish earnings outlook, and strategic Lumentum acquisition.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/forget-nvidia-3-reasons-marvell-190000229.html?.tsrc=rss",
-   "published": "2026-12-24T19:00:00+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "마벨의 AI 기반 성장과 실적 전망 등을 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "cb04e72cb1262b70",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "QBTS vs. IONQ: Why D-Wave Quantum Could Outperform IonQ in 2027",
-   "excerpt": "D-Wave's rising bookings and gate-model progress could give it an edge over IonQ in 2027. Which quantum stock offers better upside?",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/qbts-vs-ionq-why-d-190000796.html?.tsrc=rss",
-   "published": "2026-12-24T19:00:00+00:00",
-   "tickers": [
-    "IONQ",
-    "QBTS"
-   ],
-   "summary_ko": [
-    "디웨이브 퀀텀이 아이온큐를 능가할 수 있는 이유를 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "332088285f4c8848",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Nvidia Reportedly Gave SpaceX Bigger Rebates in Some Quarters Than All Other Customers Combined. So What’s Left for Nvidia’s Margins?",
-   "excerpt": "Key TakeawaysNvidia (NVDA) reportedly gave SpaceX (SPCX) larger rebates in some recent quarters than all its other customers combined. SpaceX is reportedly on track to purchase approximately $250 billion of Nvidia chips in 2027, equivalent to roughly 34% of Nvidia’s projected annual revenue.",
-   "url": "https://www.tikr.com/blog/nvidia-reportedly-gave-spacex-bigger-rebates-in-some-quarters-than-all-other-customers-combined-so-whats-left-for-nvidias-margins?ref=yahoofinance&tlnk=yf-261224-fc69w7w4&.tsrc=rss",
-   "published": "2026-12-24T18:50:55+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아가 스페이스X에 다른 모든 고객을 합친 것보다 더 큰 리베이트를 제공했다고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "560e2952f5661fb6",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Coinbase, Circle and Block compared amid crypto equity rebound",
-   "excerpt": "Investing.com -- Bitcoin (BTC/USD) is at $49,543 (+5.55% today, +10.52% over 1 week) as of Dec 24, 12:57 PM EST. It is still -41.23% over 3 months and -43.48% YTD. Its 52-week range is $41,379–$97,787. This is a bounce inside a larger drawdown, not a confirmed reversal.",
-   "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-circle-block-compared-amid-183942649.html?.tsrc=rss",
-   "published": "2026-12-24T18:39:42+00:00",
-   "tickers": [
-    "COIN"
-   ],
-   "summary_ko": [
-    "비트코인 가격 변동 상황과 암호화폐 관련 기업들을 비교했다고 다뤘다.",
-    "최근의 반등이 확정된 추세 반전이 아니라 하락장 속의 반등이라고 전했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "65cfaeb358ea54ec",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "If You Invest $1,000 in Amazon Stock Right Now, Here's What It Could Be Worth in 2036.",
-   "excerpt": "Amazon's massive investments could help it generate significantly more cash and shareholder wealth over the next decade.",
-   "url": "https://www.fool.com/investing/2026/12/24/if-you-invest-usd1-000-in-amazon-stock-right-now-here-s-what-it-could-be-worth-in-2036/?.tsrc=rss",
-   "published": "2026-12-24T18:39:02+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "summary_ko": [
-    "아마존의 대규모 투자가 향후 10년 동안 현금 창출과 주주 가치 증대에 도움을 줄 수 있다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "eaf06a62a49c4401",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Blancato Reverses His Salesforce Pick Over Software Disruption Fears",
-   "excerpt": "Osaic Chief Market Strategist Phil Blancato sees room for stocks to rise in 2027, but says further interest-rate increases could change his outlook.",
-   "url": "https://finance.yahoo.com/video/blancato-reverses-salesforce-pick-over-183814610.html?.tsrc=rss",
-   "published": "2026-12-24T18:38:14+00:00",
-   "tickers": [
-    "CRM"
-   ],
-   "summary_ko": [
-    "필 블랑카토는 2027년 주가 상승 여지를 보았으나 금리 인상 가능성을 우려했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "ce15a95b93f80cc8",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Investors shouldn't obsess over CEOs. Look at Nvidia and American Express.",
-   "excerpt": "Yahoo Finance Executive Editor Brian Sozzi warns investors to stop falling for celebrity CEOs - pointing to Nvidia (NVDA) CEO Jensen Huang and American Express (AXP) CEO Stephen Squeri's lawsuit as cautionary examples - and to focus on business fundamentals instead.",
-   "url": "https://finance.yahoo.com/video/investors-shouldnt-obsess-over-ceos-look-at-nvidia-and-american-express-183727717.html?.tsrc=rss",
-   "published": "2026-12-24T18:37:27+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "유명 최고경영자에게 과도하게 집착하지 말고 비즈니스 펀더멘털에 집중하라고 조언했다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "a359b5eae7be550c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
-   "excerpt": "Constellation Research founder and principal analyst R \"Ray\" Wang sits down with Yahoo Finance Executive Editor Brian Sozzi to look ahead to 2027 and whether Nvidia (NVDA) will maintain its growth narrative in the new year despite the recent scandals surrounding CEO Jensen Huang.",
-   "url": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html?.tsrc=rss",
-   "published": "2026-12-24T18:35:40+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아가 최고경영자 관련 스캔들에도 2027년 성장 서사를 유지할 수 있을지 조명했다."
    ],
    "tone": "neu"
   }
