@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-31T02:00:39.719300+00:00",
+ "updated": "2026-12-31T02:30:31.284484+00:00",
  "posts": [
+  {
+   "id": "12d97bcf4f7e53d1",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Bank of America sees $412 billion cybersecurity market as SentinelOne rallies",
+   "excerpt": "The cybersecurity company has raised its financial outlook.",
+   "url": "https://www.thestreet.com/investing/bank-of-america-sees-412-billion-cybersecurity-market-as-sentinelone-rallies?.tsrc=rss",
+   "published": "2026-12-31T02:17:00+00:00",
+   "tickers": [
+    "BAC"
+   ],
+   "summary_ko": [
+    "뱅크오브아메리카는 사이버 보안 시장 규모를 4,120억 달러로 보았고 센티넬원 주가가 상승했다고 다뤘다.",
+    "해당 사이버 보안 기업은 재무 전망을 상향 조정했다고 언급했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "1d43b96ff3998daf",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’",
+   "excerpt": "Zscaler CEO Jay Chaudhry said rising AI-powered cyberattacks prompted its proposed CrowdStrike merger.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/zscaler-ceo-ai-attacks-cybersecurity-crowdstrike-deal-hackers/cN3GpZTRaX4?.tsrc=rss",
+   "published": "2026-12-31T01:55:15+00:00",
+   "tickers": [
+    "CRWD"
+   ],
+   "summary_ko": [
+    "지스케어 CEO는 인공지능 기반 사이버 공격이 크라우드스트라이크와의 합병을 촉발했다고 밝혔다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "65afe5c7c41cd813",
    "kind": "youtube",
@@ -43229,41 +43264,6 @@
     "자체 전망이 맞다면 엔비디아의 사업 규모가 3~4배 커질 수 있다고 전망했다."
    ],
    "tone": "pos"
-  },
-  {
-   "id": "af5644eeec569035",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Trump’s Deal With Xi Jinping Send Nvidia Stock Surging 4%? Jim Cramer Floats Another Theory Involving OpenAI",
-   "excerpt": "Nvidia Corp. (NASDAQ:NVDA) shares rose more than 4% in regular trading on Wednesday, and CNBC’s Jim Cramer wondered whether a U.S.-China deal or Anthropic PBC‘s (NASDAQ:ANT) rally was behind the move. Xi Deal and Rare Earths “Deal by president with XI ahead of legislation–rare earth metals?” he asked in a post on X. Treasury Secretary Scott Bessent announced a six-month extension of the Busan Agreement with China, pushing the trade truce to July 10, 2027. The agreement extends the existing truce",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/trump-deal-xi-jinping-send-021208250.html?.tsrc=rss",
-   "published": "2026-12-24T02:12:08+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 주가 상승 배경에 대해 짐 크레이머가 미·중 거래나 오픈AI 관련 가설을 제기했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "6347f1765a4a9c1c",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "S&P 500 Could Fall To 6,800 In 2027 As Tech Stocks Lose Their Grip, Says Piper Sandler’s Craig Johnson — What NVDA, CSCO Reveal On Next Market Rotation",
-   "excerpt": "Piper Sandler’s Chief Market Technician Craig Johnson cited a heavy concentration in technology, the recent rout in the semiconductor sector, slower earnings growth, and further rate hikes from the Federal Reserve as reasons for his bearish stance.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/2027-market-call-sp500-6800-piper-sandler-craig-johnson-nvda-csco/cNdkgb2Ra7I?.tsrc=rss",
-   "published": "2026-12-24T02:11:11+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "파이퍼 샌들러의 크레이그 존슨은 기술주 집중과 연준의 금리 인상 등을 이유로 2027년에 S&P 500이 6,800까지 하락할 수 있다고 전망했다.",
-    "그는 엔비디아와 시스코의 사례를 통해 다음 시장 순환의 흐름을 분석했다."
-   ],
-   "tone": "neg"
   }
  ]
 }
