@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:30:35.125947+00:00",
+ "updated": "2026-12-31T05:00:38.089383+00:00",
  "trends": [
   {
    "ticker": "BAC",
@@ -114,18 +114,18 @@
    "ratio": 2.0
   },
   {
+   "ticker": "INTC",
+   "name_ko": "인텔",
+   "mentions_24h": 15,
+   "mentions_prev_24h": 8,
+   "ratio": 1.88
+  },
+  {
    "ticker": "PANW",
    "name_ko": "팔로알토",
    "mentions_24h": 21,
    "mentions_prev_24h": 12,
    "ratio": 1.75
-  },
-  {
-   "ticker": "INTC",
-   "name_ko": "인텔",
-   "mentions_24h": 14,
-   "mentions_prev_24h": 9,
-   "ratio": 1.56
   },
   {
    "ticker": "XOM",
@@ -163,18 +163,18 @@
    "ratio": 1.17
   },
   {
-   "ticker": "GOOGL",
-   "name_ko": "알파벳(구글)",
-   "mentions_24h": 61,
-   "mentions_prev_24h": 55,
-   "ratio": 1.11
-  },
-  {
    "ticker": "MSFT",
    "name_ko": "마이크로소프트",
    "mentions_24h": 33,
    "mentions_prev_24h": 30,
    "ratio": 1.1
+  },
+  {
+   "ticker": "GOOGL",
+   "name_ko": "알파벳(구글)",
+   "mentions_24h": 61,
+   "mentions_prev_24h": 56,
+   "ratio": 1.09
   },
   {
    "ticker": "AMZN",
@@ -193,9 +193,9 @@
   {
    "ticker": "TSLA",
    "name_ko": "테슬라",
-   "mentions_24h": 41,
+   "mentions_24h": 42,
    "mentions_prev_24h": 39,
-   "ratio": 1.05
+   "ratio": 1.08
   },
   {
    "ticker": "QCOM",
@@ -317,18 +317,18 @@
    "ratio": 0.6
   },
   {
+   "ticker": "AMD",
+   "name_ko": "AMD",
+   "mentions_24h": 10,
+   "mentions_prev_24h": 17,
+   "ratio": 0.59
+  },
+  {
    "ticker": "RGTI",
    "name_ko": "리게티",
    "mentions_24h": 8,
    "mentions_prev_24h": 14,
    "ratio": 0.57
-  },
-  {
-   "ticker": "AMD",
-   "name_ko": "AMD",
-   "mentions_24h": 9,
-   "mentions_prev_24h": 17,
-   "ratio": 0.53
   },
   {
    "ticker": "QBTS",
@@ -345,13 +345,6 @@
    "ratio": 0.44
   },
   {
-   "ticker": "IONQ",
-   "name_ko": "아이온큐",
-   "mentions_24h": 9,
-   "mentions_prev_24h": 21,
-   "ratio": 0.43
-  },
-  {
    "ticker": "UNH",
    "name_ko": "유나이티드헬스",
    "mentions_24h": 3,
@@ -364,6 +357,13 @@
    "mentions_24h": 4,
    "mentions_prev_24h": 10,
    "ratio": 0.4
+  },
+  {
+   "ticker": "IONQ",
+   "name_ko": "아이온큐",
+   "mentions_24h": 8,
+   "mentions_prev_24h": 22,
+   "ratio": 0.36
   },
   {
    "ticker": "DIS",
