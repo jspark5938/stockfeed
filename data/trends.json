@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:30:31.284484+00:00",
+ "updated": "2026-12-31T03:00:42.481895+00:00",
  "trends": [
   {
    "ticker": "BAC",
@@ -100,13 +100,6 @@
    "ratio": 2.33
   },
   {
-   "ticker": "XOM",
-   "name_ko": "엑슨모빌",
-   "mentions_24h": 7,
-   "mentions_prev_24h": 3,
-   "ratio": 2.33
-  },
-  {
    "ticker": "PANW",
    "name_ko": "팔로알토",
    "mentions_24h": 22,
@@ -133,6 +126,13 @@
    "mentions_24h": 14,
    "mentions_prev_24h": 9,
    "ratio": 1.56
+  },
+  {
+   "ticker": "XOM",
+   "name_ko": "엑슨모빌",
+   "mentions_24h": 6,
+   "mentions_prev_24h": 4,
+   "ratio": 1.5
   },
   {
    "ticker": "SCHD",
@@ -194,8 +194,8 @@
    "ticker": "MU",
    "name_ko": "마이크론",
    "mentions_24h": 37,
-   "mentions_prev_24h": 34,
-   "ratio": 1.09
+   "mentions_prev_24h": 35,
+   "ratio": 1.06
   },
   {
    "ticker": "TSLA",
@@ -256,9 +256,9 @@
   {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 94,
-   "mentions_prev_24h": 115,
-   "ratio": 0.82
+   "mentions_24h": 96,
+   "mentions_prev_24h": 114,
+   "ratio": 0.84
   },
   {
    "ticker": "AAPL",
@@ -324,18 +324,18 @@
    "ratio": 0.6
   },
   {
+   "ticker": "RGTI",
+   "name_ko": "리게티",
+   "mentions_24h": 8,
+   "mentions_prev_24h": 14,
+   "ratio": 0.57
+  },
+  {
    "ticker": "META",
    "name_ko": "메타",
    "mentions_24h": 5,
    "mentions_prev_24h": 9,
    "ratio": 0.56
-  },
-  {
-   "ticker": "RGTI",
-   "name_ko": "리게티",
-   "mentions_24h": 8,
-   "mentions_prev_24h": 15,
-   "ratio": 0.53
   },
   {
    "ticker": "AMD",
@@ -355,8 +355,8 @@
    "ticker": "NKE",
    "name_ko": "나이키",
    "mentions_24h": 4,
-   "mentions_prev_24h": 10,
-   "ratio": 0.4
+   "mentions_prev_24h": 9,
+   "ratio": 0.44
   },
   {
    "ticker": "IONQ",
