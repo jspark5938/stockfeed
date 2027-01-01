@@ -1,6 +1,42 @@
 {
- "updated": "2027-01-01T02:30:29.198274+00:00",
+ "updated": "2027-01-01T03:00:38.645455+00:00",
  "posts": [
+  {
+   "id": "27b2b3005dafb023",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Security Breach Could Be A Game Changer For Coinbase Stock (COIN)",
+   "excerpt": "Coinbase Global disclosed an US$87.5 million loss from a Solana deposit exploit affecting only corporate funds, while regulators halted its single stock perpetual futures and the firm joined a post quantum Ethereum security alliance alongside major custodians and exchanges. The combination of a sizeable security hit to Coinbase's own balance sheet and fresh legal limits on derivatives products puts hard numbers and concrete constraints around the costs and complexity of its broader...",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/security-breach-could-game-changer-020933012.html?.tsrc=rss",
+   "published": "2027-01-01T02:09:33+00:00",
+   "tickers": [
+    "COIN"
+   ],
+   "summary_ko": [
+    "코인베이스가 솔라나 예치 취약점으로 법인 자금 8,750만 달러의 손실을 공시했다고 다뤘다.",
+    "규제 당국이 단일 주식 무기한 선물 거래를 중단시키며 파생상품에 제한이 생겼다고 언급했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "d5f069bd058464e5",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Michael Burry Thinks AI’s Biggest Boom Is Already Over — Nvidia Is at the Center of His Warning",
+   "excerpt": "Quick Read Michael Burry warned that Nvidia and the broader AI industry could face years of losses as massive infrastructure spending, complex financing arrangements and questions about future demand expose weaknesses in the AI boom. Burry argues that AI companies...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-thinks-ai-biggest-013004675.html?.tsrc=rss",
+   "published": "2027-01-01T01:30:04+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "마이클 버리가 인공지능(AI) 분야의 최대 호황이 이미 끝났을 수 있다고 경고했다.",
+    "인프라 지출과 복잡한 자금 조달 등으로 엔비디아와 AI 산업이 수년간 손실을 볼 수 있다고 주장했다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "24ee898ea39c78a9",
    "kind": "news",
@@ -43328,43 +43364,6 @@
    "summary_ko": [
     "월스트리트는 테슬라의 4분기 인도량이 약 479,600대에 이를 것으로 예상했다고 다뤘다.",
     "사이버캡 등 로보택시 확장에 집중하면서도 전기차 인도량에서 기록적인 해를 눈앞에 두고 있다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "632ebeeeacb60986",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Jensen Huang Just Said Nvidia's Chip Rental Plan Will \"Turn Out Fantastic\" for Shareholders. Here's Where I Stand on the Stock.",
-   "excerpt": "The chipmaker could ultimately make more money renting out its systems than it does selling them.",
-   "url": "https://www.fool.com/investing/2026/12/24/jensen-huang-just-said-nvidia-s-chip-rental-plan-will-turn-out-fantastic-for-shareholders-here-s-where-i-stand-on-the-stock/?.tsrc=rss",
-   "published": "2026-12-25T02:37:01+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "엔비디아 CEO가 칩 대여 계획이 주주들에게 훌륭한 결과를 낼 것이라고 말했다고 다뤘다.",
-    "회사가 시스템을 판매하는 것보다 대여로 더 많은 수익을 낼 수도 있다고 언급했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "cfea7fd5c5eccb5b",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Uber founder sends Elon Musk a rare message",
-   "excerpt": "Travis Kalanick built the world’s biggest ride-hailing app. Now he says Tesla’s Cybercab is his daily ride, and he wants to own one.",
-   "url": "https://www.thestreet.com/automotive/uber-founder-sends-elon-musk-message-tesla-cybercab?.tsrc=rss",
-   "published": "2026-12-25T02:37:00+00:00",
-   "tickers": [
-    "TSLA",
-    "UBER"
-   ],
-   "summary_ko": [
-    "우버 창업자 트래비스 캘라닉이 일론 머스크에게 드문 메시지를 보냈다고 다뤘다.",
-    "그는 테슬라의 사이버캡을 매일 타고 있으며 소유하고 싶어 한다고 말했다."
    ],
    "tone": "pos"
   }
