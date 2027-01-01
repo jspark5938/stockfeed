@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:52:47.103474+00:00",
+ "updated": "2027-01-01T23:00:37.388530+00:00",
  "trends": [
   {
    "ticker": "MSTR",
@@ -170,6 +170,13 @@
    "ratio": 0.5
   },
   {
+   "ticker": "IONQ",
+   "name_ko": "아이온큐",
+   "mentions_24h": 4,
+   "mentions_prev_24h": 8,
+   "ratio": 0.5
+  },
+  {
    "ticker": "NFLX",
    "name_ko": "넷플릭스",
    "mentions_24h": 4,
@@ -184,13 +191,6 @@
    "ratio": 0.5
   },
   {
-   "ticker": "AMZN",
-   "name_ko": "아마존",
-   "mentions_24h": 20,
-   "mentions_prev_24h": 43,
-   "ratio": 0.47
-  },
-  {
    "ticker": "AVGO",
    "name_ko": "브로드컴",
    "mentions_24h": 9,
@@ -200,15 +200,15 @@
   {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 38,
+   "mentions_24h": 37,
    "mentions_prev_24h": 83,
-   "ratio": 0.46
+   "ratio": 0.45
   },
   {
-   "ticker": "IONQ",
-   "name_ko": "아이온큐",
-   "mentions_24h": 4,
-   "mentions_prev_24h": 9,
+   "ticker": "AMZN",
+   "name_ko": "아마존",
+   "mentions_24h": 19,
+   "mentions_prev_24h": 43,
    "ratio": 0.44
   },
   {
