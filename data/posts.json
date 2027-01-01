@@ -1,6 +1,24 @@
 {
- "updated": "2027-01-01T11:30:28.594028+00:00",
+ "updated": "2027-01-01T12:00:34.150490+00:00",
  "posts": [
+  {
+   "id": "ff79c9a5c873ba62",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Latest News In AI Chips - Geopolitical Factors Impact AI Chip Stocks",
+   "excerpt": "Recent developments in the AI chips sector have highlighted significant market dynamics, as seen in the case of Advanced Micro Devices, Inc. (AMD). A report by Hunterbrook Media raised concerns over AMD's exposure to China, leading to a considerable decline of 7.7% in the company's stock value. This incident has prompted legal scrutiny by the Rosen Law Firm investigating potential securities claims on behalf of AMD shareholders. The situation underscores how geopolitical factors and market...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/latest-news-ai-chips-geopolitical-113718696.html?.tsrc=rss",
+   "published": "2027-01-01T11:37:18+00:00",
+   "tickers": [
+    "AMD"
+   ],
+   "summary_ko": [
+    "보고서가 AMD의 중국 노출 위험을 제기하며 주가 하락과 법적 조사가 이어졌다고 다뤘다.",
+    "AI 반도체 부문에서 지정학적 요인이 시장에 미치는 영향을 조명했다."
+   ],
+   "tone": "neg"
+  },
   {
    "id": "7ffa59fa9c3c5b38",
    "kind": "news",
@@ -18,6 +36,26 @@
     "메타와 넷플릭스는 사업이 전혀 다르지만 연말에 거의 함께 하락했다고 언급했다."
    ],
    "tone": "neu"
+  },
+  {
+   "id": "822a294c29515909",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Forget Google: Broadcom Is the Real Winner if Google’s TPUs Match Nvidia’s Chip Volumes in 2027",
+   "excerpt": "Key TakeawaysBroadcom (AVGO) supplies custom AI chips to Alphabet (GOOG), whose Google unit reportedly expects its 2027 chip production volumes to roughly match Nvidia (NVDA). Advanced Micro Devices (AMD) is also benefiting from demand for alternative AI processors.",
+   "url": "https://www.tikr.com/blog/forget-google-broadcom-is-the-real-winner-if-googles-tpus-match-nvidias-chip-volumes-in-2027?ref=yahoofinance&tlnk=yf-270101-j6ff5wxp&.tsrc=rss",
+   "published": "2027-01-01T11:16:33+00:00",
+   "tickers": [
+    "NVDA",
+    "GOOGL",
+    "AMD",
+    "AVGO"
+   ],
+   "summary_ko": [
+    "구글의 2027년 칩 생산량이 엔비디아와 맞먹을 경우 브로드컴이 수혜를 볼 것이라고 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "fcd47482800a95e5",
@@ -358,6 +396,24 @@
    "tone": "neu"
   },
   {
+   "id": "0d7be6934fac5c3c",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "AI Capex Is Now “More Dependent on External Financing.” Micron’s Biggest Buyers Are Leaning on Credit Markets",
+   "excerpt": "Key TakeawaysFiduciary Trust International’s Carin Pai said a lot of AI capex is now “more dependent on external financing,” and the Fed has raised rates twice this year. Amazon raised $115.",
+   "url": "https://www.tikr.com/blog/ai-capex-is-now-more-dependent-on-external-financing-microns-biggest-buyers-are-leaning-on-credit-markets?ref=yahoofinance&tlnk=yf-270101-xmhw49c7&.tsrc=rss",
+   "published": "2027-01-01T06:00:04+00:00",
+   "tickers": [
+    "AMZN",
+    "MU"
+   ],
+   "summary_ko": [
+    "AI 설비투자가 외부 자금 조달에 더 의존하게 되었다고 언급했다."
+   ],
+   "tone": "neu"
+  },
+  {
    "id": "dd1b824dbabc325e",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -428,6 +484,42 @@
    "tone": "neu"
   },
   {
+   "id": "c05b02d71b67b26b",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "AppLovin Is Down 29% From Its 52-Week High. What Will It Take to Get Back to $690?",
+   "excerpt": "Key TakeawaysAppLovin is down 29% from the 52-week high it set at the end of 2025, even after more than doubling from its Oct. 30 low.",
+   "url": "https://www.tikr.com/blog/applovin-is-down-29-from-its-52-week-high-what-will-it-take-to-get-back-to-690?ref=yahoofinance&tlnk=yf-270101-jff65g5v&.tsrc=rss",
+   "published": "2027-01-01T04:32:30+00:00",
+   "tickers": [
+    "APP"
+   ],
+   "summary_ko": [
+    "앱러빈이 52주 최고가 대비 하락한 상태라고 전했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "6c1e9c9735772fe1",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "D-Wave Quantum Is Down 74% From Its January High. What Will It Take to Get Back to $32?",
+   "excerpt": "Key TakeawaysD-Wave Quantum is down 74% from its January high, in a selloff that also hit IonQ and Rigetti Computing. D-Wave fell harder than IonQ after a third quarter in which bookings shrank outside a few big orders and spending jumped 84%.",
+   "url": "https://www.tikr.com/blog/d-wave-quantum-is-down-74-from-its-january-high-what-will-it-take-to-get-back-to-32?ref=yahoofinance&tlnk=yf-270101-gf9hmvf5&.tsrc=rss",
+   "published": "2027-01-01T04:31:07+00:00",
+   "tickers": [
+    "IONQ",
+    "RGTI",
+    "QBTS"
+   ],
+   "summary_ko": [
+    "디웨이브 퀀텀이 1월 고점 대비 큰 폭으로 하락했다고 다뤘다."
+   ],
+   "tone": "neg"
+  },
+  {
    "id": "15f76e87074b7d5f",
    "kind": "news",
    "source": "Yahoo Finance",
@@ -444,6 +536,23 @@
     "4분기 인도량이 자체 가이던스 상단을 웃돌았으며 전년 대비 증가했다고 밝혔다."
    ],
    "tone": "pos"
+  },
+  {
+   "id": "c69bf27a2d8912a6",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Oracle Has Fallen 43% in a Year. What Will It Take to Get Back to $195?",
+   "excerpt": "Key TakeawaysOracle has fallen 43% in the past year as investors worried about how it pays for its AI build, even as its fiscal second-quarter revenue grew 38%. Oracle says its build is now fully funded through fiscal 2030, so the bigger risk is whether its customers pay, OpenAI above all, a worry CoreWeave and Applied Digital share.",
+   "url": "https://www.tikr.com/blog/oracle-has-fallen-43-in-a-year-what-will-it-take-to-get-back-to-195?ref=yahoofinance&tlnk=yf-270101-659j5xgc&.tsrc=rss",
+   "published": "2027-01-01T04:29:26+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "summary_ko": [
+    "오라클이 AI 투자 비용 우려 등으로 지난 1년간 하락했다고 전했다."
+   ],
+   "tone": "neg"
   },
   {
    "id": "20ef6dd2b45cca42",
@@ -639,6 +748,23 @@
     "규제 당국이 단일 주식 무기한 선물 거래를 중단시키며 파생상품에 제한이 생겼다고 언급했다."
    ],
    "tone": "neg"
+  },
+  {
+   "id": "e4961ad5b8c71297",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Alphabet Is the Real Loser in Trump’s Chinese Car Ban. Waymo’s New Robotaxi Is Chinese-Built",
+   "excerpt": "Key TakeawaysAlphabet (GOOG) closed at $277. 68 on December 31.",
+   "url": "https://www.tikr.com/blog/alphabet-is-the-real-loser-in-trumps-chinese-car-ban-waymos-new-robotaxi-is-chinese-built?ref=yahoofinance&tlnk=yf-270101-gw74cw79&.tsrc=rss",
+   "published": "2027-01-01T01:40:22+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "summary_ko": [
+    "알파벳의 웨이모 로보택시가 중국산으로 제작된 점과 관련된 내용을 다뤘다."
+   ],
+   "tone": "neu"
   },
   {
    "id": "d5f069bd058464e5",
@@ -43185,59 +43311,6 @@
     "현금 소모와 빅테크 기업들의 경쟁 등으로 위험이 존재한다고 언급했다."
    ],
    "tone": "neu"
-  },
-  {
-   "id": "a021251c025fa07d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Boeing, RTX Rake Up Multi-Million-Dollar Contracts — But Ondas Is The Standout Pick This Week",
-   "excerpt": "Defense firms continued to secure long-term contracts even as a key act hit a roadblock in the U.S. Senate.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/boeing-rtx-rake-up-multi-million-dollar-contracts-but-ondas-is-the-standout-pick-this-week/cNdNCDPRaJ6?.tsrc=rss",
-   "published": "2026-12-25T12:00:00+00:00",
-   "tickers": [
-    "BA"
-   ],
-   "summary_ko": [
-    "방산 기업들이 대규모 계약을 체결했다고 전했다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "1bb8abfca11c6e3d",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny",
-   "excerpt": "Recent developments in the AI chip market have seen significant changes in financial practices among major players, with Nvidia reportedly offering extended payment terms to key clients like Amazon and Meta for their high-end AI chips. These terms have granted up to 364 days for payments from Amazon and 90 days from Meta, diverging from Nvidia's typical payment requirements. This move appears amid heightened scrutiny and pending legal action concerning Nvidia's financial reporting and...",
-   "url": "https://finance.yahoo.com/technology/ai/articles/ai-chips-today-nvidia-shifts-113715784.html?.tsrc=rss",
-   "published": "2026-12-25T11:37:15+00:00",
-   "tickers": [
-    "NVDA",
-    "AMZN"
-   ],
-   "summary_ko": [
-    "엔비디아가 아마존과 메타 등 주요 고객사에 AI 칩 대금 지급 기한을 연장해 준 것으로 전해졌다.",
-    "재무 보고와 관련된 감시 및 법적 조치가 대두되는 가운데 이러한 변화가 나타났다고 다뤘다."
-   ],
-   "tone": "neu"
-  },
-  {
-   "id": "63d9805d0f9b7196",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Strategy Inc. (MSTR) Stock Gets a Festive Lift. Here’s What’s Happening",
-   "excerpt": "Strategy Inc. (NASDAQ:MSTR) is one of the 10 Stocks Investors Are Buying in this Santa Claus Rally. Strategy Inc. (NASDAQ:MSTR) grew its share price by 7.31 percent on Thursday to finish at $65.90 as investors gobbled up its shares following Bitcoin’s surge to the $49,000 level. The climb was particularly influenced by what the markets […]",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-inc-mstr-stock-gets-113128463.html?.tsrc=rss",
-   "published": "2026-12-25T11:31:28+00:00",
-   "tickers": [
-    "MSTR"
-   ],
-   "summary_ko": [
-    "비트코인 상승세에 힘입어 스트래티지 인크의 주가가 목요일에 상승했다고 다뤘다."
-   ],
-   "tone": "pos"
   }
  ]
 }
