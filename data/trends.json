@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:00:50.171911+00:00",
+ "updated": "2027-01-01T04:30:29.465352+00:00",
  "trends": [
   {
    "ticker": "ABNB",
@@ -11,9 +11,9 @@
   {
    "ticker": "META",
    "name_ko": "메타",
-   "mentions_24h": 11,
-   "mentions_prev_24h": 4,
-   "ratio": 2.75
+   "mentions_24h": 10,
+   "mentions_prev_24h": 5,
+   "ratio": 2.0
   },
   {
    "ticker": "SMCI",
@@ -79,6 +79,13 @@
    "ratio": 1.5
   },
   {
+   "ticker": "WMT",
+   "name_ko": "월마트",
+   "mentions_24h": 7,
+   "mentions_prev_24h": 6,
+   "ratio": 1.17
+  },
+  {
    "ticker": "JPM",
    "name_ko": "JP모건",
    "mentions_24h": 8,
@@ -138,15 +145,8 @@
    "ticker": "AMZN",
    "name_ko": "아마존",
    "mentions_24h": 45,
-   "mentions_prev_24h": 51,
-   "ratio": 0.88
-  },
-  {
-   "ticker": "WMT",
-   "name_ko": "월마트",
-   "mentions_24h": 7,
-   "mentions_prev_24h": 8,
-   "ratio": 0.88
+   "mentions_prev_24h": 50,
+   "ratio": 0.9
   },
   {
    "ticker": "QCOM",
@@ -163,11 +163,11 @@
    "ratio": 0.83
   },
   {
-   "ticker": "MSFT",
-   "name_ko": "마이크로소프트",
-   "mentions_24h": 27,
-   "mentions_prev_24h": 33,
-   "ratio": 0.82
+   "ticker": "NVDA",
+   "name_ko": "엔비디아",
+   "mentions_24h": 75,
+   "mentions_prev_24h": 94,
+   "ratio": 0.8
   },
   {
    "ticker": "PLTR",
@@ -184,18 +184,18 @@
    "ratio": 0.8
   },
   {
-   "ticker": "NVDA",
-   "name_ko": "엔비디아",
-   "mentions_24h": 75,
-   "mentions_prev_24h": 95,
+   "ticker": "MSFT",
+   "name_ko": "마이크로소프트",
+   "mentions_24h": 26,
+   "mentions_prev_24h": 33,
    "ratio": 0.79
   },
   {
-   "ticker": "GOOGL",
-   "name_ko": "알파벳(구글)",
-   "mentions_24h": 45,
-   "mentions_prev_24h": 60,
-   "ratio": 0.75
+   "ticker": "TSLA",
+   "name_ko": "테슬라",
+   "mentions_24h": 31,
+   "mentions_prev_24h": 41,
+   "ratio": 0.76
   },
   {
    "ticker": "BABA",
@@ -219,18 +219,18 @@
    "ratio": 0.75
   },
   {
-   "ticker": "TSLA",
-   "name_ko": "테슬라",
-   "mentions_24h": 30,
-   "mentions_prev_24h": 41,
-   "ratio": 0.73
-  },
-  {
    "ticker": "DELL",
    "name_ko": "델",
    "mentions_24h": 5,
    "mentions_prev_24h": 7,
    "ratio": 0.71
+  },
+  {
+   "ticker": "GOOGL",
+   "name_ko": "알파벳(구글)",
+   "mentions_24h": 42,
+   "mentions_prev_24h": 63,
+   "ratio": 0.67
   },
   {
    "ticker": "SBUX",
