@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T09:00:35.892862+00:00",
+ "updated": "2027-01-02T09:30:27.865540+00:00",
  "trends": [
   {
    "ticker": "UNH",
@@ -93,6 +93,13 @@
    "ratio": 0.86
   },
   {
+   "ticker": "COIN",
+   "name_ko": "코인베이스",
+   "mentions_24h": 3,
+   "mentions_prev_24h": 4,
+   "ratio": 0.75
+  },
+  {
    "ticker": "RIVN",
    "name_ko": "리비안",
    "mentions_24h": 3,
@@ -142,13 +149,6 @@
    "ratio": 0.6
   },
   {
-   "ticker": "COIN",
-   "name_ko": "코인베이스",
-   "mentions_24h": 3,
-   "mentions_prev_24h": 5,
-   "ratio": 0.6
-  },
-  {
    "ticker": "DELL",
    "name_ko": "델",
    "mentions_24h": 3,
@@ -158,16 +158,9 @@
   {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 39,
-   "mentions_prev_24h": 69,
-   "ratio": 0.57
-  },
-  {
-   "ticker": "ASML",
-   "name_ko": "ASML",
-   "mentions_24h": 6,
-   "mentions_prev_24h": 11,
-   "ratio": 0.55
+   "mentions_24h": 40,
+   "mentions_prev_24h": 68,
+   "ratio": 0.59
   },
   {
    "ticker": "ORCL",
@@ -191,6 +184,13 @@
    "ratio": 0.5
   },
   {
+   "ticker": "ASML",
+   "name_ko": "ASML",
+   "mentions_24h": 5,
+   "mentions_prev_24h": 11,
+   "ratio": 0.45
+  },
+  {
    "ticker": "TSLA",
    "name_ko": "테슬라",
    "mentions_24h": 13,
@@ -201,8 +201,8 @@
    "ticker": "GOOGL",
    "name_ko": "알파벳(구글)",
    "mentions_24h": 16,
-   "mentions_prev_24h": 40,
-   "ratio": 0.4
+   "mentions_prev_24h": 39,
+   "ratio": 0.41
   },
   {
    "ticker": "META",
