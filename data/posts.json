@@ -1,6 +1,59 @@
 {
- "updated": "2027-01-02T01:00:55.968098+00:00",
+ "updated": "2027-01-02T01:30:29.312238+00:00",
  "posts": [
+  {
+   "id": "1eed31ee66d3d736",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "What Starbucks (SBUX) Buyers Were Betting On",
+   "excerpt": "Starbucks investors spent much of 2026 watching very concrete moves, from a reported $2b cost reduction plan built around in house AI tools to a multi billion dollar rethink of its Japan presence. Holding Starbucks from the start of the year would have returned 28.9%, including dividends. If you were deciding on 1 January whether to buy, what did you need to believe about these shifting store counts, restructuring charges and margin repairs? The easy part of this move is behind Starbucks...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/starbucks-sbux-buyers-were-betting-011109598.html?.tsrc=rss",
+   "published": "2027-01-02T01:11:09+00:00",
+   "tickers": [
+    "SBUX"
+   ],
+   "summary_ko": [
+    "스타벅스는 2026년에 AI 도구 기반의 비용 절감과 일본 사업 재편 등을 추진했다고 다뤘다.",
+    "연초부터 보유했다면 배당금을 포함해 28.9%의 수익률을 기록했을 것이라고 언급했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "590c4556f508b6aa",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Will AI Server Demand Change Dell Stock Narrative",
+   "excerpt": "Dell Technologies recently reported record demand for AI servers and infrastructure, supported by a large vetted AI backlog and strong ISG profitability, while also facing pressure from lower margin AI hardware, customer financing risks and higher component costs affecting its PC business. The same AI buildout lifting Dell Technologies' server revenue is compressing profitability, as mid single digit margin AI GPU systems and rising memory prices squeeze overall operating income and PC...",
+   "url": "https://finance.yahoo.com/technology/ai/articles/ai-server-demand-change-dell-011100510.html?.tsrc=rss",
+   "published": "2027-01-02T01:11:00+00:00",
+   "tickers": [
+    "DELL"
+   ],
+   "summary_ko": [
+    "델 테크놀로지스는 AI 서버 수요 증가와 대규모 백로그를 기록했다고 전했다.",
+    "다만 저마진 AI 하드웨어와 부품 비용 상승이 수익성에 압박을 주고 있다고 설명했다."
+   ],
+   "tone": "neu"
+  },
+  {
+   "id": "5bfc0e8d7b126f87",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Rigetti Computing (RGTI) Stock Looks Above Fair Value Today",
+   "excerpt": "Rigetti Computing has had a volatile ride, with the share price swinging sharply over recent years, and that puts fresh focus on whether today’s valuation lines up with what its balance sheet actually carries in book value. After a steep year to date decline, investors are now asking how the current price around US$9.90 stacks up against the accounting value of the business. Over the past 3 years Rigetti Computing has returned about 8.7x, which puts a lot of weight on the question of whether...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/rigetti-computing-rgti-stock-looks-011044952.html?.tsrc=rss",
+   "published": "2027-01-02T01:10:44+00:00",
+   "tickers": [
+    "RGTI"
+   ],
+   "summary_ko": [
+    "리게티 컴퓨팅의 주가 변동성이 커지면서 현재 밸류에이션에 대한 의문이 제기되었다고 다뤘다."
+   ],
+   "tone": "neu"
+  },
   {
    "id": "2bbdcced3ec80e63",
    "kind": "news",
@@ -16,6 +69,24 @@
    "summary_ko": [
     "캘리포니아주 투표로 부유세가 무산되고 향후 세금 부과에 제한이 생겼다고 다뤘다.",
     "이러한 정책 변화가 캘리포니아와 연계된 대형 기술주의 리스크에 미치는 영향을 분석했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "6c554f44a2268c66",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Is Quantum Computing the 'Big Bad Wolf' Threatening Bitcoin and Cybersecurity? D-Wave CEO Says It's 'Actually the Solution'",
+   "excerpt": "Quick Read D-Wave CEO Alan Baratz estimates that quantum computers are at least five to seven years away from being able to break existing cryptographic systems. Baratz says quantum computers could also help develop new encryption methods that are provably secure. Concerned about how emerging technologies could affect your investments? Benzinga’s Financial Advisor Quiz can connect you with a financial advisor who can help you manage investment risks and plan for your financial future. Quantum co",
+   "url": "https://finance.yahoo.com/technology/ai/articles/quantum-computing-big-bad-wolf-000106101.html?.tsrc=rss",
+   "published": "2027-01-02T00:01:06+00:00",
+   "tickers": [
+    "QBTS"
+   ],
+   "summary_ko": [
+    "디웨이브 CEO는 양자컴퓨터가 기존 암호 체계를 깨기까지 최소 5~7년은 걸릴 것으로 예상했다.",
+    "또한 양자컴퓨터가 오히려 새로운 보안 암호화 방식 개발을 도울 수 있다고 주장했다."
    ],
    "tone": "pos"
   },
@@ -44159,42 +44230,6 @@
     "웨이모는 해당 벌금 처분에 이의를 제기하고 관련 규정 논의에 참여할 계획이라고 밝혔다."
    ],
    "tone": "neg"
-  },
-  {
-   "id": "54bc0e4f0e437b04",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
-   "excerpt": "Raymond James’ Simon Leopold has the Street’s highest price target on Nvidia. His record on the stock tells a more complicated story.",
-   "url": "https://www.fool.com/investing/2026/12/25/if-wall-streets-most-bullish-analyst-is-right-nvidia-will-be-an-8-4-trillion-company-by-the-end-of-2027/?.tsrc=rss",
-   "published": "2026-12-26T01:20:02+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "summary_ko": [
-    "월가에서 가장 낙관적인 분석가가 2027년 말 엔비디아의 시가총액이 8조 4천억 달러에 이를 것으로 전망했다.",
-    "레이먼드 제임스의 사이먼 레오폴드는 엔비디아에 대해 가장 높은 목표주가를 제시했다고 다뤘다."
-   ],
-   "tone": "pos"
-  },
-  {
-   "id": "a762c76c3f1ed9f4",
-   "kind": "news",
-   "source": "Yahoo Finance",
-   "author": "Yahoo Finance",
-   "title": "Disney (DIS) Stock Sees Modest Fair Value Lift As Analysts Split On Earnings Path",
-   "excerpt": "Walt Disney’s updated analyst narrative now reflects a slightly higher fair value estimate, moving from US$134.30 to US$139.90 per share. This shift lines up with Street commentary that leans more positive on earnings potential, even as opinions remain split on execution risks in franchises like Marvel and upcoming content pipelines. As you read on, you will see how these pricing views and the broader debate around Disney’s outlook can help you track the story as it evolves. Analyst Price...",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/disney-dis-stock-sees-modest-010538616.html?.tsrc=rss",
-   "published": "2026-12-26T01:05:38+00:00",
-   "tickers": [
-    "DIS"
-   ],
-   "summary_ko": [
-    "디즈니의 공정가치 추정치가 주당 134.30달러에서 139.90달러로 소폭 상향 조정되었다고 전했다.",
-    "수익 잠재력에 대한 긍정적 시각이 늘었으나 마블 등 프랜차이즈의 실행 리스크에 대해서는 의견이 엇갈린다고 다뤘다."
-   ],
-   "tone": "neu"
   }
  ]
 }
