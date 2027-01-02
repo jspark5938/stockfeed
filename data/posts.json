@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T17:23:26.732617+00:00",
+ "updated": "2027-01-02T17:30:41.408183+00:00",
  "posts": [
   {
    "id": "3c123626f5a6fb36",
@@ -13,9 +13,63 @@
    "tickers": [
     "AVGO"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "칩 관련 주식의 매도세로 인해 주요 종목에서 매수 기회가 마련되었다고 다뤘다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "49c910f3bc02dc4d",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "“Nearly $100 Billion” of Nvidia GPUs Back AI Companies’ Debt, per Dan Nathan. Nvidia Holders Carry That Risk",
+   "excerpt": "Key TakeawaysOn CNBC’s Fast Money, Dan Nathan estimated that nearly $100 billion of Nvidia GPUs serve as collateral for AI companies’ debt. Falling GPU values would hit borrowers, lenders like Blackstone and server makers, along with Nvidia’s own demand.",
+   "url": "https://www.tikr.com/blog/nearly-100-billion-of-nvidia-gpus-back-ai-companies-debt-per-dan-nathan-nvidia-holders-carry-that-risk?ref=yahoofinance&tlnk=yf-270102-4mv238pj&.tsrc=rss",
+   "published": "2027-01-02T17:07:21+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "summary_ko": [
+    "댄 네이선은 약 100억 달러 규모의 엔비디아 GPU가 AI 기업 부채의 담보로 쓰인다고 언급했다.",
+    "GPU 가치 하락 시 차입자와 대출 기관 등이 타격을 입을 수 있다고 주장했다."
+   ],
+   "tone": "neg"
+  },
+  {
+   "id": "ae39a4bb4cef6425",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Broadcom (AVGO) Stock Could Be A Bargain Following Its Huge 5 Year Run",
+   "excerpt": "Broadcom has delivered a very large 5 year share price gain while also sitting at the center of new AI chip demand and fresh export controls that affect how and where it can sell those products. With the stock recently closing at US$386.85 after a short term pullback, the question now is whether that price is adequately backed by the cash flows its business can generate. Broadcom has returned about 580% over the past 5 years, which puts a lot of future cash flow expectations under the...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-stock-could-bargain-170653064.html?.tsrc=rss",
+   "published": "2027-01-02T17:06:53+00:00",
+   "tickers": [
+    "AVGO"
+   ],
+   "summary_ko": [
+    "브로드컴은 5년간 큰 주가 상승을 기록하며 AI 칩 수요 중심지에 자리했다고 다뤘다.",
+    "단기 조정을 거친 주가가 현금 흐름으로 뒷받침되는지가 의문이라고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "711bcc760689bc82",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "What Delivery Hero (XTRA:DHER) Bulls Got Right",
+   "excerpt": "Uber’s agreed offer to acquire Delivery Hero for €41.50 per share turned a long running debate about gig-economy margins into a very real cash outcome. For Delivery Hero shareholders, the return over the past year was 71.1%, including dividends. If you were deciding whether to buy on 30 December 2025, you had to weigh bullish talk of mobile driven expansion against EU mandates, legal liabilities, and takeover noise. Which of those signals would you have trusted most? Narratives are how...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/delivery-hero-xtra-dher-bulls-170642908.html?.tsrc=rss",
+   "published": "2027-01-02T17:06:42+00:00",
+   "tickers": [
+    "UBER"
+   ],
+   "summary_ko": [
+    "우버의 딜리버리 히어로 인수 제안으로 논쟁이 실제 현금 결과로 이어졌다고 다뤘다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "d43b508e231aeccd",
@@ -46,9 +100,29 @@
    "tickers": [
     "TSLA"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "테슬라는 2026년에 전 세계적으로 사상 최다 차량을 판매했다고 밝혔다.",
+    "이전의 2년 연속 판매 감소 이후 기록을 세웠다고 전했다."
+   ],
+   "tone": "pos"
+  },
+  {
+   "id": "7bf072f0e0ac76c0",
+   "kind": "news",
+   "source": "Yahoo Finance",
+   "author": "Yahoo Finance",
+   "title": "Tech’s Biggest Non-Mag 7 Stocks “Trounced the MAG7” in 2026, per Jordan Klein. Can Micron and Sandisk Do It Again?",
+   "excerpt": "Key TakeawaysMicron rose 138% in 2026 and Sandisk gained 182%, while the Magnificent 7 fell 1. 3% on average.",
+   "url": "https://www.tikr.com/blog/techs-biggest-non-mag-7-stocks-trounced-the-mag7-in-2026-per-jordan-klein-can-micron-and-sandisk-do-it-again?ref=yahoofinance&tlnk=yf-270102-4759x969&.tsrc=rss",
+   "published": "2027-01-02T16:51:22+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "summary_ko": [
+    "조단 클라인에 따르면 2026년 대형 비매그니피센트 7 종목들이 성과를 거두었다고 다뤘다.",
+    "마이크론은 138% 상승했다고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "c5b05b756cc5e87c",
@@ -80,9 +154,11 @@
     "AMD",
     "AVGO"
    ],
-   "summary_ko": null,
-   "tone": null,
-   "summary_tries": 1
+   "summary_ko": [
+    "2026년 AMD는 118%, 브로드컴은 12% 상승했다고 다뤘다.",
+    "브로드컴이 더 높은 마진과 평균 이하의 멀티플을 기록했다고 전했다."
+   ],
+   "tone": "pos"
   },
   {
    "id": "61d9234492d12901",
