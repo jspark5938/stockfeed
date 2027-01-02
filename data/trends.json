@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T08:30:28.030801+00:00",
+ "updated": "2027-01-02T09:00:35.892862+00:00",
  "trends": [
   {
    "ticker": "UNH",
@@ -114,13 +114,6 @@
    "ratio": 0.71
   },
   {
-   "ticker": "ASML",
-   "name_ko": "ASML",
-   "mentions_24h": 7,
-   "mentions_prev_24h": 10,
-   "ratio": 0.7
-  },
-  {
    "ticker": "NVO",
    "name_ko": "노보노디스크",
    "mentions_24h": 2,
@@ -165,9 +158,16 @@
   {
    "ticker": "NVDA",
    "name_ko": "엔비디아",
-   "mentions_24h": 40,
+   "mentions_24h": 39,
    "mentions_prev_24h": 69,
-   "ratio": 0.58
+   "ratio": 0.57
+  },
+  {
+   "ticker": "ASML",
+   "name_ko": "ASML",
+   "mentions_24h": 6,
+   "mentions_prev_24h": 11,
+   "ratio": 0.55
   },
   {
    "ticker": "ORCL",
@@ -191,13 +191,6 @@
    "ratio": 0.5
   },
   {
-   "ticker": "GOOGL",
-   "name_ko": "알파벳(구글)",
-   "mentions_24h": 17,
-   "mentions_prev_24h": 39,
-   "ratio": 0.44
-  },
-  {
    "ticker": "TSLA",
    "name_ko": "테슬라",
    "mentions_24h": 13,
@@ -205,17 +198,17 @@
    "ratio": 0.42
   },
   {
+   "ticker": "GOOGL",
+   "name_ko": "알파벳(구글)",
+   "mentions_24h": 16,
+   "mentions_prev_24h": 40,
+   "ratio": 0.4
+  },
+  {
    "ticker": "META",
    "name_ko": "메타",
    "mentions_24h": 4,
    "mentions_prev_24h": 10,
-   "ratio": 0.4
-  },
-  {
-   "ticker": "SMCI",
-   "name_ko": "슈퍼마이크로",
-   "mentions_24h": 2,
-   "mentions_prev_24h": 5,
    "ratio": 0.4
   },
   {
