@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T10:30:30.025028+00:00",
+ "updated": "2027-01-02T10:50:21.181692+00:00",
  "trends": [
   {
    "ticker": "UNH",
@@ -35,13 +35,6 @@
    "mentions_24h": 4,
    "mentions_prev_24h": 3,
    "ratio": 1.33
-  },
-  {
-   "ticker": "SOFI",
-   "name_ko": "소파이",
-   "mentions_24h": 5,
-   "mentions_prev_24h": 4,
-   "ratio": 1.25
   },
   {
    "ticker": "NFLX",
@@ -100,11 +93,11 @@
    "ratio": 1.0
   },
   {
-   "ticker": "MU",
-   "name_ko": "마이크론",
-   "mentions_24h": 18,
-   "mentions_prev_24h": 23,
-   "ratio": 0.78
+   "ticker": "SOFI",
+   "name_ko": "소파이",
+   "mentions_24h": 4,
+   "mentions_prev_24h": 5,
+   "ratio": 0.8
   },
   {
    "ticker": "COIN",
@@ -126,6 +119,13 @@
    "mentions_24h": 11,
    "mentions_prev_24h": 15,
    "ratio": 0.73
+  },
+  {
+   "ticker": "MU",
+   "name_ko": "마이크론",
+   "mentions_24h": 17,
+   "mentions_prev_24h": 24,
+   "ratio": 0.71
   },
   {
    "ticker": "NKE",
@@ -156,13 +156,6 @@
    "ratio": 0.58
   },
   {
-   "ticker": "ORCL",
-   "name_ko": "오라클",
-   "mentions_24h": 6,
-   "mentions_prev_24h": 11,
-   "ratio": 0.55
-  },
-  {
    "ticker": "AAPL",
    "name_ko": "애플",
    "mentions_24h": 8,
@@ -177,13 +170,6 @@
    "ratio": 0.5
   },
   {
-   "ticker": "TSLA",
-   "name_ko": "테슬라",
-   "mentions_24h": 14,
-   "mentions_prev_24h": 31,
-   "ratio": 0.45
-  },
-  {
    "ticker": "GOOGL",
    "name_ko": "알파벳(구글)",
    "mentions_24h": 16,
@@ -196,6 +182,20 @@
    "mentions_24h": 8,
    "mentions_prev_24h": 19,
    "ratio": 0.42
+  },
+  {
+   "ticker": "ORCL",
+   "name_ko": "오라클",
+   "mentions_24h": 5,
+   "mentions_prev_24h": 12,
+   "ratio": 0.42
+  },
+  {
+   "ticker": "TSLA",
+   "name_ko": "테슬라",
+   "mentions_24h": 13,
+   "mentions_prev_24h": 32,
+   "ratio": 0.41
   },
   {
    "ticker": "META",
@@ -219,13 +219,6 @@
    "ratio": 0.36
   },
   {
-   "ticker": "AMZN",
-   "name_ko": "아마존",
-   "mentions_24h": 14,
-   "mentions_prev_24h": 46,
-   "ratio": 0.3
-  },
-  {
    "ticker": "PLTR",
    "name_ko": "팔란티어",
    "mentions_24h": 3,
@@ -238,6 +231,13 @@
    "mentions_24h": 2,
    "mentions_prev_24h": 7,
    "ratio": 0.29
+  },
+  {
+   "ticker": "AMZN",
+   "name_ko": "아마존",
+   "mentions_24h": 13,
+   "mentions_prev_24h": 47,
+   "ratio": 0.28
   },
   {
    "ticker": "INTC",
