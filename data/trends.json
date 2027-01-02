@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:30:28.327417+00:00",
+ "updated": "2027-01-02T05:00:35.007079+00:00",
  "trends": [
   {
    "ticker": "UNH",
@@ -135,13 +135,6 @@
    "ratio": 0.71
   },
   {
-   "ticker": "IONQ",
-   "name_ko": "아이온큐",
-   "mentions_24h": 4,
-   "mentions_prev_24h": 6,
-   "ratio": 0.67
-  },
-  {
    "ticker": "NVO",
    "name_ko": "노보노디스크",
    "mentions_24h": 2,
@@ -156,18 +149,18 @@
    "ratio": 0.64
   },
   {
+   "ticker": "AMD",
+   "name_ko": "AMD",
+   "mentions_24h": 9,
+   "mentions_prev_24h": 15,
+   "ratio": 0.6
+  },
+  {
    "ticker": "DELL",
    "name_ko": "델",
    "mentions_24h": 3,
    "mentions_prev_24h": 5,
    "ratio": 0.6
-  },
-  {
-   "ticker": "AMD",
-   "name_ko": "AMD",
-   "mentions_24h": 9,
-   "mentions_prev_24h": 16,
-   "ratio": 0.56
   },
   {
    "ticker": "ORCL",
@@ -180,33 +173,12 @@
    "ticker": "NVDA",
    "name_ko": "엔비디아",
    "mentions_24h": 39,
-   "mentions_prev_24h": 75,
-   "ratio": 0.52
-  },
-  {
-   "ticker": "APP",
-   "name_ko": "앱러빈",
-   "mentions_24h": 2,
-   "mentions_prev_24h": 4,
-   "ratio": 0.5
+   "mentions_prev_24h": 74,
+   "ratio": 0.53
   },
   {
    "ticker": "JOBY",
    "name_ko": "조비",
-   "mentions_24h": 2,
-   "mentions_prev_24h": 4,
-   "ratio": 0.5
-  },
-  {
-   "ticker": "QBTS",
-   "name_ko": "디웨이브",
-   "mentions_24h": 2,
-   "mentions_prev_24h": 4,
-   "ratio": 0.5
-  },
-  {
-   "ticker": "RGTI",
-   "name_ko": "리게티",
    "mentions_24h": 2,
    "mentions_prev_24h": 4,
    "ratio": 0.5
@@ -222,8 +194,8 @@
    "ticker": "TSLA",
    "name_ko": "테슬라",
    "mentions_24h": 14,
-   "mentions_prev_24h": 32,
-   "ratio": 0.44
+   "mentions_prev_24h": 31,
+   "ratio": 0.45
   },
   {
    "ticker": "AVGO",
@@ -231,6 +203,20 @@
    "mentions_24h": 8,
    "mentions_prev_24h": 18,
    "ratio": 0.44
+  },
+  {
+   "ticker": "IONQ",
+   "name_ko": "아이온큐",
+   "mentions_24h": 3,
+   "mentions_prev_24h": 7,
+   "ratio": 0.43
+  },
+  {
+   "ticker": "GOOGL",
+   "name_ko": "알파벳(구글)",
+   "mentions_24h": 17,
+   "mentions_prev_24h": 43,
+   "ratio": 0.4
   },
   {
    "ticker": "META",
@@ -245,13 +231,6 @@
    "mentions_24h": 2,
    "mentions_prev_24h": 5,
    "ratio": 0.4
-  },
-  {
-   "ticker": "GOOGL",
-   "name_ko": "알파벳(구글)",
-   "mentions_24h": 17,
-   "mentions_prev_24h": 44,
-   "ratio": 0.39
   },
   {
    "ticker": "MSFT",
@@ -292,8 +271,8 @@
    "ticker": "INTC",
    "name_ko": "인텔",
    "mentions_24h": 3,
-   "mentions_prev_24h": 14,
-   "ratio": 0.21
+   "mentions_prev_24h": 13,
+   "ratio": 0.23
   }
  ]
 }
