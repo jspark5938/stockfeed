@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:00:39.122043+00:00",
+ "updated": "2027-01-02T06:30:30.450070+00:00",
  "trends": [
   {
    "ticker": "UNH",
@@ -46,6 +46,13 @@
   {
    "ticker": "COIN",
    "name_ko": "코인베이스",
+   "mentions_24h": 4,
+   "mentions_prev_24h": 4,
+   "ratio": 1.0
+  },
+  {
+   "ticker": "XOM",
+   "name_ko": "엑슨모빌",
    "mentions_24h": 4,
    "mentions_prev_24h": 4,
    "ratio": 1.0
@@ -107,13 +114,6 @@
    "ratio": 0.8
   },
   {
-   "ticker": "XOM",
-   "name_ko": "엑슨모빌",
-   "mentions_24h": 4,
-   "mentions_prev_24h": 5,
-   "ratio": 0.8
-  },
-  {
    "ticker": "RIVN",
    "name_ko": "리비안",
    "mentions_24h": 3,
@@ -166,8 +166,8 @@
    "ticker": "NVDA",
    "name_ko": "엔비디아",
    "mentions_24h": 40,
-   "mentions_prev_24h": 73,
-   "ratio": 0.55
+   "mentions_prev_24h": 70,
+   "ratio": 0.57
   },
   {
    "ticker": "ORCL",
@@ -226,18 +226,18 @@
    "ratio": 0.4
   },
   {
+   "ticker": "SMCI",
+   "name_ko": "슈퍼마이크로",
+   "mentions_24h": 2,
+   "mentions_prev_24h": 5,
+   "ratio": 0.4
+  },
+  {
    "ticker": "MSFT",
    "name_ko": "마이크로소프트",
    "mentions_24h": 10,
    "mentions_prev_24h": 26,
    "ratio": 0.38
-  },
-  {
-   "ticker": "SMCI",
-   "name_ko": "슈퍼마이크로",
-   "mentions_24h": 2,
-   "mentions_prev_24h": 6,
-   "ratio": 0.33
   },
   {
    "ticker": "AMZN",
